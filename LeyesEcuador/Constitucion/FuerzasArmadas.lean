@@ -1,12 +1,13 @@
 import LeyesEcuador.Basico
 
 /-!
-# Fuerzas Armadas y Policía Nacional (Constitución, Arts. 160 y 162)
+# Fuerzas Armadas y Policía Nacional (Constitución, Arts. 160, 162 y 188)
 
 Autor: Daniel Sánchez
 
 Quién juzga a los miembros de las Fuerzas Armadas y de la Policía Nacional, y
-en qué actividades económicas pueden participar las Fuerzas Armadas.
+en qué actividades económicas pueden participar las Fuerzas Armadas. Los
+Arts. 160 y 188 dicen quién juzga; el modelo los lee juntos (I-39).
 -/
 
 namespace LeyesEcuador.Constitucion
@@ -44,6 +45,16 @@ def puedeActividadEconomica (relacionadaConDefensa : Bool) : Bool := relacionada
 /-- Art. 162: "podrán aportar su contingente para apoyar el desarrollo nacional,
 de acuerdo con la ley". Este aporte no es una actividad económica. -/
 def puedeApoyarDesarrollo (previstoEnLaLey : Bool) : Bool := previstoEnLaLey
+
+/-- Art. 188: "los miembros de las Fuerzas Armadas y de la Policía Nacional serán
+juzgados por la justicia ordinaria". Las faltas disciplinarias o administrativas
+"serán sometidas a sus propias normas de procedimiento" (I-39). -/
+def vaAJusticiaOrdinaria (faltaDisciplinaria : Bool) : Bool := !faltaDisciplinaria
+
+theorem faltas_disciplinarias_fuera_de_la_ordinaria :
+    vaAJusticiaOrdinaria true = false := rfl
+
+example : vaAJusticiaOrdinaria false = true := by decide
 
 /-- La actividad económica no relacionada con la defensa queda excluida, sin
 excepción por ley: el Art. 162 solo agrega la ley al aporte de contingente. -/

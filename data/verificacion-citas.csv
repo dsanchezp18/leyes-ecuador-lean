@@ -65,10 +65,12 @@ FinanzasPublicas.lean,156,constitucion-2008,22,sí,sí,1.0,295,295,sí,las obser
 FinanzasPublicas.lean,181,constitucion-2008,24,sí,sí,1.0,298,298,sí,destinadas a los gobiernos autónomos descentralizados al sector salud al sector educación a la educación superior y a la
 FinanzasPublicas.lean,183,constitucion-2008,6,sí,sí,1.0,298,298,sí,se prohíbe crear otras preasignaciones presupuestarias
 FinanzasPublicas.lean,207,constitucion-2008,40,sí,sí,1.0,301,301,sí,sólo por iniciativa de la función ejecutiva y mediante ley sancionada por la asamblea nacional se podrá establecer modif
-FuerzasArmadas.lean,21,constitucion-2008,41,sí,sí,1.0,160,160,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función judicial en el
-FuerzasArmadas.lean,24,constitucion-2008,7,sí,sí,1.0,160,160,sí,los órganos competentes establecidos en la ley
-FuerzasArmadas.lean,40,constitucion-2008,14,sí,sí,1.0,162,162,sí,las fuerzas armadas sólo podrán participar en actividades económicas relacionadas con la defensa nacional
-FuerzasArmadas.lean,44,constitucion-2008,14,sí,sí,1.0,162,162,sí,podrán aportar su contingente para apoyar el desarrollo nacional de acuerdo con la ley
+FuerzasArmadas.lean,22,constitucion-2008,41,sí,sí,1.0,160,160,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función judicial en el
+FuerzasArmadas.lean,25,constitucion-2008,7,sí,sí,1.0,160,160,sí,los órganos competentes establecidos en la ley
+FuerzasArmadas.lean,41,constitucion-2008,14,sí,sí,1.0,162,162,sí,las fuerzas armadas sólo podrán participar en actividades económicas relacionadas con la defensa nacional
+FuerzasArmadas.lean,45,constitucion-2008,14,sí,sí,1.0,162,162,sí,podrán aportar su contingente para apoyar el desarrollo nacional de acuerdo con la ley
+FuerzasArmadas.lean,49,constitucion-2008,17,sí,sí,1.0,188,188,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por la justicia ordinaria
+FuerzasArmadas.lean,51,constitucion-2008,8,sí,sí,1.0,188,188,sí,serán sometidas a sus propias normas de procedimiento
 FuncionEjecutiva.lean,29,constitucion-2008,50,sí,sí,1.0,142,142,sí,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
 FuncionEjecutiva.lean,38,constitucion-2008,21,sí,sí,1.0,144,144,sí,la presidenta o presidente de la república permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola ve
 FuncionEjecutiva.lean,63,constitucion-2008,33,sí,sí,1.0,146,146 148,sí,se considerará ausencia temporal la enfermedad u otra circunstancia de fuerza mayor que le impida ejercer su función dur
@@ -102,6 +104,12 @@ FuncionJudicial.lean,210,constitucion-2008,6,sí,sí,1.0,184 185,184,sí,en los 
 FuncionJudicial.lean,211,constitucion-2008,11,sí,sí,1.0,184 185,185,sí,reiteren por tres ocasiones la misma opinión sobre un mismo punto
 FuncionJudicial.lean,219,constitucion-2008,17,sí,sí,1.0,185,185,sí,si en dicho plazo no se pronuncia o sí ratifica el criterio esta opinión constituirá jurisprudencia obligatoria
 FuncionJudicial.lean,230,constitucion-2008,11,sí,sí,1.0,185,185,sí,su fallo deberá ser aprobado de forma unánime por la sala
+FuncionJudicial.lean,242,constitucion-2008,25,sí,sí,1.0,186,186,sí,en cada cantón existirá al menos una jueza o juez especializado en familia niñez y adolescencia y una jueza o juez espec
+FuncionJudicial.lean,244,constitucion-2008,18,sí,sí,1.0,186,186,sí,en las localidades donde exista un centro de rehabilitación social existirá al menos un juzgado de garantías penitenciar
+FuncionJudicial.lean,257,constitucion-2008,18,sí,sí,1.0,187,187,sí,tienen derecho a permanecer en el desempeño de sus cargos mientras no exista una causa legal para separarlos
+FuncionJudicial.lean,259,constitucion-2008,9,sí,sí,1.0,187,187,sí,aquellos que no alcancen los mínimos requeridos serán removidos
+FuncionJudicial.lean,269,constitucion-2008,16,sí,sí,1.0,189,189,sí,en ningún caso podrá disponer la privación de la libertad ni prevalecerá sobre la justicia indígena
+FuncionJudicial.lean,273,constitucion-2008,14,sí,sí,1.0,189,189,sí,para ser jueza o juez de paz no se requerirá ser profesional en derecho
 Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,419 424 425 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
 Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico

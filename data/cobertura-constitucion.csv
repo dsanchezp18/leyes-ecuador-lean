@@ -184,10 +184,10 @@ articulo,estado,archivo,nota
 183,formalizado,FuncionJudicial.lean,
 184,formalizado,FuncionJudicial.lean,"Consejo de la Judicatura (requisitos, mayoría simple) y triple reiteración de la Corte Nacional"
 185,formalizado,FuncionJudicial.lean,"Consejo de la Judicatura (requisitos, mayoría simple) y triple reiteración de la Corte Nacional"
-186,pendiente,,cortes provinciales y número de juezas y jueces
-187,pendiente,,permanencia de servidores judiciales
-188,pendiente,,juzgamiento de militares y policías
-189,pendiente,,"jueces de paz, competencias"
+186,formalizado,FuncionJudicial.lean,"cortes provinciales, permanencia y jueces de paz"
+187,formalizado,FuncionJudicial.lean,"cortes provinciales, permanencia y jueces de paz"
+188,formalizado,FuerzasArmadas.lean,juzgamiento de militares y policías (justicia ordinaria)
+189,formalizado,FuncionJudicial.lean,"cortes provinciales, permanencia y jueces de paz"
 190,sin_regla,,declaración o principio
 191,sin_regla,,declaración o principio
 192,pendiente,,requisitos del Defensor Público General

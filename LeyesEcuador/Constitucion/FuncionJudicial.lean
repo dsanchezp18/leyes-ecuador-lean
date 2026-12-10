@@ -1,7 +1,7 @@
 import LeyesEcuador.Constitucion.Organismos
 
 /-!
-# Función Judicial (Constitución, Arts. 77, 179, 182, 183, 196 y 200)
+# Función Judicial (Constitución, Arts. 77, 179 a 187, 189, 196 y 200)
 
 Autor: Daniel Sánchez
 
@@ -236,5 +236,48 @@ def puedeCambiarJurisprudencia (razonesMotivadas unanimeDeSala : Bool) : Bool :=
 theorem cambio_exige_unanimidad (razones : Bool) :
     puedeCambiarJurisprudencia razones false = false := by
   simp [puedeCambiarJurisprudencia]
+
+/-! ## Arts. 186, 187 y 189: cortes provinciales, permanencia y jueces de paz -/
+
+/-- Art. 186: "En cada cantón existirá al menos una jueza o juez especializado en
+familia, niñez y adolescencia y una jueza o juez especializado en adolescentes
+infractores". "En las localidades donde exista un centro de rehabilitación social
+existirá, al menos, un juzgado de garantías penitenciarias." Son mínimos, no
+topes. -/
+def juzgadosEspecializadosMinimos (cantones centrosDeRehabilitacion : Nat) : Nat :=
+  2 * cantones + centrosDeRehabilitacion
+
+theorem mas_cantones_mas_juzgados (a b : Nat) (h : a ≤ b) (c : Nat) :
+    juzgadosEspecializadosMinimos a c ≤ juzgadosEspecializadosMinimos b c := by
+  unfold juzgadosEspecializadosMinimos
+  omega
+
+example : juzgadosEspecializadosMinimos 10 3 = 23 := by decide
+
+/-- Art. 187: los servidores judiciales "tienen derecho a permanecer en el
+desempeño de sus cargos mientras no exista una causa legal para separarlos", y
+"Aquellos que no alcancen los mínimos requeridos, serán removidos." -/
+def permaneceEnCargo (causaLegalDeSeparacion cumpleMinimos : Bool) : Bool :=
+  !causaLegalDeSeparacion && cumpleMinimos
+
+/-- Quien no alcanza los mínimos de evaluación deja el cargo, aunque no haya otra
+causa legal. -/
+theorem sin_minimos_no_permanece (causa : Bool) :
+    permaneceEnCargo causa false = false := by
+  simp [permaneceEnCargo]
+
+/-- Art. 189: las juezas y jueces de paz "En ningún caso podrá disponer la
+privación de la libertad ni prevalecerá sobre la justicia indígena". -/
+def puedeDisponerPrivacionLibertad : Bool := false
+
+/-- Art. 189: "Para ser jueza o juez de paz no se requerirá ser profesional en
+Derecho." Basta el domicilio en la comunidad y la elección por ella. -/
+def puedeSerJuezDePaz (domicilioEnLaComunidad eleccionComunitaria : Bool) : Bool :=
+  domicilioEnLaComunidad && eleccionComunitaria
+
+theorem juez_de_paz_no_priva_libertad : puedeDisponerPrivacionLibertad = false := rfl
+
+example : puedeSerJuezDePaz true true = true := by decide
+example : puedeSerJuezDePaz false true = false := by decide
 
 end LeyesEcuador.Constitucion
