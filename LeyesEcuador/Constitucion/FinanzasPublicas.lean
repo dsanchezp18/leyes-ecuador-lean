@@ -239,4 +239,44 @@ def informeAlDia (mesesDesdeElUltimo : Nat) : Bool := mesesDesdeElUltimo ≤ mes
 example : informeAlDia 6 = true := by decide
 example : informeAlDia 7 = false := by decide
 
+/-! ## Arts. 287, 288, 291, 292 y 293: fuentes de financiamiento, compras, endeudamiento y presupuesto -/
+
+/-- Art. 287: "Toda norma que cree una obligación financiada con recursos públicos establecerá la fuente
+de financiamiento correspondiente". -/
+def normaValidaSinFuente (creaObligacionConRecursosPublicos fuenteEstablecida : Bool) : Bool :=
+  !creaObligacionConRecursosPublicos || fuenteEstablecida
+
+theorem obligacion_sin_fuente_no_es_valida : normaValidaSinFuente true false = false := rfl
+
+/-- Art. 287, segunda frase: "Solamente las instituciones de derecho público podrán financiarse con tasas
+y contribuciones especiales establecidas por ley". -/
+def puedeCobrarTasas (derechoPublico : Bool) : Bool := derechoPublico
+
+theorem solo_derecho_publico_cobra_tasas : puedeCobrarTasas false = false := rfl
+
+/-- Art. 288: "Se priorizarán los productos y servicios nacionales, en particular los provenientes de la
+economía popular y solidaria". -/
+def prioridadEnCompras (nacional economiaPopularOSolidaria : Bool) : Bool := nacional || economiaPopularOSolidaria
+
+theorem nacional_tiene_prioridad : prioridadEnCompras true false = true := rfl
+
+/-- Art. 291: "realizarán análisis financieros, sociales y ambientales previos del impacto de los
+proyectos que impliquen endeudamiento público". -/
+def endeudamientoConAnalisis (analisisPrevioRealizado : Bool) : Bool := analisisPrevioRealizado
+
+theorem endeudarse_sin_analisis_no_puede : endeudamientoConAnalisis false = false := rfl
+
+/-- Art. 292: el Presupuesto General del Estado incluye "todos los ingresos y egresos del sector público,
+con excepción de los pertenecientes a la seguridad social, la banca pública, las empresas públicas y los
+gobiernos autónomos descentralizados". -/
+def enPresupuestoGeneral (seguridadSocial bancaPublica empresaPublica gobiernoAutonomo : Bool) : Bool :=
+  !(seguridadSocial || bancaPublica || empresaPublica || gobiernoAutonomo)
+
+theorem gad_fuera_del_presupuesto_general : enPresupuestoGeneral false false false true = false := rfl
+
+/-- Art. 293: "se ajustarán a los planes regionales, provinciales, cantonales y parroquiales". -/
+def presupuestoAjustadoAPlan (planDelMismoNivel : Bool) : Bool := planDelMismoNivel
+
+theorem presupuesto_sin_plan_no_es_ajustado : presupuestoAjustadoAPlan false = false := rfl
+
 end LeyesEcuador.Constitucion

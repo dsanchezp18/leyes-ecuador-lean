@@ -285,13 +285,13 @@ articulo,estado,archivo,nota
 284,sin_regla,,declaración o principio
 285,sin_regla,,declaración o principio
 286,formalizado,FinanzasPublicas.lean,
-287,pendiente,,computable: cláusula operativa; formalizar en lote
-288,pendiente,,computable: cláusula operativa; formalizar en lote
+287,formalizado,FinanzasPublicas.lean,"fuente de financiamiento, tasas, endeudamiento, presupuesto y planes"
+288,formalizado,FinanzasPublicas.lean,"fuente de financiamiento, tasas, endeudamiento, presupuesto y planes"
 289,pendiente,,computable: cláusula operativa; formalizar en lote
 290,formalizado,FinanzasPublicas.lean,
-291,pendiente,,computable: cláusula operativa; formalizar en lote
-292,pendiente,,computable: cláusula operativa; formalizar en lote
-293,pendiente,,computable: cláusula operativa; formalizar en lote
+291,formalizado,FinanzasPublicas.lean,"fuente de financiamiento, tasas, endeudamiento, presupuesto y planes"
+292,formalizado,FinanzasPublicas.lean,"fuente de financiamiento, tasas, endeudamiento, presupuesto y planes"
+293,formalizado,FinanzasPublicas.lean,"fuente de financiamiento, tasas, endeudamiento, presupuesto y planes"
 294,pendiente,,computable: cláusula operativa; formalizar en lote
 295,formalizado,FinanzasPublicas.lean,
 296,formalizado,FinanzasPublicas.lean,informes semestrales de ejecución presupuestaria
