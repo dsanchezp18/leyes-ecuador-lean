@@ -42,8 +42,10 @@ ControlSocial.lean,74,constitucion-2008,28,sí,no,1.0,205,205,sí,ejercerán sus
 ControlSocial.lean,87,constitucion-2008,8,sí,sí,1.0,205,205,sí,se deberá realizar un nuevo proceso de designación
 ControlSocial.lean,88,constitucion-2008,14,sí,no,1.0,205,205,sí,en cuyo caso se principalizará el correspondiente suplente hasta la finalización de ese período
 ControlSocial.lean,101,constitucion-2008,28,sí,sí,1.0,213,213,sí,las superintendentas o los superintendentes serán nombrados por el consejo de participación ciudadana y control social d
-ControlSocial.lean,111,constitucion-2008,21,sí,sí,1.0,212,212,sí,determinar responsabilidades administrativas y civiles culposas e indicios de responsabilidad penal relacionadas con los
-ControlSocial.lean,134,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
+ControlSocial.lean,111,constitucion-2008,14,sí,sí,1.0,206,206,sí,elegirán de entre ellos cada año a la presidenta o presidente de la función
+ControlSocial.lean,114,constitucion-2008,15,sí,sí,1.0,206,206,sí,informar anualmente a la asamblea nacional de las actividades relativas al cumplimiento de sus funciones
+ControlSocial.lean,122,constitucion-2008,21,sí,sí,1.0,212,212,sí,determinar responsabilidades administrativas y civiles culposas e indicios de responsabilidad penal relacionadas con los
+ControlSocial.lean,145,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 DerechosPoliticos.lean,78,constitucion-2008,12,sí,sí,1.0,63,63,sí,siempre que hayan residido legalmente en el país al menos cinco años
 DerechosPoliticos.lean,88,constitucion-2008,36,sí,sí,1.0,64,64,sí,por las razones siguientes 1 interdicción judicial mientras ésta subsista salvo en caso de insolvencia o quiebra que no 
@@ -76,10 +78,11 @@ Elecciones.lean,304,constitucion-2008,8,sí,sí,1.0,113,113,sí,hayan ejercido a
 Elecciones.lean,305,constitucion-2008,13,sí,sí,1.0,113,113 152,sí,miembros de las fuerzas armadas y de la policía nacional en servicio activo
 Elecciones.lean,330,constitucion-2008,17,sí,sí,1.0,117,117,sí,se prohíbe realizar reformas legales en materia electoral durante el año anterior a la celebración de elecciones
 Elecciones.lean,353,constitucion-2008,56,sí,sí,1.0,107,107,sí,los gastos que demande la realización de los procesos electorales que se convoquen por disposición de los gobiernos autó
-Elecciones.lean,370,constitucion-2008,8,sí,sí,1.0,219,219,sí,designar los integrantes de los organismos electorales desconcentrados
-Elecciones.lean,371,constitucion-2008,7,sí,sí,1.0,219,219,sí,controlar la propaganda y el gasto electoral
-Elecciones.lean,371,constitucion-2008,8,sí,sí,1.0,219,219,sí,mantener el registro permanente de las organizaciones políticas
-Elecciones.lean,372,constitucion-2008,8,sí,sí,1.0,219,219,sí,controlar el financiamiento estatal de las campañas electorales
+Elecciones.lean,370,constitucion-2008,15,sí,sí,1.0,221,221,sí,sus fallos y resoluciones constituirán jurisprudencia electoral y serán de última instancia e inmediato cumplimiento
+Elecciones.lean,378,constitucion-2008,8,sí,sí,1.0,219,219,sí,designar los integrantes de los organismos electorales desconcentrados
+Elecciones.lean,379,constitucion-2008,7,sí,sí,1.0,219,219,sí,controlar la propaganda y el gasto electoral
+Elecciones.lean,379,constitucion-2008,8,sí,sí,1.0,219,219,sí,mantener el registro permanente de las organizaciones políticas
+Elecciones.lean,380,constitucion-2008,8,sí,sí,1.0,219,219,sí,controlar el financiamiento estatal de las campañas electorales
 EmpresasPublicas.lean,14,constitucion-2008,20,sí,sí,1.0,316,313 316,sí,podrá delegar la participación en los sectores estratégicos y servicios públicos a empresas mixtas en las cuales tenga m
 EmpresasPublicas.lean,23,constitucion-2008,15,sí,sí,1.0,316,313 316,sí,de forma excepcional delegar a la iniciativa privada y a la economía popular y solidaria
 EmpresasPublicas.lean,24,constitucion-2008,7,sí,sí,1.0,316,313 316,sí,en los casos que establezca la ley
@@ -279,6 +282,11 @@ Territorio.lean,104,constitucion-2008,12,sí,sí,1.0,245,245,sí,requerirá de l
 Territorio.lean,121,constitucion-2008,17,sí,sí,1.0,245,245,sí,si la consulta fuera aprobada por la mayoría absoluta de los votos válidamente emitidos en cada provincia
 Territorio.lean,130,constitucion-2008,11,sí,sí,1.0,269,269,sí,excepto aquellas que por su naturaleza no sean susceptibles de transferencia
 Territorio.lean,137,constitucion-2008,16,sí,sí,1.0,257,257,sí,luego de una consulta aprobada por al menos las dos terceras partes de los votos válidos
+Territorio.lean,155,constitucion-2008,21,sí,sí,1.0,238,238,sí,constituyen gobiernos autónomos descentralizados las juntas parroquiales rurales los concejos municipales los concejos m
+Territorio.lean,163,constitucion-2008,14,sí,sí,1.0,238,238,sí,en ningún caso el ejercicio de la autonomía permitirá la secesión del territorio nacional
+Territorio.lean,170,constitucion-2008,20,sí,sí,1.0,258,258,sí,su administración estará a cargo de un consejo de gobierno presidido por el representante de la presidencia de la repúbl
+Territorio.lean,177,constitucion-2008,21,sí,sí,1.0,273,273,sí,no habrá transferencia de competencias sin la transferencia de recursos suficientes salvo expresa aceptación de la entid
+Territorio.lean,185,constitucion-2008,18,sí,sí,1.0,273,273,sí,se integrará en partes iguales por delegados del ejecutivo y de cada uno de los gobiernos autónomos descentralizados
 Trabajo.lean,9,constitucion-2008,9,sí,sí,1.0,33 46 326 328,33,sí,el trabajo es un derecho y un deber social
 Trabajo.lean,18,constitucion-2008,19,sí,sí,1.0,46,46,sí,se prohíbe el trabajo de menores de quince años y se implementarán políticas de erradicación progresiva del trabajo infa
 Trabajo.lean,25,constitucion-2008,13,sí,sí,1.0,326,326,sí,los derechos laborales son irrenunciables e intangibles será nula toda estipulación en contrario

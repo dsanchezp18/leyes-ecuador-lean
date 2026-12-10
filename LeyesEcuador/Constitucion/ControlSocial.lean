@@ -106,6 +106,17 @@ def puedeSerSuperintendente (ternaDeLaPresidencia nombradoPorElConsejo : Bool) :
 
 theorem superintendente_sin_terna_no_es_valido : puedeSerSuperintendente false true = false := rfl
 
+/-! ## Art. 206: instancia de coordinación de la Función de Transparencia -/
+
+/-- Art. 206: "elegirán de entre ellos, cada año, a la Presidenta o Presidente de la Función". -/
+def aniosPresidenciaFuncion : Nat := 1
+
+/-- Art. 206, numeral 5: "Informar anualmente a la Asamblea Nacional de las actividades relativas al
+cumplimiento de sus funciones". -/
+def informaAnualmente : Bool := true
+
+theorem presidencia_de_la_funcion_es_anual : aniosPresidenciaFuncion = 1 := rfl
+
 /-! ## Art. 212: funciones de la Contraloría General del Estado -/
 
 /-- Art. 212, numeral 2: "Determinar responsabilidades administrativas y civiles culposas e indicios de

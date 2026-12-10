@@ -141,4 +141,51 @@ def aprobaRegimenIndigena (votosSi votosValidos : Nat) : Bool := alMenos 2 3 vot
 example : aprobaRegimenIndigena 67 100 = true := by decide
 example : aprobaRegimenIndigena 66 100 = false := by decide
 
+/-! ## Art. 238: gobiernos autónomos descentralizados -/
+
+inductive EntidadTerritorial where
+  | juntaParroquialRural
+  | concejoMunicipal
+  | concejoMetropolitano
+  | consejoProvincial
+  | consejoRegional
+  | gobiernoCentral
+  deriving Repr, DecidableEq
+
+/-- Art. 238: "Constituyen gobiernos autónomos descentralizados las juntas parroquiales rurales, los
+concejos municipales, los concejos metropolitanos, los consejos provinciales y los consejos regionales". -/
+def esGAD : EntidadTerritorial → Bool
+  | .gobiernoCentral => false
+  | _ => true
+
+theorem gobierno_central_no_es_gad : esGAD .gobiernoCentral = false := rfl
+
+/-- Art. 238: "En ningún caso el ejercicio de la autonomía permitirá la secesión del territorio nacional". -/
+def permiteSecesion : Bool := false
+
+theorem autonomia_no_permite_secesion : permiteSecesion = false := rfl
+
+/-! ## Arts. 258 y 273: Galápagos y transferencia de competencias -/
+
+/-- Art. 258: "Su administración estará a cargo de un Consejo de Gobierno presidido por el representante
+de la Presidencia de la República". -/
+def presidePorRepresentantePresidencial (representanteDeLaPresidencia : Bool) : Bool :=
+  representanteDeLaPresidencia
+
+theorem galapagos_presidido_por_presidencia : presidePorRepresentantePresidencial true = true := rfl
+
+/-- Art. 273: "No habrá transferencia de competencias sin la transferencia de recursos suficientes, salvo
+expresa aceptación de la entidad que asuma las competencias". -/
+def puedeTransferirCompetencia (recursosSuficientes aceptacionExpresa : Bool) : Bool :=
+  recursosSuficientes || aceptacionExpresa
+
+theorem sin_recursos_ni_aceptacion_no_hay_transferencia :
+    puedeTransferirCompetencia false false = false := rfl
+
+/-- Art. 273: el organismo técnico "se integrará en partes iguales por delegados del Ejecutivo y de cada
+uno de los gobiernos autónomos descentralizados". -/
+def delegadosEnPartesIguales (delegadosEjecutivo delegadosGAD : Nat) : Bool := delegadosEjecutivo == delegadosGAD
+
+example : delegadosEnPartesIguales 3 3 = true := by decide
+
 end LeyesEcuador.Constitucion

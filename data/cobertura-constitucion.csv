@@ -204,7 +204,7 @@ articulo,estado,archivo,nota
 203,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
 204,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 205,formalizado,ControlSocial.lean,Función de Transparencia: mandatos y reemplazos
-206,pendiente,,computable: cláusula operativa; formalizar en lote
+206,formalizado,ControlSocial.lean,instancia de coordinación de la Función de Transparencia
 207,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
 208,formalizado,ControlSocial.lean,designaciones del Consejo: terna presidencial
 209,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
@@ -219,7 +219,7 @@ articulo,estado,archivo,nota
 218,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 219,formalizado,Elecciones.lean,funciones del CNE
 220,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
-221,pendiente,,computable: cláusula operativa; formalizar en lote
+221,formalizado,Elecciones.lean,última instancia del Tribunal Contencioso Electoral
 222,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 223,sin_regla,,declaración o principio
 224,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
@@ -236,7 +236,7 @@ articulo,estado,archivo,nota
 235,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 236,formalizado,Organismos.lean,terna de la Procuraduría y asesoría vinculante
 237,formalizado,Organismos.lean,terna de la Procuraduría y asesoría vinculante
-238,pendiente,,computable: cláusula operativa; formalizar en lote
+238,formalizado,Territorio.lean,"gobiernos autónomos, Galápagos y transferencia de competencias"
 239,sin_regla,,declaración o principio
 240,pendiente,,computable: cláusula operativa; formalizar en lote
 241,sin_regla,,declaración o principio
@@ -256,7 +256,7 @@ articulo,estado,archivo,nota
 255,formalizado,Territorio.lean,"distritos metropolitanos, frontera, consejos y gabinete territorial"
 256,formalizado,Territorio.lean,"distritos metropolitanos, frontera, consejos y gabinete territorial"
 257,formalizado,Territorio.lean,consulta de circunscripciones con dos tercios
-258,pendiente,,computable: cláusula operativa; formalizar en lote
+258,formalizado,Territorio.lean,"gobiernos autónomos, Galápagos y transferencia de competencias"
 259,sin_regla,,declaración o principio
 260,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 261,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
@@ -271,7 +271,7 @@ articulo,estado,archivo,nota
 270,sin_regla,,declaración o principio
 271,formalizado,Organismos.lean,
 272,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-273,pendiente,,computable: cláusula operativa; formalizar en lote
+273,formalizado,Territorio.lean,"gobiernos autónomos, Galápagos y transferencia de competencias"
 274,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 275,sin_regla,,declaración o principio
 276,sin_regla,,declaración o principio

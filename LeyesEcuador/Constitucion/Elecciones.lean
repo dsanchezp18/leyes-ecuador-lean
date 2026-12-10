@@ -365,6 +365,14 @@ theorem solicitud_ciudadana_al_general : presupuestoDe .ciudadania = .presupuest
 
 example : presupuestoDe .gobiernoAutonomo = .nivelDeGobierno := by decide
 
+/-! ## Art. 221: fallos del Tribunal Contencioso Electoral -/
+
+/-- Art. 221: "Sus fallos y resoluciones constituirán jurisprudencia electoral, y serán de última
+instancia e inmediato cumplimiento". -/
+def esUltimaInstancia (fallaElTribunalContenciosoElectoral : Bool) : Bool := fallaElTribunalContenciosoElectoral
+
+theorem fallo_del_tribunal_es_ultima_instancia : esUltimaInstancia true = true := rfl
+
 /-! ## Art. 219: funciones del Consejo Nacional Electoral -/
 
 /-- Art. 219, numerales 2, 3, 8 y 10: el CNE "Designar los integrantes de los organismos electorales
