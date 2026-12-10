@@ -1,12 +1,17 @@
 archivo,linea,norma,palabras,en_vigente,en_original,coincidencia_vigente,articulos_citados,articulo_encontrado,en_articulo_citado,cita
-Asamblea.lean,45,constitucion-2008,21,sí,sí,1.0,118,118,sí,la función legislativa se ejerce por la asamblea nacional que se integrará por asambleístas elegidos para un periodo de 
-Asamblea.lean,52,constitucion-2008,6,sí,sí,1.0,118,118,sí,quince asambleístas elegidos en circunscripción nacional
-Asamblea.lean,58,constitucion-2008,31,sí,sí,1.0,118,118,sí,dos asambleístas elegidos por cada provincia y uno más por cada doscientos mil habitantes o fracción que supere los cien
-Asamblea.lean,109,constitucion-2008,30,sí,sí,1.0,119,119,sí,para ser asambleísta se requerirá tener nacionalidad ecuatoriana haber cumplido dieciocho años de edad al momento de la 
-Asamblea.lean,129,constitucion-2008,11,sí,sí,1.0,129,129,sí,a solicitud de al menos una tercera parte de sus miembros
-Asamblea.lean,133,constitucion-2008,24,sí,sí,1.0,129,129,sí,para proceder a la censura y destitución se requerirá el voto favorable de las dos terceras partes de los miembros de la
-Asamblea.lean,151,constitucion-2008,11,sí,sí,1.0,130,129 130 146 148,sí,el voto favorable de las dos terceras partes de los miembros
-Asamblea.lean,157,constitucion-2008,17,sí,sí,1.0,148,148,sí,esta facultad podrá ser ejercida por una sola vez en los tres primeros años de su mandato
+Asamblea.lean,46,constitucion-2008,21,sí,sí,1.0,118,118,sí,la función legislativa se ejerce por la asamblea nacional que se integrará por asambleístas elegidos para un periodo de 
+Asamblea.lean,53,constitucion-2008,6,sí,sí,1.0,118,118,sí,quince asambleístas elegidos en circunscripción nacional
+Asamblea.lean,59,constitucion-2008,31,sí,sí,1.0,118,118,sí,dos asambleístas elegidos por cada provincia y uno más por cada doscientos mil habitantes o fracción que supere los cien
+Asamblea.lean,110,constitucion-2008,30,sí,sí,1.0,119,119,sí,para ser asambleísta se requerirá tener nacionalidad ecuatoriana haber cumplido dieciocho años de edad al momento de la 
+Asamblea.lean,130,constitucion-2008,10,sí,no,1.0,121,121,sí,para un período de dos años y podrán ser reelegidos
+Asamblea.lean,139,constitucion-2008,26,sí,sí,1.0,122,122,sí,por quienes ocupen la presidencia y las dos vicepresidencias y por cuatro vocales elegidos por la asamblea nacional de e
+Asamblea.lean,153,constitucion-2008,9,sí,sí,1.0,123,123,sí,dos recesos al año de quince días cada uno
+Asamblea.lean,159,constitucion-2008,20,sí,sí,1.0,123,123,sí,a petición de la mayoría de los miembros de la asamblea o de la presidenta o presidente de la república
+Asamblea.lean,169,constitucion-2008,32,sí,sí,1.0,124,124,sí,los partidos o movimientos políticos que cuenten con un número de asambleístas que represente al menos el diez por cient
+Asamblea.lean,203,constitucion-2008,11,sí,sí,1.0,129,129,sí,a solicitud de al menos una tercera parte de sus miembros
+Asamblea.lean,207,constitucion-2008,24,sí,sí,1.0,129,129,sí,para proceder a la censura y destitución se requerirá el voto favorable de las dos terceras partes de los miembros de la
+Asamblea.lean,225,constitucion-2008,11,sí,sí,1.0,130,129 130 146 148,sí,el voto favorable de las dos terceras partes de los miembros
+Asamblea.lean,231,constitucion-2008,17,sí,sí,1.0,148,148,sí,esta facultad podrá ser ejercida por una sola vez en los tres primeros años de su mandato
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 Elecciones.lean,25,constitucion-2008,18,sí,sí,1.0,143,143,sí,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
 Elecciones.lean,31,constitucion-2008,45,sí,sí,1.0,143,143,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient

@@ -2,13 +2,14 @@ import LeyesEcuador.Basico
 import LeyesEcuador.Constitucion.FuncionEjecutiva
 
 /-!
-# Asamblea Nacional (Constitución, Arts. 118, 119, 129, 130 y 148)
+# Asamblea Nacional (Constitución, Arts. 118, 119, 121 a 124, 129, 130 y 148)
 
 Autor: Daniel Sánchez
 
-Cuántos asambleístas elige cada provincia, quién puede ser candidato, y las
-mayorías y plazos del juicio político, la destitución del Presidente y la
-disolución de la Asamblea.
+Cuántos asambleístas elige cada provincia, quién puede ser candidato, cuánto
+dura la directiva, cuántas bancadas pueden formarse, y las mayorías y plazos
+del juicio político, la destitución del Presidente y la disolución de la
+Asamblea.
 -/
 
 namespace LeyesEcuador.Constitucion
@@ -123,6 +124,79 @@ theorem presidenciable_cumple_119 (c : Candidatura) (h : cumpleArt142 c = true) 
   simp only [cumpleArt142, Bool.and_eq_true, decide_eq_true_eq, Bool.not_eq_true'] at h
   simp only [cumpleArt119, Bool.and_eq_true, decide_eq_true_eq]
   exact ⟨⟨h.1.1.1, by have := h.1.1.2; omega⟩, h.1.2⟩
+
+/-! ## Arts. 121 a 124: directiva, sesiones y bancadas -/
+
+/-- Art. 121: la Asamblea elige a su directiva "para un período de dos años, y
+podrán ser reelegidos". -/
+def aniosDirectivaAsamblea : Nat := 2
+
+/-- La directiva dura la mitad del período de la Asamblea: en cada período hay
+dos elecciones de directiva. -/
+theorem directiva_dos_veces_por_periodo :
+    aniosPeriodoAsamblea = 2 * aniosDirectivaAsamblea := rfl
+
+/-- Art. 122: el órgano de administración legislativa se integra "por quienes
+ocupen la Presidencia y las dos Vicepresidencias, y por cuatro vocales elegidos
+por la Asamblea Nacional de entre asambleístas pertenecientes a diferentes
+bancadas legislativas". -/
+def miembrosDirectiva : Nat := 1 + 2 + 4
+
+/-- Los cuatro vocales salen de bancadas distintas, así que hacen falta cuatro
+bancadas. El texto no dice qué pasa con menos (I-25). -/
+def puedeLlenarVocales (bancadas : Nat) : Bool := 4 ≤ bancadas
+
+example : miembrosDirectiva = 7 := rfl
+example : puedeLlenarVocales 3 = false := by decide
+example : puedeLlenarVocales 4 = true := by decide
+
+/-- Art. 123: "dos recesos al año de quince días cada uno". -/
+def diasDeRecesoAnual : Nat := 2 * 15
+
+/-- Lo que queda del año para sesiones ordinarias, sin contar años bisiestos. -/
+theorem sesiones_ordinarias_minimas : 365 - diasDeRecesoAnual = 335 := rfl
+
+/-- Art. 123: los periodos extraordinarios los convoca la Presidencia "a petición
+de la mayoría de los miembros de la Asamblea o de la Presidenta o Presidente de
+la República". La mayoría absoluta basta por sí sola. -/
+def peticionConvoca (firmantes miembros : Nat) (presidenteRepublica : Bool) : Bool :=
+  mayoriaAbsoluta firmantes miembros || presidenteRepublica
+
+example : peticionConvoca 76 151 false = true := by decide
+example : peticionConvoca 75 151 false = false := by decide
+example : peticionConvoca 75 151 true = true := by decide
+
+/-- Art. 124: "Los partidos o movimientos políticos que cuenten con un número de
+asambleístas que represente al menos el diez por ciento de los miembros de la
+Asamblea Nacional podrán formar una bancada legislativa." -/
+def puedeFormarBancada (asambleistas miembros : Nat) : Bool :=
+  alMenos 1 10 asambleistas miembros
+
+/-- Con 151 integrantes, 15 son el 9,9 % y 16 son el 10,6 %: la bancada
+necesita 16. -/
+example : puedeFormarBancada 15 151 = false := by decide
+example : puedeFormarBancada 16 151 = true := by decide
+
+/-- Bancadas distintas, cada una con al menos el diez por ciento de los
+integrantes, no pueden ser más de diez: entre todas no pasan del total. -/
+theorem bancadas_a_lo_sumo_diez (miembros : Nat) (hm : 0 < miembros)
+    (bancadas : List Nat) (hmin : ∀ s ∈ bancadas, puedeFormarBancada s miembros = true)
+    (hsuma : bancadas.sum ≤ miembros) : bancadas.length ≤ 10 := by
+  have clave : ∀ l : List Nat, (∀ s ∈ l, puedeFormarBancada s miembros = true) →
+      miembros * l.length ≤ 10 * l.sum := by
+    intro l
+    induction l with
+    | nil => intro _; simp
+    | cons s resto ih =>
+      intro h
+      have hs := h s (by simp)
+      have hr := ih (fun x hx => h x (by simp [hx]))
+      simp [puedeFormarBancada, alMenos] at hs
+      simp only [List.length_cons, List.sum_cons, Nat.mul_succ]
+      omega
+  have h1 := clave bancadas hmin
+  have h2 : miembros * bancadas.length ≤ miembros * 10 := by omega
+  exact Nat.le_of_mul_le_mul_left h2 hm
 
 /-! ## Arts. 129, 130 y 148: juicio político, destitución y disolución -/
 

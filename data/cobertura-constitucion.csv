@@ -119,11 +119,11 @@ articulo,estado,archivo,nota
 118,formalizado,Asamblea.lean,
 119,formalizado,Asamblea.lean,
 120,formalizado,FinanzasPublicas.lean,
-121,pendiente,,período de la presidencia de la Asamblea
-122,pendiente,,integración del consejo directivo
-123,pendiente,,instalación y mayorías
-124,pendiente,,bancadas y porcentaje
-125,pendiente,,comisiones especializadas y número
+121,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
+122,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
+123,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
+124,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
+125,sin_regla,,delega en la ley el número y la composición de las comisiones
 126,pendiente,,mayoría para reformas al reglamento
 127,sin_regla,,declaración o principio
 128,pendiente,,fuero y plazos
