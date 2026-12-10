@@ -18,6 +18,7 @@ import LeyesEcuador.Constitucion.ServicioPublico
 import LeyesEcuador.Constitucion.Territorio
 import LeyesEcuador.Constitucion.EmpresasPublicas
 import LeyesEcuador.Constitucion.Educacion
+import LeyesEcuador.Constitucion.Garantias
 import LeyesEcuador.Acuerdos.SalarioBasico
 import LeyesEcuador.CodigoTrabajo.Principios
 import LeyesEcuador.CodigoTrabajo.Contratos
@@ -27,3 +28,4 @@ import LeyesEcuador.CodigoTrabajo.Vacaciones
 import LeyesEcuador.CodigoTrabajo.Remuneraciones
 import LeyesEcuador.CodigoTrabajo.Terminacion
 import LeyesEcuador.CodigoTrabajo.Remisiones
+

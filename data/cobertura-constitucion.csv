@@ -79,15 +79,15 @@ articulo,estado,archivo,nota
 78,sin_regla,,declaración o principio
 79,sin_regla,,prohibición de extraditar sin condición
 80,sin_regla,,imprescriptibilidad: no hay plazo que computar
-81,pendiente,,plazos de juzgamiento (verificar)
+81,sin_regla,,procedimientos especiales y fiscalías especializadas; sin regla computable
 82,sin_regla,,declaración o principio
 83,sin_regla,,declaración o principio
 84,sin_regla,,declaración o principio
 85,sin_regla,,declaración o principio
-86,pendiente,,garantías jurisdiccionales y plazos (verificar)
+86,formalizado,Garantias.lean,hábeas corpus: plazos y presunción de ciertos hechos
 87,sin_regla,,declaración o principio
 88,sin_regla,,declaración o principio
-89,pendiente,,"hábeas corpus, plazos (verificar)"
+89,formalizado,Garantias.lean,hábeas corpus: plazos y presunción de ciertos hechos
 90,sin_regla,,declaración o principio
 91,sin_regla,,declaración o principio
 92,sin_regla,,declaración o principio
@@ -95,7 +95,7 @@ articulo,estado,archivo,nota
 94,sin_regla,,declaración o principio
 95,sin_regla,,declaración o principio
 96,sin_regla,,declaración o principio
-97,pendiente,,plazos o años (verificar)
+97,sin_regla,,derechos de organizaciones sin condición ni cifra
 98,sin_regla,,declaración o principio
 99,sin_regla,,declaración o principio
 100,sin_regla,,declaración o principio
