@@ -44,3 +44,5 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-31 | CRE 136 | "Suficiente exposición de motivos" es un juicio que el texto no define. El modelo lo recibe como dato verdadero o falso. | Abierta |
 | I-32 | CRE 139 | El texto no dice qué pasa si la Corte Constitucional no emite el dictamen en treinta días. El modelo no decide ese caso. | Abierta |
 | I-33 | CRE 434 | El texto no dice cómo decide la comisión calificadora. El modelo solo muestra que una función, con sus dos personas, no reúne la mayoría absoluta de los seis integrantes. | Abierta |
+| I-34 | CRE 151, 152 | El Art. 151 pide "ninguno de los casos de inhabilidad o incompatibilidad previstos en la Constitución". El modelo toma esas inhabilidades del Art. 152. | Abierta |
+| I-35 | CRE 153 | "Durante los siguientes dos años" se cuenta en años desde el cese, sin precisar desde qué día. El modelo usa años completos desde el cese. | Abierta |

@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Presidencia de la República (Constitución, Arts. 142, 144, 146 y 149)
+# Presidencia de la República y ministros (Constitución, Arts. 142, 144, 146, 149 y 151 a 153)
 
 Autor: Daniel Sánchez
 
@@ -112,5 +112,71 @@ theorem vicepresidencia_sin_limite_de_reeleccion (c : Candidatura)
     (h : 2 ≤ c.vecesElecto) (hc : cumpleArt142 c = true) :
     cumpleArt149 c = true ∧ admisible c = false :=
   ⟨by simp [cumpleArt149, hc], sin_tercer_periodo c h⟩
+
+/-! ## Arts. 151 a 153: ministras y ministros de Estado -/
+
+/-- Lo que los Arts. 151 y 152 necesitan saber de quien aspira a un ministerio.
+Los grados de parentesco con quien ejerce la Presidencia o la Vicepresidencia
+son `none` cuando no hay parentesco. -/
+structure CandidatoMinistro where
+  ecuatoriano : Bool
+  enGoceDerechosPoliticos : Bool
+  consanguinidad : Option Nat
+  afinidad : Option Nat
+  contratistaDelEstado : Bool
+  militarEnServicioActivo : Bool
+  deriving Repr
+
+/-- Art. 152, numeral 1: no pueden ser ministras o ministros "los parientes hasta
+el cuarto grado de consanguinidad y segundo de afinidad de quienes ejerzan la
+Presidencia o la Vicepresidencia de la República". -/
+def parienteProhibido (c : CandidatoMinistro) : Bool :=
+  (match c.consanguinidad with
+    | some g => decide (g ≤ 4)
+    | none => false)
+    || (match c.afinidad with
+    | some g => decide (g ≤ 2)
+    | none => false)
+
+/-- Art. 151 exige "ninguno de los casos de inhabilidad o incompatibilidad
+previstos en la Constitución"; el modelo toma esas inhabilidades del Art. 152
+(I-34). Los contratistas del Estado (numeral 2) y los militares y
+policías en servicio activo (numeral 3) tampoco pueden ser ministros. -/
+def puedeSerMinistro (c : CandidatoMinistro) : Bool :=
+  c.ecuatoriano && c.enGoceDerechosPoliticos && !parienteProhibido c
+    && !c.contratistaDelEstado && !c.militarEnServicioActivo
+
+/-- Un ministro no es pariente prohibido de quien ejerce la Presidencia. -/
+theorem ministro_sin_parientes_prohibidos (c : CandidatoMinistro)
+    (h : puedeSerMinistro c = true) : parienteProhibido c = false := by
+  simp only [puedeSerMinistro, Bool.and_eq_true, Bool.not_eq_true'] at h
+  exact h.1.1.2
+
+def ministroBase : CandidatoMinistro := ⟨true, true, none, none, false, false⟩
+
+example : puedeSerMinistro { ministroBase with consanguinidad := some 4 } = false := by decide
+example : puedeSerMinistro { ministroBase with consanguinidad := some 5 } = true := by decide
+example : puedeSerMinistro { ministroBase with afinidad := some 2 } = false := by decide
+example : puedeSerMinistro { ministroBase with afinidad := some 3 } = true := by decide
+
+/-- Art. 153: quienes "hayan ejercido la titularidad de los ministerios de Estado"
+y "una vez hayan cesado en su cargo y durante los siguientes dos años" no pueden
+formar parte del directorio de empresas con contratos con el Estado. -/
+def aniosRestriccionTrasCese : Nat := 2
+
+def restringidoTrasCese (ejercioMinisterio : Bool) (aniosDesdeCese : Nat) : Bool :=
+  ejercioMinisterio && decide (aniosDesdeCese < aniosRestriccionTrasCese)
+
+/-- Pasados dos años desde el cese, la restricción termina. -/
+theorem restriccion_termina_a_los_dos_anios (aniosDesdeCese : Nat) (h : 2 ≤ aniosDesdeCese) :
+    restringidoTrasCese true aniosDesdeCese = false := by
+  unfold restringidoTrasCese aniosRestriccionTrasCese
+  simp only [Bool.true_and, decide_eq_false_iff_not]
+  omega
+
+/-- Quien dejó el ministerio hace un año sigue restringido; quien nunca fue
+ministro no lo está (I-35). -/
+example : restringidoTrasCese true 1 = true := by decide
+example : restringidoTrasCese false 1 = false := by decide
 
 end LeyesEcuador.Constitucion

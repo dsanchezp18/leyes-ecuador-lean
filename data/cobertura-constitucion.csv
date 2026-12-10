@@ -145,14 +145,14 @@ articulo,estado,archivo,nota
 144,formalizado,FuncionEjecutiva.lean,
 145,formalizado,Asamblea.lean,vacantes de la Presidencia y reemplazo de la Vicepresidencia
 146,formalizado,FuncionEjecutiva.lean,ausencias y reemplazos; requisitos de la Vicepresidencia
-147,pendiente,,atribuciones del Presidente
+147,sin_regla,,"lista de atribuciones; las reglas con cifra (sesiones extraordinarias, proforma) están en Asamblea.lean y FinanzasPublicas.lean"
 148,formalizado,Asamblea.lean,
 149,formalizado,FuncionEjecutiva.lean,ausencias y reemplazos; requisitos de la Vicepresidencia
 150,formalizado,Asamblea.lean,vacantes de la Presidencia y reemplazo de la Vicepresidencia
-151,pendiente,,nombramiento y remoción de ministros
-152,pendiente,,"inhabilidades para ministros, parentesco"
-153,pendiente,,cesación de funcionarios de nivel superior
-154,pendiente,,atribuciones de ministros
+151,formalizado,FuncionEjecutiva.lean,"ministros: requisitos, parentesco y cese"
+152,formalizado,FuncionEjecutiva.lean,"ministros: requisitos, parentesco y cese"
+153,formalizado,FuncionEjecutiva.lean,"ministros: requisitos, parentesco y cese"
+154,sin_regla,,atribuciones generales remitidas a la ley; el enjuiciamiento de ministros está en el Art. 131 (Asamblea.lean)
 155,sin_regla,,declaración o principio
 156,sin_regla,,declaración o principio
 157,pendiente,,composición paritaria de consejos
