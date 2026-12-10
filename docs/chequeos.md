@@ -216,3 +216,12 @@ que el titular confirme el criterio para listas de atribuciones.
 (`docs/interpretaciones.md`). Cubren los Arts. 122, 133, 222, 224, 145, 146,
 149, 136, 139, 434, 151, 152, 153, 160, 188, 180, 185, 207, 209, 231, 255, 203,
 296, 356 y 68.
+
+**Corrección del divisor de artículos.** `comparar_citas.py` partía el texto
+vigente de la Constitución aceptando cualquier "Art. N.-" dentro de un salto de
+cinco. Las notas de jurisprudencia de Lexis ("Art. 148", "Art. 315") adelantaban
+el conteo y absorbían los Arts. 147 y 314. Ahora la Constitución se parte en
+secuencia estricta (N = anterior + 1), y los 444 artículos aparecen. Las 286
+citas siguen en su artículo; cinco atribuciones se afinaron (por ejemplo, la cita
+de 194 ya no se atribuye también a 183, 192, 196, 220 y 433). El Código del
+Trabajo conserva la tolerancia de cinco.

@@ -52,18 +52,24 @@ def to_words(text: str) -> str:
     return " ".join(re.findall(r"[0-9a-záéíóúñü]+", text))
 
 
-def split_articles(text: str) -> dict[int, str]:
+def split_articles(text: str, strict: bool = False) -> dict[int, str]:
     """Texto de cada artículo, en palabras, por su número. Un encabezado
     "Art. N.-" cuenta solo si N sigue al anterior (con saltos de hasta cinco,
     o repetido): las notas de Lexis copian artículos de otras normas, y el
     Régimen de Transición de la Constitución vuelve a numerar desde 1. Lo
-    demás queda dentro del artículo en curso."""
+    demás queda dentro del artículo en curso. Con `strict`, N tiene que ser
+    el anterior o el siguiente: la Constitución no tiene huecos, y las notas
+    de jurisprudencia que citan "Art. 148" o "Art. 315" no mueven el conteo."""
     parts = re.split(r"\bArt\. (\d+)\.\s?-", text)
     articles: dict[int, str] = {}
     current = 0
     for heading, body in zip(parts[1::2], parts[2::2], strict=True):
         number = int(heading)
-        if current <= number <= current + 5:
+        if strict:
+            accepted = number == current + 1
+        else:
+            accepted = current <= number <= current + 5
+        if accepted:
             current = number
         else:
             body = f"Art. {heading}.- {body}"
@@ -118,7 +124,7 @@ for norm, file_name in current_files.items():
     sources[norm] = {
         "vigente": to_words(current),
         "original": to_words(base),
-        "articulos": split_articles(current),
+        "articulos": split_articles(current, strict=norm == "constitucion-2008"),
     }
 
 # %% 2. Collect the quotes in the Lean comments

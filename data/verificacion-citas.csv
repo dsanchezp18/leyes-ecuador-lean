@@ -12,7 +12,7 @@ Asamblea.lean,169,constitucion-2008,32,sí,sí,1.0,124,124,sí,los partidos o mo
 Asamblea.lean,203,constitucion-2008,11,sí,sí,1.0,129,129,sí,a solicitud de al menos una tercera parte de sus miembros
 Asamblea.lean,207,constitucion-2008,24,sí,sí,1.0,129,129,sí,para proceder a la censura y destitución se requerirá el voto favorable de las dos terceras partes de los miembros de la
 Asamblea.lean,225,constitucion-2008,11,sí,sí,1.0,130,129 130 146 148,sí,el voto favorable de las dos terceras partes de los miembros
-Asamblea.lean,231,constitucion-2008,17,sí,sí,1.0,148,148,sí,esta facultad podrá ser ejercida por una sola vez en los tres primeros años de su mandato
+Asamblea.lean,231,constitucion-2008,17,sí,sí,1.0,148,146 148,sí,esta facultad podrá ser ejercida por una sola vez en los tres primeros años de su mandato
 Asamblea.lean,248,constitucion-2008,11,sí,sí,1.0,126,126,sí,se requerirá la mayoría absoluta de los miembros de la asamblea
 Asamblea.lean,258,constitucion-2008,30,sí,sí,1.0,128,128,sí,si la solicitud de la jueza o juez competente en la que pide la autorización para el enjuiciamiento no se contesta en el
 Asamblea.lean,263,constitucion-2008,12,sí,sí,1.0,128,128,sí,durante los periodos de receso se suspenderá el decurso del plazo mencionado
@@ -73,9 +73,9 @@ Elecciones.lean,304,constitucion-2008,8,sí,sí,1.0,113,113,sí,hayan ejercido a
 Elecciones.lean,305,constitucion-2008,13,sí,sí,1.0,113,113 152,sí,miembros de las fuerzas armadas y de la policía nacional en servicio activo
 Elecciones.lean,330,constitucion-2008,17,sí,sí,1.0,117,117,sí,se prohíbe realizar reformas legales en materia electoral durante el año anterior a la celebración de elecciones
 Elecciones.lean,353,constitucion-2008,56,sí,sí,1.0,107,107,sí,los gastos que demande la realización de los procesos electorales que se convoquen por disposición de los gobiernos autó
-EmpresasPublicas.lean,14,constitucion-2008,20,sí,sí,1.0,316,316,sí,podrá delegar la participación en los sectores estratégicos y servicios públicos a empresas mixtas en las cuales tenga m
-EmpresasPublicas.lean,23,constitucion-2008,15,sí,sí,1.0,316,316,sí,de forma excepcional delegar a la iniciativa privada y a la economía popular y solidaria
-EmpresasPublicas.lean,24,constitucion-2008,7,sí,sí,1.0,316,316,sí,en los casos que establezca la ley
+EmpresasPublicas.lean,14,constitucion-2008,20,sí,sí,1.0,316,313 316,sí,podrá delegar la participación en los sectores estratégicos y servicios públicos a empresas mixtas en las cuales tenga m
+EmpresasPublicas.lean,23,constitucion-2008,15,sí,sí,1.0,316,313 316,sí,de forma excepcional delegar a la iniciativa privada y a la economía popular y solidaria
+EmpresasPublicas.lean,24,constitucion-2008,7,sí,sí,1.0,316,313 316,sí,en los casos que establezca la ley
 EstadoExcepcion.lean,15,constitucion-2008,17,sí,sí,1.0,164,164,sí,en caso de agresión conflicto armado internacional o interno grave conmoción interna calamidad pública o desastre natura
 EstadoExcepcion.lean,39,constitucion-2008,14,sí,sí,1.0,166,166,sí,dentro de las cuarenta y ocho horas siguientes a la firma del decreto correspondiente
 EstadoExcepcion.lean,43,constitucion-2008,33,sí,sí,1.0,166,166,sí,el decreto de estado de excepción tendrá vigencia hasta un plazo máximo de sesenta días si las causas que lo motivaron p
