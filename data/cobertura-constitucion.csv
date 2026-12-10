@@ -40,7 +40,7 @@ articulo,estado,archivo,nota
 39,sin_regla,,derechos de jóvenes sin edad definida en el texto ni condición computable
 40,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 41,sin_regla,,declaración o principio
-42,pendiente,,computable: cláusula operativa; formalizar en lote
+42,formalizado,Garantias.lean,"asistencia humanitaria preferente, privados de libertad y acceso a la información"
 43,sin_regla,,derechos de embarazadas y lactancia sin cifra ni condición computable
 44,sin_regla,,declaración o principio
 45,sin_regla,,declaración o principio
@@ -49,7 +49,7 @@ articulo,estado,archivo,nota
 48,sin_regla,,declaración o principio
 49,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 50,sin_regla,,declaración o principio
-51,pendiente,,computable: cláusula operativa; formalizar en lote
+51,formalizado,Garantias.lean,"asistencia humanitaria preferente, privados de libertad y acceso a la información"
 52,sin_regla,,derechos de consumidores sin cifra ni condición computable
 53,sin_regla,,deberes de servicios públicos sin cifra; la regla de responsabilidad remite a la ley
 54,sin_regla,,declaración o principio
@@ -89,7 +89,7 @@ articulo,estado,archivo,nota
 88,pendiente,,computable: cláusula operativa; formalizar en lote
 89,formalizado,Garantias.lean,hábeas corpus: plazos y presunción de ciertos hechos
 90,pendiente,,computable: cláusula operativa; formalizar en lote
-91,pendiente,,computable: cláusula operativa; formalizar en lote
+91,formalizado,Garantias.lean,"asistencia humanitaria preferente, privados de libertad y acceso a la información"
 92,sin_regla,,declaración o principio
 93,pendiente,,computable: cláusula operativa; formalizar en lote
 94,pendiente,,computable: cláusula operativa; formalizar en lote
@@ -200,7 +200,7 @@ articulo,estado,archivo,nota
 199,pendiente,,computable: cláusula operativa; formalizar en lote
 200,formalizado,FuncionJudicial.lean,
 201,sin_regla,,declaración o principio
-202,pendiente,,computable: cláusula operativa; formalizar en lote
+202,formalizado,FuncionJudicial.lean,organismo de rehabilitación presidido por ministro
 203,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
 204,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 205,formalizado,ControlSocial.lean,Función de Transparencia: mandatos y reemplazos
@@ -231,7 +231,7 @@ articulo,estado,archivo,nota
 230,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
 231,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
 232,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
-233,pendiente,,computable: cláusula operativa; formalizar en lote
+233,formalizado,ServicioPublico.lean,responsabilidad de servidores e inhabilidad por corrupción
 234,sin_regla,,declaración o principio
 235,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 236,formalizado,Organismos.lean,terna de la Procuraduría y asesoría vinculante

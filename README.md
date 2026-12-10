@@ -54,11 +54,11 @@ LeyesEcuador/
 │   ├── FuncionEjecutiva.lean       Arts. 142, 144, 146, 149, 151 a 153, 157
 │   ├── FuerzasArmadas.lean         Arts. 160, 162, 188
 │   ├── ControlSocial.lean          Arts. 205, 207 a 210
-│   ├── ServicioPublico.lean        Arts. 225, 230, 231, 232
+│   ├── ServicioPublico.lean        Arts. 225, 230 a 233
 │   ├── Territorio.lean             Arts. 243, 244, 245, 247, 249, 251 a 257, 269
 │   ├── EmpresasPublicas.lean       Arts. 315, 316
 │   ├── Educacion.lean              Art. 356
-│   ├── Garantias.lean              Arts. 76, 86, 89
+│   ├── Garantias.lean              Arts. 42, 51, 76, 86, 89, 91
 │   ├── AdultosMayores.lean         Art. 36
 │   ├── Competencias.lean           Arts. 261 a 264, 267
 │   ├── Asamblea.lean               Arts. 118, 119, 121 a 124, 126, 128, 129, 130, 131, 145, 148, 150
@@ -69,7 +69,7 @@ LeyesEcuador/
 │   ├── Organismos.lean             Arts. 235 a 237, 271, 428, 431 a 437
 │   ├── Nacionalidad.lean           Arts. 6, 7, 8
 │   ├── FinanzasPublicas.lean       Arts. 140, 286, 290, 295, 296, 298, 301
-│   ├── FuncionJudicial.lean        Arts. 77.1, 77.9, 174, 179 a 187, 189, 192, 196, 200, 203
+│   ├── FuncionJudicial.lean        Arts. 77, 174, 179 a 187, 189, 192, 196, 200, 202, 203, 216
 │   └── Trabajo.lean                Arts. 33, 46.2, 326.2, 326.3, 328
 ├── Acuerdos/
 │   └── SalarioBasico.lean          salario básico 2024-2026

@@ -73,4 +73,19 @@ theorem persona_de_gad_es_sector_publico :
 
 example : esSectorPublico false false false false = false := by decide
 
+/-! ## Art. 233: responsabilidad y sanciones de servidores públicos -/
+
+/-- Art. 233: quienes tienen sentencia condenatoria ejecutoriada por los delitos listados
+"estarán impedidos para ser candidatos a cargos de elección popular, para contratar con el Estado,
+para desempeñar empleos o cargos públicos". -/
+def inhabilitadoPorCorrupcion (condenaEjecutoriadaPorDelitoListado : Bool) : Bool :=
+  condenaEjecutoriadaPorDelitoListado
+
+theorem sin_condena_ejecutoriada_no_inhabilita : inhabilitadoPorCorrupcion false = false := rfl
+
+/-- Art. 233: "La acción para perseguirlos y las penas correspondientes serán imprescriptibles". -/
+def accionImprescriptible (delitoDeCorrupcion : Bool) : Bool := delitoDeCorrupcion
+
+theorem corrupcion_imprescriptible : accionImprescriptible true = true := rfl
+
 end LeyesEcuador.Constitucion

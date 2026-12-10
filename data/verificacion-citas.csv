@@ -152,7 +152,8 @@ FuncionJudicial.lean,285,constitucion-2008,21,sí,sí,1.0,174,174,sí,no podrán
 FuncionJudicial.lean,292,constitucion-2008,25,sí,sí,1.0,174,174,sí,las juezas y jueces no podrán ejercer funciones de dirección en los partidos y movimientos políticos ni participar como 
 FuncionJudicial.lean,305,constitucion-2008,11,sí,sí,1.0,192,192 196,sí,desempeñará sus funciones durante seis años y no podrá ser reelegido
 FuncionJudicial.lean,312,constitucion-2008,22,sí,no,1.0,203,203,sí,únicamente las personas sancionadas con penas de privación de libertad mediante sentencia condenatoria ejecutoriada perm
-FuncionJudicial.lean,341,constitucion-2008,30,sí,sí,1.0,216,216,sí,será necesario cumplir con los mismos requisitos exigidos para las juezas y jueces de la corte nacional de justicia y ac
+FuncionJudicial.lean,341,constitucion-2008,19,sí,sí,1.0,202,202,sí,la presidenta o presidente de la república designará a la ministra o ministro de estado que presidirá el organismo
+FuncionJudicial.lean,349,constitucion-2008,30,sí,sí,1.0,216,216,sí,será necesario cumplir con los mismos requisitos exigidos para las juezas y jueces de la corte nacional de justicia y ac
 Garantias.lean,14,constitucion-2008,21,sí,sí,1.0,89,89,sí,inmediatamente de interpuesta la acción la jueza o juez convocará a una audiencia que deberá realizarse en las veinticua
 Garantias.lean,18,constitucion-2008,17,sí,sí,1.0,89,89,sí,la jueza o juez resolverá dentro de las veinticuatro horas siguientes a la finalización de la audiencia
 Garantias.lean,31,constitucion-2008,11,sí,sí,1.0,89,89,sí,en caso de privación ilegítima o arbitraria se dispondrá la libertad
@@ -163,6 +164,9 @@ Garantias.lean,65,constitucion-2008,22,sí,sí,1.0,76,76,sí,las pruebas obtenid
 Garantias.lean,71,constitucion-2008,14,sí,sí,1.0,76,76,sí,se aplicará la menos rigurosa aún cuando su promulgación sea posterior a la infracción
 Garantias.lean,84,constitucion-2008,14,sí,sí,1.0,76,76,sí,nadie podrá ser juzgado más de una vez por la misma causa y materia
 Garantias.lean,90,constitucion-2008,15,sí,sí,1.0,76,76,sí,los actos administrativos resoluciones o fallos que no se encuentren debidamente motivados se considerarán nulos
+Garantias.lean,98,constitucion-2008,25,sí,sí,1.0,42,42,sí,las niñas niños adolescentes mujeres embarazadas madres con hijas o hijos menores personas adultas mayores y personas co
+Garantias.lean,116,constitucion-2008,8,sí,sí,1.0,51,51,sí,no ser sometidas a aislamiento como sanción disciplinaria
+Garantias.lean,128,constitucion-2008,23,sí,sí,1.0,91,91,sí,el carácter reservado de la información deberá ser declarado con anterioridad a la petición por autoridad competente y d
 Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,419 424 425 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
 Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico
@@ -243,6 +247,8 @@ ServicioPublico.lean,60,constitucion-2008,22,sí,sí,1.0,225,225,sí,el sector p
 ServicioPublico.lean,62,constitucion-2008,8,sí,sí,1.0,225,225,sí,las entidades que integran el régimen autónomo descentralizado
 ServicioPublico.lean,63,constitucion-2008,11,sí,sí,1.0,225,225,sí,los organismos y entidades creados por la constitución o la ley
 ServicioPublico.lean,63,constitucion-2008,12,sí,sí,1.0,225,225,sí,las personas jurídicas creadas por acto normativo de los gobiernos autónomos descentralizados
+ServicioPublico.lean,79,constitucion-2008,21,sí,no,1.0,233,233,sí,estarán impedidos para ser candidatos a cargos de elección popular para contratar con el estado para desempeñar empleos 
+ServicioPublico.lean,86,constitucion-2008,10,sí,sí,1.0,233,233,sí,la acción para perseguirlos y las penas correspondientes serán imprescriptibles
 Territorio.lean,15,constitucion-2008,14,sí,sí,1.0,243,243,sí,dos o más regiones provincias cantones o parroquias contiguas podrán agruparse y formar mancomunidades
 Territorio.lean,22,constitucion-2008,41,sí,sí,1.0,244,244,sí,dos o más provincias con continuidad territorial superficie regional mayor a veinte mil kilómetros cuadrados y un número
 Territorio.lean,40,constitucion-2008,6,sí,sí,1.0,251,251,sí,por un período de cuatro años

@@ -93,4 +93,45 @@ def esNulo (motivado : Bool) : Bool := !motivado
 
 theorem sin_motivacion_es_nulo : esNulo false = true := rfl
 
+/-! ## Arts. 42, 51 y 91: asistencia humanitaria, privados de libertad y acceso a la información -/
+
+/-- Art. 42: "Las niñas, niños, adolescentes, mujeres embarazadas, madres con hijas o hijos
+menores, personas adultas mayores y personas con discapacidad recibirán asistencia humanitaria
+preferente y especializada". -/
+inductive GrupoAsistencia where
+  | ninezYAdolescencia
+  | embarazada
+  | madreConHijosMenores
+  | adultoMayor
+  | discapacidad
+  | otro
+  deriving Repr, DecidableEq
+
+def asistenciaPreferente : GrupoAsistencia → Bool
+  | .otro => false
+  | _ => true
+
+theorem otro_grupo_sin_preferencia : asistenciaPreferente .otro = false := rfl
+
+/-- Art. 51, numeral 1: "No ser sometidas a aislamiento como sanción disciplinaria." -/
+def aislamientoDisciplinarioPermitido : Bool := false
+
+theorem sin_aislamiento_disciplinario : aislamientoDisciplinarioPermitido = false := rfl
+
+/-- Art. 51, numeral 6: tratamiento preferente para mujeres embarazadas o en lactancia,
+adolescentes, personas adultas mayores, enfermas o con discapacidad. -/
+def tratamientoPreferenteEnCarcel (embarazadaOLactancia adolescente adultoMayorOEnfermaODiscapacidad : Bool) : Bool :=
+  embarazadaOLactancia || adolescente || adultoMayorOEnfermaODiscapacidad
+
+theorem sin_grupo_sin_preferencia : tratamientoPreferenteEnCarcel false false false = false := rfl
+
+/-- Art. 91: "El carácter reservado de la información deberá ser declarado con anterioridad a la
+petición, por autoridad competente y de acuerdo con la ley." -/
+def reservaOponible (declaradaAntesDeLaPeticion porAutoridadCompetente : Bool) : Bool :=
+  declaradaAntesDeLaPeticion && porAutoridadCompetente
+
+theorem reserva_no_declarada_no_es_oponible (c : Bool) : reservaOponible false c = false := rfl
+
+example : reservaOponible true true = true := by decide
+
 end LeyesEcuador.Constitucion

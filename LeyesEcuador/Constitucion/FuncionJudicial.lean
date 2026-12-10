@@ -336,6 +336,14 @@ theorem cuartel_nunca_autorizado (c : Bool) : puedeEstarPrivadoEn .cuartelOTro c
 protección de las personas internas. Se modela solo la regla de lugar. -/
 example : puedeEstarPrivadoEn .centroRehabilitacion true = true := by decide
 
+/-! ## Art. 202: organismo de rehabilitación social -/
+
+/-- Art. 202: "La Presidenta o Presidente de la República designará a la ministra o ministro de
+Estado que presidirá el organismo." -/
+def presidePorMinistro (esMinistroDesignadoPorLaPresidencia : Bool) : Bool := esMinistroDesignadoPorLaPresidencia
+
+theorem sin_ministro_no_preside : presidePorMinistro false = false := rfl
+
 /-! ## Art. 216: Defensoría del Pueblo -/
 
 /-- Art. 216: para ser Defensora o Defensor del Pueblo "será necesario cumplir con los
