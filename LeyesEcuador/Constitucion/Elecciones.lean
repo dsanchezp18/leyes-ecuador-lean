@@ -2,7 +2,7 @@ import LeyesEcuador.Constitucion.FuncionEjecutiva
 import LeyesEcuador.Constitucion.Participacion
 
 /-!
-# Elecciones, partidos y revocatoria del mandato (Constitución, Arts. 105, 106, 109, 110, 112, 113, 114, 117, 143, 218, 220, 222 y 224)
+# Elecciones, partidos y revocatoria del mandato (Constitución, Arts. 105, 106, 107, 109, 110, 112, 113, 114, 117, 143, 218, 220, 222 y 224)
 
 Autor: Daniel Sánchez
 
@@ -334,6 +334,36 @@ def reformaElectoralPermitida (diasHastaLaEleccion : Nat) : Bool := 365 < diasHa
 theorem un_anio_antes_no_se_reforma : reformaElectoralPermitida 365 = false := by decide
 
 example : reformaElectoralPermitida 366 = true := by decide
+
+/-! ## Art. 107: quién paga los procesos electorales -/
+
+/-- Quién convoca un proceso electoral. -/
+inductive ConvocanteElectoral where
+  | gobiernoAutonomo
+  | presidenciaDeLaRepublica
+  | ciudadania
+  deriving Repr, DecidableEq
+
+/-- Presupuesto al que se imputan los gastos. -/
+inductive PresupuestoElectoral where
+  | nivelDeGobierno
+  | presupuestoGeneralDelEstado
+  deriving Repr, DecidableEq
+
+/-- Art. 107: "Los gastos que demande la realización de los procesos electorales que se
+convoquen por disposición de los gobiernos autónomos descentralizados se imputarán al
+presupuesto del correspondiente nivel de gobierno; los que se convoquen por disposición de la
+Presidenta o Presidente de la República o por solicitud de la ciudadanía se imputarán al
+Presupuesto General del Estado." -/
+def presupuestoDe : ConvocanteElectoral → PresupuestoElectoral
+  | .gobiernoAutonomo => .nivelDeGobierno
+  | _ => .presupuestoGeneralDelEstado
+
+/-- Una consulta pedida por la ciudadanía no pesa sobre el presupuesto de un gobierno
+autónomo. -/
+theorem solicitud_ciudadana_al_general : presupuestoDe .ciudadania = .presupuestoGeneralDelEstado := rfl
+
+example : presupuestoDe .gobiernoAutonomo = .nivelDeGobierno := by decide
 
 example : puedeSerMiembroTCE ⟨true, true, true, true, 9⟩ = false := by decide
 example : puedeSerMiembroTCE ⟨true, true, true, true, 10⟩ = true := by decide

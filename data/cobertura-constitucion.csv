@@ -15,7 +15,7 @@ articulo,estado,archivo,nota
 14,sin_regla,,declaración o principio
 15,sin_regla,,declaración o principio
 16,sin_regla,,declaración o principio
-17,pendiente,,fracción del espectro radioeléctrico (verificar cifra)
+17,sin_regla,,pluralidad en la comunicación sin cifra ni condición computable
 18,sin_regla,,declaración o principio
 19,sin_regla,,declaración o principio
 20,sin_regla,,declaración o principio
@@ -105,7 +105,7 @@ articulo,estado,archivo,nota
 104,formalizado,Participacion.lean,
 105,formalizado,Elecciones.lean,
 106,formalizado,Elecciones.lean,
-107,pendiente,,gastos de consultas (verificar)
+107,formalizado,Elecciones.lean,presupuesto de los procesos electorales según quién convoca
 108,sin_regla,,declaración o principio
 109,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 110,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
