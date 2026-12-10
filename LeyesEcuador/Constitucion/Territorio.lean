@@ -1,7 +1,7 @@
-import LeyesEcuador.Basico
+import LeyesEcuador.Constitucion.Asamblea
 
 /-!
-# Organización territorial (Constitución, Arts. 243, 244, 251, 252 y 253)
+# Organización territorial (Constitución, Arts. 243 a 256 y 269)
 
 Autor: Daniel Sánchez
 
@@ -94,5 +94,42 @@ def esMiembroGabineteTerritorial (gobernacion alcaldiaMetropolitana : Bool) : Bo
 
 example : esMiembroGabineteTerritorial false false = false := by decide
 example : esMiembroGabineteTerritorial true false = true := by decide
+
+/-! ## Arts. 245 y 269: iniciativa de regiones y organismo técnico de competencias -/
+
+/-- Art. 245: la Asamblea aprueba el proyecto de ley de regionalización "en un plazo máximo
+de ciento veinte días"; en caso de no pronunciarse "se considerará aprobado". -/
+def plazoAsambleaRegion : Nat := 120
+
+/-- Art. 245: para negar o archivar el proyecto, la Asamblea "requerirá de los votos de las
+dos terceras partes de sus integrantes". -/
+def puedeNegarProyectoRegion (votos miembros : Nat) : Bool := alMenos 2 3 votos miembros
+
+/-- Art. 245: el proyecto queda aprobado si pasan 120 días sin que la Asamblea decida. -/
+def aprobadoPorSilencio (dias : Nat) (huboDecision : Bool) : Bool :=
+  !huboDecision && decide (plazoAsambleaRegion < dias)
+
+/-- Mientras la Asamblea no decida dentro de los 120 días, el silencio no aprueba nada. -/
+theorem sin_silencio_antes_de_120_dias (dias : Nat) (h : dias ≤ 120) (hv : Bool) :
+    aprobadoPorSilencio dias hv = false := by
+  unfold aprobadoPorSilencio plazoAsambleaRegion
+  cases hv <;> simp <;> omega
+
+example : puedeNegarProyectoRegion 101 151 = true := by decide
+example : puedeNegarProyectoRegion 100 151 = false := by decide
+
+/-- Art. 245: "Si la consulta fuera aprobada por la mayoría absoluta de los votos válidamente
+emitidos en cada provincia". -/
+def consultaAprobadaEnProvincia (votosSi votosValidos : Nat) : Bool :=
+  mayoriaAbsoluta votosSi votosValidos
+
+example : consultaAprobadaEnProvincia 51 100 = true := by decide
+example : consultaAprobadaEnProvincia 50 100 = false := by decide
+
+/-- Art. 269, numeral 4: se asignan a los gobiernos autónomos las competencias residuales,
+"excepto aquellas que por su naturaleza no sean susceptibles de transferencia". -/
+def asignaResidualAGAD (noTransferible : Bool) : Bool := !noTransferible
+
+theorem no_transferible_no_se_asigna : asignaResidualAGAD true = false := rfl
 
 end LeyesEcuador.Constitucion

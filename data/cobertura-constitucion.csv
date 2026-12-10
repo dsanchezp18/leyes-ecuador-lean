@@ -243,7 +243,7 @@ articulo,estado,archivo,nota
 242,pendiente,,niveles territoriales (lista cerrada)
 243,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
 244,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
-245,pendiente,,iniciativa y consulta para regiones autónomas
+245,formalizado,Territorio.lean,iniciativa de regiones: plazos y consulta; organismo de competencias
 246,sin_regla,,declaración o principio
 247,formalizado,Territorio.lean,"distritos metropolitanos, frontera, consejos y gabinete territorial"
 248,sin_regla,,declaración o principio
@@ -267,7 +267,7 @@ articulo,estado,archivo,nota
 266,sin_regla,,declaración o principio
 267,pendiente,,competencias exclusivas parroquiales (lista cerrada)
 268,sin_regla,,declaración o principio
-269,pendiente,,organismo técnico de competencias
+269,formalizado,Territorio.lean,iniciativa de regiones: plazos y consulta; organismo de competencias
 270,sin_regla,,declaración o principio
 271,formalizado,Organismos.lean,
 272,pendiente,,criterios de reparto de recursos
