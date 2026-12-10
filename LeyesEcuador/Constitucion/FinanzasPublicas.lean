@@ -279,4 +279,36 @@ def presupuestoAjustadoAPlan (planDelMismoNivel : Bool) : Bool := planDelMismoNi
 
 theorem presupuesto_sin_plan_no_es_ajustado : presupuestoAjustadoAPlan false = false := rfl
 
+/-! ## Arts. 299, 300, 303, 305 y 307: cuenta única, tributación, política monetaria, aranceles y renuncia diplomática -/
+
+/-- Art. 299: "Se prohíbe a las entidades del sector público invertir sus recursos en el exterior sin
+autorización legal". -/
+def puedeInvertirEnExterior (autorizacionLegal : Bool) : Bool := autorizacionLegal
+
+theorem inversion_exterior_sin_autorizacion_prohibida : puedeInvertirEnExterior false = false := rfl
+
+/-- Art. 300: "Se priorizarán los impuestos directos y progresivos". -/
+def prioridadImpuestoDirectoProgresivo (directoYProgresivo : Bool) : Bool := directoYProgresivo
+
+theorem impuesto_directo_progresivo_prioritario : prioridadImpuestoDirectoProgresivo true = true := rfl
+
+/-- Art. 303: "La formulación de las políticas monetaria, crediticia, cambiaria y financiera es facultad
+exclusiva de la Función Ejecutiva". -/
+def formulaPoliticaMonetaria (esFuncionEjecutiva : Bool) : Bool := esFuncionEjecutiva
+
+theorem politica_monetaria_solo_ejecutiva : formulaPoliticaMonetaria false = false := rfl
+
+/-- Art. 305: "La creación de aranceles y la fijación de sus niveles son competencia exclusiva de la Función
+Ejecutiva". -/
+def competenciaArancelaria (esFuncionEjecutiva : Bool) : Bool := esFuncionEjecutiva
+
+theorem arancel_solo_ejecutiva : competenciaArancelaria false = false := rfl
+
+/-- Art. 307: los contratos con extranjeros "llevarán implícita la renuncia de éstas a toda reclamación
+diplomática, salvo contrataciones que correspondan al servicio diplomático". -/
+def renunciaReclamacionDiplomatica (contratoConExtranjero servicioDiplomatico : Bool) : Bool :=
+  contratoConExtranjero && !servicioDiplomatico
+
+theorem contrato_de_servicio_diplomatico_sin_renuncia : renunciaReclamacionDiplomatica true true = false := rfl
+
 end LeyesEcuador.Constitucion
