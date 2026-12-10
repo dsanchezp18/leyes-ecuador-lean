@@ -43,3 +43,4 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-30 | CRE 149, 144 | El límite de reelección del Art. 144 es para la Presidencia. El Art. 149 no lo repite, así que el modelo no lo aplica a la Vicepresidencia. | Abierta |
 | I-31 | CRE 136 | "Suficiente exposición de motivos" es un juicio que el texto no define. El modelo lo recibe como dato verdadero o falso. | Abierta |
 | I-32 | CRE 139 | El texto no dice qué pasa si la Corte Constitucional no emite el dictamen en treinta días. El modelo no decide ese caso. | Abierta |
+| I-33 | CRE 434 | El texto no dice cómo decide la comisión calificadora. El modelo solo muestra que una función, con sus dos personas, no reúne la mayoría absoluta de los seis integrantes. | Abierta |

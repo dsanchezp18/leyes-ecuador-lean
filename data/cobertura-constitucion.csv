@@ -417,7 +417,7 @@ articulo,estado,archivo,nota
 416,sin_regla,,declaración o principio
 417,sin_regla,,declaración o principio
 418,sin_regla,,declaración o principio
-419,pendiente,,casos de ratificación de tratados
+419,formalizado,Jerarquia.lean,tratados que requieren aprobación de la Asamblea y dictamen de la Corte
 420,sin_regla,,declaración o principio
 421,sin_regla,,declaración o principio
 422,sin_regla,,declaración o principio
@@ -432,11 +432,11 @@ articulo,estado,archivo,nota
 431,sin_regla,,declaración o principio
 432,formalizado,Organismos.lean,
 433,formalizado,Organismos.lean,
-434,pendiente,,comisión calificadora: dos integrantes por cada función
+434,formalizado,Organismos.lean,comisión calificadora y atribuciones de la Corte
 435,sin_regla,,declaración o principio
-436,pendiente,,atribuciones de la Corte Constitucional (lista cerrada)
+436,formalizado,Organismos.lean,comisión calificadora y atribuciones de la Corte
 437,sin_regla,,declaración o principio
-438,pendiente,,dictamen previo y vinculante: casos
+438,formalizado,Jerarquia.lean,tratados que requieren aprobación de la Asamblea y dictamen de la Corte
 439,sin_regla,,declaración o principio
 440,sin_regla,,declaración o principio
 441,formalizado,Participacion.lean,

@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Supremacía y jerarquía normativa (Constitución, Arts. 424 y 425)
+# Supremacía, jerarquía normativa y tratados (Constitución, Arts. 419, 424, 425 y 438)
 
 Autor: Daniel Sánchez
 
@@ -158,5 +158,51 @@ theorem constitucion_prevalece (n : Norma) (hr : n.rango ≠ .constitucion)
     (hd : n.ddhhMasFavorable = false) :
     prevaleciente constitucion n = some constitucion := by
   simp [prevaleciente, constitucion, hd, Rango.constitucion_superior hr]
+
+/-! ## Arts. 419 y 438: tratados internacionales -/
+
+/-- Los ocho casos del Art. 419 en que la ratificación de un tratado requiere
+antes la aprobación de la Asamblea Nacional. -/
+structure CasosTratado where
+  territorialOLimites : Bool
+  alianzasPoliticasOMilitares : Bool
+  compromisoDeLey : Bool
+  derechosYGarantias : Bool
+  politicaEconomicaCondicionada : Bool
+  integracionOComercio : Bool
+  competenciasSupranacionales : Bool
+  patrimonioNatural : Bool
+  deriving Repr
+
+/-- Art. 419: "La ratificación o denuncia de los tratados internacionales
+requerirá la aprobación previa de la Asamblea Nacional en los casos que" tengan
+uno de los ocho efectos del artículo. Por ejemplo: "Comprometan al país en
+acuerdos de integración y de comercio". Basta uno de los ocho casos. -/
+def requiereAprobacionAsamblea (c : CasosTratado) : Bool :=
+  c.territorialOLimites || c.alianzasPoliticasOMilitares || c.compromisoDeLey
+    || c.derechosYGarantias || c.politicaEconomicaCondicionada
+    || c.integracionOComercio || c.competenciasSupranacionales || c.patrimonioNatural
+
+/-- Art. 438: la Corte emite "dictamen previo y vinculante de constitucionalidad"
+en tres casos: "Tratados internacionales, previamente a su ratificación por parte
+de la Asamblea Nacional", las consultas populares y las objeciones de
+inconstitucionalidad del Presidente. -/
+structure CasosDictamen where
+  tratado : Bool
+  convocatoriaConsulta : Bool
+  objecionPresidencial : Bool
+  deriving Repr
+
+def requiereDictamenCC (c : CasosDictamen) : Bool :=
+  c.tratado || c.convocatoriaConsulta || c.objecionPresidencial
+
+/-- Un tratado que el Art. 419 no somete a la Asamblea igual pasa por la Corte:
+el Art. 438 pide dictamen de todo tratado antes de su ratificación. -/
+example : requiereAprobacionAsamblea
+    ⟨false, false, false, false, false, false, false, false⟩ = false ∧
+      requiereDictamenCC ⟨true, false, false⟩ = true := by decide
+
+example : requiereAprobacionAsamblea
+    ⟨false, false, false, false, false, true, false, false⟩ = true := by decide
 
 end LeyesEcuador.Constitucion

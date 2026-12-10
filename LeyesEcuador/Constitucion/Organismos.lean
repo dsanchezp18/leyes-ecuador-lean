@@ -1,13 +1,14 @@
 import LeyesEcuador.Basico
+import LeyesEcuador.Constitucion.Asamblea
 
 /-!
-# Transferencias a los gobiernos autónomos y Corte Constitucional (Arts. 271, 432 y 433)
+# Transferencias a los gobiernos autónomos y Corte Constitucional (Arts. 271, 432 a 434 y 436)
 
 Autor: Daniel Sánchez
 
 El piso de las transferencias del Estado central a los gobiernos autónomos
-descentralizados, y la integración, renovación y requisitos de la Corte
-Constitucional.
+descentralizados, la integración, renovación y requisitos de la Corte
+Constitucional, la comisión que la designa, y algunas de sus atribuciones.
 -/
 
 namespace LeyesEcuador.Constitucion
@@ -124,5 +125,55 @@ theorem directivo_no_designable (c : CandidaturaCorte) (h : c.aniosDesdeDirectiv
 theorem sin_reeleccion_inmediata (c : CandidaturaCorte) (h : c.miembroPeriodoAnterior = true) :
     designableCorte c = false := by
   simp [designableCorte, h]
+
+/-! ## Arts. 434 y 436: comisión calificadora y atribuciones de la Corte -/
+
+/-- Art. 434: la comisión calificadora "estará integrada por dos personas
+nombradas por cada una de las funciones, Legislativa, Ejecutiva y de
+Transparencia y Control Social". -/
+def funcionesComision : Nat := 3
+
+def personasPorFuncion : Nat := 2
+
+def integrantesComision : Nat := personasPorFuncion * funcionesComision
+
+theorem comision_seis : integrantesComision = 6 := rfl
+
+/-- Una sola función, con sus dos personas, no reúne la mayoría absoluta de la
+comisión. El texto no dice cómo decide la comisión (I-33). -/
+theorem una_funcion_no_hace_mayoria (v : Nat) (hv : v ≤ personasPorFuncion) :
+    mayoriaAbsoluta v integrantesComision = false := by
+  have h6 : integrantesComision = 6 := rfl
+  have h2 : v ≤ 2 := by unfold personasPorFuncion at hv; omega
+  unfold mayoriaAbsoluta
+  rw [h6, decide_eq_false_iff_not]
+  omega
+
+example : mayoriaAbsoluta 4 integrantesComision = true := by decide
+example : mayoriaAbsoluta 3 integrantesComision = false := by decide
+
+/-- Art. 436, numeral 8: "Efectuar de oficio y de modo inmediato el control de
+constitucionalidad de las declaratorias de los estados de excepción, cuando
+impliquen la suspensión de derechos constitucionales." -/
+def controlDeOficioEstadoExcepcion (suspendeDerechos : Bool) : Bool := suspendeDerechos
+
+example : controlDeOficioEstadoExcepcion true = true := by decide
+example : controlDeOficioEstadoExcepcion false = false := by decide
+
+/-- Art. 436, numeral 10: "Si transcurrido el plazo la omisión persiste, la Corte,
+de manera provisional, expedirá la norma o ejecutará el acto omitido, de acuerdo
+con la ley." -/
+def expideProvisional (plazoVencido omisionPersiste : Bool) : Bool :=
+  plazoVencido && omisionPersiste
+
+/-- Si la omisión se corrige a tiempo, la Corte no expide nada provisional. -/
+theorem sin_provisional_si_se_corrige (plazoVencido : Bool) :
+    expideProvisional plazoVencido false = false := by
+  simp [expideProvisional]
+
+/-- Antes de vencer el plazo, la Corte no puede actuar de manera provisional. -/
+theorem sin_provisional_antes_del_plazo (omisionPersiste : Bool) :
+    expideProvisional false omisionPersiste = false := by
+  simp [expideProvisional]
 
 end LeyesEcuador.Constitucion

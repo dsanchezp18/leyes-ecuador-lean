@@ -82,12 +82,16 @@ FuncionJudicial.lean,141,constitucion-2008,25,sí,sí,1.0,183,183 220 433,sí,co
 FuncionJudicial.lean,154,constitucion-2008,39,sí,sí,1.0,200,200,sí,para ser notaria o notario se requerirá tener título de tercer nivel en derecho legalmente reconocido en el país y haber
 FuncionJudicial.lean,177,constitucion-2008,11,sí,sí,1.0,196 200,192 196,sí,desempeñará sus funciones durante seis años y no podrá ser reelegido
 FuncionJudicial.lean,178,constitucion-2008,14,sí,sí,1.0,196 200,200,sí,permanecerán en sus funciones seis años y podrán ser reelegidos por una sola vez
-Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,424 425,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
+Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,419 424 425 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
 Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico
 Jerarquia.lean,112,constitucion-2008,5,sí,sí,1.0,424 425,424,sí,sobre cualquier otra norma jurídica
 Jerarquia.lean,113,constitucion-2008,9,sí,sí,1.0,424 425,425,sí,en caso de conflicto entre normas de distinta jerarquía
 Jerarquia.lean,113,constitucion-2008,10,sí,sí,1.0,424 425,425,sí,lo resolverán mediante la aplicación de la norma jerárquica superior
+Jerarquia.lean,177,constitucion-2008,20,sí,sí,1.0,419,419,sí,la ratificación o denuncia de los tratados internacionales requerirá la aprobación previa de la asamblea nacional en los
+Jerarquia.lean,179,constitucion-2008,10,sí,sí,1.0,419,419,sí,comprometan al país en acuerdos de integración y de comercio
+Jerarquia.lean,186,constitucion-2008,6,sí,sí,1.0,438,438,sí,dictamen previo y vinculante de constitucionalidad
+Jerarquia.lean,187,constitucion-2008,12,sí,sí,1.0,438,438,sí,tratados internacionales previamente a su ratificación por parte de la asamblea nacional
 Legislacion.lean,21,constitucion-2008,34,sí,sí,1.0,137,137,sí,sancionado el proyecto de ley o de no haber objeciones dentro del plazo de treinta días posteriores a su recepción por p
 Legislacion.lean,33,constitucion-2008,57,sí,sí,1.0,138,138,sí,si la presidenta o presidente de la república objeta totalmente el proyecto de ley la asamblea podrá volver a considerar
 Legislacion.lean,51,constitucion-2008,19,sí,sí,1.0,133 138,138,sí,allanarse a ella y enmendar el proyecto con el voto favorable de la mayoría de asistentes a la sesión
@@ -118,13 +122,16 @@ Nacionalidad.lean,63,constitucion-2008,5,sí,sí,1.0,8,8,sí,si no expresan volu
 Nacionalidad.lean,64,constitucion-2008,11,sí,sí,1.0,8,8,sí,la nacionalidad ecuatoriana adquirida por naturalización se perderá por renuncia expresa
 Nacionalidad.lean,76,constitucion-2008,16,sí,sí,1.0,6 8,6,sí,no se perderá por el matrimonio o su disolución ni por la adquisición de otra nacionalidad
 Nacionalidad.lean,78,constitucion-2008,10,sí,sí,1.0,6 8,8,sí,no estarán obligados a renunciar a su nacionalidad de origen
-Organismos.lean,27,constitucion-2008,38,sí,sí,1.0,271,271,sí,los gobiernos autónomos descentralizados participarán de al menos el quince por ciento de ingresos permanentes y de un m
-Organismos.lean,52,constitucion-2008,8,sí,sí,1.0,432,432,sí,la corte constitucional estará integrada por nueve miembros
-Organismos.lean,55,constitucion-2008,20,sí,sí,1.0,432,432,sí,desempeñarán sus cargos por un periodo de nueve años sin reelección inmediata y serán renovados por tercios cada tres añ
-Organismos.lean,98,constitucion-2008,19,sí,sí,1.0,433,433,sí,no pertenecer ni haber pertenecido en los últimos diez años a la directiva de ningún partido o movimiento político
-Organismos.lean,104,constitucion-2008,6,sí,sí,1.0,433,433,sí,en ejercicio de sus derechos políticos
-Organismos.lean,105,constitucion-2008,12,sí,sí,1.0,433,180 183 192 196 200 220 433,sí,tener título de tercer nivel en derecho legalmente reconocido en el país
-Organismos.lean,106,constitucion-2008,7,sí,sí,1.0,433,180 183 192 196 220 433,sí,por un lapso mínimo de diez años
+Organismos.lean,28,constitucion-2008,38,sí,sí,1.0,271,271,sí,los gobiernos autónomos descentralizados participarán de al menos el quince por ciento de ingresos permanentes y de un m
+Organismos.lean,53,constitucion-2008,8,sí,sí,1.0,432,432,sí,la corte constitucional estará integrada por nueve miembros
+Organismos.lean,56,constitucion-2008,20,sí,sí,1.0,432,432,sí,desempeñarán sus cargos por un periodo de nueve años sin reelección inmediata y serán renovados por tercios cada tres añ
+Organismos.lean,99,constitucion-2008,19,sí,sí,1.0,433,433,sí,no pertenecer ni haber pertenecido en los últimos diez años a la directiva de ningún partido o movimiento político
+Organismos.lean,105,constitucion-2008,6,sí,sí,1.0,433,433,sí,en ejercicio de sus derechos políticos
+Organismos.lean,106,constitucion-2008,12,sí,sí,1.0,433,180 183 192 196 200 220 433,sí,tener título de tercer nivel en derecho legalmente reconocido en el país
+Organismos.lean,107,constitucion-2008,7,sí,sí,1.0,433,180 183 192 196 220 433,sí,por un lapso mínimo de diez años
+Organismos.lean,131,constitucion-2008,20,sí,sí,1.0,434,434,sí,estará integrada por dos personas nombradas por cada una de las funciones legislativa ejecutiva y de transparencia y con
+Organismos.lean,155,constitucion-2008,26,sí,sí,1.0,436,436,sí,efectuar de oficio y de modo inmediato el control de constitucionalidad de las declaratorias de los estados de excepción
+Organismos.lean,163,constitucion-2008,25,sí,sí,1.0,436,436 444,sí,si transcurrido el plazo la omisión persiste la corte de manera provisional expedirá la norma o ejecutará el acto omitid
 Participacion.lean,40,constitucion-2008,24,sí,sí,1.0,103 104 441 442 444,103,sí,un número no inferior al cero punto veinte y cinco por ciento de las personas inscritas en el registro electoral de la j
 Participacion.lean,43,constitucion-2008,21,sí,sí,1.0,103 104 441 442 444,104,sí,cuando sea de carácter local el respaldo será de un número no inferior al diez por ciento del correspondiente registro e
 Participacion.lean,46,constitucion-2008,24,sí,sí,1.0,103 104 441 442 444,442,sí,a solicitud de la ciudadanía con el respaldo de al menos el uno por ciento de ciudadanas y ciudadanos inscritos en el re
