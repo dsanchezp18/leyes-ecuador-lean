@@ -57,6 +57,8 @@ LeyesEcuador/
 │   ├── Legislacion.lean            Arts. 137, 138
 │   ├── EstadoExcepcion.lean        Arts. 164, 166
 │   ├── Organismos.lean             Arts. 271, 432, 433
+│   ├── Nacionalidad.lean           Arts. 6, 7, 8
+│   ├── FinanzasPublicas.lean       Arts. 140, 286, 290, 295, 298, 301
 │   └── Trabajo.lean                Arts. 33, 46.2, 326.2, 326.3, 328
 ├── Acuerdos/
 │   └── SalarioBasico.lean          salario básico 2024-2026
@@ -100,7 +102,7 @@ python scripts/verificar_remisiones.py
 
 | Norma | Formalizado | Citado sin regla |
 |-------|-------------|------------------|
-| Constitución | 46.2, 62, 103, 104 (incisos 3 y 5), 105, 106 (plazos y mayorías), 114 (inciso 1), 118 (numerales 1 y 2), 119, 129 (mayorías), 130 (mayoría y plazo), 137 (plazo de objeción), 138, 142, 143 (incisos 2 y 3), 144, 148 (plazo), 164 (causales), 166 (notificación y plazos), 271, 326.2, 326.3, 328 (inembargabilidad, utilidades), 424, 425, 432 (inciso 1), 433, 441, 442 (iniciativa y referéndum), 444 | 33 |
+| Constitución | 6 (inciso 3), 7, 8, 46.2, 62, 103, 104 (incisos 3 y 5), 105, 106 (plazos y mayorías), 114 (inciso 1), 118 (numerales 1 y 2), 119, 129 (mayorías), 120.1 (fecha de posesión), 130 (mayoría y plazo), 137 (plazo de objeción), 138, 140, 142, 143 (incisos 2 y 3), 144, 148 (plazo), 164 (causales), 166 (notificación y plazos), 271, 286, 290 (numerales 1 y 3), 295, 298, 301, 326.2, 326.3, 328 (inembargabilidad, utilidades), 424, 425, 432 (inciso 1), 433, 441, 442 (iniciativa y referéndum), 444 | 33 |
 | Código del Trabajo | 4, 7, 15, 47 (inciso 1), 55 (numerales 1, 2, 4), 69, 97, 111, 113 (inciso 1), 134, 136, 185 (inciso 1), 188 (incisos 1 a 4) | |
 
 ## Cómo agregar un artículo

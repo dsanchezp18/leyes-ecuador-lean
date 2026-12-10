@@ -21,6 +21,24 @@ EstadoExcepcion.lean,15,constitucion-2008,17,sí,sí,1.0,en caso de agresión co
 EstadoExcepcion.lean,39,constitucion-2008,14,sí,sí,1.0,dentro de las cuarenta y ocho horas siguientes a la firma del decreto correspondiente
 EstadoExcepcion.lean,43,constitucion-2008,33,sí,sí,1.0,el decreto de estado de excepción tendrá vigencia hasta un plazo máximo de sesenta días si las causas que lo motivaron p
 EstadoExcepcion.lean,55,constitucion-2008,19,sí,sí,1.0,si el presidente no renueva el decreto de estado de excepción o no lo notifica éste se entenderá caducado
+FinanzasPublicas.lean,27,constitucion-2008,8,sí,sí,1.0,los egresos permanentes se financiarán con ingresos permanentes
+FinanzasPublicas.lean,31,constitucion-2008,21,sí,sí,1.0,los egresos permanentes para salud educación y justicia serán prioritarios y de manera excepcional podrán ser financiado
+FinanzasPublicas.lean,55,constitucion-2008,19,sí,sí,1.0,se recurrirá al endeudamiento público solo cuando los ingresos fiscales y los recursos provenientes de cooperación inter
+FinanzasPublicas.lean,70,constitucion-2008,20,sí,sí,1.0,con endeudamiento público se financiarán exclusivamente programas y proyectos de inversión para infraestructura o que te
+FinanzasPublicas.lean,82,constitucion-2008,28,sí,sí,1.0,mientras se discuta un proyecto calificado de urgente la presidenta o presidente de la república no podrá enviar otro sa
+FinanzasPublicas.lean,88,constitucion-2008,13,sí,sí,1.0,dentro de un plazo máximo de treinta días a partir de su recepción
+FinanzasPublicas.lean,97,constitucion-2008,22,sí,sí,1.0,durante los primeros noventa días de su gestión y en los años siguientes sesenta días antes del inicio del año fiscal re
+FinanzasPublicas.lean,104,constitucion-2008,5,sí,sí,1.0,en los treinta días siguientes
+FinanzasPublicas.lean,105,constitucion-2008,6,sí,sí,1.0,en el plazo de diez días
+FinanzasPublicas.lean,106,constitucion-2008,5,sí,sí,1.0,en los diez días siguientes
+FinanzasPublicas.lean,113,constitucion-2008,11,sí,sí,1.0,tendrá lugar el veinticuatro de mayo del año de su elección
+FinanzasPublicas.lean,118,constitucion-2008,23,sí,sí,1.0,hasta que se apruebe el presupuesto del año en que se posesiona la presidenta o presidente de la república regirá el pre
+FinanzasPublicas.lean,139,constitucion-2008,23,sí,sí,1.0,si transcurrido este plazo la asamblea nacional no se pronuncia entrarán en vigencia la proforma y la programación elabo
+FinanzasPublicas.lean,141,constitucion-2008,35,sí,sí,1.0,podrá ratificar sus observaciones en un solo debate con el voto de dos tercios de sus integrantes de lo contrario entrar
+FinanzasPublicas.lean,156,constitucion-2008,22,sí,sí,1.0,las observaciones de la asamblea nacional serán sólo por sectores de ingresos y gastos sin alterar el monto global de la
+FinanzasPublicas.lean,181,constitucion-2008,24,sí,sí,1.0,destinadas a los gobiernos autónomos descentralizados al sector salud al sector educación a la educación superior y a la
+FinanzasPublicas.lean,183,constitucion-2008,6,sí,sí,1.0,se prohíbe crear otras preasignaciones presupuestarias
+FinanzasPublicas.lean,207,constitucion-2008,40,sí,sí,1.0,sólo por iniciativa de la función ejecutiva y mediante ley sancionada por la asamblea nacional se podrá establecer modif
 FuncionEjecutiva.lean,28,constitucion-2008,50,sí,sí,1.0,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
 FuncionEjecutiva.lean,37,constitucion-2008,21,sí,sí,1.0,la presidenta o presidente de la república permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola ve
 Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
@@ -35,6 +53,15 @@ Legislacion.lean,49,constitucion-2008,19,sí,sí,1.0,allanarse a ella y enmendar
 Legislacion.lean,52,constitucion-2008,12,sí,no,1.0,ratificar el proyecto inicialmente aprobado con el voto de su mayoría absoluta
 Legislacion.lean,67,constitucion-2008,15,sí,sí,1.0,dentro del plazo de treinta días contados a partir de la fecha de su entrega
 Legislacion.lean,68,constitucion-2008,19,sí,sí,1.0,si la asamblea no considera la objeción en el plazo señalado se entenderá que se ha allanado a ésta
+Nacionalidad.lean,43,constitucion-2008,23,sí,sí,1.0,las personas nacidas en el extranjero de madre o padre nacidos en el ecuador y sus descendientes hasta el tercer grado d
+Nacionalidad.lean,54,constitucion-2008,13,sí,sí,1.0,son ecuatorianas y ecuatorianos por nacimiento 1 las personas nacidas en el ecuador
+Nacionalidad.lean,55,constitucion-2008,20,sí,sí,1.0,3 las personas pertenecientes a comunidades pueblos o nacionalidades reconocidos por el ecuador con presencia en las zon
+Nacionalidad.lean,61,constitucion-2008,5,sí,sí,1.0,mientras no expresen voluntad contraria
+Nacionalidad.lean,62,constitucion-2008,6,sí,sí,1.0,mientras aquéllas sean menores de edad
+Nacionalidad.lean,63,constitucion-2008,5,sí,sí,1.0,si no expresan voluntad contraria
+Nacionalidad.lean,64,constitucion-2008,11,sí,sí,1.0,la nacionalidad ecuatoriana adquirida por naturalización se perderá por renuncia expresa
+Nacionalidad.lean,76,constitucion-2008,16,sí,sí,1.0,no se perderá por el matrimonio o su disolución ni por la adquisición de otra nacionalidad
+Nacionalidad.lean,78,constitucion-2008,10,sí,sí,1.0,no estarán obligados a renunciar a su nacionalidad de origen
 Organismos.lean,27,constitucion-2008,38,sí,sí,1.0,los gobiernos autónomos descentralizados participarán de al menos el quince por ciento de ingresos permanentes y de un m
 Organismos.lean,52,constitucion-2008,8,sí,sí,1.0,la corte constitucional estará integrada por nueve miembros
 Organismos.lean,55,constitucion-2008,20,sí,sí,1.0,desempeñarán sus cargos por un periodo de nueve años sin reelección inmediata y serán renovados por tercios cada tres añ

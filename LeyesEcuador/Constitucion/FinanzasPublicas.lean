@@ -1,0 +1,226 @@
+import LeyesEcuador.Constitucion.Asamblea
+
+/-!
+# Finanzas públicas (Constitución, Arts. 140, 286, 290, 295, 298 y 301)
+
+Autor: Daniel Sánchez
+
+Qué se puede financiar con qué ingresos, cuándo cabe endeudarse, el
+calendario y las mayorías del Presupuesto General del Estado, las
+preasignaciones y quién crea tributos.
+-/
+
+namespace LeyesEcuador.Constitucion
+
+/-! ## Art. 286: egresos permanentes -/
+
+/-- Lo que el Art. 286 necesita saber de un presupuesto, en centavos.
+`prioritarios` es la parte de los egresos permanentes que va a salud,
+educación y justicia. Se usa `Nat` y no `Centavos` para que `omega` vea
+las cuentas. -/
+structure Presupuesto where
+  ingresosPermanentes : Nat
+  egresosPermanentes : Nat
+  prioritarios : Nat
+  deriving Repr
+
+/-- Art. 286: "Los egresos permanentes se financiarán con ingresos
+permanentes." -/
+def reglaGeneral286 (p : Presupuesto) : Bool := p.egresosPermanentes ≤ p.ingresosPermanentes
+
+/-- Art. 286: "Los egresos permanentes para salud, educación y justicia serán
+prioritarios y, de manera excepcional, podrán ser financiados con ingresos no
+permanentes." Lo demás tiene que caber en los ingresos permanentes. No se
+modela cuándo una situación es excepcional. -/
+def cumpleArt286 (p : Presupuesto) : Bool :=
+  p.egresosPermanentes - p.prioritarios ≤ p.ingresosPermanentes
+
+theorem general_implica_286 (p : Presupuesto) (h : reglaGeneral286 p = true) :
+    cumpleArt286 p = true := by
+  unfold reglaGeneral286 at h
+  unfold cumpleArt286
+  have := of_decide_eq_true h
+  exact decide_eq_true (by omega)
+
+/-- La excepción no alcanza al gasto permanente de otros sectores: si ese
+gasto solo ya supera los ingresos permanentes, el presupuesto incumple. -/
+theorem excepcion_solo_prioritarios (p : Presupuesto)
+    (h : p.ingresosPermanentes < p.egresosPermanentes - p.prioritarios) :
+    cumpleArt286 p = false := by
+  unfold cumpleArt286
+  exact decide_eq_false (by omega)
+
+/-! ## Art. 290: endeudamiento -/
+
+/-- Art. 290, numeral 1: "Se recurrirá al endeudamiento público solo cuando
+los ingresos fiscales y los recursos provenientes de cooperación internacional
+sean insuficientes." -/
+def puedeEndeudarse (necesidades ingresosFiscales cooperacion : Centavos) : Bool :=
+  ingresosFiscales + cooperacion < necesidades
+
+/-- En qué se gasta un préstamo. -/
+inductive DestinoDeuda where
+  | infraestructura
+  /-- Programas o proyectos de inversión con capacidad financiera de pago. -/
+  | inversionConCapacidadDePago
+  | inversionSinCapacidadDePago
+  | gastoCorriente
+  deriving Repr, DecidableEq
+
+/-- Art. 290, numeral 3: "Con endeudamiento público se financiarán
+exclusivamente programas y proyectos de inversión para infraestructura, o que
+tengan capacidad financiera de pago." -/
+def destinoPermitido : DestinoDeuda → Bool
+  | .infraestructura | .inversionConCapacidadDePago => true
+  | _ => false
+
+/-- Con deuda no se pagan sueldos ni otro gasto corriente. -/
+theorem deuda_no_paga_gasto_corriente : destinoPermitido .gastoCorriente = false := rfl
+
+/-! ## Art. 140: proyectos urgentes en materia económica -/
+
+/-- Art. 140: "Mientras se discuta un proyecto calificado de urgente, la
+Presidenta o Presidente de la República no podrá enviar otro, salvo que se
+haya decretado el estado de excepción." -/
+def puedeEnviarUrgente (otroEnTramite estadoExcepcion : Bool) : Bool :=
+  !otroEnTramite || estadoExcepcion
+
+/-- Art. 140: la Asamblea debe aprobar, modificar o negar el proyecto "dentro
+de un plazo máximo de treinta días a partir de su recepción"; si no lo hace,
+el Presidente "lo promulgará como decretoley". `dias` cuenta desde la
+recepción. -/
+def seVuelveDecretoLey (dias : Nat) (asambleaSePronuncio : Bool) : Bool :=
+  !asambleaSePronuncio && 30 < dias
+
+/-! ## Art. 295: aprobación del presupuesto -/
+
+/-- Art. 295: la proforma se presenta "durante los primeros noventa días de
+su gestión y, en los años siguientes, sesenta días antes del inicio del año
+fiscal respectivo". -/
+def diasParaPresentarPrimerAnio : Nat := 90
+
+def diasAntesDelAnioFiscal : Nat := 60
+
+/-- Art. 295: la Asamblea se pronuncia "en los treinta días siguientes"; si
+observa, el Ejecutivo responde "en el plazo de diez días" y la Asamblea puede
+ratificar "en los diez días siguientes". -/
+def diasMaximosTramite : Nat := 30 + 10 + 10
+
+/-- En los años que no son el primero, el presupuesto queda definido al
+menos diez días antes de que empiece el año fiscal. -/
+theorem presupuesto_antes_del_anio : diasAntesDelAnioFiscal - diasMaximosTramite = 10 := rfl
+
+/-- Art. 120, numeral 1: la posesión del Presidente "tendrá lugar el
+veinticuatro de mayo del año de su elección". El 24 de mayo es el día 144 de
+un año no bisiesto. -/
+def diaPosesion : Nat := 31 + 28 + 31 + 30 + 24
+
+/-- Art. 295: "Hasta que se apruebe el presupuesto del año en que se posesiona
+la Presidenta o Presidente de la República, regirá el presupuesto anterior."
+Si todos los plazos se agotan, el presupuesto nuevo rige desde el día 284 del
+año (11 de octubre): más de nueve meses con el presupuesto anterior. No
+aplica cuando la posesión es en otra fecha, como tras el Art. 148. -/
+theorem presupuesto_anterior_hasta_octubre :
+    diaPosesion + diasParaPresentarPrimerAnio + diasMaximosTramite = 284 := rfl
+
+/-- Lo que hacen la Asamblea y el Ejecutivo con la proforma. -/
+structure TramiteProforma where
+  /-- La Asamblea se pronunció dentro de los treinta días. -/
+  asambleaSePronuncia : Bool
+  /-- Su pronunciamiento fue observar (no aprobar). -/
+  observa : Bool
+  /-- El Ejecutivo aceptó las observaciones. -/
+  ejecutivoAcepta : Bool
+  /-- Votos para ratificar las observaciones, y total de integrantes. -/
+  votosRatificar : Nat
+  integrantes : Nat
+  deriving Repr
+
+/-- Art. 295: "Si transcurrido este plazo la Asamblea Nacional no se
+pronuncia, entrarán en vigencia la proforma y la programación elaboradas por
+la Función Ejecutiva." Si observa, la Asamblea "podrá ratificar sus
+observaciones, en un solo debate, con el voto de dos tercios de sus
+integrantes. De lo contrario, entrarán en vigencia la programación o proforma
+enviadas en segunda instancia por la Función Ejecutiva." -/
+def prevalecenObservaciones (t : TramiteProforma) : Bool :=
+  t.asambleaSePronuncia && t.observa
+    && (t.ejecutivoAcepta || alMenos 2 3 t.votosRatificar t.integrantes)
+
+/-- Sin dos tercios y sin el acuerdo del Ejecutivo, rige el presupuesto del
+Ejecutivo. -/
+theorem sin_dos_tercios_gana_el_ejecutivo (t : TramiteProforma)
+    (ha : t.ejecutivoAcepta = false) (hv : alMenos 2 3 t.votosRatificar t.integrantes = false) :
+    prevalecenObservaciones t = false := by
+  simp [prevalecenObservaciones, ha, hv]
+
+/-- Art. 295: "Las observaciones de la Asamblea Nacional serán sólo por
+sectores de ingresos y gastos, sin alterar el monto global de la proforma."
+Cada lista tiene el monto de cada sector, en el mismo orden. -/
+def observacionValida (proforma observada : List Centavos) : Bool :=
+  proforma.length == observada.length && proforma.sum == observada.sum
+
+/-- Pasar 50 millones de un sector a otro es válido; recortar 50 millones,
+no. -/
+example : observacionValida [usd 300000000, usd 200000000] [usd 250000000, usd 250000000]
+    = true := by decide
+example : observacionValida [usd 300000000, usd 200000000] [usd 250000000, usd 200000000]
+    = false := by decide
+
+/-! ## Art. 298: preasignaciones -/
+
+/-- Destinos de una preasignación presupuestaria. -/
+inductive DestinoPreasignacion where
+  | gobiernosAutonomos
+  | salud
+  | educacion
+  | educacionSuperior
+  | investigacionCienciaTecnologia
+  | otro
+  deriving Repr, DecidableEq
+
+/-- Art. 298: hay preasignaciones "destinadas a los gobiernos autónomos
+descentralizados, al sector salud, al sector educación, a la educación
+superior; y a la investigación, ciencia, tecnología e innovación" y "Se
+prohíbe crear otras preasignaciones presupuestarias." -/
+def preasignacionPermitida : DestinoPreasignacion → Bool
+  | .otro => false
+  | _ => true
+
+/-! ## Art. 301: quién crea tributos -/
+
+inductive Tributo where
+  | impuesto
+  | tasa
+  | contribucionEspecial
+  deriving Repr, DecidableEq
+
+/-- Cómo se intenta crear o cambiar un tributo. -/
+inductive Instrumento where
+  /-- Ley sancionada por la Asamblea a iniciativa del Ejecutivo. -/
+  | leyIniciativaEjecutivo
+  /-- Ley con otra iniciativa (asambleístas, ciudadanía). -/
+  | leyOtraIniciativa
+  /-- Acto normativo de un órgano competente (por ejemplo, una ordenanza). -/
+  | actoNormativoCompetente
+  deriving Repr, DecidableEq
+
+/-- Art. 301: "Sólo por iniciativa de la Función Ejecutiva y mediante ley
+sancionada por la Asamblea Nacional se podrá establecer, modificar, exonerar o
+extinguir impuestos. Sólo por acto normativo de órgano competente se podrán
+establecer, modificar, exonerar y extinguir tasas y contribuciones." Una ley
+es un acto normativo de órgano competente (I-22). -/
+def instrumentoValido : Tributo → Instrumento → Bool
+  | .impuesto, .leyIniciativaEjecutivo => true
+  | .impuesto, _ => false
+  | _, _ => true
+
+/-- La Asamblea no puede crear ni subir un impuesto por su cuenta. -/
+theorem impuesto_requiere_ejecutivo :
+    instrumentoValido .impuesto .leyOtraIniciativa = false := rfl
+
+/-- Un municipio no puede crear impuestos por ordenanza, pero sí tasas. -/
+theorem ordenanza_tasa_no_impuesto :
+    instrumentoValido .impuesto .actoNormativoCompetente = false ∧
+      instrumentoValido .tasa .actoNormativoCompetente = true := ⟨rfl, rfl⟩
+
+end LeyesEcuador.Constitucion
