@@ -241,17 +241,17 @@ articulo,estado,archivo,nota
 240,sin_regla,,declaración o principio
 241,sin_regla,,declaración o principio
 242,pendiente,,niveles territoriales (lista cerrada)
-243,pendiente,,mancomunidades: dos o más circunscripciones
-244,pendiente,,regiones autónomas: superficie y habitantes
+243,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
+244,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
 245,pendiente,,iniciativa y consulta para regiones autónomas
 246,sin_regla,,declaración o principio
 247,pendiente,,conurbaciones: 7 % de la población
 248,sin_regla,,declaración o principio
 249,pendiente,,franja fronteriza de cuarenta kilómetros
 250,sin_regla,,declaración o principio
-251,pendiente,,consejo regional: cuatro años
-252,pendiente,,consejo provincial: integración
-253,pendiente,,concejo cantonal: integración
+251,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
+252,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
+253,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
 254,pendiente,,concejo metropolitano: integración
 255,pendiente,,junta parroquial: integración
 256,pendiente,,gabinete territorial y plazos

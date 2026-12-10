@@ -15,6 +15,7 @@ import LeyesEcuador.Constitucion.FuncionJudicial
 import LeyesEcuador.Constitucion.FuerzasArmadas
 import LeyesEcuador.Constitucion.ControlSocial
 import LeyesEcuador.Constitucion.ServicioPublico
+import LeyesEcuador.Constitucion.Territorio
 import LeyesEcuador.Acuerdos.SalarioBasico
 import LeyesEcuador.CodigoTrabajo.Principios
 import LeyesEcuador.CodigoTrabajo.Contratos
