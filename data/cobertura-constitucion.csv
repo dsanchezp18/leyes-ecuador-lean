@@ -55,7 +55,7 @@ articulo,estado,archivo,nota
 54,sin_regla,,declaración o principio
 55,sin_regla,,declaración o principio
 56,sin_regla,,declaración o principio
-57,pendiente,,derechos colectivos con plazos (verificar)
+57,sin_regla,,derechos colectivos declarativos; la consulta y sus efectos se remiten a la ley
 58,sin_regla,,declaración o principio
 59,sin_regla,,declaración o principio
 60,sin_regla,,declaración o principio
@@ -74,7 +74,7 @@ articulo,estado,archivo,nota
 73,sin_regla,,declaración o principio
 74,sin_regla,,declaración o principio
 75,sin_regla,,declaración o principio
-76,pendiente,,reglas del debido proceso (verificar)
+76,formalizado,Garantias.lean,"debido proceso: presunción de inocencia, prueba, sanción, non bis in idem y motivación"
 77,formalizado,FuncionJudicial.lean,
 78,sin_regla,,declaración o principio
 79,sin_regla,,prohibición de extraditar sin condición
@@ -240,7 +240,7 @@ articulo,estado,archivo,nota
 239,sin_regla,,declaración o principio
 240,sin_regla,,declaración o principio
 241,sin_regla,,declaración o principio
-242,pendiente,,niveles territoriales (lista cerrada)
+242,sin_regla,,organización territorial declarada; los regímenes especiales los fija la ley
 243,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
 244,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
 245,formalizado,Territorio.lean,iniciativa de regiones: plazos y consulta; organismo de competencias
@@ -270,7 +270,7 @@ articulo,estado,archivo,nota
 269,formalizado,Territorio.lean,iniciativa de regiones: plazos y consulta; organismo de competencias
 270,sin_regla,,declaración o principio
 271,formalizado,Organismos.lean,
-272,pendiente,,criterios de reparto de recursos
+272,sin_regla,,"criterios que debe seguir la ley, sin cifra; la distribución la fija la ley"
 273,sin_regla,,declaración o principio
 274,sin_regla,,declaración o principio
 275,sin_regla,,declaración o principio

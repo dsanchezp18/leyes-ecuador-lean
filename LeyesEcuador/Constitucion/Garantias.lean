@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Garantías jurisdiccionales (Constitución, Arts. 86 y 89)
+# Garantías (Constitución, Arts. 76, 86 y 89)
 
 Autor: Daniel Sánchez
 
@@ -53,5 +53,44 @@ def debeDestituir (servidorPublico incumple : Bool) : Bool := servidorPublico &&
 theorem particular_no_se_destituye (incumple : Bool) : debeDestituir false incumple = false := rfl
 
 example : debeDestituir true true = true := by decide
+
+/-! ## Art. 76: debido proceso -/
+
+/-- Art. 76, numeral 2: "Se presumirá la inocencia de toda persona, y será tratada como tal,
+mientras no se declare su responsabilidad mediante resolución firme o sentencia ejecutoriada". -/
+def esResponsable (resolucionFirme : Bool) : Bool := resolucionFirme
+
+theorem sin_firmeza_no_hay_responsabilidad : esResponsable false = false := rfl
+
+/-- Art. 76, numeral 4: "Las pruebas obtenidas o actuadas con violación de la Constitución o la
+ley no tendrán validez alguna y carecerán de eficacia probatoria." -/
+def pruebaValida (violoConstitucionOLey : Bool) : Bool := !violoConstitucionOLey
+
+theorem prueba_ilicita_no_vale : pruebaValida true = false := rfl
+
+/-- Art. 76, numeral 5: "se aplicará la menos rigurosa, aún cuando su promulgación sea posterior
+a la infracción". La sanción se mide en un número; la menos rigurosa es la menor. -/
+def sancionAplicable (sancionA sancionB : Nat) : Nat := min sancionA sancionB
+
+theorem menos_rigurosa (a b : Nat) : sancionAplicable a b ≤ a ∧ sancionAplicable a b ≤ b :=
+  ⟨Nat.min_le_left a b, Nat.min_le_right a b⟩
+
+/-- El orden de las dos leyes no cambia cuál se aplica. -/
+theorem orden_irrelevante (a b : Nat) : sancionAplicable a b = sancionAplicable b a :=
+  Nat.min_comm a b
+
+example : sancionAplicable 3 5 = 3 := by decide
+
+/-- Art. 76, numeral 7, letra i: "Nadie podrá ser juzgado más de una vez por la misma causa y
+materia." -/
+def puedeJuzgarseDeNuevo (yaJuzgadoPorLaMismaCausa : Bool) : Bool := !yaJuzgadoPorLaMismaCausa
+
+theorem non_bis_in_idem : puedeJuzgarseDeNuevo true = false := rfl
+
+/-- Art. 76, numeral 7, letra l: "Los actos administrativos, resoluciones o fallos que no se
+encuentren debidamente motivados se considerarán nulos." -/
+def esNulo (motivado : Bool) : Bool := !motivado
+
+theorem sin_motivacion_es_nulo : esNulo false = true := rfl
 
 end LeyesEcuador.Constitucion

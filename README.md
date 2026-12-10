@@ -58,7 +58,7 @@ LeyesEcuador/
 │   ├── Territorio.lean             Arts. 243, 244, 245, 247, 249, 251 a 256, 269
 │   ├── EmpresasPublicas.lean       Art. 316
 │   ├── Educacion.lean              Art. 356
-│   ├── Garantias.lean              Arts. 86, 89
+│   ├── Garantias.lean              Arts. 76, 86, 89
 │   ├── AdultosMayores.lean         Art. 36
 │   ├── Asamblea.lean               Arts. 118, 119, 121 a 124, 126, 128, 129, 130, 131, 145, 148, 150
 │   ├── Participacion.lean          Arts. 103, 104, 441, 442, 444
