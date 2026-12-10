@@ -11,7 +11,7 @@ de reforma que Lexis pone entre paréntesis. Cada cita se atribuye a la norma
 donde aparece, porque algunos archivos del Código del Trabajo citan la
 Constitución.
 
-Las 44 citas aparecen palabra por palabra en el texto vigente
+Las 65 citas aparecen palabra por palabra en el texto vigente
 (`data/verificacion-citas.csv`). Ninguna quedó desactualizada por una
 reforma. Las que vienen de reformas también aparecen en la edición oficial
 de la reforma:

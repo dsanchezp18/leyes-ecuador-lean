@@ -3,6 +3,8 @@ import LeyesEcuador.Constitucion.Jerarquia
 import LeyesEcuador.Constitucion.DerechosPoliticos
 import LeyesEcuador.Constitucion.FuncionEjecutiva
 import LeyesEcuador.Constitucion.Trabajo
+import LeyesEcuador.Constitucion.Asamblea
+import LeyesEcuador.Constitucion.Participacion
 import LeyesEcuador.Acuerdos.SalarioBasico
 import LeyesEcuador.CodigoTrabajo.Principios
 import LeyesEcuador.CodigoTrabajo.Contratos

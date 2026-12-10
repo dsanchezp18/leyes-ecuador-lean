@@ -51,6 +51,8 @@ LeyesEcuador/
 │   ├── Jerarquia.lean              Arts. 424, 425
 │   ├── DerechosPoliticos.lean      Art. 62
 │   ├── FuncionEjecutiva.lean       Arts. 142, 144
+│   ├── Asamblea.lean               Arts. 118, 119, 129, 130, 148
+│   ├── Participacion.lean          Arts. 103, 104, 441, 442, 444
 │   └── Trabajo.lean                Arts. 33, 46.2, 326.2, 326.3, 328
 ├── Acuerdos/
 │   └── SalarioBasico.lean          salario básico 2024-2026
@@ -94,7 +96,7 @@ python scripts/verificar_remisiones.py
 
 | Norma | Formalizado | Citado sin regla |
 |-------|-------------|------------------|
-| Constitución | 46.2, 62, 142, 144, 326.2, 326.3, 328 (inembargabilidad, utilidades), 424, 425 | 33 |
+| Constitución | 46.2, 62, 103, 104 (incisos 3 y 5), 118 (numerales 1 y 2), 119, 129 (mayorías), 130 (mayoría y plazo), 142, 144, 148 (plazo), 326.2, 326.3, 328 (inembargabilidad, utilidades), 424, 425, 441, 442 (iniciativa y referéndum), 444 | 33 |
 | Código del Trabajo | 4, 7, 15, 47 (inciso 1), 55 (numerales 1, 2, 4), 69, 97, 111, 113 (inciso 1), 134, 136, 185 (inciso 1), 188 (incisos 1 a 4) | |
 
 ## Cómo agregar un artículo

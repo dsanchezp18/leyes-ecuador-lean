@@ -26,3 +26,5 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-13 | CT 111 | El décimo tercero acumulado se calcula sobre las remuneraciones del período que se le entregue a la función; el proyecto no fija las fechas (el reglamento usa 1 de diciembre a 30 de noviembre). | Convención |
 | I-14 | CT 113 | El décimo cuarto acumulado se prorratea sobre un año de 360 días. | Convención |
 | I-15 | CT 185 | El texto no dice si la fracción de año cuenta para el desahucio. Se calculan dos lecturas (solo años completos, o proporcional) y se aplica la más favorable, por el Art. 7 del Código y el Art. 326.3 de la Constitución. Es un ejemplo del mecanismo, no una opinión jurídica sobre la cuestión. | Abierta |
+| I-16 | CRE 118 | La "fracción que supere los ciento cincuenta mil" es lo que sobra después de contar los grupos completos de doscientos mil habitantes. Una provincia de 350 001 habitantes elige 2 + 1 + 1 = 4. | Abierta |
+| I-17 | CRE 442, 444 | "La mitad más uno de los votos válidos" se lee como más de la mitad. Con 101 votos válidos bastan 51, no 51,5 redondeado a 52. | Abierta |
