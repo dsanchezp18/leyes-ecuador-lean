@@ -1,0 +1,28 @@
+# Interpretaciones
+
+Formalizar una norma obliga a decidir lo que el texto deja abierto: cómo
+redondear, desde qué día cuenta una edad, qué pasa con la fracción de un año.
+Cada decisión queda registrada aquí con un número. El código la cita en el
+docstring de la definición que la usa (por ejemplo, "I-04").
+
+Estas decisiones son del proyecto. No son criterios de la Corte
+Constitucional, de la Corte Nacional ni del Ministerio del Trabajo. Las que
+dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
+
+| Id | Norma | Decisión | Estado |
+|----|-------|----------|--------|
+| I-01 | Todas | Porcentajes y repartos se redondean hacia abajo al centavo. La ley no fija regla de redondeo. | Convención |
+| I-02 | CT 185, 188 | Un año de servicio tiene 365 días. | Convención |
+| I-03 | CRE 424 | Un tratado de derechos humanos más favorable prevalece también sobre la Constitución, conforme al inciso segundo del Art. 424 y al Art. 11.3. | Abierta |
+| I-04 | CRE 62 | "Mayor de N años" se lee como "ha cumplido N años". Así el voto es obligatorio de 18 a 64 años cumplidos y facultativo de 16 a 17 y desde 65. Leído al pie de la letra, el numeral 1 ("mayores de dieciocho") y el 2 ("entre dieciséis y dieciocho") se cruzan a los 18 años. | Abierta |
+| I-05 | CRE 62 | Las personas privadas de libertad sin sentencia ejecutoriada votan como cualquier persona del numeral 1 (obligatorio, salvo otra causal del numeral 2). | Abierta |
+| I-06 | CRE 144 | Se cuentan las veces que una persona fue elegida Presidente. No se decide si una elección para completar un período tras la muerte cruzada (Art. 148) cuenta como una vez. | Abierta |
+| I-07 | CT | El Código del Trabajo tiene rango de ley ordinaria. Es una codificación de 2005, anterior a la Constitución de 2008, y varias de sus reformas se hicieron por leyes orgánicas. | Abierta |
+| I-08 | CT 15 | El cupo del 15 % se aplica tal como está escrito: con menos de siete trabajadores, y sin exoneración, nadie puede estar a prueba. Hay que confirmar si esa es la lectura del Ministerio del Trabajo. | Abierta |
+| I-09 | CT 55 | El valor hora es la remuneración mensual dividida para 240 (30 días de 8 horas). Es la práctica habitual; la ley no da la fórmula. | Convención |
+| I-10 | CT 69 | El primer día adicional por antigüedad corresponde al sexto año completo de servicio. | Abierta |
+| I-11 | CT 97 | El 10 % se reparte en proporción a los días trabajados, combinando "sin consideración a las remuneraciones" con "la parte proporcional al tiempo de servicios". | Convención |
+| I-12 | CT 97 | El 5 % se reparte en proporción a días trabajados por número de cargas. Si ningún trabajador tiene cargas, se reparte como el 10 %. Falta verificar la segunda parte contra el acuerdo ministerial vigente. | Abierta |
+| I-13 | CT 111 | El décimo tercero acumulado se calcula sobre las remuneraciones del período que se le entregue a la función; el proyecto no fija las fechas (el reglamento usa 1 de diciembre a 30 de noviembre). | Convención |
+| I-14 | CT 113 | El décimo cuarto acumulado se prorratea sobre un año de 360 días. | Convención |
+| I-15 | CT 185 | El texto no dice si la fracción de año cuenta para el desahucio. Se calculan dos lecturas (solo años completos, o proporcional) y se aplica la más favorable, por el Art. 7 del Código y el Art. 326.3 de la Constitución. Es un ejemplo del mecanismo, no una opinión jurídica sobre la cuestión. | Abierta |

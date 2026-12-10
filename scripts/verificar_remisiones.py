@@ -1,0 +1,298 @@
+# ============================================================
+# Verificar las remisiones del Código del Trabajo
+# Author: Daniel Sanchez
+# Purpose: Chequeos 1 y 2 de la página "Ecuador legislation MCP" sobre el
+#          Código del Trabajo.
+#          Chequeo 1: menciones a normas derogadas (Código de Procedimiento
+#          Civil, Código Penal, LOSCCA, Constitución de 1998, etc.).
+#          Chequeo 2: remisiones internas a artículos que no existen o que
+#          fueron derogados.
+#          La fuente oficial es la codificación de 2005 (R.O.-S. 167). Para
+#          saber si una mención sigue en el texto vigente se compara con la
+#          copia consolidada de Lexis de 2026, que es solo de comparación,
+#          y se listan las reformas que, según sus notas, tocaron cada
+#          artículo.
+#          Escribe también el archivo Lean con la estructura de 2005, donde
+#          se prueban las listas de fallas.
+# Inputs:  data/texto/codigo-trabajo.txt (R.O.-S. 167, 2005)
+#          data/raw/comparacion/codigo-trabajo-lexis-2026.pdf (pdftotext)
+#          data/derogaciones.csv (normas derogadas, a mano, con su R.O.)
+# Outputs: data/remisiones/codigo-trabajo-2005.csv (todas las remisiones)
+#          data/fallas/codigo-trabajo.csv (fallas de los chequeos 1 y 2)
+#          LeyesEcuador/CodigoTrabajo/Remisiones.lean (generado)
+# ============================================================
+
+# %% 0. Setup
+import csv
+import logging
+import re
+import subprocess
+from pathlib import Path
+
+logging.basicConfig(level=logging.INFO, format="%(message)s")
+logger = logging.getLogger("verificar_remisiones")
+
+project_root = Path(__file__).resolve().parent.parent
+official_path = project_root / "data" / "texto" / "codigo-trabajo.txt"
+lexis_path = (
+    project_root / "data" / "raw" / "comparacion" / "codigo-trabajo-lexis-2026.pdf"
+)
+repeals_path = project_root / "data" / "derogaciones.csv"
+references_path = project_root / "data" / "remisiones" / "codigo-trabajo-2005.csv"
+faults_path = project_root / "data" / "fallas" / "codigo-trabajo.csv"
+lean_path = project_root / "LeyesEcuador" / "CodigoTrabajo" / "Remisiones.lean"
+
+# Una remisión es "artículo 15", "arts. 14 y 15", "artículos 115 al 120".
+reference_pattern = re.compile(
+    r"\b(?:art[íi]culos?|arts?\.)\s+((?:\d+(?:\.\d+)?(?:\s*(?:,|y|e|o|al|a)\s*)?)+)",
+    re.IGNORECASE,
+)
+
+# Es externa si, antes de terminar la frase, dice de qué otra norma es:
+# "artículo 25 de la Ley de ...", "artículo 118 de la Constitución".
+external_pattern = re.compile(
+    r"^[^.;:]{0,60}?\b(?:de|del)\s+(?:la|el|los|las)?\s*"
+    r"(?:ley|c[óo]digo(?! del trabajo)|constituci[óo]n|reglamento|decreto|"
+    r"convenio|resoluci[óo]n|estatuto|acuerdo|registro|norma)",
+    re.IGNORECASE,
+)
+
+# %% 1. Read inputs
+official = official_path.read_text(encoding="utf-8")
+lexis = subprocess.run(
+    ["pdftotext", "-enc", "UTF-8", str(lexis_path), "-"],
+    capture_output=True,
+    check=True,
+).stdout.decode("utf-8")
+
+with repeals_path.open(encoding="utf-8") as handle:
+    repeals = list(csv.DictReader(handle))
+
+# %% 2. Prepare data: split each text into articles
+# Texto oficial: se quitan marcas de página y cortes de palabra, y se toma
+# solo el Código (desde su Art. 1 hasta las fuentes de la codificación).
+official = re.sub(r"=== página \d+ ===", " ", official)
+official = re.sub(r"-\s*\n\s*(?=[a-záéíóúñ])", "", official)
+official = re.sub(r"\s+", " ", official)
+code_start = official.find("Art. 1.-", official.find("CODIFICACIÓN 2005-017"))
+code_end = official.find("FUENTES DE LA CODIFICACI")
+parts = re.split(r"\bArt\. ?(\d+)\.?-", official[code_start:code_end])
+articles_2005 = {int(n): body for n, body in zip(parts[1::2], parts[2::2])}
+
+# Copia de Lexis: el cuerpo de cada artículo va hasta su primera nota o sus
+# concordancias. Las notas dicen qué reforma tocó el artículo. Un número
+# derogado y luego reutilizado aparece dos veces; se juntan.
+lexis = re.sub(r"Página \d+ de \d+", " ", lexis)
+lexis = re.sub(r"\s+", " ", lexis)
+parts = re.split(r"\bArt\. ?(\d+(?:\.\d+)?|\.\.\.)\.? ?-", lexis)
+articles_2026 = {}
+notes_2026 = {}
+for number, body in zip(parts[1::2], parts[2::2]):
+    if number == "...":
+        continue
+    text = re.split(r"Nota:|CONCORDANCIAS:", body)[0]
+    notes = body[len(text) :]
+
+    # Después del último artículo vienen las disposiciones generales,
+    # transitorias y finales: en el texto de 2005 forman parte del Art. 637,
+    # así que aquí también, aunque Lexis les ponga notas antes.
+    closing = re.search(r"\bDISPOSICI[ÓO]N(?:ES)?\b", notes)
+    if closing:
+        text += " " + notes[closing.start() :]
+        notes = notes[: closing.start()]
+    articles_2026[number] = articles_2026.get(number, "") + " " + text
+    notes_2026[number] = notes_2026.get(number, "") + " " + notes
+
+repealed_2026 = sorted(
+    int(n)
+    for n, body in articles_2026.items()
+    if not body.strip() and re.match(r"\s*Nota: Art[íi]culo derogado", notes_2026[n])
+)
+
+# %% 3. Calculate estimates
+# Chequeo 2: remisiones internas y externas del texto de 2005.
+references = []
+for origin, body in articles_2005.items():
+    for match in reference_pattern.finditer(body):
+        kind = (
+            "externa"
+            if external_pattern.search(body[match.end() : match.end() + 100])
+            else "interna"
+        )
+        context = body[max(0, match.start() - 60) : match.end() + 60].strip()
+        for target in re.findall(r"\d+(?:\.\d+)?", match.group(1)):
+            references.append(
+                {"origen": origin, "destino": target, "tipo": kind, "contexto": context}
+            )
+
+internal = [r for r in references if r["tipo"] == "interna"]
+faults = [
+    {
+        "chequeo": "2. remisión a artículo inexistente (2005)",
+        "articulo": r["origen"],
+        "detalle": f"remite al artículo {r['destino']}",
+        "derogada_por": "",
+        "en_2005": "sí",
+        "en_2026": "",
+        "reformas_del_articulo": "",
+    }
+    for r in internal
+    if int(float(r["destino"])) not in articles_2005
+]
+
+# Chequeo 2 sobre el texto vigente (copia de Lexis): remisiones internas a
+# artículos que no existen o que están derogados.
+for origin, body in articles_2026.items():
+    for match in reference_pattern.finditer(body):
+        if external_pattern.search(body[match.end() : match.end() + 100]):
+            continue
+        for target in re.findall(r"\d+(?:\.\d+)?", match.group(1)):
+            missing = target not in articles_2026
+            repealed = target.isdigit() and int(target) in repealed_2026
+            if missing or repealed:
+                faults.append(
+                    {
+                        "chequeo": "2. remisión a artículo inexistente o derogado (2026)",
+                        "articulo": origin,
+                        "detalle": f"remite al artículo {target}",
+                        "derogada_por": "",
+                        "en_2005": "",
+                        "en_2026": "sí",
+                        "reformas_del_articulo": "",
+                    }
+                )
+
+# Chequeo 1: menciones a normas derogadas, en 2005 y en 2026.
+mentions = []
+for repeal in repeals:
+    for origin, body in articles_2005.items():
+        if re.search(repeal["patron"], body):
+            current = articles_2026.get(str(origin), "")
+
+            # Solo las notas que dicen que el artículo fue reformado: las
+            # "Nota: Ver ..." remiten a reglamentos, y las concordancias y
+            # la jurisprudencia citan otras ediciones.
+            notes = [
+                re.split(r"CONCORDANCIAS:|JURISPRUDENCIA:", note)[0]
+                for note in notes_2026.get(str(origin), "").split("Nota:")
+            ]
+            reforms = [
+                citation
+                for note in notes
+                if re.search(r"sustituid|reformad|agregad|derogad|suprimid", note)
+                and not note.strip().startswith("Ver ")
+                for citation in re.findall(
+                    r"Registro Oficial (?:Suplemento )?\d+ de \d+ de \w+ del? \d{4}",
+                    note,
+                )
+            ]
+            mentions.append((origin, repeal["id"]))
+            faults.append(
+                {
+                    "chequeo": "1. mención a norma derogada",
+                    "articulo": origin,
+                    "detalle": repeal["norma"],
+                    "derogada_por": f"{repeal['derogada_por']} ({repeal['registro_oficial']})",
+                    "en_2005": "sí",
+                    "en_2026": "sí" if re.search(repeal["patron"], current) else "no",
+                    "reformas_del_articulo": "; ".join(dict.fromkeys(reforms)),
+                }
+            )
+
+# %% 4. Write outputs
+references_path.parent.mkdir(parents=True, exist_ok=True)
+faults_path.parent.mkdir(parents=True, exist_ok=True)
+
+with references_path.open("w", newline="", encoding="utf-8") as handle:
+    writer = csv.DictWriter(handle, fieldnames=list(references[0]))
+    writer.writeheader()
+    writer.writerows(references)
+
+with faults_path.open("w", newline="", encoding="utf-8") as handle:
+    writer = csv.DictWriter(handle, fieldnames=list(faults[0]))
+    writer.writeheader()
+    writer.writerows(faults)
+
+# Archivo Lean: artículos de 2005, remisiones internas, menciones a normas
+# derogadas y la fecha de cada derogación. Las listas de fallas se prueban
+# allí con `decide`.
+internal_pairs = ", ".join(f"({r['origen']}, {r['destino']})" for r in internal)
+mention_pairs = ", ".join(f"({a}, .{n})" for a, n in mentions)
+constructors = "\n".join(
+    f"  /-- {r['norma']}. Derogada por {r['derogada_por']}, {r['registro_oficial']}. -/\n"
+    f"  | {r['id']}"
+    for r in repeals
+)
+dates = "\n".join(f"  | .{r['id']} => {r['fecha'].replace('-', '')}" for r in repeals)
+
+lean_path.write_text(
+    f"""/-!
+# Estructura y remisiones del Código del Trabajo (codificación de 2005)
+
+Generado por `scripts/verificar_remisiones.py` a partir del R.O.-S. 167,
+16-XII-2005. No editar a mano.
+
+Chequeos de la página "Ecuador legislation MCP":
+
+* Chequeo 2: toda remisión interna apunta a un artículo que existe.
+* Chequeo 1: qué artículos mencionan normas que estaban derogadas en una fecha.
+
+Las fechas son números `AAAAMMDD`.
+-/
+
+namespace LeyesEcuador.CodigoTrabajo.Remisiones
+
+/-- La codificación de 2005 tiene los artículos 1 a {max(articles_2005)}, sin huecos
+ni duplicados. -/
+def ultimoArticulo : Nat := {max(articles_2005)}
+
+def existe (n : Nat) : Bool := 1 ≤ n && n ≤ ultimoArticulo
+
+/-- Remisiones internas (artículo de origen, artículo citado). -/
+def remisionesInternas : List (Nat × Nat) :=
+  [{internal_pairs}]
+
+def remisionesRotas : List (Nat × Nat) :=
+  remisionesInternas.filter (fun r => !existe r.2)
+
+/-- Chequeo 2: ninguna remisión interna de 2005 apunta a un artículo que no
+existe. -/
+theorem sin_remisiones_rotas : remisionesRotas = [] := by decide
+
+/-- Normas que el Código menciona y que hoy están derogadas. -/
+inductive NormaDerogada where
+{constructors}
+  deriving Repr, DecidableEq
+
+/-- Fecha de publicación de la norma que derogó a cada una. -/
+def fechaDerogacion : NormaDerogada → Nat
+{dates}
+
+/-- Menciones en el texto de 2005 (artículo, norma). -/
+def menciones : List (Nat × NormaDerogada) :=
+  [{mention_pairs}]
+
+/-- Menciones a normas ya derogadas en la fecha `f`. -/
+def mencionesDerogadas (f : Nat) : List (Nat × NormaDerogada) :=
+  menciones.filter (fun m => fechaDerogacion m.2 ≤ f)
+
+/-- Chequeo 1 al codificar: en diciembre de 2005 ninguna de estas normas
+estaba derogada. -/
+theorem limpio_al_codificar : mencionesDerogadas 20051216 = [] := by decide
+
+/-- Chequeo 1 hoy: las {len(mentions)} menciones apuntan a normas derogadas. Cuáles
+siguen en el texto vigente está en `data/fallas/codigo-trabajo.csv`. -/
+theorem derogadas_hoy : mencionesDerogadas 20261209 = menciones := by decide
+
+end LeyesEcuador.CodigoTrabajo.Remisiones
+""",
+    encoding="utf-8",
+)
+
+logger.info(
+    "%d artículos, %d remisiones (%d internas), %d fallas",
+    len(articles_2005),
+    len(references),
+    len(internal),
+    len(faults),
+)

@@ -1,0 +1,45 @@
+archivo,linea,norma,palabras,en_vigente,en_original,coincidencia_vigente,cita
+DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
+FuncionEjecutiva.lean,28,constitucion-2008,50,sí,sí,1.0,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
+FuncionEjecutiva.lean,37,constitucion-2008,21,sí,sí,1.0,la presidenta o presidente de la república permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola ve
+Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
+Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
+Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico
+Jerarquia.lean,112,constitucion-2008,5,sí,sí,1.0,sobre cualquier otra norma jurídica
+Jerarquia.lean,113,constitucion-2008,9,sí,sí,1.0,en caso de conflicto entre normas de distinta jerarquía
+Jerarquia.lean,113,constitucion-2008,10,sí,sí,1.0,lo resolverán mediante la aplicación de la norma jerárquica superior
+Trabajo.lean,9,constitucion-2008,9,sí,sí,1.0,el trabajo es un derecho y un deber social
+Trabajo.lean,18,constitucion-2008,19,sí,sí,1.0,se prohíbe el trabajo de menores de quince años y se implementarán políticas de erradicación progresiva del trabajo infa
+Trabajo.lean,25,constitucion-2008,13,sí,sí,1.0,los derechos laborales son irrenunciables e intangibles será nula toda estipulación en contrario
+Trabajo.lean,46,constitucion-2008,29,sí,sí,1.0,en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contractuales en materia laboral estas se
+Trabajo.lean,90,constitucion-2008,10,sí,sí,1.0,será inembargable salvo para el pago de pensiones por alimentos
+Trabajo.lean,96,constitucion-2008,22,sí,sí,1.0,las personas trabajadoras del sector privado tienen derecho a participar de las utilidades líquidas de las empresas de a
+Trabajo.lean,96,constitucion-2008,16,sí,sí,1.0,en las empresas en las cuales el estado tenga participación mayoritaria no habrá pago de utilidades
+Contratos.lean,11,codigo-trabajo,70,sí,no,1.0,en todo contrato de plazo indefinido cuando se celebre por primera vez podrá señalarse un tiempo de prueba de duración m
+Contratos.lean,11,codigo-trabajo,62,sí,no,1.0,el empleador no podrá mantener simultáneamente trabajadores con período a prueba por un número que exceda al quince por 
+Jornada.lean,13,codigo-trabajo,26,sí,sí,1.0,la jornada máxima de trabajo será de ocho horas diarias de manera que no exceda de cuarenta horas semanales salvo dispos
+Jornada.lean,20,codigo-trabajo,17,sí,sí,1.0,las horas suplementarias no podrán exceder de cuatro en un día ni de doce en la semana
+Jornada.lean,37,codigo-trabajo,7,sí,sí,1.0,durante el día o hasta las 24h00
+Jornada.lean,39,codigo-trabajo,6,sí,sí,1.0,entre las 24h00 y las 06h00
+Jornada.lean,49,codigo-trabajo,20,sí,sí,1.0,el trabajo que se ejecutare el sábado o el domingo deberá ser pagado con el ciento por ciento de recargo
+Jornada.lean,54,codigo-trabajo,10,sí,sí,1.0,la remuneración que corresponda a la hora de trabajo diurno
+Menores.lean,17,codigo-trabajo,35,sí,no,1.0,prohíbese toda clase de trabajo por cuenta ajena a los niños niñas y adolescentes menores de quince años el empleador qu
+Menores.lean,40,codigo-trabajo,22,sí,no,1.0,el trabajo de los adolescentes que han cumplido quince años no podrá exceder de seis horas diarias y de treinta horas se
+Principios.lean,33,codigo-trabajo,15,sí,sí,1.0,irrenunciabilidad de derechos los derechos del trabajador son irrenunciables será nula toda estipulación en contrario
+Principios.lean,46,codigo-trabajo,36,sí,sí,1.0,aplicación favorable al trabajador en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contra
+Remuneraciones.lean,19,codigo-trabajo,19,sí,sí,1.0,el empleador o empresa reconocerá en beneficio de sus trabajadores el quince por ciento 15 de las utilidades líquidas
+Remuneraciones.lean,24,codigo-trabajo,19,sí,sí,1.0,se dividirá para los trabajadores de la empresa sin consideración a las remuneraciones recibidas por cada uno de ellos
+Remuneraciones.lean,29,codigo-trabajo,6,sí,sí,1.0,en proporción a sus cargas familiares
+Remuneraciones.lean,44,codigo-trabajo,19,sí,sí,1.0,quienes no hubieren trabajado durante el año completo recibirán por tales participaciones la parte proporcional al tiemp
+Remuneraciones.lean,48,codigo-trabajo,20,sí,sí,1.0,cónyuge o conviviente en unión de hecho los hijos menores de dieciocho años y los hijos minusválidos de cualquier edad
+Remuneraciones.lean,85,constitucion-2008,16,sí,sí,1.0,en las empresas en las cuales el estado tenga participación mayoritaria no habrá pago de utilidades
+Remuneraciones.lean,93,codigo-trabajo,27,sí,no,1.0,los trabajadores tienen derecho a que sus empleadores les paguen mensualmente la parte proporcional a la doceava parte d
+Remuneraciones.lean,99,codigo-trabajo,26,sí,no,1.0,a pedido escrito de la trabajadora o el trabajador este valor podrá recibirse de forma acumulada hasta el veinte y cuatr
+Remuneraciones.lean,114,codigo-trabajo,19,sí,no,1.0,una bonificación mensual equivalente a la doceava parte de la remuneración básica mínima unificada para los trabajadores
+Terminacion.lean,17,codigo-trabajo,10,sí,sí,1.0,la fracción de un año se considerará como año completo
+Terminacion.lean,23,codigo-trabajo,49,sí,sí,1.0,hasta tres años de servicio con el valor correspondiente a tres meses de remuneración y de más de tres años con el valor
+Terminacion.lean,31,codigo-trabajo,22,sí,sí,1.0,el cálculo de estas indemnizaciones se hará en base de la remuneración que hubiere estado percibiendo el trabajador al m
+Terminacion.lean,65,codigo-trabajo,32,sí,sí,1.0,el empleador bonificará al trabajador con el veinticinco por ciento del equivalente a la última remuneración mensual por
+Terminacion.lean,95,codigo-trabajo,17,sí,sí,1.0,sin perjuicio de pagar las bonificaciones a las que se alude en el caso del artículo 185
+Vacaciones.lean,8,codigo-trabajo,57,sí,sí,1.0,todo trabajador tendrá derecho a gozar anualmente de un período ininterrumpido de quince días de descanso incluidos los 
+Vacaciones.lean,8,codigo-trabajo,55,sí,sí,1.0,los trabajadores menores de dieciséis años tendrán derecho a veinte días de vacaciones y los mayores de dieciséis y meno

@@ -1,0 +1,120 @@
+# leyes-ecuador-lean
+
+Formalización de normas ecuatorianas en [Lean 4](https://lean-lang.org/).
+Esta primera versión cubre artículos de la Constitución de 2008 y del Código
+del Trabajo.
+
+*English summary: a Lean 4 formalization of Ecuadorian law, starting with the
+2008 Constitution and the Labour Code. Each article becomes a definition that
+computes what the law says, plus theorems that Lean checks: bounds,
+monotonicity, and conformity of the Labour Code with the Constitution.*
+
+## Qué hace
+
+Cada artículo formalizado se escribe en tres partes:
+
+1. **El texto.** El docstring cita el artículo tal como está en el texto
+   consolidado (ver `docs/fuentes.md`).
+2. **La regla.** Una definición que calcula lo que dice el artículo: cuántos
+   días de vacaciones corresponden, cuánto se paga por un despido, si una
+   persona vota obligatoriamente.
+3. **Las propiedades.** Teoremas que Lean comprueba. Por ejemplo:
+   - la indemnización por despido va siempre de 3 a 25 meses de remuneración
+     y nunca baja con más tiempo de servicio;
+   - el reparto de utilidades nunca entrega más que el 15 %;
+   - el Art. 4 del Código del Trabajo es la misma regla que el Art. 326.2 de
+     la Constitución;
+   - la Constitución prevalece sobre el Código en cualquier conflicto.
+
+Formalizar obliga a resolver lo que el texto deja abierto. Cada decisión de
+ese tipo está numerada en `docs/interpretaciones.md` y citada en el código.
+Varias quedan marcadas como abiertas para revisión jurídica.
+
+## Compilar
+
+Hace falta [elan](https://github.com/leanprover/elan), que instala la versión
+de Lean fijada en `lean-toolchain` (4.36.0). El proyecto no depende de Mathlib.
+
+```powershell
+lake build
+```
+
+Si la compilación termina sin errores, todas las pruebas y todos los ejemplos
+son correctos.
+
+## Estructura
+
+```text
+LeyesEcuador/
+├── Basico.lean                     dinero en centavos, porcentajes, repartos
+├── Constitucion/
+│   ├── Jerarquia.lean              Arts. 424, 425
+│   ├── DerechosPoliticos.lean      Art. 62
+│   ├── FuncionEjecutiva.lean       Arts. 142, 144
+│   └── Trabajo.lean                Arts. 33, 46.2, 326.2, 326.3, 328
+├── Acuerdos/
+│   └── SalarioBasico.lean          salario básico 2024-2026
+└── CodigoTrabajo/
+    ├── Principios.lean             Arts. 4, 7
+    ├── Contratos.lean              Art. 15
+    ├── Jornada.lean                Arts. 47, 55
+    ├── Menores.lean                Arts. 134, 136
+    ├── Vacaciones.lean             Art. 69
+    ├── Remuneraciones.lean         Arts. 97, 111, 113
+    ├── Terminacion.lean            Arts. 185, 188
+    └── Remisiones.lean             estructura de 2005 y chequeos (generado)
+scripts/
+├── descargar_registro_oficial.py   baja las ediciones de data/ediciones.csv
+├── extraer_texto.py                PDF a texto, columna por columna
+├── comparar_citas.py               busca las citas de los .lean en el R.O.
+└── verificar_remisiones.py         chequeos 1 y 2; escribe Remisiones.lean
+data/
+├── ediciones.csv                   ediciones del R.O. a bajar (base y reformas)
+├── registro-oficial.csv            lo que se bajó, con su URL
+├── derogaciones.csv                normas derogadas y su R.O. (a mano)
+├── texto/                          texto extraído de cada edición
+├── remisiones/, fallas/            resultados de los chequeos
+└── raw/                            PDF (fuera de git)
+docs/
+├── fuentes.md                      fuentes de cada texto y sus fechas
+├── chequeos.md                     resultados de los chequeos 1 y 2
+└── interpretaciones.md             decisiones de interpretación (I-01, ...)
+```
+
+Para rehacer los datos (Python con `pypdf` y `pymupdf`, y `pdftotext`):
+
+```sh
+python scripts/descargar_registro_oficial.py
+python scripts/extraer_texto.py
+python scripts/comparar_citas.py
+python scripts/verificar_remisiones.py
+```
+
+## Cobertura
+
+| Norma | Formalizado | Citado sin regla |
+|-------|-------------|------------------|
+| Constitución | 46.2, 62, 142, 144, 326.2, 326.3, 328 (inembargabilidad, utilidades), 424, 425 | 33 |
+| Código del Trabajo | 4, 7, 15, 47 (inciso 1), 55 (numerales 1, 2, 4), 69, 97, 111, 113 (inciso 1), 134, 136, 185 (inciso 1), 188 (incisos 1 a 4) | |
+
+## Cómo agregar un artículo
+
+1. Copia el texto vigente del artículo desde un texto consolidado y anota la
+   fuente en `docs/fuentes.md`.
+2. Ponlo en el docstring de la definición, entre comillas o como cita.
+3. Escribe la regla con números naturales; el dinero va en centavos.
+4. Si el texto deja algo abierto, registra la decisión en
+   `docs/interpretaciones.md` y cita su número.
+5. Prueba al menos una propiedad. Si el artículo desarrolla un derecho
+   constitucional, prueba que lo respeta (`*_conforme_*`).
+6. Agrega un `example` con un caso concreto que se pueda comprobar con
+   `decide`.
+
+## Límites
+
+- Esto no es asesoría legal. Las reglas y las interpretaciones son del
+  proyecto y no reemplazan el criterio de un abogado ni de un juez.
+- Los textos se compararon con textos consolidados privados o publicados por
+  instituciones, no con el Registro Oficial.
+- Solo se formalizan reglas que se pueden calcular. Los principios generales
+  (Art. 1, Art. 33) quedan citados.

@@ -1,0 +1,4 @@
+.lake/
+*.olean
+data/raw/
+data/texto/

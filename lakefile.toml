@@ -1,0 +1,6 @@
+name = "LeyesEcuador"
+version = "0.1.0"
+defaultTargets = ["LeyesEcuador"]
+
+[[lean_lib]]
+name = "LeyesEcuador"

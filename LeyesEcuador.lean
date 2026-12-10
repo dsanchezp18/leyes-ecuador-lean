@@ -1,0 +1,14 @@
+import LeyesEcuador.Basico
+import LeyesEcuador.Constitucion.Jerarquia
+import LeyesEcuador.Constitucion.DerechosPoliticos
+import LeyesEcuador.Constitucion.FuncionEjecutiva
+import LeyesEcuador.Constitucion.Trabajo
+import LeyesEcuador.Acuerdos.SalarioBasico
+import LeyesEcuador.CodigoTrabajo.Principios
+import LeyesEcuador.CodigoTrabajo.Contratos
+import LeyesEcuador.CodigoTrabajo.Jornada
+import LeyesEcuador.CodigoTrabajo.Menores
+import LeyesEcuador.CodigoTrabajo.Vacaciones
+import LeyesEcuador.CodigoTrabajo.Remuneraciones
+import LeyesEcuador.CodigoTrabajo.Terminacion
+import LeyesEcuador.CodigoTrabajo.Remisiones

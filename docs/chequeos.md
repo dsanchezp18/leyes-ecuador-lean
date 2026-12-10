@@ -1,0 +1,108 @@
+# Chequeos del Código del Trabajo
+
+## Citas de los archivos Lean
+
+`scripts/comparar_citas.py` busca cada texto citado en los comentarios de
+los archivos Lean (bloques "> ..." y frases entre comillas de cinco palabras
+o más) en dos textos de cada norma: el vigente consolidado (Lexis; ver
+`docs/fuentes.md`) y el original del Registro Oficial. Compara palabras: no
+cuentan mayúsculas, puntuación, saltos de línea, pies de página ni las notas
+de reforma que Lexis pone entre paréntesis. Cada cita se atribuye a la norma
+donde aparece, porque algunos archivos del Código del Trabajo citan la
+Constitución.
+
+Las 44 citas aparecen palabra por palabra en el texto vigente
+(`data/verificacion-citas.csv`). Ninguna quedó desactualizada por una
+reforma. Las que vienen de reformas también aparecen en la edición oficial
+de la reforma:
+
+- 6 en la Ley Orgánica para la Justicia Laboral (R.O.-3S. 483, 2015):
+  Arts. 15, 97, 111 y 113.
+- 2 en la Ley 39 (R.O. 250, 2006): Arts. 134 y 136.
+
+## Remisiones
+
+Resultados de los chequeos 1 y 2 de la página de Notion "Ecuador legislation
+MCP", corridos el 9 de diciembre de 2026 con
+`scripts/verificar_remisiones.py`. El detalle está en
+`data/fallas/codigo-trabajo.csv` y todas las remisiones encontradas en
+`data/remisiones/codigo-trabajo-2005.csv`.
+
+### Fuentes
+
+- **Texto oficial:** la codificación de 2005 (R.O.-S. 167, 16-XII-2005),
+  bajada del Registro Oficial.
+- **Texto vigente:** la copia consolidada de Lexis publicada por SENADI
+  (última reforma 9-IV-2026). Sirve solo para comparar: dice si una mención
+  sigue en el texto de hoy y qué reformas tocaron cada artículo.
+- **Derogaciones:** `data/derogaciones.csv`, llenado a mano con la norma que
+  derogó a cada una y su Registro Oficial. Cuatro están confirmadas en los
+  textos bajados: la Constitución de 1998 (disposición derogatoria de la
+  Constitución de 2008), el Código de Procedimiento Civil y la Ley de Casación
+  (COGEP, derogatorias primera y segunda) y el Código Penal (COIP,
+  derogatoria primera). Las demás vienen de la cita del Registro Oficial y no se
+  han revisado en el texto todavía.
+
+### Estructura de 2005
+
+La codificación tiene los artículos 1 a 637, sin huecos ni números
+repetidos. Tiene 156 remisiones a artículos: 141 internas y 15 a otras
+normas.
+
+### Chequeo 2: remisiones internas a artículos que no existen
+
+- **2005:** ninguna. Las 141 remisiones internas apuntan a artículos que
+  existen. Lean lo prueba en `Remisiones.lean` (`sin_remisiones_rotas`).
+- **2026:** ninguna remisión interna apunta a un artículo que no existe o
+  que está derogado. Hay 19 artículos derogados (24 a 30, 146, 181, 186, 189,
+  264, 269, 277, 311, 312, 560, 562 y 563) y nadie remite a ellos. El 266 se
+  derogó en 2015 y su número se volvió a usar en 2025 para otro artículo.
+
+El chequeo mira números, no contenido. No detecta remisiones como la del
+Art. 136 al Art. 119: el Art. 119 existe, pero desde 2015 trata de otra cosa.
+Ese caso necesita el chequeo 5 o una revisión a mano.
+
+### Chequeo 1: menciones a normas derogadas
+
+El texto de 2005 menciona normas que luego fueron derogadas en 19 lugares.
+Ninguna estaba derogada al codificar (Lean: `limpio_al_codificar`); hoy todas
+lo están (`derogadas_hoy`). Las reformas posteriores corrigieron ocho. Siguen
+once: nueve en artículos y dos en el cierre del Código.
+
+| Artículo | Menciona | Derogada por |
+|----------|----------|--------------|
+| 97 | Ley Orgánica de Servicio Civil y Carrera Administrativa (LOSCCA) | LOSEP, R.O.-S. 294, 6-X-2010 |
+| 131 | Ley de Régimen Monetario y Banco del Estado | Código Orgánico Monetario y Financiero, R.O.-S. 332, 12-IX-2014 |
+| 445 | Constitución Política de la República | Constitución de 2008, R.O. 449, 20-X-2008 |
+| 484 | Ley Orgánica de la Función Judicial | Código Orgánico de la Función Judicial, R.O.-S. 544, 9-III-2009 |
+| 514 | Constitución Política, "artículo 118" (numeración de 1998) | Constitución de 2008, R.O. 449, 20-X-2008 |
+| 536 | Código Penal | COIP, R.O.-S. 180, 10-II-2014 |
+| 565 | Ley Orgánica de la Función Judicial | Código Orgánico de la Función Judicial, R.O.-S. 544, 9-III-2009 |
+| 569 | Ley Orgánica de la Función Judicial | Código Orgánico de la Función Judicial, R.O.-S. 544, 9-III-2009 |
+| 630 | Código de Procedimiento Civil | COGEP, R.O.-S. 506, 22-V-2015 |
+
+Según las notas de la copia consolidada, los artículos 445, 484, 514, 536,
+565 y 569 no tienen ninguna reforma, así que su texto vigente es el oficial
+de 2005. Los artículos 97, 131 y 630 fueron reformados, pero la mención
+sigue en el texto consolidado.
+
+Las otras dos están después del Art. 637, en las disposiciones finales y la
+lista de fuentes de la codificación, que en el texto de 2005 forman un solo
+bloque con ese artículo: la Constitución Política y el Código de
+Procedimiento Civil. Son referencias históricas a las normas que se
+codificaron, no remisiones que se apliquen hoy.
+
+Las ocho que se corrigieron: el Código de Procedimiento Civil en los
+artículos 491, 576, 583, 605 y 634, la Ley de Casación en el 584 y la
+Constitución Política en el 585, todas con el COGEP en 2015; y la LOSCCA en
+el 118, con la Ley Orgánica para la Justicia Laboral en 2015.
+
+### Límites
+
+- Las remisiones se sacan del texto con patrones ("artículo 15", "arts. 14
+  y 15", "artículos 115 al 120"). Una remisión es externa si la frase dice
+  de qué otra norma es; si no lo dice, se cuenta como interna.
+- La lista de normas derogadas es corta y está hecha a mano. Una norma
+  derogada que no está en `data/derogaciones.csv` no aparece.
+- "Seguro Social Obligatorio" no se cuenta: en los arts. 17 y 356 nombra el
+  régimen del IESS, no la ley.
