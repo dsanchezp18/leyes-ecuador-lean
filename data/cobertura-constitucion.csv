@@ -9,7 +9,7 @@ articulo,estado,archivo,nota
 8,formalizado,Nacionalidad.lean,
 9,sin_regla,,declaración o principio
 10,sin_regla,,declaración o principio
-11,sin_regla,,principios de ejercicio de derechos
+11,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 12,sin_regla,,declaración o principio
 13,sin_regla,,declaración o principio
 14,sin_regla,,declaración o principio
@@ -26,48 +26,48 @@ articulo,estado,archivo,nota
 25,sin_regla,,declaración o principio
 26,sin_regla,,declaración o principio
 27,sin_regla,,declaración o principio
-28,sin_regla,,declaración o principio
+28,pendiente,,computable: cláusula operativa; formalizar en lote
 29,sin_regla,,declaración o principio
 30,sin_regla,,declaración o principio
 31,sin_regla,,declaración o principio
 32,sin_regla,,declaración o principio
 33,sin_regla,,principio del trabajo; ver Trabajo.lean
 34,sin_regla,,declaración o principio
-35,sin_regla,,grupos de atención prioritaria
+35,pendiente,,computable: cláusula operativa; formalizar en lote
 36,formalizado,AdultosMayores.lean,edad de adulto mayor: 65 años
-37,sin_regla,,derechos de adultos mayores sin cifra ni condición computable
-38,sin_regla,,declaración o principio
+37,pendiente,,computable: cláusula operativa; formalizar en lote
+38,pendiente,,computable: cláusula operativa; formalizar en lote
 39,sin_regla,,derechos de jóvenes sin edad definida en el texto ni condición computable
-40,sin_regla,,declaración o principio
+40,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 41,sin_regla,,declaración o principio
-42,sin_regla,,declaración o principio
+42,pendiente,,computable: cláusula operativa; formalizar en lote
 43,sin_regla,,derechos de embarazadas y lactancia sin cifra ni condición computable
 44,sin_regla,,declaración o principio
 45,sin_regla,,declaración o principio
 46,formalizado,Trabajo.lean,derechos de menores de quince años (Trabajo.lean)
-47,sin_regla,,declaración o principio
+47,pendiente,,computable: cláusula operativa; formalizar en lote
 48,sin_regla,,declaración o principio
-49,sin_regla,,declaración o principio
+49,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 50,sin_regla,,declaración o principio
-51,sin_regla,,declaración o principio
+51,pendiente,,computable: cláusula operativa; formalizar en lote
 52,sin_regla,,derechos de consumidores sin cifra ni condición computable
 53,sin_regla,,deberes de servicios públicos sin cifra; la regla de responsabilidad remite a la ley
 54,sin_regla,,declaración o principio
 55,sin_regla,,declaración o principio
 56,sin_regla,,declaración o principio
-57,sin_regla,,derechos colectivos declarativos; la consulta y sus efectos se remiten a la ley
+57,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 58,sin_regla,,declaración o principio
 59,sin_regla,,declaración o principio
 60,sin_regla,,declaración o principio
-61,sin_regla,,declaración o principio
+61,pendiente,,computable: cláusula operativa; formalizar en lote
 62,formalizado,DerechosPoliticos.lean,
 63,formalizado,DerechosPoliticos.lean,voto de extranjeros y suspensión de derechos políticos
 64,formalizado,DerechosPoliticos.lean,voto de extranjeros y suspensión de derechos políticos
-65,sin_regla,,declaración o principio
-66,sin_regla,,declaración o principio
-67,sin_regla,,declaración o principio
+65,pendiente,,computable: cláusula operativa; formalizar en lote
+66,pendiente,,computable: cláusula operativa; formalizar en lote
+67,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 68,formalizado,Familia.lean,adopción solo por parejas de distinto sexo
-69,sin_regla,,derechos y deberes de la familia sin cifra; el lapso y la cuantía los fija la ley
+69,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 70,sin_regla,,declaración o principio
 71,sin_regla,,declaración o principio
 72,sin_regla,,declaración o principio
@@ -77,44 +77,44 @@ articulo,estado,archivo,nota
 76,formalizado,Garantias.lean,"debido proceso: presunción de inocencia, prueba, sanción, non bis in idem y motivación"
 77,formalizado,FuncionJudicial.lean,
 78,sin_regla,,declaración o principio
-79,sin_regla,,prohibición de extraditar sin condición
-80,sin_regla,,imprescriptibilidad: no hay plazo que computar
+79,pendiente,,computable: cláusula operativa; formalizar en lote
+80,pendiente,,computable: cláusula operativa; formalizar en lote
 81,sin_regla,,procedimientos especiales y fiscalías especializadas; sin regla computable
 82,sin_regla,,declaración o principio
-83,sin_regla,,declaración o principio
-84,sin_regla,,declaración o principio
+83,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+84,pendiente,,computable: cláusula operativa; formalizar en lote
 85,sin_regla,,declaración o principio
 86,formalizado,Garantias.lean,hábeas corpus: plazos y presunción de ciertos hechos
 87,sin_regla,,declaración o principio
-88,sin_regla,,declaración o principio
+88,pendiente,,computable: cláusula operativa; formalizar en lote
 89,formalizado,Garantias.lean,hábeas corpus: plazos y presunción de ciertos hechos
-90,sin_regla,,declaración o principio
-91,sin_regla,,declaración o principio
+90,pendiente,,computable: cláusula operativa; formalizar en lote
+91,pendiente,,computable: cláusula operativa; formalizar en lote
 92,sin_regla,,declaración o principio
-93,sin_regla,,declaración o principio
-94,sin_regla,,declaración o principio
+93,pendiente,,computable: cláusula operativa; formalizar en lote
+94,pendiente,,computable: cláusula operativa; formalizar en lote
 95,sin_regla,,declaración o principio
 96,sin_regla,,declaración o principio
-97,sin_regla,,derechos de organizaciones sin condición ni cifra
+97,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 98,sin_regla,,declaración o principio
 99,sin_regla,,declaración o principio
-100,sin_regla,,declaración o principio
-101,sin_regla,,declaración o principio
-102,sin_regla,,declaración o principio
+100,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+101,pendiente,,computable: cláusula operativa; formalizar en lote
+102,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 103,formalizado,Participacion.lean,
 104,formalizado,Participacion.lean,
 105,formalizado,Elecciones.lean,
 106,formalizado,Elecciones.lean,
 107,formalizado,Elecciones.lean,presupuesto de los procesos electorales según quién convoca
-108,sin_regla,,declaración o principio
+108,pendiente,,computable: cláusula operativa; formalizar en lote
 109,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 110,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
-111,sin_regla,,declaración o principio
+111,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 112,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 113,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 114,formalizado,Elecciones.lean,
-115,sin_regla,,declaración o principio
-116,sin_regla,,declaración o principio
+115,pendiente,,computable: cláusula operativa; formalizar en lote
+116,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 117,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 118,formalizado,Asamblea.lean,
 119,formalizado,Asamblea.lean,
@@ -123,14 +123,14 @@ articulo,estado,archivo,nota
 122,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
 123,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
 124,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
-125,sin_regla,,delega en la ley el número y la composición de las comisiones
+125,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 126,formalizado,Asamblea.lean,"reglamento, fuero y juicio político de otras autoridades"
-127,sin_regla,,declaración o principio
+127,pendiente,,computable: cláusula operativa; formalizar en lote
 128,formalizado,Asamblea.lean,"reglamento, fuero y juicio político de otras autoridades"
 129,formalizado,Asamblea.lean,
 130,formalizado,Asamblea.lean,
 131,formalizado,Asamblea.lean,"reglamento, fuero y juicio político de otras autoridades"
-132,sin_regla,,declaración o principio
+132,pendiente,,computable: cláusula operativa; formalizar en lote
 133,formalizado,Legislacion.lean,leyes orgánicas y ordinarias
 134,formalizado,Legislacion.lean,"iniciativa, requisitos de los proyectos y dictamen de la Corte"
 135,formalizado,Legislacion.lean,"iniciativa, requisitos de los proyectos y dictamen de la Corte"
@@ -139,21 +139,21 @@ articulo,estado,archivo,nota
 138,formalizado,Legislacion.lean,
 139,formalizado,Legislacion.lean,"iniciativa, requisitos de los proyectos y dictamen de la Corte"
 140,formalizado,FinanzasPublicas.lean,
-141,sin_regla,,declaración o principio
+141,sin_regla,,declarativo tras validación
 142,formalizado,FuncionEjecutiva.lean,
 143,formalizado,Elecciones.lean,
 144,formalizado,FuncionEjecutiva.lean,
 145,formalizado,Asamblea.lean,vacantes de la Presidencia y reemplazo de la Vicepresidencia
 146,formalizado,FuncionEjecutiva.lean,ausencias y reemplazos; requisitos de la Vicepresidencia
-147,sin_regla,,"lista de atribuciones; las reglas con cifra (sesiones extraordinarias, proforma) están en Asamblea.lean y FinanzasPublicas.lean"
+147,pendiente,,computable: cláusula operativa; formalizar en lote
 148,formalizado,Asamblea.lean,
 149,formalizado,FuncionEjecutiva.lean,ausencias y reemplazos; requisitos de la Vicepresidencia
 150,formalizado,Asamblea.lean,vacantes de la Presidencia y reemplazo de la Vicepresidencia
 151,formalizado,FuncionEjecutiva.lean,"ministros: requisitos, parentesco y cese"
 152,formalizado,FuncionEjecutiva.lean,"ministros: requisitos, parentesco y cese"
 153,formalizado,FuncionEjecutiva.lean,"ministros: requisitos, parentesco y cese"
-154,sin_regla,,atribuciones generales remitidas a la ley; el enjuiciamiento de ministros está en el Art. 131 (Asamblea.lean)
-155,sin_regla,,declaración o principio
+154,pendiente,,computable: cláusula operativa; formalizar en lote
+155,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 156,sin_regla,,declaración o principio
 157,formalizado,FuncionEjecutiva.lean,consejos de igualdad: integración paritaria
 158,sin_regla,,declaración o principio
@@ -168,15 +168,15 @@ articulo,estado,archivo,nota
 167,sin_regla,,declaración o principio
 168,sin_regla,,declaración o principio
 169,sin_regla,,declaración o principio
-170,sin_regla,,declaración o principio
-171,sin_regla,,declaración o principio
-172,sin_regla,,declaración o principio
+170,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+171,pendiente,,computable: cláusula operativa; formalizar en lote
+172,pendiente,,computable: cláusula operativa; formalizar en lote
 173,sin_regla,,declaración o principio
 174,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
-175,sin_regla,,declaración o principio
-176,sin_regla,,declaración o principio
-177,sin_regla,,declaración o principio
-178,sin_regla,,declaración o principio
+175,sin_regla,,declarativo tras validación
+176,pendiente,,computable: cláusula operativa; formalizar en lote
+177,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+178,sin_regla,,declarativo tras validación
 179,formalizado,FuncionJudicial.lean,
 180,formalizado,FuncionJudicial.lean,"Consejo de la Judicatura (requisitos, mayoría simple) y triple reiteración de la Corte Nacional"
 181,formalizado,FuncionJudicial.lean,"Consejo de la Judicatura (requisitos, mayoría simple) y triple reiteración de la Corte Nacional"
@@ -188,63 +188,63 @@ articulo,estado,archivo,nota
 187,formalizado,FuncionJudicial.lean,"cortes provinciales, permanencia y jueces de paz"
 188,formalizado,FuerzasArmadas.lean,juzgamiento de militares y policías (justicia ordinaria)
 189,formalizado,FuncionJudicial.lean,"cortes provinciales, permanencia y jueces de paz"
-190,sin_regla,,declaración o principio
-191,sin_regla,,declaración o principio
+190,pendiente,,computable: cláusula operativa; formalizar en lote
+191,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 192,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
-193,sin_regla,,declaración o principio
-194,sin_regla,,declaración o principio
-195,sin_regla,,declaración o principio
+193,pendiente,,computable: cláusula operativa; formalizar en lote
+194,sin_regla,,declarativo tras validación
+195,pendiente,,computable: cláusula operativa; formalizar en lote
 196,formalizado,FuncionJudicial.lean,
-197,sin_regla,,declaración o principio
+197,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 198,sin_regla,,declaración o principio
-199,sin_regla,,el número de notarías y las tasas las fija el Consejo; el texto no da cifra ni regla computable
+199,pendiente,,computable: cláusula operativa; formalizar en lote
 200,formalizado,FuncionJudicial.lean,
 201,sin_regla,,declaración o principio
-202,sin_regla,,declaración o principio
+202,pendiente,,computable: cláusula operativa; formalizar en lote
 203,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
-204,sin_regla,,declaración o principio
+204,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 205,formalizado,ControlSocial.lean,Función de Transparencia: mandatos y reemplazos
-206,sin_regla,,declaración o principio
+206,pendiente,,computable: cláusula operativa; formalizar en lote
 207,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
 208,formalizado,ControlSocial.lean,designaciones del Consejo: terna presidencial
 209,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
 210,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
 211,sin_regla,,declaración o principio
-212,sin_regla,,"lista de funciones de la Contraloría; la única regla, la responsabilidad, remite a la ley"
-213,sin_regla,,declaración o principio
-214,sin_regla,,declaración o principio
-215,sin_regla,,declaración o principio
+212,pendiente,,computable: cláusula operativa; formalizar en lote
+213,pendiente,,computable: cláusula operativa; formalizar en lote
+214,sin_regla,,declarativo tras validación
+215,pendiente,,computable: cláusula operativa; formalizar en lote
 216,formalizado,FuncionJudicial.lean,Defensoría del Pueblo: requisitos de juez nacional y trayectoria
-217,sin_regla,,declaración o principio
+217,sin_regla,,declarativo tras validación
 218,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
-219,sin_regla,,lista de funciones del CNE sin cifra; la regla de elección y renovación está en el Art. 218 (Elecciones.lean)
+219,pendiente,,computable: cláusula operativa; formalizar en lote
 220,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
-221,sin_regla,,declaración o principio
+221,pendiente,,computable: cláusula operativa; formalizar en lote
 222,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 223,sin_regla,,declaración o principio
 224,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 225,formalizado,ServicioPublico.lean,sector público: cuatro categorías
-226,sin_regla,,declaración o principio
+226,pendiente,,computable: cláusula operativa; formalizar en lote
 227,sin_regla,,declaración o principio
-228,sin_regla,,declaración o principio
+228,pendiente,,computable: cláusula operativa; formalizar en lote
 229,sin_regla,,declaración o principio
 230,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
 231,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
 232,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
-233,sin_regla,,declaración o principio
+233,pendiente,,computable: cláusula operativa; formalizar en lote
 234,sin_regla,,declaración o principio
 235,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 236,formalizado,Organismos.lean,terna de la Procuraduría y asesoría vinculante
 237,formalizado,Organismos.lean,terna de la Procuraduría y asesoría vinculante
-238,sin_regla,,declaración o principio
+238,pendiente,,computable: cláusula operativa; formalizar en lote
 239,sin_regla,,declaración o principio
-240,sin_regla,,declaración o principio
+240,pendiente,,computable: cláusula operativa; formalizar en lote
 241,sin_regla,,declaración o principio
-242,sin_regla,,organización territorial declarada; los regímenes especiales los fija la ley
+242,sin_regla,,declarativo tras validación
 243,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
 244,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
 245,formalizado,Territorio.lean,iniciativa de regiones: plazos y consulta; organismo de competencias
-246,sin_regla,,declaración o principio
+246,pendiente,,computable: cláusula operativa; formalizar en lote
 247,formalizado,Territorio.lean,"distritos metropolitanos, frontera, consejos y gabinete territorial"
 248,sin_regla,,declaración o principio
 249,formalizado,Territorio.lean,"distritos metropolitanos, frontera, consejos y gabinete territorial"
@@ -256,178 +256,178 @@ articulo,estado,archivo,nota
 255,formalizado,Territorio.lean,"distritos metropolitanos, frontera, consejos y gabinete territorial"
 256,formalizado,Territorio.lean,"distritos metropolitanos, frontera, consejos y gabinete territorial"
 257,formalizado,Territorio.lean,consulta de circunscripciones con dos tercios
-258,sin_regla,,declaración o principio
+258,pendiente,,computable: cláusula operativa; formalizar en lote
 259,sin_regla,,declaración o principio
-260,sin_regla,,declaración o principio
+260,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 261,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
 262,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
 263,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
 264,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
 265,sin_regla,,declaración o principio
-266,sin_regla,,declaración o principio
+266,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 267,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
-268,sin_regla,,declaración o principio
+268,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 269,formalizado,Territorio.lean,iniciativa de regiones: plazos y consulta; organismo de competencias
 270,sin_regla,,declaración o principio
 271,formalizado,Organismos.lean,
-272,sin_regla,,"criterios que debe seguir la ley, sin cifra; la distribución la fija la ley"
-273,sin_regla,,declaración o principio
-274,sin_regla,,declaración o principio
+272,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+273,pendiente,,computable: cláusula operativa; formalizar en lote
+274,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 275,sin_regla,,declaración o principio
 276,sin_regla,,declaración o principio
 277,sin_regla,,declaración o principio
-278,sin_regla,,declaración o principio
-279,sin_regla,,declaración o principio
-280,sin_regla,,declaración o principio
-281,sin_regla,,declaración o principio
+278,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+279,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+280,pendiente,,computable: cláusula operativa; formalizar en lote
+281,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 282,sin_regla,,declaración o principio
 283,sin_regla,,declaración o principio
 284,sin_regla,,declaración o principio
 285,sin_regla,,declaración o principio
 286,formalizado,FinanzasPublicas.lean,
-287,sin_regla,,declaración o principio
-288,sin_regla,,declaración o principio
-289,sin_regla,,declaración o principio
+287,pendiente,,computable: cláusula operativa; formalizar en lote
+288,pendiente,,computable: cláusula operativa; formalizar en lote
+289,pendiente,,computable: cláusula operativa; formalizar en lote
 290,formalizado,FinanzasPublicas.lean,
-291,sin_regla,,declaración o principio
-292,sin_regla,,declaración o principio
-293,sin_regla,,declaración o principio
-294,sin_regla,,declaración o principio
+291,pendiente,,computable: cláusula operativa; formalizar en lote
+292,pendiente,,computable: cláusula operativa; formalizar en lote
+293,pendiente,,computable: cláusula operativa; formalizar en lote
+294,pendiente,,computable: cláusula operativa; formalizar en lote
 295,formalizado,FinanzasPublicas.lean,
 296,formalizado,FinanzasPublicas.lean,informes semestrales de ejecución presupuestaria
-297,sin_regla,,declaración o principio
+297,pendiente,,computable: cláusula operativa; formalizar en lote
 298,formalizado,FinanzasPublicas.lean,
-299,sin_regla,,declaración o principio
-300,sin_regla,,declaración o principio
+299,pendiente,,computable: cláusula operativa; formalizar en lote
+300,pendiente,,computable: cláusula operativa; formalizar en lote
 301,formalizado,FinanzasPublicas.lean,
 302,sin_regla,,declaración o principio
-303,sin_regla,,declaración o principio
+303,pendiente,,computable: cláusula operativa; formalizar en lote
 304,sin_regla,,declaración o principio
-305,sin_regla,,declaración o principio
+305,pendiente,,computable: cláusula operativa; formalizar en lote
 306,sin_regla,,declaración o principio
-307,sin_regla,,declaración o principio
-308,sin_regla,,declaración o principio
-309,sin_regla,,declaración o principio
+307,pendiente,,computable: cláusula operativa; formalizar en lote
+308,pendiente,,computable: cláusula operativa; formalizar en lote
+309,pendiente,,computable: cláusula operativa; formalizar en lote
 310,sin_regla,,declaración o principio
-311,sin_regla,,declaración o principio
-312,sin_regla,,declaración o principio
-313,sin_regla,,declaración o principio
+311,pendiente,,computable: cláusula operativa; formalizar en lote
+312,pendiente,,computable: cláusula operativa; formalizar en lote
+313,pendiente,,computable: cláusula operativa; formalizar en lote
 314,sin_regla,,declaración o principio
 315,formalizado,EmpresasPublicas.lean,mayoría accionaria del Estado en empresas mixtas
 316,formalizado,EmpresasPublicas.lean,empresas mixtas con mayoría accionaria y delegación privada
 317,sin_regla,,declaración o principio
-318,sin_regla,,declaración o principio
+318,pendiente,,computable: cláusula operativa; formalizar en lote
 319,sin_regla,,declaración o principio
 320,sin_regla,,declaración o principio
 321,sin_regla,,declaración o principio
 322,sin_regla,,declaración o principio
-323,sin_regla,,declaración o principio
+323,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 324,sin_regla,,declaración o principio
 325,sin_regla,,declaración o principio
 326,formalizado,Trabajo.lean,
-327,sin_regla,,declaración o principio
+327,pendiente,,computable: cláusula operativa; formalizar en lote
 328,formalizado,Trabajo.lean,
-329,sin_regla,,declaración o principio
-330,sin_regla,,declaración o principio
+329,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+330,pendiente,,computable: cláusula operativa; formalizar en lote
 331,sin_regla,,declaración o principio
 332,sin_regla,,declaración o principio
-333,sin_regla,,declaración o principio
+333,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 334,sin_regla,,declaración o principio
 335,sin_regla,,declaración o principio
 336,sin_regla,,declaración o principio
 337,sin_regla,,declaración o principio
 338,sin_regla,,declaración o principio
-339,sin_regla,,declaración o principio
+339,pendiente,,computable: cláusula operativa; formalizar en lote
 340,sin_regla,,declaración o principio
-341,sin_regla,,declaración o principio
+341,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 342,sin_regla,,declaración o principio
 343,sin_regla,,declaración o principio
-344,sin_regla,,declaración o principio
-345,sin_regla,,declaración o principio
+344,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+345,pendiente,,computable: cláusula operativa; formalizar en lote
 346,sin_regla,,declaración o principio
-347,sin_regla,,declaración o principio
-348,sin_regla,,declaración o principio
+347,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+348,pendiente,,computable: cláusula operativa; formalizar en lote
 349,sin_regla,,declaración o principio
 350,sin_regla,,declaración o principio
 351,sin_regla,,declaración o principio
-352,sin_regla,,declaración o principio
-353,sin_regla,,declaración o principio
-354,sin_regla,,declaración o principio
-355,sin_regla,,declaración o principio
+352,pendiente,,computable: cláusula operativa; formalizar en lote
+353,pendiente,,computable: cláusula operativa; formalizar en lote
+354,pendiente,,computable: cláusula operativa; formalizar en lote
+355,pendiente,,computable: cláusula operativa; formalizar en lote
 356,formalizado,Educacion.lean,gratuidad hasta el tercer nivel
-357,sin_regla,,declaración o principio
+357,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 358,sin_regla,,declaración o principio
 359,sin_regla,,declaración o principio
 360,sin_regla,,declaración o principio
-361,sin_regla,,declaración o principio
-362,sin_regla,,declaración o principio
-363,sin_regla,,declaración o principio
+361,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+362,pendiente,,computable: cláusula operativa; formalizar en lote
+363,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 364,sin_regla,,declaración o principio
 365,sin_regla,,declaración o principio
-366,sin_regla,,declaración o principio
+366,pendiente,,computable: cláusula operativa; formalizar en lote
 367,sin_regla,,declaración o principio
 368,sin_regla,,declaración o principio
-369,sin_regla,,declaración o principio
-370,sin_regla,,declaración o principio
-371,sin_regla,,declaración o principio
-372,sin_regla,,declaración o principio
-373,sin_regla,,declaración o principio
-374,sin_regla,,declaración o principio
+369,pendiente,,computable: cláusula operativa; formalizar en lote
+370,pendiente,,computable: cláusula operativa; formalizar en lote
+371,pendiente,,computable: cláusula operativa; formalizar en lote
+372,pendiente,,computable: cláusula operativa; formalizar en lote
+373,pendiente,,computable: cláusula operativa; formalizar en lote
+374,pendiente,,computable: cláusula operativa; formalizar en lote
 375,sin_regla,,declaración o principio
-376,sin_regla,,declaración o principio
+376,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 377,sin_regla,,declaración o principio
-378,sin_regla,,declaración o principio
-379,sin_regla,,declaración o principio
-380,sin_regla,,declaración o principio
+378,pendiente,,computable: cláusula operativa; formalizar en lote
+379,pendiente,,computable: cláusula operativa; formalizar en lote
+380,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 381,sin_regla,,declaración o principio
 382,sin_regla,,declaración o principio
 383,sin_regla,,declaración o principio
 384,sin_regla,,declaración o principio
 385,sin_regla,,declaración o principio
-386,sin_regla,,declaración o principio
-387,sin_regla,,declaración o principio
-388,sin_regla,,declaración o principio
-389,sin_regla,,declaración o principio
-390,sin_regla,,declaración o principio
+386,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+387,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+388,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+389,pendiente,,computable: cláusula operativa; formalizar en lote
+390,pendiente,,computable: cláusula operativa; formalizar en lote
 391,sin_regla,,declaración o principio
 392,sin_regla,,declaración o principio
 393,sin_regla,,declaración o principio
 394,sin_regla,,declaración o principio
-395,sin_regla,,declaración o principio
-396,sin_regla,,declaración o principio
-397,sin_regla,,declaración o principio
-398,sin_regla,,declaración o principio
+395,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+396,pendiente,,computable: cláusula operativa; formalizar en lote
+397,pendiente,,computable: cláusula operativa; formalizar en lote
+398,pendiente,,computable: cláusula operativa; formalizar en lote
 399,sin_regla,,declaración o principio
 400,sin_regla,,declaración o principio
-401,sin_regla,,declaración o principio
+401,pendiente,,computable: cláusula operativa; formalizar en lote
 402,sin_regla,,declaración o principio
-403,sin_regla,,declaración o principio
+403,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 404,sin_regla,,declaración o principio
-405,sin_regla,,declaración o principio
+405,pendiente,,computable: cláusula operativa; formalizar en lote
 406,sin_regla,,declaración o principio
-407,sin_regla,,declaración o principio
-408,sin_regla,,declaración o principio
+407,pendiente,,computable: cláusula operativa; formalizar en lote
+408,pendiente,,computable: cláusula operativa; formalizar en lote
 409,sin_regla,,declaración o principio
 410,sin_regla,,declaración o principio
-411,sin_regla,,declaración o principio
-412,sin_regla,,declaración o principio
+411,pendiente,,computable: cláusula operativa; formalizar en lote
+412,pendiente,,computable: cláusula operativa; formalizar en lote
 413,sin_regla,,declaración o principio
 414,sin_regla,,declaración o principio
 415,sin_regla,,declaración o principio
 416,sin_regla,,declaración o principio
-417,sin_regla,,declaración o principio
+417,pendiente,,computable: cláusula operativa; formalizar en lote
 418,formalizado,Jerarquia.lean,ratificación de tratados tras diez días
 419,formalizado,Jerarquia.lean,tratados que requieren aprobación de la Asamblea y dictamen de la Corte
-420,sin_regla,,declaración o principio
-421,sin_regla,,declaración o principio
-422,sin_regla,,declaración o principio
+420,pendiente,,computable: cláusula operativa; formalizar en lote
+421,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+422,pendiente,,computable: cláusula operativa; formalizar en lote
 423,sin_regla,,declaración o principio
 424,formalizado,Jerarquia.lean,
 425,formalizado,Jerarquia.lean,
-426,sin_regla,,declaración o principio
-427,sin_regla,,declaración o principio
+426,pendiente,,computable: cláusula operativa; formalizar en lote
+427,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 428,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
-429,sin_regla,,declaración o principio
+429,pendiente,,computable: cláusula operativa; formalizar en lote
 430,sin_regla,,declaración o principio
 431,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 432,formalizado,Organismos.lean,
@@ -438,8 +438,8 @@ articulo,estado,archivo,nota
 437,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 438,formalizado,Jerarquia.lean,tratados que requieren aprobación de la Asamblea y dictamen de la Corte
 439,sin_regla,,declaración o principio
-440,sin_regla,,declaración o principio
+440,pendiente,,computable: cláusula operativa; formalizar en lote
 441,formalizado,Participacion.lean,
 442,formalizado,Participacion.lean,
-443,sin_regla,,declaración o principio
+443,pendiente,,computable: cláusula operativa; formalizar en lote
 444,formalizado,Participacion.lean,
