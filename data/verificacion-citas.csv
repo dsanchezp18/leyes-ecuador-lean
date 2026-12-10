@@ -42,7 +42,8 @@ ControlSocial.lean,74,constitucion-2008,28,sí,no,1.0,205,205,sí,ejercerán sus
 ControlSocial.lean,87,constitucion-2008,8,sí,sí,1.0,205,205,sí,se deberá realizar un nuevo proceso de designación
 ControlSocial.lean,88,constitucion-2008,14,sí,no,1.0,205,205,sí,en cuyo caso se principalizará el correspondiente suplente hasta la finalización de ese período
 ControlSocial.lean,101,constitucion-2008,28,sí,sí,1.0,213,213,sí,las superintendentas o los superintendentes serán nombrados por el consejo de participación ciudadana y control social d
-ControlSocial.lean,122,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
+ControlSocial.lean,111,constitucion-2008,21,sí,sí,1.0,212,212,sí,determinar responsabilidades administrativas y civiles culposas e indicios de responsabilidad penal relacionadas con los
+ControlSocial.lean,134,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 DerechosPoliticos.lean,78,constitucion-2008,12,sí,sí,1.0,63,63,sí,siempre que hayan residido legalmente en el país al menos cinco años
 DerechosPoliticos.lean,88,constitucion-2008,36,sí,sí,1.0,64,64,sí,por las razones siguientes 1 interdicción judicial mientras ésta subsista salvo en caso de insolvencia o quiebra que no 
@@ -75,6 +76,10 @@ Elecciones.lean,304,constitucion-2008,8,sí,sí,1.0,113,113,sí,hayan ejercido a
 Elecciones.lean,305,constitucion-2008,13,sí,sí,1.0,113,113 152,sí,miembros de las fuerzas armadas y de la policía nacional en servicio activo
 Elecciones.lean,330,constitucion-2008,17,sí,sí,1.0,117,117,sí,se prohíbe realizar reformas legales en materia electoral durante el año anterior a la celebración de elecciones
 Elecciones.lean,353,constitucion-2008,56,sí,sí,1.0,107,107,sí,los gastos que demande la realización de los procesos electorales que se convoquen por disposición de los gobiernos autó
+Elecciones.lean,370,constitucion-2008,8,sí,sí,1.0,219,219,sí,designar los integrantes de los organismos electorales desconcentrados
+Elecciones.lean,371,constitucion-2008,7,sí,sí,1.0,219,219,sí,controlar la propaganda y el gasto electoral
+Elecciones.lean,371,constitucion-2008,8,sí,sí,1.0,219,219,sí,mantener el registro permanente de las organizaciones políticas
+Elecciones.lean,372,constitucion-2008,8,sí,sí,1.0,219,219,sí,controlar el financiamiento estatal de las campañas electorales
 EmpresasPublicas.lean,14,constitucion-2008,20,sí,sí,1.0,316,313 316,sí,podrá delegar la participación en los sectores estratégicos y servicios públicos a empresas mixtas en las cuales tenga m
 EmpresasPublicas.lean,23,constitucion-2008,15,sí,sí,1.0,316,313 316,sí,de forma excepcional delegar a la iniciativa privada y a la economía popular y solidaria
 EmpresasPublicas.lean,24,constitucion-2008,7,sí,sí,1.0,316,313 316,sí,en los casos que establezca la ley
@@ -122,6 +127,13 @@ FuncionEjecutiva.lean,141,constitucion-2008,12,sí,sí,1.0,151 152,151,sí,ningu
 FuncionEjecutiva.lean,162,constitucion-2008,9,sí,sí,1.0,153,153,sí,hayan ejercido la titularidad de los ministerios de estado
 FuncionEjecutiva.lean,163,constitucion-2008,13,sí,sí,1.0,153,153,sí,una vez hayan cesado en su cargo y durante los siguientes dos años
 FuncionEjecutiva.lean,184,constitucion-2008,14,sí,sí,1.0,157,157,sí,se integrarán de forma paritaria por representantes de la sociedad civil y del estado
+FuncionEjecutiva.lean,202,constitucion-2008,16,sí,sí,1.0,147,147,sí,presentar anualmente a la asamblea nacional el informe sobre el cumplimiento del plan nacional de desarrollo
+FuncionEjecutiva.lean,205,constitucion-2008,12,sí,sí,1.0,147,147,sí,enviar la proforma del presupuesto general del estado a la asamblea nacional
+FuncionEjecutiva.lean,207,constitucion-2008,10,sí,sí,1.0,147,147,sí,convocar a la asamblea nacional a períodos extraordinarios de sesiones
+FuncionEjecutiva.lean,209,constitucion-2008,10,sí,sí,1.0,147,147,sí,sancionar los proyectos de ley aprobados por la asamblea nacional
+FuncionEjecutiva.lean,211,constitucion-2008,11,sí,sí,1.0,147,147,sí,indultar rebajar o conmutar las penas de acuerdo con la ley
+FuncionEjecutiva.lean,227,constitucion-2008,23,sí,sí,1.0,154,154,sí,ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas 
+FuncionEjecutiva.lean,229,constitucion-2008,9,sí,sí,1.0,154,154,sí,comparecer cuando sean convocados o sometidos a enjuiciamiento político
 FuncionJudicial.lean,24,constitucion-2008,16,sí,no,1.0,77,77,sí,no podrá mantenerse a la persona detenida sin formula de juicio por más de veinticuatro horas
 FuncionJudicial.lean,42,constitucion-2008,29,sí,sí,1.0,77,77,sí,la prisión preventiva no podrá exceder de seis meses en las causas por delitos sancionados con prisión ni de un año en l
 FuncionJudicial.lean,50,constitucion-2008,13,sí,sí,1.0,77,77,sí,si se exceden estos plazos la orden de prisión preventiva quedará sin efecto

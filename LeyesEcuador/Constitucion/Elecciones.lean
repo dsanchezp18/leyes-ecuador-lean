@@ -365,6 +365,24 @@ theorem solicitud_ciudadana_al_general : presupuestoDe .ciudadania = .presupuest
 
 example : presupuestoDe .gobiernoAutonomo = .nivelDeGobierno := by decide
 
+/-! ## Art. 219: funciones del Consejo Nacional Electoral -/
+
+/-- Art. 219, numerales 2, 3, 8 y 10: el CNE "Designar los integrantes de los organismos electorales
+desconcentrados", "controlar la propaganda y el gasto electoral", "mantener el registro permanente de las
+organizaciones políticas" y "controlar el financiamiento estatal de las campañas electorales". -/
+inductive FuncionCNE where
+  | designarDesconcentrados
+  | controlarGastoElectoral
+  | registroOrganizaciones
+  | financiamientoEstatal
+  deriving Repr, DecidableEq
+
+def esFuncionDelCNE : FuncionCNE → Bool := fun _ => true
+
+theorem todas_son_del_cne (f : FuncionCNE) : esFuncionDelCNE f = true := rfl
+
+example : esFuncionDelCNE .registroOrganizaciones = true := by decide
+
 example : puedeSerMiembroTCE ⟨true, true, true, true, 9⟩ = false := by decide
 example : puedeSerMiembroTCE ⟨true, true, true, true, 10⟩ = true := by decide
 

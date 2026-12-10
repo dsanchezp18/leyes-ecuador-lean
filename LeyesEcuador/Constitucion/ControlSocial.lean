@@ -106,6 +106,18 @@ def puedeSerSuperintendente (ternaDeLaPresidencia nombradoPorElConsejo : Bool) :
 
 theorem superintendente_sin_terna_no_es_valido : puedeSerSuperintendente false true = false := rfl
 
+/-! ## Art. 212: funciones de la Contraloría General del Estado -/
+
+/-- Art. 212, numeral 2: "Determinar responsabilidades administrativas y civiles culposas e indicios de
+responsabilidad penal, relacionadas con los aspectos y gestiones sujetas a su control". -/
+def determinaResponsabilidad (administrativaOCivilCulposa indicioPenal sujetaAControl : Bool) : Bool :=
+  (administrativaOCivilCulposa || indicioPenal) && sujetaAControl
+
+theorem fuera_del_control_no_determina (a p : Bool) : determinaResponsabilidad a p false = false := by
+  cases a <;> cases p <;> rfl
+
+example : determinaResponsabilidad true false true = true := by decide
+
 /-- Cargos que el Consejo designa (Art. 208, numerales 10 a 12). -/
 inductive CargoDesignado where
   /-- Primera autoridad de la Procuraduría General del Estado o de una superintendencia. -/

@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Presidencia, ministros y consejos de igualdad (Constitución, Arts. 142, 144, 146, 149, 151 a 153 y 157)
+# Presidencia, ministros y consejos de igualdad (Constitución, Arts. 142, 144, 146, 149, 151 a 153 y 157, 147 y 154)
 
 Autor: Daniel Sánchez
 
@@ -194,5 +194,46 @@ theorem estado_no_es_mayoria (civil estado : Nat) (h : integracionParitaria civi
 
 example : integracionParitaria 4 4 = true := by decide
 example : integracionParitaria 4 3 = false := by decide
+
+/-! ## Arts. 147 y 154: atribuciones del Presidente y de las ministras y ministros -/
+
+/-- Art. 147: atribuciones del Presidente que el modelo usa, con quién recibe el acto. -/
+inductive AtribucionPresidencial where
+  /-- Art. 147, numeral 7: "Presentar anualmente a la Asamblea Nacional, el informe sobre el cumplimiento del
+  Plan Nacional de Desarrollo". -/
+  | informeAnualALaAsamblea
+  /-- Art. 147, numeral 8: "Enviar la proforma del Presupuesto General del Estado a la Asamblea Nacional". -/
+  | proformaALaAsamblea
+  /-- Art. 147, numeral 15: "Convocar a la Asamblea Nacional a períodos extraordinarios de sesiones". -/
+  | convocarExtraordinarios
+  /-- Art. 147, numeral 12: "Sancionar los proyectos de ley aprobados por la Asamblea Nacional". -/
+  | sancionarLey
+  /-- Art. 147, numeral 18: "Indultar, rebajar o conmutar las penas, de acuerdo con la ley". -/
+  | indultar
+  deriving Repr, DecidableEq
+
+def receptorDelActo : AtribucionPresidencial → Bool
+  | .informeAnualALaAsamblea => true
+  | .proformaALaAsamblea => true
+  | .convocarExtraordinarios => true
+  | .sancionarLey => false
+  | .indultar => false
+
+/-- Los informes y la proforma van a la Asamblea. -/
+theorem informe_y_proforma_a_la_asamblea :
+    receptorDelActo .informeAnualALaAsamblea = true ∧ receptorDelActo .proformaALaAsamblea = true :=
+  ⟨rfl, rfl⟩
+
+/-- Art. 154: las ministras y los ministros tienen, entre otras, "Ejercer la rectoría de las
+políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas que
+requiera su gestión", y "comparecer cuando sean convocados o sometidos a enjuiciamiento político". -/
+def puedeExpedirAcuerdo (materiaDeSuArea : Bool) : Bool := materiaDeSuArea
+
+theorem acuerdo_fuera_de_su_area_no_es_valido : puedeExpedirAcuerdo false = false := rfl
+
+def debeComparecer (convocado sometidoAEnjuiciamientoPolitico : Bool) : Bool :=
+  convocado || sometidoAEnjuiciamientoPolitico
+
+theorem sin_convocatoria_no_comparece : debeComparecer false false = false := rfl
 
 end LeyesEcuador.Constitucion
