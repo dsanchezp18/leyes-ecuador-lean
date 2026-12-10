@@ -60,6 +60,7 @@ LeyesEcuador/
 │   ├── Educacion.lean              Art. 356
 │   ├── Garantias.lean              Arts. 76, 86, 89
 │   ├── AdultosMayores.lean         Art. 36
+│   ├── Competencias.lean           Arts. 261 a 264, 267
 │   ├── Asamblea.lean               Arts. 118, 119, 121 a 124, 126, 128, 129, 130, 131, 145, 148, 150
 │   ├── Participacion.lean          Arts. 103, 104, 441, 442, 444
 │   ├── Elecciones.lean             Arts. 105, 106, 107, 109, 110, 112, 113, 114, 117, 143, 218, 220, 222, 224

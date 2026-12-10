@@ -259,13 +259,13 @@ articulo,estado,archivo,nota
 258,sin_regla,,declaración o principio
 259,sin_regla,,declaración o principio
 260,sin_regla,,declaración o principio
-261,pendiente,,competencias exclusivas del Estado central (lista cerrada)
-262,pendiente,,competencias exclusivas regionales (lista cerrada)
-263,pendiente,,competencias exclusivas provinciales (lista cerrada)
-264,pendiente,,competencias exclusivas municipales (lista cerrada)
+261,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
+262,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
+263,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
+264,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
 265,sin_regla,,declaración o principio
 266,sin_regla,,declaración o principio
-267,pendiente,,competencias exclusivas parroquiales (lista cerrada)
+267,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
 268,sin_regla,,declaración o principio
 269,formalizado,Territorio.lean,iniciativa de regiones: plazos y consulta; organismo de competencias
 270,sin_regla,,declaración o principio

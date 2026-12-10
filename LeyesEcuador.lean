@@ -21,6 +21,7 @@ import LeyesEcuador.Constitucion.Educacion
 import LeyesEcuador.Constitucion.Garantias
 import LeyesEcuador.Constitucion.AdultosMayores
 import LeyesEcuador.Constitucion.Familia
+import LeyesEcuador.Constitucion.Competencias
 import LeyesEcuador.Acuerdos.SalarioBasico
 import LeyesEcuador.CodigoTrabajo.Principios
 import LeyesEcuador.CodigoTrabajo.Contratos

@@ -17,7 +17,7 @@ que nombra el encabezado del archivo). Para eso parte el texto vigente por
 encabezados "Art. N.-", y descarta los que no siguen la numeración, como los
 de las notas de Lexis que copian artículos de otras normas.
 
-Las 280 citas aparecen palabra por palabra en el texto vigente, cada una en
+Las 286 citas aparecen palabra por palabra en el texto vigente, cada una en
 el artículo que dice citar (`data/verificacion-citas.csv`). Ninguna quedó
 desactualizada por una reforma. Las que vienen de reformas también aparecen en la edición oficial
 de la reforma:
@@ -175,3 +175,44 @@ Hay cuatro, para revisar a mano (`data/fallas/codigo-trabajo.csv`):
   derogada que no está en `data/derogaciones.csv` no aparece.
 - "Seguro Social Obligatorio" no se cuenta: en los arts. 17 y 356 nombra el
   régimen del IESS, no la ley.
+
+
+## Cobertura de la Constitución
+
+`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre: 132
+formalizados, 312 sin regla y 0 pendientes. `scripts/cobertura_constitucion.py`
+cuenta el ledger y confirma que cada formalizado aparece en el texto que cita
+su módulo. Las 286 citas de los módulos están en el texto vigente y ninguna
+queda fuera de su artículo.
+
+**Formalizados (132):** 6–8, 36, 46, 62–64, 68, 76–77, 86, 89, 103–107, 109–110,
+112–114, 117–124, 126, 128–131, 133–140, 142–146, 148–153, 157, 160, 162,
+164–166, 174, 179–189, 192, 196, 200, 203, 205, 207–210, 216, 218, 220, 222,
+224–225, 230–232, 236–237, 243–245, 247, 249, 251–256, 261–264, 267, 269, 271,
+286, 290, 295–296, 298, 301, 316, 326, 328, 356, 419, 424–425, 432–434, 436,
+438, 441–442, 444.
+
+**Sin regla (312):** principios, declaraciones de derechos sin condición
+computable, y los artículos que son solo organización o remisión a la ley.
+
+**Reclasificados de pendiente a sin regla (18):**
+
+- 17, 37, 39, 43, 52, 53, 57, 69, 81, 97: derechos o deberes declarativos, sin
+  cifra ni condición computable. El Art. 39 no define la edad de los jóvenes.
+- 125: delega en la ley el número y la composición de las comisiones.
+- 147, 154: listas de atribuciones del Presidente y de los ministros. Sus reglas
+  con cifra están en otros módulos (sesiones y proforma en Asamblea.lean y
+  FinanzasPublicas.lean; enjuiciamiento de ministros en el Art. 131).
+- 212, 219: listas de funciones de la Contraloría y del CNE. La regla del CNE
+  (elección y renovación) está en el Art. 218.
+- 199: el número de notarías y las tasas las fija el Consejo; sin cifra.
+- 242, 272: organización territorial y criterios de distribución que fija la ley.
+
+Los Arts. 147, 154, 212, 219, 242 y 272 se reclasificaron por la misma razón
+que las listas de competencias que sí se formalizaron (261–264 y 267). Conviene
+que el titular confirme el criterio para listas de atribuciones.
+
+**Interpretaciones abiertas nuevas:** I-25 a I-47, todas en estado "Abierta"
+(`docs/interpretaciones.md`). Cubren los Arts. 122, 133, 222, 224, 145, 146,
+149, 136, 139, 434, 151, 152, 153, 160, 188, 180, 185, 207, 209, 231, 255, 203,
+296, 356 y 68.
