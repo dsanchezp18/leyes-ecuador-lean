@@ -34,6 +34,7 @@ logger = logging.getLogger("verificar_remisiones")
 
 project_root = Path(__file__).resolve().parent.parent
 official_path = project_root / "data" / "texto" / "codigo-trabajo.txt"
+constitution_path = project_root / "data" / "texto" / "constitucion-2008.txt"
 lexis_path = (
     project_root / "data" / "raw" / "comparacion" / "codigo-trabajo-lexis-2026.pdf"
 )
@@ -59,6 +60,7 @@ external_pattern = re.compile(
 
 # %% 1. Read inputs
 official = official_path.read_text(encoding="utf-8")
+constitution_2008 = constitution_path.read_text(encoding="utf-8")
 lexis = subprocess.run(
     ["pdftotext", "-enc", "UTF-8", str(lexis_path), "-"],
     capture_output=True,
@@ -77,6 +79,7 @@ official = re.sub(r"\s+", " ", official)
 code_start = official.find("Art. 1.-", official.find("CODIFICACIÓN 2005-017"))
 code_end = official.find("FUENTES DE LA CODIFICACI")
 parts = re.split(r"\bArt\. ?(\d+)\.?-", official[code_start:code_end])
+numbers_2005 = [int(n) for n in parts[1::2]]
 articles_2005 = {int(n): body for n, body in zip(parts[1::2], parts[2::2])}
 
 # Copia de Lexis: el cuerpo de cada artículo va hasta su primera nota o sus
@@ -87,7 +90,19 @@ lexis = re.sub(r"\s+", " ", lexis)
 parts = re.split(r"\bArt\. ?(\d+(?:\.\d+)?|\.\.\.)\.? ?-", lexis)
 articles_2026 = {}
 notes_2026 = {}
+
+# Encabezados de artículo en orden, para los chequeos 3 y 4. Cuando una
+# sentencia cambia un artículo, Lexis copia su texto anterior en una nota
+# ("El texto anterior ... era el siguiente: Art. 459.- ..."). Esa copia no
+# es un artículo y se salta.
+headings_2026 = []
+previous = ""
 for number, body in zip(parts[1::2], parts[2::2]):
+    quoted = re.search(r"era el siguiente:\s*$", previous)
+    previous = body
+    if quoted:
+        continue
+    headings_2026.append((number, body))
     if number == "...":
         continue
     text = re.split(r"Nota:|CONCORDANCIAS:", body)[0]
@@ -199,6 +214,101 @@ for repeal in repeals:
                 }
             )
 
+# Chequeo 3: números de artículo repetidos en el texto vigente. En 2005 no
+# hay (Lean prueba que la numeración va de 1 a 637 sin saltos). Un número
+# puede repetirse porque se derogó un artículo y el número se volvió a usar.
+numbered_2026 = [n for n, _ in headings_2026 if n != "..."]
+for number in sorted(set(numbered_2026), key=float):
+    count = numbered_2026.count(number)
+    if count > 1:
+        faults.append(
+            {
+                "chequeo": "3. número de artículo repetido (2026)",
+                "articulo": number,
+                "detalle": f"aparece {count} veces; "
+                + " / ".join(
+                    re.sub(r"\s+", " ", body)[:90].strip()
+                    for n, body in headings_2026
+                    if n == number
+                ),
+                "derogada_por": "",
+                "en_2005": "",
+                "en_2026": "sí",
+                "reformas_del_articulo": "",
+            }
+        )
+
+# Chequeo 4: artículos innumerados ("Art. ...-"), agregados a continuación
+# de otro sin número propio, y remisiones que intentan apuntarles.
+after = ""
+for number, body in headings_2026:
+    text = re.split(r"Nota:|CONCORDANCIAS:", body)[0].strip()
+    if number != "...":
+        after = number
+        continue
+
+    # Un innumerado agregado y luego derogado queda sin texto, solo con notas.
+    if not text:
+        continue
+    faults.append(
+        {
+            "chequeo": "4. artículo innumerado (2026)",
+            "articulo": f"después del {after}",
+            "detalle": text[:90],
+            "derogada_por": "",
+            "en_2005": "",
+            "en_2026": "sí",
+            "reformas_del_articulo": "",
+        }
+    )
+for origin, body in articles_2026.items():
+    for match in re.finditer(
+        r"art[íi]culo innumerado|a continuaci[óo]n del art[íi]culo \d+",
+        body,
+        re.IGNORECASE,
+    ):
+        faults.append(
+            {
+                "chequeo": "4. remisión a artículo innumerado (2026)",
+                "articulo": origin,
+                "detalle": body[max(0, match.start() - 60) : match.end() + 60].strip(),
+                "derogada_por": "",
+                "en_2005": "",
+                "en_2026": "sí",
+                "reformas_del_articulo": "",
+            }
+        )
+
+# Chequeo 5: remisiones a artículos de la Constitución en el texto vigente.
+# "Constitución Política" es la de 1998, cuya numeración ya no corresponde;
+# las demás se comparan a mano con el artículo citado de la de 2008.
+constitution = re.sub(r"\s+", " ", constitution_2008)
+for origin, body in articles_2026.items():
+    for match in re.finditer(
+        r"(?:art[íi]culos?|arts?\.)\s+(\d+)[^.;]{0,50}?Constituci[óo]n(\s+Pol[íi]tica)?",
+        body,
+        re.IGNORECASE,
+    ):
+        target = match.group(1)
+        if match.group(2):
+            detail = f"Art. {target} de la Constitución de 1998 (numeración derogada)"
+        else:
+            cited = re.search(rf"\bArt\. {target}\.- (.{{0,80}})", constitution)
+            detail = f"Art. {target} de la Constitución de 2008: " + (
+                cited.group(1) if cited else "no existe"
+            )
+        faults.append(
+            {
+                "chequeo": "5. remisión a la Constitución, para revisar (2026)",
+                "articulo": origin,
+                "detalle": detail,
+                "derogada_por": "",
+                "en_2005": "",
+                "en_2026": "sí",
+                "reformas_del_articulo": "",
+            }
+        )
+
 # %% 4. Write outputs
 references_path.parent.mkdir(parents=True, exist_ok=True)
 faults_path.parent.mkdir(parents=True, exist_ok=True)
@@ -234,6 +344,7 @@ Generado por `scripts/verificar_remisiones.py` a partir del R.O.-S. 167,
 
 Chequeos de la página "Ecuador legislation MCP":
 
+* Chequeo 3: la numeración no tiene saltos ni números repetidos.
 * Chequeo 2: toda remisión interna apunta a un artículo que existe.
 * Chequeo 1: qué artículos mencionan normas que estaban derogadas en una fecha.
 
@@ -247,6 +358,20 @@ ni duplicados. -/
 def ultimoArticulo : Nat := {max(articles_2005)}
 
 def existe (n : Nat) : Bool := 1 ≤ n && n ≤ ultimoArticulo
+
+/-- Números de artículo de la codificación de 2005, ordenados de menor a
+mayor y con sus repeticiones. Se ordenan porque en la página 54 del R.O. una
+tabla ocupa las dos columnas y la extracción del texto lee los Arts. 440 y
+441 antes que el 439. -/
+def numeracion : List Nat :=
+  [{", ".join(str(n) for n in sorted(numbers_2005))}]
+
+-- `decide` compara 637 elementos, más de lo que permite la profundidad de
+-- recursión por defecto.
+set_option maxRecDepth 4000 in
+/-- Chequeo 3: los números van de 1 a {max(articles_2005)}, sin saltos ni
+números repetidos. -/
+theorem numeracion_continua : numeracion = List.range' 1 ultimoArticulo := by decide
 
 /-- Remisiones internas (artículo de origen, artículo citado). -/
 def remisionesInternas : List (Nat × Nat) :=

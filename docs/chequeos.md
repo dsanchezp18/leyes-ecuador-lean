@@ -97,6 +97,43 @@ artículos 491, 576, 583, 605 y 634, la Ley de Casación en el 584 y la
 Constitución Política en el 585, todas con el COGEP en 2015; y la LOSCCA en
 el 118, con la Ley Orgánica para la Justicia Laboral en 2015.
 
+### Chequeo 3: números de artículo repetidos
+
+- **2005:** ninguno. Los números van de 1 a 637 sin saltos ni repeticiones;
+  Lean lo prueba (`numeracion_continua`). La prueba no mira el orden: en la
+  página 54 del R.O. una tabla ocupa las dos columnas y la extracción del
+  texto lee los Arts. 440 y 441 antes que el 439.
+- **2026:** el 266 aparece dos veces. Se derogó en 2015 y el número se
+  volvió a usar en 2025 para "Recepción temprana de denuncias".
+
+La copia de Lexis también imprime dos veces el Art. 459, pero la segunda es
+su texto anterior a la Resolución 2 de la Corte Constitucional (R.O.-S. 40,
+2018), copiado en una nota. Los scripts la saltan.
+
+### Chequeo 4: artículos innumerados
+
+El texto vigente tiene diez artículos sin número propio ("Art. ...-"),
+agregados a continuación de otro:
+
+- uno después del 152.4 (licencia para el tratamiento médico de hijos);
+- cinco después del 156 (exámenes médicos de menores y trabajadores);
+- uno después del 304 (trabajador minero);
+- tres después del 346 (personas con discapacidad).
+
+Un undécimo, después del 557, se agregó en 2006 y se derogó después. Ningún
+artículo remite a un innumerado: no se pueden citar por número.
+
+### Chequeo 5: remisiones a la Constitución
+
+Hay cuatro, para revisar a mano (`data/fallas/codigo-trabajo.csv`):
+
+- Art. 514: "artículo 118 de la Constitución Política", con la numeración de
+  1998 (también está en el chequeo 1).
+- Las disposiciones del final del Código citan los artículos 139 y 160 de la
+  Constitución Política, al describir cómo se hizo la codificación de 2005.
+- Una disposición general agregada en 2009 cita el artículo 225 de la
+  Constitución de 2008, que define el sector público. Corresponde.
+
 ### Límites
 
 - Las remisiones se sacan del texto con patrones ("artículo 15", "arts. 14

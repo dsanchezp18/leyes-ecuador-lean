@@ -68,6 +68,15 @@ for norm, file_name in current_files.items():
     current = re.sub(
         r"\((?:Reformad|Sustituid|Agregad|Derogad)[^)]*\)\.?-?", " ", current
     )
+
+    # Cuando una sentencia cambia un artículo, Lexis copia el texto anterior
+    # en una nota (Art. 459 del Código del Trabajo). Ese texto ya no rige.
+    current = re.sub(
+        r"Nota: El texto anterior.*?era el siguiente:.*?(?=Nota:|CONCORDANCIAS:)",
+        " ",
+        current,
+        flags=re.DOTALL,
+    )
     base = (text_dir / f"{norm}.txt").read_text(encoding="utf-8")
     sources[norm] = {"vigente": to_words(current), "original": to_words(base)}
 
