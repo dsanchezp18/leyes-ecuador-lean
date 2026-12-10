@@ -59,7 +59,12 @@ for norm, file_name in current_files.items():
         capture_output=True,
         check=True,
     ).stdout.decode("utf-8")
-    current = re.sub(r"C[ÓO]DIGO DEL TRABAJO\s+P[áa]gina \d+ de \d+", " ", current)
+    current = re.sub(
+        r"(?:C[ÓO]DIGO DEL TRABAJO|CONSTITUCI[ÓO]N DE LA REP[ÚU]BLICA DEL ECUADOR)"
+        r"\s+P[áa]gina \d+ de \d+",
+        " ",
+        current,
+    )
     current = re.sub(
         r"https://edicioneslegales\S*|Todos los derechos[^\n]*|P[áa]g\. \d+ de \d+",
         " ",

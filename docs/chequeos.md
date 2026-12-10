@@ -11,7 +11,7 @@ de reforma que Lexis pone entre paréntesis. Cada cita se atribuye a la norma
 donde aparece, porque algunos archivos del Código del Trabajo citan la
 Constitución.
 
-Las 65 citas aparecen palabra por palabra en el texto vigente
+Las 91 citas aparecen palabra por palabra en el texto vigente
 (`data/verificacion-citas.csv`). Ninguna quedó desactualizada por una
 reforma. Las que vienen de reformas también aparecen en la edición oficial
 de la reforma:
@@ -19,6 +19,8 @@ de la reforma:
 - 6 en la Ley Orgánica para la Justicia Laboral (R.O.-3S. 483, 2015):
   Arts. 15, 97, 111 y 113.
 - 2 en la Ley 39 (R.O. 250, 2006): Arts. 134 y 136.
+- 1 en la enmienda constitucional del R.O.-3S. 568, 2024: Art. 138 de la
+  Constitución.
 
 ## Remisiones
 

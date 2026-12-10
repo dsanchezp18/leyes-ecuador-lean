@@ -8,6 +8,19 @@ Asamblea.lean,133,constitucion-2008,24,sí,sí,1.0,para proceder a la censura y 
 Asamblea.lean,151,constitucion-2008,11,sí,sí,1.0,el voto favorable de las dos terceras partes de los miembros
 Asamblea.lean,157,constitucion-2008,17,sí,sí,1.0,esta facultad podrá ser ejercida por una sola vez en los tres primeros años de su mandato
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
+Elecciones.lean,25,constitucion-2008,18,sí,sí,1.0,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
+Elecciones.lean,31,constitucion-2008,45,sí,sí,1.0,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
+Elecciones.lean,67,constitucion-2008,18,sí,sí,1.0,las autoridades de elección popular podrán reelegirse por una sola vez consecutiva o no para el mismo cargo
+Elecciones.lean,78,constitucion-2008,22,sí,sí,1.0,podrá presentarse una vez cumplido el primero y antes del último año del periodo para el que fue electa la autoridad cue
+Elecciones.lean,89,constitucion-2008,16,sí,sí,1.0,un número no inferior al diez por ciento de personas inscritas en el registro electoral correspondiente
+Elecciones.lean,90,constitucion-2008,14,sí,sí,1.0,un número no inferior al quince por ciento de inscritos en el registro electoral
+Elecciones.lean,100,constitucion-2008,17,sí,sí,1.0,durante el periodo de gestión de una autoridad podrá realizarse sólo un proceso de revocatoria del mandato
+Elecciones.lean,117,constitucion-2008,46,sí,sí,1.0,para la aprobación de un asunto propuesto a referéndum consulta popular o revocatoria del mandato se requerirá la mayorí
+Elecciones.lean,143,constitucion-2008,23,sí,sí,1.0,convocará en el plazo de quince días a referéndum consulta popular o revocatoria del mandato que deberá efectuarse en lo
+EstadoExcepcion.lean,15,constitucion-2008,17,sí,sí,1.0,en caso de agresión conflicto armado internacional o interno grave conmoción interna calamidad pública o desastre natura
+EstadoExcepcion.lean,39,constitucion-2008,14,sí,sí,1.0,dentro de las cuarenta y ocho horas siguientes a la firma del decreto correspondiente
+EstadoExcepcion.lean,43,constitucion-2008,33,sí,sí,1.0,el decreto de estado de excepción tendrá vigencia hasta un plazo máximo de sesenta días si las causas que lo motivaron p
+EstadoExcepcion.lean,55,constitucion-2008,19,sí,sí,1.0,si el presidente no renueva el decreto de estado de excepción o no lo notifica éste se entenderá caducado
 FuncionEjecutiva.lean,28,constitucion-2008,50,sí,sí,1.0,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
 FuncionEjecutiva.lean,37,constitucion-2008,21,sí,sí,1.0,la presidenta o presidente de la república permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola ve
 Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
@@ -16,6 +29,19 @@ Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,la constitución es la norma 
 Jerarquia.lean,112,constitucion-2008,5,sí,sí,1.0,sobre cualquier otra norma jurídica
 Jerarquia.lean,113,constitucion-2008,9,sí,sí,1.0,en caso de conflicto entre normas de distinta jerarquía
 Jerarquia.lean,113,constitucion-2008,10,sí,sí,1.0,lo resolverán mediante la aplicación de la norma jerárquica superior
+Legislacion.lean,19,constitucion-2008,34,sí,sí,1.0,sancionado el proyecto de ley o de no haber objeciones dentro del plazo de treinta días posteriores a su recepción por p
+Legislacion.lean,31,constitucion-2008,57,sí,sí,1.0,si la presidenta o presidente de la república objeta totalmente el proyecto de ley la asamblea podrá volver a considerar
+Legislacion.lean,49,constitucion-2008,19,sí,sí,1.0,allanarse a ella y enmendar el proyecto con el voto favorable de la mayoría de asistentes a la sesión
+Legislacion.lean,52,constitucion-2008,12,sí,no,1.0,ratificar el proyecto inicialmente aprobado con el voto de su mayoría absoluta
+Legislacion.lean,67,constitucion-2008,15,sí,sí,1.0,dentro del plazo de treinta días contados a partir de la fecha de su entrega
+Legislacion.lean,68,constitucion-2008,19,sí,sí,1.0,si la asamblea no considera la objeción en el plazo señalado se entenderá que se ha allanado a ésta
+Organismos.lean,27,constitucion-2008,38,sí,sí,1.0,los gobiernos autónomos descentralizados participarán de al menos el quince por ciento de ingresos permanentes y de un m
+Organismos.lean,52,constitucion-2008,8,sí,sí,1.0,la corte constitucional estará integrada por nueve miembros
+Organismos.lean,55,constitucion-2008,20,sí,sí,1.0,desempeñarán sus cargos por un periodo de nueve años sin reelección inmediata y serán renovados por tercios cada tres añ
+Organismos.lean,98,constitucion-2008,19,sí,sí,1.0,no pertenecer ni haber pertenecido en los últimos diez años a la directiva de ningún partido o movimiento político
+Organismos.lean,104,constitucion-2008,6,sí,sí,1.0,en ejercicio de sus derechos políticos
+Organismos.lean,105,constitucion-2008,12,sí,sí,1.0,tener título de tercer nivel en derecho legalmente reconocido en el país
+Organismos.lean,106,constitucion-2008,7,sí,sí,1.0,por un lapso mínimo de diez años
 Participacion.lean,40,constitucion-2008,24,sí,sí,1.0,un número no inferior al cero punto veinte y cinco por ciento de las personas inscritas en el registro electoral de la j
 Participacion.lean,43,constitucion-2008,21,sí,sí,1.0,cuando sea de carácter local el respaldo será de un número no inferior al diez por ciento del correspondiente registro e
 Participacion.lean,46,constitucion-2008,24,sí,sí,1.0,a solicitud de la ciudadanía con el respaldo de al menos el uno por ciento de ciudadanas y ciudadanos inscritos en el re

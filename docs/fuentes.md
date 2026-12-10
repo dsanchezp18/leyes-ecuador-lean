@@ -24,6 +24,15 @@ Notas sobre artículos formalizados:
   texto de 2008.
 - **Art. 144.** El inciso segundo ("podrá ser reelecto por una sola vez") es
   el que aprobó el referéndum del 4-II-2018 (R.O.-S. 180, 14-II-2018).
+- **Art. 114.** Lo reformaron las enmiendas de 2015 (R.O.-S. 653,
+  21-XII-2015) y el referéndum del 4-II-2018 lo sustituyó. El texto vigente
+  coincide palabra por palabra con el de 2008.
+- **Art. 138.** Lo sustituyó la enmienda publicada en el R.O.-3S. 568,
+  30-V-2024: ratificar un proyecto frente a una objeción parcial pasó de las
+  dos terceras partes de los miembros a la mayoría absoluta. Las páginas 3 a
+  5 de esa edición son imágenes; se leyeron con OCR en español para
+  confirmar la cita. `scripts/descargar_registro_oficial.py` baja la edición,
+  pero ningún script repite el OCR.
 
 ## Código del Trabajo
 
