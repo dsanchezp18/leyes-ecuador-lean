@@ -2,7 +2,7 @@ import LeyesEcuador.Constitucion.FuncionEjecutiva
 import LeyesEcuador.Constitucion.Participacion
 
 /-!
-# Elecciones y revocatoria del mandato (Constitución, Arts. 105, 106, 114, 143, 218, 220, 222 y 224)
+# Elecciones, partidos y revocatoria del mandato (Constitución, Arts. 105, 106, 109, 110, 112, 113, 114, 117, 143, 218, 220, 222 y 224)
 
 Autor: Daniel Sánchez
 
@@ -236,6 +236,105 @@ theorem solo_consejo_designa (d : Designante) (h : puedeDesignarElectorales d = 
 
 example : renovadosEn 3 = 2 := by decide
 example : renovadosEn 4 = 3 := by decide
+/-! ## Arts. 109, 110, 112, 113 y 117: partidos, candidaturas e inhabilidades -/
+
+/-- Art. 109: el registro de afiliados "no podrá ser menor al uno punto cinco por
+ciento del registro electoral utilizado en el último proceso electoral". Es 3/200. -/
+def registroAfiliadosPartido (afiliados registroElectoral : Nat) : Bool :=
+  alMenos 3 200 afiliados registroElectoral
+
+/-- Art. 109: "Los partidos deberán contar con una organización nacional, que
+comprenderá al menos al cincuenta por ciento de las provincias del país, dos de las
+cuales deberán corresponder a las tres de mayor población". -/
+def organizacionNacional (provinciasConOrganizacion provincias : Nat)
+    (dosDeLasTresMayores : Bool) : Bool :=
+  alMenos 1 2 provinciasConOrganizacion provincias && dosDeLasTresMayores
+
+/-- Con menos de la mitad de las provincias no hay organización nacional. -/
+theorem sin_mitad_de_provincias (p t : Nat) (c : Bool) (h : p * 2 < t) :
+    organizacionNacional p t c = false := by
+  have h1 : alMenos 1 2 p t = false := by
+    unfold alMenos
+    rw [decide_eq_false_iff_not]
+    omega
+  simp [organizacionNacional, h1]
+
+example : registroAfiliadosPartido 14 1000 = false := by decide
+example : registroAfiliadosPartido 15 1000 = true := by decide
+
+/-- Art. 110: el movimiento que "en dos elecciones pluripersonales sucesivas obtenga
+al menos el cinco por ciento de votos válidos a nivel nacional" tiene los derechos
+de un partido. `eleccionesSucesivas` cuenta esas elecciones. -/
+def adquiereDerechosDePartido (eleccionesSucesivas : Nat) : Bool := 2 ≤ eleccionesSucesivas
+
+example : adquiereDerechosDePartido 1 = false := by decide
+example : adquiereDerechosDePartido 2 = true := by decide
+
+/-- Art. 112: "Los movimientos políticos requerirán el respaldo de personas inscritas
+en el registro electoral de la correspondiente jurisdicción en un número no inferior
+al uno punto cinco por ciento". Es 3/200. -/
+def firmasMovimiento (respaldos registroJurisdiccion : Nat) : Bool :=
+  alMenos 3 200 respaldos registroJurisdiccion
+
+/-- Art. 112: "Los partidos y movimientos políticos o sus alianzas no podrán postular
+candidatas o candidatos a las elecciones al Consejo de Participación Ciudadana y
+Control Social". -/
+def puedePostularAlCPCCS : Bool := false
+
+theorem ningun_partido_postula_al_cpccs : puedePostularAlCPCCS = false := rfl
+
+/-- Lo que el Art. 113 necesita saber de quien quiere ser candidato. -/
+structure CandidatoPopular where
+  contratoConEstado : Bool
+  condenaGrave : Bool
+  deudaAlimentos : Bool
+  magistradoEnFuncion : Bool
+  servicioExteriorFuera : Bool
+  candidaturaDelExterior : Bool
+  libreNombramiento : Bool
+  renunciaSeisMesesAntes : Bool
+  renunciaAntesDeInscribir : Bool
+  gobiernoDeFacto : Bool
+  militarOPolicialActivo : Bool
+  deriving Repr
+
+/-- Art. 113: no pueden ser candidatos quienes, entre otros, "tengan contrato con
+el Estado", tengan "sentencia condenatoria ejecutoriada por delitos sancionados con
+reclusión, o por cohecho, enriquecimiento ilícito o peculado", "adeuden pensiones
+alimenticias", "hayan ejercido autoridad ejecutiva en gobiernos de facto" o sean
+"miembros de las Fuerzas Armadas y de la Policía Nacional en servicio activo". Los
+magistrados y los del servicio exterior se excluyen salvo renuncia seis meses antes
+de la elección; los de libre nombramiento, salvo renuncia antes de la inscripción. -/
+def inhabilitado (c : CandidatoPopular) : Bool :=
+  c.contratoConEstado || c.condenaGrave || c.deudaAlimentos
+    || (c.magistradoEnFuncion && !c.renunciaSeisMesesAntes)
+    || (c.servicioExteriorFuera && c.candidaturaDelExterior && !c.renunciaSeisMesesAntes)
+    || (c.libreNombramiento && !c.renunciaAntesDeInscribir)
+    || c.gobiernoDeFacto || c.militarOPolicialActivo
+
+def puedeSerCandidato (c : CandidatoPopular) : Bool := !inhabilitado c
+
+def candidatoLimpio : CandidatoPopular :=
+  ⟨false, false, false, false, false, false, false, false, false, false, false⟩
+
+def magistradoEnFuncion : CandidatoPopular := { candidatoLimpio with magistradoEnFuncion := true }
+
+def magistradoRenunciado : CandidatoPopular :=
+  { candidatoLimpio with magistradoEnFuncion := true, renunciaSeisMesesAntes := true }
+
+/-- Un magistrado que renunció seis meses antes de la elección sí puede ser candidato. -/
+example : puedeSerCandidato magistradoRenunciado = true := by decide
+
+example : puedeSerCandidato magistradoEnFuncion = false := by decide
+
+/-- Art. 117: "Se prohíbe realizar reformas legales en materia electoral durante el
+año anterior a la celebración de elecciones." Un año son 365 días (I-02). -/
+def reformaElectoralPermitida (diasHastaLaEleccion : Nat) : Bool := 365 < diasHastaLaEleccion
+
+theorem un_anio_antes_no_se_reforma : reformaElectoralPermitida 365 = false := by decide
+
+example : reformaElectoralPermitida 366 = true := by decide
+
 example : puedeSerMiembroTCE ⟨true, true, true, true, 9⟩ = false := by decide
 example : puedeSerMiembroTCE ⟨true, true, true, true, 10⟩ = true := by decide
 

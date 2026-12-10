@@ -107,15 +107,15 @@ articulo,estado,archivo,nota
 106,formalizado,Elecciones.lean,
 107,pendiente,,gastos de consultas (verificar)
 108,sin_regla,,declaración o principio
-109,pendiente,,requisitos y porcentajes de partidos
-110,pendiente,,financiamiento de partidos y porcentajes
+109,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
+110,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 111,sin_regla,,declaración o principio
-112,pendiente,,candidaturas y porcentajes
-113,pendiente,,inhabilidades para candidaturas
+112,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
+113,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 114,formalizado,Elecciones.lean,
 115,sin_regla,,declaración o principio
 116,sin_regla,,declaración o principio
-117,pendiente,,"reforma electoral prohibida el año anterior, plazo"
+117,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 118,formalizado,Asamblea.lean,
 119,formalizado,Asamblea.lean,
 120,formalizado,FinanzasPublicas.lean,
