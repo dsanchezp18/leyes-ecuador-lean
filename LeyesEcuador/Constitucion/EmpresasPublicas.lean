@@ -33,4 +33,16 @@ misma condición del Art. 316: más de la mitad de las acciones. -/
 def estadoSiempreMayoritario (accionesDelEstado accionesTotales : Nat) : Bool :=
   puedeDelegarEnMixta accionesDelEstado accionesTotales
 
+/-! ## Art. 313: sectores estratégicos -/
+
+/-- Art. 313: "Se consideran sectores estratégicos la energía en todas sus formas, las telecomunicaciones,
+los recursos naturales no renovables, el transporte y la refinación de hidrocarburos, la biodiversidad y el
+patrimonio genético, el espectro radioeléctrico, el agua, y los demás que determine la ley". -/
+def esSectorEstrategico (listadoEnLaConstitucion determinadoPorLaLey : Bool) : Bool :=
+  listadoEnLaConstitucion || determinadoPorLaLey
+
+theorem agua_es_estrategica : esSectorEstrategico true false = true := rfl
+
+theorem sin_listado_ni_ley_no_es_estrategico : esSectorEstrategico false false = false := rfl
+
 end LeyesEcuador.Constitucion

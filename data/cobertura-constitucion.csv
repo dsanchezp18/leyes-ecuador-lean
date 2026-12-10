@@ -306,12 +306,12 @@ articulo,estado,archivo,nota
 305,formalizado,FinanzasPublicas.lean,"cuenta única, tributación, política monetaria, aranceles y renuncia diplomática"
 306,sin_regla,,declaración o principio
 307,formalizado,FinanzasPublicas.lean,"cuenta única, tributación, política monetaria, aranceles y renuncia diplomática"
-308,pendiente,,computable: cláusula operativa; formalizar en lote
-309,pendiente,,computable: cláusula operativa; formalizar en lote
+308,formalizado,FinanzasPublicas.lean,"sistema financiero: anatocismo, solvencia, responsables, preferencia y medios"
+309,formalizado,FinanzasPublicas.lean,"sistema financiero: anatocismo, solvencia, responsables, preferencia y medios"
 310,sin_regla,,declaración o principio
-311,pendiente,,computable: cláusula operativa; formalizar en lote
-312,pendiente,,computable: cláusula operativa; formalizar en lote
-313,pendiente,,computable: cláusula operativa; formalizar en lote
+311,formalizado,FinanzasPublicas.lean,"sistema financiero: anatocismo, solvencia, responsables, preferencia y medios"
+312,formalizado,FinanzasPublicas.lean,"sistema financiero: anatocismo, solvencia, responsables, preferencia y medios"
+313,formalizado,EmpresasPublicas.lean,sectores estratégicos
 314,sin_regla,,declaración o principio
 315,formalizado,EmpresasPublicas.lean,mayoría accionaria del Estado en empresas mixtas
 316,formalizado,EmpresasPublicas.lean,empresas mixtas con mayoría accionaria y delegación privada

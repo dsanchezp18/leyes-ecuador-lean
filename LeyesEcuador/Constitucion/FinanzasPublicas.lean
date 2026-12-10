@@ -311,4 +311,36 @@ def renunciaReclamacionDiplomatica (contratoConExtranjero servicioDiplomatico : 
 
 theorem contrato_de_servicio_diplomatico_sin_renuncia : renunciaReclamacionDiplomatica true true = false := rfl
 
+/-! ## Arts. 308, 309, 311 y 312: sistema financiero -/
+
+/-- Art. 308: "Se prohíben las prácticas colusorias, el anatocismo y la usura". -/
+def cobroPermitido (colusorioOAnatocismoOUsura : Bool) : Bool := !colusorioOAnatocismoOUsura
+
+theorem anatocismo_prohibido : cobroPermitido true = false := rfl
+
+/-- Art. 308: "La regulación y el control del sector financiero privado no trasladarán la responsabilidad
+de la solvencia bancaria ni supondrán garantía alguna del Estado". -/
+def garantiaEstatalDeSolvencia : Bool := false
+
+theorem sin_garantia_estatal_de_solvencia : garantiaEstatalDeSolvencia = false := rfl
+
+/-- Art. 309: "Los directivos de las entidades de control serán responsables administrativa, civil y
+penalmente por sus decisiones". -/
+def directivoResponsable (responsableDeSuDecision : Bool) : Bool := responsableDeSuDecision
+
+theorem directivo_de_control_responde : directivoResponsable true = true := rfl
+
+/-- Art. 311: el sector popular y solidario recibe "un tratamiento diferenciado y preferencial del Estado",
+en la medida en que impulse la economía popular y solidaria. -/
+def tratamientoPreferencial (impulsaEconomiaPopularYSolidaria : Bool) : Bool := impulsaEconomiaPopularYSolidaria
+
+theorem preferencia_condicionada : tratamientoPreferencial false = false := rfl
+
+/-- Art. 312: "Se prohíbe la participación en el control del capital, la inversión o el patrimonio de los
+medios de comunicación social, a entidades o grupos financieros, sus representantes legales, miembros de su
+directorio y accionistas". -/
+def puedeControlarMedios (entidadFinanciera : Bool) : Bool := !entidadFinanciera
+
+theorem financiero_no_controla_medios : puedeControlarMedios true = false := rfl
+
 end LeyesEcuador.Constitucion

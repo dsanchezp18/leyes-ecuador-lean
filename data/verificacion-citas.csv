@@ -87,6 +87,7 @@ EmpresasPublicas.lean,14,constitucion-2008,20,sí,sí,1.0,316,313 316,sí,podrá
 EmpresasPublicas.lean,23,constitucion-2008,15,sí,sí,1.0,316,313 316,sí,de forma excepcional delegar a la iniciativa privada y a la economía popular y solidaria
 EmpresasPublicas.lean,24,constitucion-2008,7,sí,sí,1.0,316,313 316,sí,en los casos que establezca la ley
 EmpresasPublicas.lean,31,constitucion-2008,7,sí,sí,1.0,315 316,315,sí,el estado siempre tendrá la mayoría accionaria
+EmpresasPublicas.lean,38,constitucion-2008,42,sí,sí,1.0,313,313,sí,se consideran sectores estratégicos la energía en todas sus formas las telecomunicaciones los recursos naturales no reno
 EstadoExcepcion.lean,15,constitucion-2008,17,sí,sí,1.0,164,164,sí,en caso de agresión conflicto armado internacional o interno grave conmoción interna calamidad pública o desastre natura
 EstadoExcepcion.lean,39,constitucion-2008,14,sí,sí,1.0,166,166,sí,dentro de las cuarenta y ocho horas siguientes a la firma del decreto correspondiente
 EstadoExcepcion.lean,43,constitucion-2008,33,sí,sí,1.0,166,166,sí,el decreto de estado de excepción tendrá vigencia hasta un plazo máximo de sesenta días si las causas que lo motivaron p
@@ -124,6 +125,11 @@ FinanzasPublicas.lean,290,constitucion-2008,7,sí,sí,1.0,300,300,sí,se prioriz
 FinanzasPublicas.lean,295,constitucion-2008,17,sí,sí,1.0,303,303,sí,la formulación de las políticas monetaria crediticia cambiaria y financiera es facultad exclusiva de la función ejecutiv
 FinanzasPublicas.lean,301,constitucion-2008,17,sí,sí,1.0,305,305,sí,la creación de aranceles y la fijación de sus niveles son competencia exclusiva de la función ejecutiva
 FinanzasPublicas.lean,307,constitucion-2008,17,sí,sí,1.0,307,307,sí,llevarán implícita la renuncia de éstas a toda reclamación diplomática salvo contrataciones que correspondan al servicio
+FinanzasPublicas.lean,316,constitucion-2008,10,sí,sí,1.0,308,308,sí,se prohíben las prácticas colusorias el anatocismo y la usura
+FinanzasPublicas.lean,321,constitucion-2008,23,sí,sí,1.0,308,308,sí,la regulación y el control del sector financiero privado no trasladarán la responsabilidad de la solvencia bancaria ni s
+FinanzasPublicas.lean,327,constitucion-2008,16,sí,sí,1.0,309,309,sí,los directivos de las entidades de control serán responsables administrativa civil y penalmente por sus decisiones
+FinanzasPublicas.lean,333,constitucion-2008,7,sí,sí,1.0,311,311,sí,un tratamiento diferenciado y preferencial del estado
+FinanzasPublicas.lean,339,constitucion-2008,34,sí,sí,1.0,312,312,sí,se prohíbe la participación en el control del capital la inversión o el patrimonio de los medios de comunicación social 
 FuerzasArmadas.lean,22,constitucion-2008,41,sí,sí,1.0,160,160,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función judicial en el
 FuerzasArmadas.lean,25,constitucion-2008,7,sí,sí,1.0,160,160,sí,los órganos competentes establecidos en la ley
 FuerzasArmadas.lean,41,constitucion-2008,14,sí,sí,1.0,162,162,sí,las fuerzas armadas sólo podrán participar en actividades económicas relacionadas con la defensa nacional
