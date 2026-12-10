@@ -53,7 +53,7 @@ LeyesEcuador/
 │   ├── Familia.lean                Art. 68
 │   ├── FuncionEjecutiva.lean       Arts. 142, 144, 146, 149, 151 a 153, 157
 │   ├── FuerzasArmadas.lean         Arts. 160, 162, 188
-│   ├── ControlSocial.lean          Arts. 205, 207 a 210
+│   ├── ControlSocial.lean          Arts. 205, 207 a 210, 213
 │   ├── ServicioPublico.lean        Arts. 225, 230 a 233
 │   ├── Territorio.lean             Arts. 243, 244, 245, 247, 249, 251 a 257, 269
 │   ├── EmpresasPublicas.lean       Arts. 315, 316
@@ -61,7 +61,7 @@ LeyesEcuador/
 │   ├── Garantias.lean              Arts. 42, 51, 76, 86, 89, 91
 │   ├── AdultosMayores.lean         Art. 36
 │   ├── Competencias.lean           Arts. 261 a 264, 267
-│   ├── Asamblea.lean               Arts. 118, 119, 121 a 124, 126, 128, 129, 130, 131, 145, 148, 150
+│   ├── Asamblea.lean               Arts. 118, 119, 121 a 124, 126, 127, 128, 129, 130, 131, 145, 148, 150
 │   ├── Participacion.lean          Arts. 103, 104, 441, 442, 444
 │   ├── Elecciones.lean             Arts. 105, 106, 107, 109, 110, 112, 113, 114, 117, 143, 218, 220, 222, 224
 │   ├── Legislacion.lean            Arts. 133 a 139

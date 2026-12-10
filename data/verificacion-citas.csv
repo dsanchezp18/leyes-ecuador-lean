@@ -24,6 +24,7 @@ Asamblea.lean,318,constitucion-2008,13,sí,sí,1.0,131,131,sí,durante el ejerci
 Asamblea.lean,366,constitucion-2008,11,sí,sí,1.0,130 145,145,sí,con los votos de las dos terceras partes de sus integrantes
 Asamblea.lean,389,constitucion-2008,36,sí,sí,1.0,150,150,sí,en caso de falta definitiva de la vicepresidenta o vicepresidente de la república la asamblea nacional con el voto confo
 Asamblea.lean,394,constitucion-2008,26,sí,sí,1.0,150,150,sí,si la asamblea nacional omite pronunciarse en el plazo de treinta días de notificada la petición se entenderá elegida la
+Asamblea.lean,422,constitucion-2008,11,sí,sí,1.0,127,127,sí,quien incumpla alguna de estas prohibiciones perderá la calidad de asambleísta
 Competencias.lean,24,constitucion-2008,8,sí,sí,1.0,261,261,sí,la defensa nacional protección interna y orden público
 Competencias.lean,32,constitucion-2008,8,sí,sí,1.0,261,261,sí,políticas económica tributaria aduanera arancelaria fiscal y monetaria
 Competencias.lean,38,constitucion-2008,10,sí,sí,1.0,262,262 263 264 267,sí,gestionar la cooperación internacional para el cumplimiento de sus competencias
@@ -40,7 +41,8 @@ ControlSocial.lean,66,constitucion-2008,8,sí,sí,1.0,210,210,sí,en ejercicio d
 ControlSocial.lean,74,constitucion-2008,28,sí,no,1.0,205,205,sí,ejercerán sus funciones durante un periodo de cinco años a excepción de los miembros del consejo de participación ciudad
 ControlSocial.lean,87,constitucion-2008,8,sí,sí,1.0,205,205,sí,se deberá realizar un nuevo proceso de designación
 ControlSocial.lean,88,constitucion-2008,14,sí,no,1.0,205,205,sí,en cuyo caso se principalizará el correspondiente suplente hasta la finalización de ese período
-ControlSocial.lean,114,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
+ControlSocial.lean,101,constitucion-2008,28,sí,sí,1.0,213,213,sí,las superintendentas o los superintendentes serán nombrados por el consejo de participación ciudadana y control social d
+ControlSocial.lean,122,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 DerechosPoliticos.lean,78,constitucion-2008,12,sí,sí,1.0,63,63,sí,siempre que hayan residido legalmente en el país al menos cinco años
 DerechosPoliticos.lean,88,constitucion-2008,36,sí,sí,1.0,64,64,sí,por las razones siguientes 1 interdicción judicial mientras ésta subsista salvo en caso de insolvencia o quiebra que no 

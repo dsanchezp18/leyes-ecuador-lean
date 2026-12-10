@@ -414,4 +414,22 @@ theorem votacion_impide_silencio (dias : Nat) : elegidaPrimeraPorSilencio dias t
 example : elegidaPrimeraPorSilencio 31 false = true := by decide
 example : eligeVicepresidenciaPorVoto 76 151 = true := by decide
 
+/-! ## Art. 127: prohibiciones a asambleístas -/
+
+/-- Art. 127: los asambleístas "no podrán" desempeñar otra función pública o privada (salvo la
+docencia universitaria si el horario lo permite), ofrecer o administrar recursos del Presupuesto
+General del Estado, gestionar nombramientos, percibir dietas ajenas, aceptar nombramientos
+remunerados, integrar directorios estatales o celebrar contratos con el sector público. "Quien
+incumpla alguna de estas prohibiciones perderá la calidad de asambleísta". -/
+def perdioCalidadAsambleista (otraFuncionNoDocente recursosPGE gestionaNombramientos dietasAjenas
+    nombramientoRemunerado directorioEstatal contratoSectorPublico : Bool) : Bool :=
+  otraFuncionNoDocente || recursosPGE || gestionaNombramientos || dietasAjenas
+    || nombramientoRemunerado || directorioEstatal || contratoSectorPublico
+
+/-- Sin ninguna de las siete prohibiciones el asambleísta conserva el cargo. -/
+theorem sin_prohibicion_conserva_cargo : perdioCalidadAsambleista false false false false false false false = false := rfl
+
+/-- Un contrato con el sector público basta para perder el cargo. -/
+theorem contrato_publico_pierde_cargo : perdioCalidadAsambleista false false false false false false true = true := rfl
+
 end LeyesEcuador.Constitucion

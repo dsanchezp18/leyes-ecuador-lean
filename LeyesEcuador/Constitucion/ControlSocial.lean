@@ -98,6 +98,14 @@ def reemplazoTrasDestitucion (esDelConsejo : Bool) : Reemplazo :=
 theorem consejero_destituido_lo_releva_su_suplente :
     reemplazoTrasDestitucion true = .suplenteHastaElFinal := rfl
 
+/-- Art. 213: "Las superintendentas o los superintendentes serán nombrados por el Consejo de
+Participación Ciudadana y Control Social de una terna que enviará la Presidenta o Presidente de la
+República". -/
+def puedeSerSuperintendente (ternaDeLaPresidencia nombradoPorElConsejo : Bool) : Bool :=
+  ternaDeLaPresidencia && nombradoPorElConsejo
+
+theorem superintendente_sin_terna_no_es_valido : puedeSerSuperintendente false true = false := rfl
+
 /-- Cargos que el Consejo designa (Art. 208, numerales 10 a 12). -/
 inductive CargoDesignado where
   /-- Primera autoridad de la Procuraduría General del Estado o de una superintendencia. -/

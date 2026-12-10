@@ -125,7 +125,7 @@ articulo,estado,archivo,nota
 124,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
 125,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 126,formalizado,Asamblea.lean,"reglamento, fuero y juicio político de otras autoridades"
-127,pendiente,,computable: cláusula operativa; formalizar en lote
+127,formalizado,Asamblea.lean,prohibiciones a asambleístas
 128,formalizado,Asamblea.lean,"reglamento, fuero y juicio político de otras autoridades"
 129,formalizado,Asamblea.lean,
 130,formalizado,Asamblea.lean,
@@ -211,7 +211,7 @@ articulo,estado,archivo,nota
 210,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
 211,sin_regla,,declaración o principio
 212,pendiente,,computable: cláusula operativa; formalizar en lote
-213,pendiente,,computable: cláusula operativa; formalizar en lote
+213,formalizado,ControlSocial.lean,designación de superintendentes por terna
 214,sin_regla,,declarativo tras validación
 215,pendiente,,computable: cláusula operativa; formalizar en lote
 216,formalizado,FuncionJudicial.lean,Defensoría del Pueblo: requisitos de juez nacional y trayectoria
