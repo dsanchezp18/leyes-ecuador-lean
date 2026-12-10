@@ -34,14 +34,14 @@ articulo,estado,archivo,nota
 33,sin_regla,,principio del trabajo; ver Trabajo.lean
 34,sin_regla,,declaración o principio
 35,sin_regla,,grupos de atención prioritaria
-36,pendiente,,edad de adulto mayor (verificar)
-37,pendiente,,derechos de adultos mayores con condiciones (verificar)
+36,formalizado,AdultosMayores.lean,edad de adulto mayor: 65 años
+37,sin_regla,,derechos de adultos mayores sin cifra ni condición computable
 38,sin_regla,,declaración o principio
-39,pendiente,,edad de jóvenes (verificar)
+39,sin_regla,,derechos de jóvenes sin edad definida en el texto ni condición computable
 40,sin_regla,,declaración o principio
 41,sin_regla,,declaración o principio
 42,sin_regla,,declaración o principio
-43,pendiente,,licencia y periodo de lactancia (verificar)
+43,sin_regla,,derechos de embarazadas y lactancia sin cifra ni condición computable
 44,sin_regla,,declaración o principio
 45,sin_regla,,declaración o principio
 46,formalizado,Trabajo.lean,derechos de menores de quince años (Trabajo.lean)
@@ -50,8 +50,8 @@ articulo,estado,archivo,nota
 49,sin_regla,,declaración o principio
 50,sin_regla,,declaración o principio
 51,sin_regla,,declaración o principio
-52,pendiente,,plazos (verificar)
-53,pendiente,,plazos o años (verificar)
+52,sin_regla,,derechos de consumidores sin cifra ni condición computable
+53,sin_regla,,deberes de servicios públicos sin cifra; la regla de responsabilidad remite a la ley
 54,sin_regla,,declaración o principio
 55,sin_regla,,declaración o principio
 56,sin_regla,,declaración o principio
