@@ -210,7 +210,7 @@ articulo,estado,archivo,nota
 209,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
 210,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
 211,sin_regla,,declaración o principio
-212,pendiente,,funciones de la Contraloría
+212,sin_regla,,"lista de funciones de la Contraloría; la única regla, la responsabilidad, remite a la ley"
 213,sin_regla,,declaración o principio
 214,sin_regla,,declaración o principio
 215,sin_regla,,declaración o principio
@@ -228,9 +228,9 @@ articulo,estado,archivo,nota
 227,sin_regla,,declaración o principio
 228,sin_regla,,declaración o principio
 229,sin_regla,,declaración o principio
-230,pendiente,,prohibiciones del servicio público y excepciones
-231,pendiente,,declaración patrimonial y periodicidad
-232,pendiente,,incompatibilidades de funcionarios de control
+230,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
+231,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
+232,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
 233,sin_regla,,declaración o principio
 234,sin_regla,,declaración o principio
 235,sin_regla,,declaración o principio
