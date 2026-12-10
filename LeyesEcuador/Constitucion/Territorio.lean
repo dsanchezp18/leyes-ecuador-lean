@@ -56,4 +56,43 @@ example : resuelveConDirimente 4 4 true = true := by decide
 example : resuelveConDirimente 4 4 false = false := by decide
 example : resuelveConDirimente 5 4 false = true := by decide
 
+/-- Art. 247: "El cantón o conjunto de cantones contiguos en los que existan
+conurbaciones, con un número de habitantes mayor al siete por ciento de la
+población nacional podrán constituir un distrito metropolitano". -/
+def puedeFormarDistritoMetropolitano (habitantes poblacionNacional : Nat) : Bool :=
+  100 * habitantes > 7 * poblacionNacional
+
+example : puedeFormarDistritoMetropolitano 700000 10000000 = false := by decide
+example : puedeFormarDistritoMetropolitano 700001 10000000 = true := by decide
+
+/-- Art. 249: los cantones con territorio "dentro de una franja fronteriza de
+cuarenta kilómetros" reciben "atención preferencial". Basta que parte del
+territorio esté dentro de la franja. -/
+def atencionPreferencialFrontera (distanciaMinimaAFronteraKm : Nat) : Bool :=
+  distanciaMinimaAFronteraKm ≤ 40
+
+example : atencionPreferencialFrontera 40 = true := by decide
+example : atencionPreferencialFrontera 41 = false := by decide
+
+/-- Art. 254: "La alcaldesa o alcalde metropolitano será su máxima autoridad
+administrativa y presidirá el concejo con voto dirimente". El voto dirimente
+solo decide empates, como en el Art. 252. -/
+example : resuelveConDirimente 3 3 true = true := by decide
+
+/-- Art. 255: "cuyo vocal más votado la presidirá". Solo el de más votos preside
+la junta; un empate no lo define el texto (I-43). -/
+def presideLaJunta (votosVocal votosOtroVocal : Nat) : Bool :=
+  decide (votosOtroVocal < votosVocal)
+
+example : presideLaJunta 120 100 = true := by decide
+example : presideLaJunta 100 120 = false := by decide
+
+/-- Art. 256: "Quienes ejerzan la gobernación territorial y las alcaldías
+metropolitanas, serán miembros de un gabinete territorial de consulta". -/
+def esMiembroGabineteTerritorial (gobernacion alcaldiaMetropolitana : Bool) : Bool :=
+  gobernacion || alcaldiaMetropolitana
+
+example : esMiembroGabineteTerritorial false false = false := by decide
+example : esMiembroGabineteTerritorial true false = true := by decide
+
 end LeyesEcuador.Constitucion
