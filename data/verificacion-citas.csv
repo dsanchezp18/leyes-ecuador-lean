@@ -30,6 +30,7 @@ ControlSocial.lean,31,constitucion-2008,17,sí,no,1.0,207,207,sí,no podrán ser
 ControlSocial.lean,42,constitucion-2008,22,sí,sí,1.0,209 225,209,sí,por una delegada o delegado por cada función del estado e igual número de representantes por las organizaciones sociales
 ControlSocial.lean,51,constitucion-2008,16,sí,sí,1.0,209,209,sí,las comisiones serán dirigidas por uno de los representantes de la ciudadanía que tendrá voto dirimente
 ControlSocial.lean,66,constitucion-2008,8,sí,sí,1.0,210,210,sí,en ejercicio de sus funciones no podrán presentarse
+ControlSocial.lean,85,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 Elecciones.lean,26,constitucion-2008,18,sí,sí,1.0,143,143,sí,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
 Elecciones.lean,32,constitucion-2008,45,sí,sí,1.0,143,143,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
@@ -127,6 +128,7 @@ FuncionJudicial.lean,257,constitucion-2008,18,sí,sí,1.0,187,187,sí,tienen der
 FuncionJudicial.lean,259,constitucion-2008,9,sí,sí,1.0,187,187,sí,aquellos que no alcancen los mínimos requeridos serán removidos
 FuncionJudicial.lean,269,constitucion-2008,16,sí,sí,1.0,189,189,sí,en ningún caso podrá disponer la privación de la libertad ni prevalecerá sobre la justicia indígena
 FuncionJudicial.lean,273,constitucion-2008,14,sí,sí,1.0,189,189,sí,para ser jueza o juez de paz no se requerirá ser profesional en derecho
+FuncionJudicial.lean,285,constitucion-2008,30,sí,sí,1.0,216,216,sí,será necesario cumplir con los mismos requisitos exigidos para las juezas y jueces de la corte nacional de justicia y ac
 Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,419 424 425 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
 Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico
@@ -176,7 +178,9 @@ Organismos.lean,106,constitucion-2008,12,sí,sí,1.0,433,180 183 192 196 200 220
 Organismos.lean,107,constitucion-2008,7,sí,sí,1.0,433,180 183 192 196 220 433,sí,por un lapso mínimo de diez años
 Organismos.lean,131,constitucion-2008,20,sí,sí,1.0,434,434,sí,estará integrada por dos personas nombradas por cada una de las funciones legislativa ejecutiva y de transparencia y con
 Organismos.lean,155,constitucion-2008,26,sí,sí,1.0,436,436,sí,efectuar de oficio y de modo inmediato el control de constitucionalidad de las declaratorias de los estados de excepción
-Organismos.lean,163,constitucion-2008,25,sí,sí,1.0,436,436 444,sí,si transcurrido el plazo la omisión persiste la corte de manera provisional expedirá la norma o ejecutará el acto omitid
+Organismos.lean,165,constitucion-2008,13,sí,sí,1.0,236,236,sí,deberán reunir los mismos requisitos exigidos para ser miembros de la corte constitucional
+Organismos.lean,172,constitucion-2008,29,sí,no,1.0,237,237,sí,con carácter vinculante sobre la inteligencia o aplicación de la ley en aquellos temas en que la constitución o la ley n
+Organismos.lean,181,constitucion-2008,25,sí,sí,1.0,436,436 444,sí,si transcurrido el plazo la omisión persiste la corte de manera provisional expedirá la norma o ejecutará el acto omitid
 Participacion.lean,40,constitucion-2008,24,sí,sí,1.0,103 104 441 442 444,103,sí,un número no inferior al cero punto veinte y cinco por ciento de las personas inscritas en el registro electoral de la j
 Participacion.lean,43,constitucion-2008,21,sí,sí,1.0,103 104 441 442 444,104,sí,cuando sea de carácter local el respaldo será de un número no inferior al diez por ciento del correspondiente registro e
 Participacion.lean,46,constitucion-2008,24,sí,sí,1.0,103 104 441 442 444,442,sí,a solicitud de la ciudadanía con el respaldo de al menos el uno por ciento de ciudadanas y ciudadanos inscritos en el re

@@ -2,7 +2,7 @@ import LeyesEcuador.Basico
 import LeyesEcuador.Constitucion.Asamblea
 
 /-!
-# Transferencias a los gobiernos autónomos y Corte Constitucional (Arts. 271, 432 a 434 y 436)
+# Transferencias, Corte Constitucional y Procuraduría (Arts. 236, 237, 271, 432 a 434 y 436)
 
 Autor: Daniel Sánchez
 
@@ -159,6 +159,24 @@ def controlDeOficioEstadoExcepcion (suspendeDerechos : Bool) : Bool := suspendeD
 
 example : controlDeOficioEstadoExcepcion true = true := by decide
 example : controlDeOficioEstadoExcepcion false = false := by decide
+
+/-! ## Arts. 236 y 237: Procuraduría General del Estado -/
+
+/-- Art. 236: los integrantes de la terna "deberán reunir los mismos requisitos exigidos
+para ser miembros de la Corte Constitucional". -/
+def puedeEnTernaProcuraduria (c : CandidaturaCorte) : Bool := cumpleArt433 c
+
+theorem terna_con_requisitos_de_la_corte (c : CandidaturaCorte) :
+    puedeEnTernaProcuraduria c = cumpleArt433 c := rfl
+
+/-- Art. 237, numeral 3: el asesoramiento del Procurador es "con carácter vinculante,
+sobre la inteligencia o aplicación de la ley, en aquellos temas en que la Constitución o
+la ley no otorguen competencias a otras autoridades u organismos". -/
+def asesoriaVinculante (temaDeOtraAutoridad : Bool) : Bool := !temaDeOtraAutoridad
+
+theorem tema_de_otra_autoridad_no_vinculante : asesoriaVinculante true = false := rfl
+
+example : asesoriaVinculante false = true := by decide
 
 /-- Art. 436, numeral 10: "Si transcurrido el plazo la omisión persiste, la Corte,
 de manera provisional, expedirá la norma o ejecutará el acto omitido, de acuerdo

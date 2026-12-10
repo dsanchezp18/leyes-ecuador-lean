@@ -206,7 +206,7 @@ articulo,estado,archivo,nota
 205,pendiente,,fuero y plazos de la Función de Transparencia (verificar)
 206,sin_regla,,declaración o principio
 207,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
-208,pendiente,,funciones del Consejo de Participación
+208,formalizado,ControlSocial.lean,designaciones del Consejo: terna presidencial
 209,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
 210,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
 211,sin_regla,,declaración o principio
@@ -214,7 +214,7 @@ articulo,estado,archivo,nota
 213,sin_regla,,declaración o principio
 214,sin_regla,,declaración o principio
 215,sin_regla,,declaración o principio
-216,pendiente,,requisitos del Defensor del Pueblo
+216,formalizado,FuncionJudicial.lean,Defensoría del Pueblo: requisitos de juez nacional y trayectoria
 217,sin_regla,,declaración o principio
 218,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 219,pendiente,,funciones del Consejo Nacional Electoral
@@ -234,8 +234,8 @@ articulo,estado,archivo,nota
 233,sin_regla,,declaración o principio
 234,sin_regla,,declaración o principio
 235,sin_regla,,declaración o principio
-236,pendiente,,Procurador General designado desde terna
-237,pendiente,,funciones de la Procuraduría
+236,formalizado,Organismos.lean,terna de la Procuraduría y asesoría vinculante
+237,formalizado,Organismos.lean,terna de la Procuraduría y asesoría vinculante
 238,sin_regla,,declaración o principio
 239,sin_regla,,declaración o principio
 240,sin_regla,,declaración o principio

@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Consejo de Participación Ciudadana y Control Social (Constitución, Arts. 207, 209 y 210)
+# Consejo de Participación Ciudadana y Control Social (Constitución, Arts. 207 a 210)
 
 Autor: Daniel Sánchez
 
@@ -68,5 +68,29 @@ def puedePostularAReemplazo (enEjercicio : Bool) : Bool := !enEjercicio
 
 theorem quien_ejerce_no_se_presenta_a_su_reemplazo :
     puedePostularAReemplazo true = false := rfl
+
+/-- Cargos que el Consejo designa (Art. 208, numerales 10 a 12). -/
+inductive CargoDesignado where
+  /-- Primera autoridad de la Procuraduría General del Estado o de una superintendencia. -/
+  | procuradorOSuperintendente
+  /-- Primera autoridad de la Defensoría del Pueblo, la Defensoría Pública, la Fiscalía
+  General del Estado o la Contraloría General del Estado. -/
+  | primeraAutoridadDeControl
+  /-- Miembros del Consejo Nacional Electoral, del Tribunal Contencioso Electoral o del
+  Consejo de la Judicatura. -/
+  | electoralOJudicatura
+  deriving Repr, DecidableEq
+
+/-- Art. 208, numeral 10: la primera autoridad de la Procuraduría y de las
+superintendencias se designa "de entre las ternas propuestas por la Presidenta o
+Presidente de la República". Los demás cargos no pasan por terna. -/
+def requiereTernaPresidencial : CargoDesignado → Bool
+  | .procuradorOSuperintendente => true
+  | _ => false
+
+/-- Solo la Procuraduría y las superintendencias llegan por terna de la Presidencia. -/
+theorem solo_procuraduria_y_superintendencias_por_terna (c : CargoDesignado)
+    (h : requiereTernaPresidencial c = true) : c = .procuradorOSuperintendente := by
+  cases c <;> simp_all [requiereTernaPresidencial]
 
 end LeyesEcuador.Constitucion

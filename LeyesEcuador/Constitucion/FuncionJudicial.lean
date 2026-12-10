@@ -1,7 +1,7 @@
 import LeyesEcuador.Constitucion.Organismos
 
 /-!
-# Función Judicial (Constitución, Arts. 77, 179 a 187, 189, 196 y 200)
+# Función Judicial (Constitución, Arts. 77, 179 a 187, 189, 196, 200 y 216)
 
 Autor: Daniel Sánchez
 
@@ -279,5 +279,24 @@ theorem juez_de_paz_no_priva_libertad : puedeDisponerPrivacionLibertad = false :
 
 example : puedeSerJuezDePaz true true = true := by decide
 example : puedeSerJuezDePaz false true = false := by decide
+
+/-! ## Art. 216: Defensoría del Pueblo -/
+
+/-- Art. 216: para ser Defensora o Defensor del Pueblo "será necesario cumplir con los
+mismos requisitos exigidos para las juezas y jueces de la Corte Nacional de Justicia y
+acreditar amplia trayectoria en la defensa de los derechos humanos". La trayectoria se
+recibe como dato (I-40). -/
+def cumpleArt216 (a : Abogado) (trayectoriaDerechosHumanos : Bool) : Bool :=
+  cumpleArt183 a && trayectoriaDerechosHumanos
+
+/-- Sin trayectoria en derechos humanos no hay candidatura, aunque cumpla los
+requisitos de juez nacional. -/
+theorem sin_trayectoria_no_basta (a : Abogado) : cumpleArt216 a false = false := by
+  simp [cumpleArt216]
+
+/-- La Defensoría exige lo mismo que la Corte Nacional, más la trayectoria. -/
+theorem defensor_cumple_requisitos_de_juez (a : Abogado) (h : cumpleArt216 a true = true) :
+    cumpleArt183 a = true := by
+  simpa [cumpleArt216] using h
 
 end LeyesEcuador.Constitucion
