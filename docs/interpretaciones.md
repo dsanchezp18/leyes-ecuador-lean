@@ -49,4 +49,6 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-36 | CRE 160 | Un hecho que es a la vez infracción disciplinaria y delito en misión: el texto no dice qué órgano lo juzga. El modelo da prioridad a la disciplinaria. | Abierta |
 | I-37 | CRE 180 | "Ramas académicas afines" a Derecho, para el título de los vocales del Consejo, no está definido. El modelo lo lee como título en Derecho. | Abierta |
 | I-38 | CRE 185 | "Reiteren por tres ocasiones la misma opinión" puede contar las tres sentencias o las dos reiteraciones posteriores a la primera. El modelo cuenta tres reiteraciones, así que la remisión ocurre con cuatro sentencias iguales. Esto no decide la regla: falta revisión. | Abierta |
+| I-40 | CRE 207 | "Trayectoria" en organizaciones sociales o "reconocido prestigio" no son medibles. El modelo solo prueba la restricción de cinco años sin afiliación partidista. | Abierta |
+| I-41 | CRE 209 | El "voto dirimente" de quien dirige la comisión se aplica solo a los empates. El texto no dice cuándo se usa. | Abierta |
 | I-39 | CRE 160, 188 | El Art. 188 dice que los militares y policías son juzgados "por la justicia ordinaria"; el Art. 160 manda los delitos en misión a "salas especializadas en materia militar y policial" dentro de la misma Función Judicial. El modelo lee ambas como órganos de la Función Judicial. | Abierta |

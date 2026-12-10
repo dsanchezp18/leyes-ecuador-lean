@@ -17,7 +17,7 @@ que nombra el encabezado del archivo). Para eso parte el texto vigente por
 encabezados "Art. N.-", y descarta los que no siguen la numeración, como los
 de las notas de Lexis que copian artículos de otras normas.
 
-Las 209 citas aparecen palabra por palabra en el texto vigente, cada una en
+Las 216 citas aparecen palabra por palabra en el texto vigente, cada una en
 el artículo que dice citar (`data/verificacion-citas.csv`). Ninguna quedó
 desactualizada por una reforma. Las que vienen de reformas también aparecen en la edición oficial
 de la reforma:

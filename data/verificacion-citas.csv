@@ -23,6 +23,13 @@ Asamblea.lean,318,constitucion-2008,13,sí,sí,1.0,131,131,sí,durante el ejerci
 Asamblea.lean,366,constitucion-2008,11,sí,sí,1.0,130 145,145,sí,con los votos de las dos terceras partes de sus integrantes
 Asamblea.lean,389,constitucion-2008,36,sí,sí,1.0,150,150,sí,en caso de falta definitiva de la vicepresidenta o vicepresidente de la república la asamblea nacional con el voto confo
 Asamblea.lean,394,constitucion-2008,26,sí,sí,1.0,150,150,sí,si la asamblea nacional omite pronunciarse en el plazo de treinta días de notificada la petición se entenderá elegida la
+ControlSocial.lean,15,constitucion-2008,13,sí,sí,1.0,207,207,sí,el consejo se integrará por siete consejeras o consejeros principales y siete suplentes
+ControlSocial.lean,21,constitucion-2008,15,sí,no,1.0,207,207,sí,cada cuatro años coincidiendo con las elecciones a las autoridades de los gobiernos autónomos descentralizados
+ControlSocial.lean,25,constitucion-2008,12,sí,sí,1.0,207,207,sí,por un tiempo que se extenderá a la mitad de su período
+ControlSocial.lean,31,constitucion-2008,17,sí,no,1.0,207,207,sí,no podrán ser afiliados adherentes o dirigentes de partidos o movimientos políticos durante los últimos cinco años
+ControlSocial.lean,42,constitucion-2008,22,sí,sí,1.0,209 225,209,sí,por una delegada o delegado por cada función del estado e igual número de representantes por las organizaciones sociales
+ControlSocial.lean,51,constitucion-2008,16,sí,sí,1.0,209,209,sí,las comisiones serán dirigidas por uno de los representantes de la ciudadanía que tendrá voto dirimente
+ControlSocial.lean,66,constitucion-2008,8,sí,sí,1.0,210,210,sí,en ejercicio de sus funciones no podrán presentarse
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 Elecciones.lean,26,constitucion-2008,18,sí,sí,1.0,143,143,sí,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
 Elecciones.lean,32,constitucion-2008,45,sí,sí,1.0,143,143,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient

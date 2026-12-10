@@ -205,10 +205,10 @@ articulo,estado,archivo,nota
 204,sin_regla,,declaración o principio
 205,pendiente,,fuero y plazos de la Función de Transparencia (verificar)
 206,sin_regla,,declaración o principio
-207,pendiente,,composición del Consejo de Participación
+207,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
 208,pendiente,,funciones del Consejo de Participación
-209,pendiente,,comisiones ciudadanas de selección
-210,pendiente,,concursos del Consejo de Participación y plazos
+209,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
+210,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
 211,sin_regla,,declaración o principio
 212,pendiente,,funciones de la Contraloría
 213,sin_regla,,declaración o principio
