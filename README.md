@@ -60,7 +60,7 @@ LeyesEcuador/
 │   ├── Organismos.lean             Arts. 271, 432, 433, 434, 436
 │   ├── Nacionalidad.lean           Arts. 6, 7, 8
 │   ├── FinanzasPublicas.lean       Arts. 140, 286, 290, 295, 298, 301
-│   ├── FuncionJudicial.lean        Arts. 77.1, 77.9, 179, 182, 183, 196, 200
+│   ├── FuncionJudicial.lean        Arts. 77.1, 77.9, 179, 180, 181, 182, 183, 184, 185, 196, 200
 │   └── Trabajo.lean                Arts. 33, 46.2, 326.2, 326.3, 328
 ├── Acuerdos/
 │   └── SalarioBasico.lean          salario básico 2024-2026
@@ -106,7 +106,7 @@ python scripts/verificar_remisiones.py
 
 | Norma | Formalizado | Citado sin regla |
 |-------|-------------|------------------|
-| Constitución | 6 (inciso 3), 7, 8, 46.2, 62, 77.1 (flagrancia), 77.9, 103, 104 (incisos 3 y 5), 105, 106 (plazos y mayorías), 114 (inciso 1), 118 (numerales 1 y 2), 119, 120.1 (fecha de posesión), 121 a 124 (directiva, sesiones, bancadas), 126 (reglamento), 128 (fuero), 129 (mayorías), 130 (mayoría y plazo), 131 (juicio político), 133 (leyes orgánicas), 134 a 136 (iniciativa y requisitos), 137 (plazo de objeción), 138, 139 (dictamen), 140, 142, 143 (incisos 2 y 3), 144, 145, 146, 148 (plazo), 149, 150, 151 a 153 (ministros), 157 (consejos de igualdad), 160 y 162 (Fuerzas Armadas), 165 (derechos suspendibles), 218, 220, 222, 224 (CNE y TCE), 164 (causales), 166 (notificación y plazos), 179 (integración y período), 182 (integración y períodos), 183, 196 (requisitos y período), 200 (requisitos y período), 271, 286, 290 (numerales 1 y 3), 295, 298, 301, 326.2, 326.3, 328 (inembargabilidad, utilidades), 419 (tratados), 424, 425, 432 (inciso 1), 433, 434 (comisión), 436 (numerales 8 y 10), 438 (dictámenes), 441, 442 (iniciativa y referéndum), 444 | 33 |
+| Constitución | 6 (inciso 3), 7, 8, 46.2, 62, 77.1 (flagrancia), 77.9, 103, 104 (incisos 3 y 5), 105, 106 (plazos y mayorías), 114 (inciso 1), 118 (numerales 1 y 2), 119, 120.1 (fecha de posesión), 121 a 124 (directiva, sesiones, bancadas), 126 (reglamento), 128 (fuero), 129 (mayorías), 130 (mayoría y plazo), 131 (juicio político), 133 (leyes orgánicas), 134 a 136 (iniciativa y requisitos), 137 (plazo de objeción), 138, 139 (dictamen), 140, 142, 143 (incisos 2 y 3), 144, 145, 146, 148 (plazo), 149, 150, 151 a 153 (ministros), 157 (consejos de igualdad), 180, 181, 184, 185 (Consejo de la Judicatura y Corte Nacional), 160 y 162 (Fuerzas Armadas), 165 (derechos suspendibles), 218, 220, 222, 224 (CNE y TCE), 164 (causales), 166 (notificación y plazos), 179 (integración y período), 182 (integración y períodos), 183, 196 (requisitos y período), 200 (requisitos y período), 271, 286, 290 (numerales 1 y 3), 295, 298, 301, 326.2, 326.3, 328 (inembargabilidad, utilidades), 419 (tratados), 424, 425, 432 (inciso 1), 433, 434 (comisión), 436 (numerales 8 y 10), 438 (dictámenes), 441, 442 (iniciativa y referéndum), 444 | 33 |
 | Código del Trabajo | 4, 7, 15, 47 (inciso 1), 55 (numerales 1, 2, 4), 69, 97, 111, 113 (inciso 1), 134, 136, 185 (inciso 1), 188 (incisos 1 a 4) | |
 
 El estado de cada artículo de la Constitución (1 a 444) está en

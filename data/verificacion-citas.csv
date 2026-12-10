@@ -93,6 +93,15 @@ FuncionJudicial.lean,141,constitucion-2008,25,sí,sí,1.0,183,183 220 433,sí,co
 FuncionJudicial.lean,154,constitucion-2008,39,sí,sí,1.0,200,200,sí,para ser notaria o notario se requerirá tener título de tercer nivel en derecho legalmente reconocido en el país y haber
 FuncionJudicial.lean,177,constitucion-2008,11,sí,sí,1.0,196 200,192 196,sí,desempeñará sus funciones durante seis años y no podrá ser reelegido
 FuncionJudicial.lean,178,constitucion-2008,14,sí,sí,1.0,196 200,200,sí,permanecerán en sus funciones seis años y podrán ser reelegidos por una sola vez
+FuncionJudicial.lean,192,constitucion-2008,12,sí,sí,1.0,180 183,180 192 196,sí,ser ecuatoriana o ecuatoriano y estar en goce de los derechos políticos
+FuncionJudicial.lean,193,constitucion-2008,6,sí,sí,1.0,180 183,180 183 192 196 200 220 433,sí,título de tercer nivel en derecho
+FuncionJudicial.lean,194,constitucion-2008,5,sí,sí,1.0,180 183,180,sí,con probidad e idoneidad notorias
+FuncionJudicial.lean,194,constitucion-2008,6,sí,sí,1.0,180 183,180 183 192 196 220 433,sí,un lapso mínimo de diez años
+FuncionJudicial.lean,202,constitucion-2008,12,sí,no,1.0,181,181,sí,las decisiones del consejo de la judicatura se tomarán por mayoría simple
+FuncionJudicial.lean,210,constitucion-2008,6,sí,sí,1.0,184 185,184,sí,en los fallos de triple reiteración
+FuncionJudicial.lean,211,constitucion-2008,11,sí,sí,1.0,184 185,185,sí,reiteren por tres ocasiones la misma opinión sobre un mismo punto
+FuncionJudicial.lean,219,constitucion-2008,17,sí,sí,1.0,185,185,sí,si en dicho plazo no se pronuncia o sí ratifica el criterio esta opinión constituirá jurisprudencia obligatoria
+FuncionJudicial.lean,230,constitucion-2008,11,sí,sí,1.0,185,185,sí,su fallo deberá ser aprobado de forma unánime por la sala
 Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,419 424 425 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
 Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico

@@ -187,4 +187,54 @@ theorem notario_mas_que_juez :
     aniosCorteNacional < aniosMaximosNotario ∧ aniosFiscalGeneral < aniosMaximosNotario := by
   decide
 
+/-! ## Arts. 180, 181, 184 y 185: Consejo de la Judicatura y Corte Nacional -/
+
+/-- Art. 180: las vocales y los vocales cumplen "ser ecuatoriana o ecuatoriano y
+estar en goce de los derechos políticos", tener "título de tercer nivel en Derecho"
+y haber ejercido "con probidad e idoneidad notorias" por "un lapso mínimo de diez
+años". Son los mismos requisitos del Art. 183 (judicatura nacional); las ramas
+afines se leen como título en Derecho (I-37). -/
+def cumpleArt180 (a : Abogado) : Bool := cumpleArt183 a
+
+/-- Los requisitos de vocal del Consejo son los mismos que los del juez nacional. -/
+theorem vocal_como_juez_nacional (a : Abogado) : cumpleArt180 a = cumpleArt183 a := rfl
+
+/-- Art. 181: "Las decisiones del Consejo de la Judicatura se tomarán por mayoría
+simple." Hay mayoría simple si los votos a favor superan a los contrarios; un
+empate no basta. -/
+def mayoriaSimple (afirmativos contrarios : Nat) : Bool := contrarios < afirmativos
+
+example : mayoriaSimple 3 2 = true := by decide
+example : mayoriaSimple 2 2 = false := by decide
+
+/-- Art. 184, numeral 2: el precedente se funda "en los fallos de triple
+reiteración". Art. 185: las salas remiten al pleno cuando "reiteren por tres
+ocasiones la misma opinión sobre un mismo punto". Con dos reiteraciones no hay
+remisión (I-38). -/
+def remitePleno (reiteraciones : Nat) : Bool := 3 ≤ reiteraciones
+
+example : remitePleno 2 = false := by decide
+example : remitePleno 3 = true := by decide
+
+/-- Art. 185: "Si en dicho plazo no se pronuncia, o sí ratifica el criterio, esta
+opinión constituirá jurisprudencia obligatoria." El plazo es de hasta sesenta
+días. -/
+def jurisprudenciaObligatoria (pronunciadoEnSesentaDias ratifica : Bool) : Bool :=
+  !pronunciadoEnSesentaDias || ratifica
+
+/-- Si el pleno decide dentro del plazo y no ratifica, la opinión de la sala no
+se vuelve obligatoria. -/
+theorem pleno_que_se_aparta_evita_jurisprudencia :
+    jurisprudenciaObligatoria true false = false := rfl
+
+/-- Art. 185: el cambio de criterio exige razones motivadas y "su fallo deberá ser
+aprobado de forma unánime por la sala". -/
+def puedeCambiarJurisprudencia (razonesMotivadas unanimeDeSala : Bool) : Bool :=
+  razonesMotivadas && unanimeDeSala
+
+/-- Sin unanimidad de la sala no hay cambio de un criterio obligatorio. -/
+theorem cambio_exige_unanimidad (razones : Bool) :
+    puedeCambiarJurisprudencia razones false = false := by
+  simp [puedeCambiarJurisprudencia]
+
 end LeyesEcuador.Constitucion

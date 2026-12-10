@@ -178,12 +178,12 @@ articulo,estado,archivo,nota
 177,sin_regla,,declaración o principio
 178,sin_regla,,declaración o principio
 179,formalizado,FuncionJudicial.lean,
-180,pendiente,,requisitos de vocales del Consejo de la Judicatura
-181,pendiente,,funciones del Consejo de la Judicatura
+180,formalizado,FuncionJudicial.lean,"Consejo de la Judicatura (requisitos, mayoría simple) y triple reiteración de la Corte Nacional"
+181,formalizado,FuncionJudicial.lean,"Consejo de la Judicatura (requisitos, mayoría simple) y triple reiteración de la Corte Nacional"
 182,formalizado,FuncionJudicial.lean,
 183,formalizado,FuncionJudicial.lean,
-184,pendiente,,funciones de la Corte Nacional
-185,pendiente,,sentencias reiteradas tres veces
+184,formalizado,FuncionJudicial.lean,"Consejo de la Judicatura (requisitos, mayoría simple) y triple reiteración de la Corte Nacional"
+185,formalizado,FuncionJudicial.lean,"Consejo de la Judicatura (requisitos, mayoría simple) y triple reiteración de la Corte Nacional"
 186,pendiente,,cortes provinciales y número de juezas y jueces
 187,pendiente,,permanencia de servidores judiciales
 188,pendiente,,juzgamiento de militares y policías

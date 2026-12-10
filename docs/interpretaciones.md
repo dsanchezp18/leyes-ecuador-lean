@@ -47,3 +47,5 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-34 | CRE 151, 152 | El Art. 151 pide "ninguno de los casos de inhabilidad o incompatibilidad previstos en la Constitución". El modelo toma esas inhabilidades del Art. 152. | Abierta |
 | I-35 | CRE 153 | "Durante los siguientes dos años" se cuenta en años desde el cese, sin precisar desde qué día. El modelo usa años completos desde el cese. | Abierta |
 | I-36 | CRE 160 | Un hecho que es a la vez infracción disciplinaria y delito en misión: el texto no dice qué órgano lo juzga. El modelo da prioridad a la disciplinaria. | Abierta |
+| I-37 | CRE 180 | "Ramas académicas afines" a Derecho, para el título de los vocales del Consejo, no está definido. El modelo lo lee como título en Derecho. | Abierta |
+| I-38 | CRE 185 | "Reiteren por tres ocasiones la misma opinión" puede contar las tres sentencias o las dos reiteraciones posteriores a la primera. El modelo cuenta tres reiteraciones, así que la remisión ocurre con cuatro sentencias iguales. Esto no decide la regla: falta revisión. | Abierta |
