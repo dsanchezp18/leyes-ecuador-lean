@@ -114,7 +114,13 @@ python scripts/verificar_remisiones.py
 
 - Esto no es asesoría legal. Las reglas y las interpretaciones son del
   proyecto y no reemplazan el criterio de un abogado ni de un juez.
-- Los textos se compararon con textos consolidados privados o publicados por
-  instituciones, no con el Registro Oficial.
+- Las citas se compararon con el Registro Oficial y con el texto vigente de
+  Lexis (ver `docs/chequeos.md`). Ecuador no publica un texto consolidado
+  oficial, así que el texto vigente viene de una copia privada.
 - Solo se formalizan reglas que se pueden calcular. Los principios generales
   (Art. 1, Art. 33) quedan citados.
+
+## Licencia
+
+El código está bajo la licencia MIT (ver `LICENSE`). Los textos de las
+normas citadas son del Registro Oficial del Ecuador.
