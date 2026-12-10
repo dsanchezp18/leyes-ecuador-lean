@@ -132,12 +132,12 @@ articulo,estado,archivo,nota
 131,formalizado,Asamblea.lean,"reglamento, fuero y juicio político de otras autoridades"
 132,sin_regla,,declaración o principio
 133,formalizado,Legislacion.lean,leyes orgánicas y ordinarias
-134,pendiente,,iniciativa legislativa y porcentajes
-135,pendiente,,iniciativa exclusiva para impuestos
-136,pendiente,,requisitos formales de los proyectos
+134,formalizado,Legislacion.lean,"iniciativa, requisitos de los proyectos y dictamen de la Corte"
+135,formalizado,Legislacion.lean,"iniciativa, requisitos de los proyectos y dictamen de la Corte"
+136,formalizado,Legislacion.lean,"iniciativa, requisitos de los proyectos y dictamen de la Corte"
 137,formalizado,Legislacion.lean,
 138,formalizado,Legislacion.lean,
-139,pendiente,,plazo del dictamen de inconstitucionalidad
+139,formalizado,Legislacion.lean,"iniciativa, requisitos de los proyectos y dictamen de la Corte"
 140,formalizado,FinanzasPublicas.lean,
 141,sin_regla,,declaración o principio
 142,formalizado,FuncionEjecutiva.lean,

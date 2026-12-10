@@ -1,13 +1,14 @@
 import LeyesEcuador.Constitucion.Asamblea
 
 /-!
-# Leyes: clases, sanción y objeción (Constitución, Arts. 133, 137 y 138)
+# Leyes: clases, iniciativa, sanción y objeción (Constitución, Arts. 133 a 139)
 
 Autor: Daniel Sánchez
 
-Qué clase de ley es cada proyecto, y qué pasa con un proyecto de ley aprobado
-por la Asamblea según lo que haga el Presidente: sancionarlo, callar u
-objetarlo total o parcialmente.
+Qué clase de ley es cada proyecto, quién puede presentarlo y con qué requisitos,
+qué pasa con un proyecto de ley aprobado por la Asamblea según lo que haga el
+Presidente (sancionarlo, callar u objetarlo total o parcialmente), y qué pasa
+con un proyecto cuando la Corte Constitucional lo examina.
 
 El texto del Art. 138 es el de la enmienda publicada en el R.O.-3S. 568,
 30-V-2024. Antes de ella, ratificar el proyecto frente a una objeción parcial
@@ -147,5 +148,116 @@ example : aprobaLeyOrganica 75 151 = false := by decide
 example : aprobaLeyOrganica 76 151 = true := by decide
 example : puedeModificar .otra .partidosYElectoral = false := by decide
 example : puedeModificar .partidosYElectoral .otra = true := by decide
+
+/-! ## Arts. 134 a 136: iniciativa y requisitos de los proyectos -/
+
+/-- Art. 134, numeral 1: los asambleístas presentan proyectos "con el apoyo de
+una bancada legislativa o de al menos el cinco por ciento de los miembros de la
+Asamblea Nacional". -/
+def iniciativaAsambleista (tieneBancada : Bool) (apoyos miembros : Nat) : Bool :=
+  tieneBancada || alMenos 1 20 apoyos miembros
+
+/-- Un apoyo que llega al diez por ciento llega también al cinco por ciento. -/
+theorem diez_por_ciento_incluye_cinco (apoyos miembros : Nat)
+    (h : alMenos 1 10 apoyos miembros = true) : alMenos 1 20 apoyos miembros = true := by
+  simp only [alMenos, decide_eq_true_eq] at h ⊢
+  omega
+
+example : iniciativaAsambleista false 7 151 = false := by decide
+example : iniciativaAsambleista false 8 151 = true := by decide
+
+/-- Art. 134, numeral 5: la iniciativa ciudadana exige "el respaldo de por lo
+menos el cero punto veinticinco por ciento de las ciudadanas y ciudadanos
+inscritos en el padrón electoral nacional". Es una fracción de 1/400. -/
+def iniciativaCiudadana (respaldos padron : Nat) : Bool := alMenos 1 400 respaldos padron
+
+example : iniciativaCiudadana 32500 13000000 = true := by decide
+example : iniciativaCiudadana 32499 13000000 = false := by decide
+
+/-- Lo que puede ser materia de un proyecto. -/
+inductive MateriaProyecto where
+  /-- Crear, modificar o suprimir impuestos. -/
+  | impuestos
+  /-- Aumentar el gasto público. -/
+  | aumentoGastoPublico
+  /-- Modificar la división político administrativa del país. -/
+  | divisionPoliticoAdministrativa
+  /-- Cualquier otra materia. -/
+  | otra
+  deriving Repr, DecidableEq
+
+/-- Art. 135: "Sólo la Presidenta o Presidente de la República podrá presentar
+proyectos de ley que creen, modifiquen o supriman impuestos, aumenten el gasto
+público o modifiquen la división político administrativa del país." El artículo
+no dice "exonerar", que sí aparece en el Art. 301. -/
+def soloPresidencia : MateriaProyecto → Bool
+  | .otra => false
+  | _ => true
+
+example : soloPresidencia .impuestos = true := by decide
+example : soloPresidencia .otra = false := by decide
+
+/-- Lo que el Art. 136 exige de un proyecto. -/
+structure ProyectoLey where
+  unaSolaMateria : Bool
+  exposicionDeMotivos : Bool
+  articuladoPropuesto : Bool
+  derogacionesExpresas : Bool
+  deriving Repr
+
+/-- Art. 136: "Los proyectos de ley deberán referirse a una sola materia y serán
+presentados" a la Presidencia de la Asamblea "con la suficiente exposición de
+motivos, el articulado que se proponga y la expresión clara de los artículos que
+con la nueva ley se derogarían o se reformarían". "Si el proyecto no reúne estos
+requisitos no se tramitará." La suficiencia de la exposición se recibe como dato
+(I-31). -/
+def seTramita (p : ProyectoLey) : Bool :=
+  p.unaSolaMateria && p.exposicionDeMotivos && p.articuladoPropuesto
+    && p.derogacionesExpresas
+
+/-- Un proyecto que no dice qué artículos deroga o reforma no se tramita, aunque
+todo lo demás esté bien. -/
+theorem sin_derogaciones_no_se_tramita (p : ProyectoLey) (h : p.derogacionesExpresas = false) :
+    seTramita p = false := by
+  simp [seTramita, h]
+
+/-! ## Art. 139: dictamen de inconstitucionalidad -/
+
+/-- Art. 139: el dictamen de la Corte Constitucional "lo emitirá dentro del plazo
+de treinta días". -/
+def plazoDictamenCC : Nat := 30
+
+inductive DictamenCC where
+  | inconstitucionalidadTotal
+  | inconstitucionalidadParcial
+  | sinInconstitucionalidad
+  deriving Repr, DecidableEq
+
+inductive DestinoProyecto where
+  | archivado
+  | enmendadoPasaASancion
+  | promulgado
+  deriving Repr, DecidableEq
+
+/-- Art. 139: "Si el dictamen confirmara la inconstitucionalidad total del
+proyecto, éste será archivado, y si esta fuera parcial, la Asamblea Nacional
+realizará las enmiendas necesarias para que el proyecto pase a la sanción de la
+Presidenta o Presidente de la República. Si la Corte Constitucional dictamina que
+no hay inconstitucionalidad, la Asamblea Nacional lo promulgará y ordenará su
+publicación." -/
+def destinoTrasDictamen : DictamenCC → DestinoProyecto
+  | .inconstitucionalidadTotal => .archivado
+  | .inconstitucionalidadParcial => .enmendadoPasaASancion
+  | .sinInconstitucionalidad => .promulgado
+
+/-- Solo la inconstitucionalidad total archiva el proyecto. -/
+theorem solo_total_archiva (d : DictamenCC) (h : destinoTrasDictamen d = .archivado) :
+    d = .inconstitucionalidadTotal := by
+  cases d <;> simp_all [destinoTrasDictamen]
+
+def dictamenATiempo (dias : Nat) : Bool := dias ≤ plazoDictamenCC
+
+example : dictamenATiempo 30 = true := by decide
+example : dictamenATiempo 31 = false := by decide
 
 end LeyesEcuador.Constitucion

@@ -41,3 +41,5 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-28 | CRE 145 | El numeral 2 del Art. 145 ("aceptada por la Asamblea Nacional") no fija mayoría para aceptar la renuncia. El modelo no exige ninguna. | Abierta |
 | I-29 | CRE 146 | "Un período máximo de tres meses" se cuenta como 90 días, con la misma regla de meses de I-23. | Abierta |
 | I-30 | CRE 149, 144 | El límite de reelección del Art. 144 es para la Presidencia. El Art. 149 no lo repite, así que el modelo no lo aplica a la Vicepresidencia. | Abierta |
+| I-31 | CRE 136 | "Suficiente exposición de motivos" es un juicio que el texto no define. El modelo lo recibe como dato verdadero o falso. | Abierta |
+| I-32 | CRE 139 | El texto no dice qué pasa si la Corte Constitucional no emite el dictamen en treinta días. El modelo no decide ese caso. | Abierta |
