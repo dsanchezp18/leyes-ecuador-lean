@@ -35,6 +35,7 @@ ControlSocial.lean,87,constitucion-2008,8,sí,sí,1.0,205,205,sí,se deberá rea
 ControlSocial.lean,88,constitucion-2008,14,sí,no,1.0,205,205,sí,en cuyo caso se principalizará el correspondiente suplente hasta la finalización de ese período
 ControlSocial.lean,114,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
+Educacion.lean,19,constitucion-2008,10,sí,sí,1.0,356,356,sí,la educación superior pública será gratuita hasta el tercer nivel
 Elecciones.lean,26,constitucion-2008,18,sí,sí,1.0,143,143,sí,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
 Elecciones.lean,32,constitucion-2008,45,sí,sí,1.0,143,143,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
 Elecciones.lean,68,constitucion-2008,18,sí,sí,1.0,114,114 146 148,sí,las autoridades de elección popular podrán reelegirse por una sola vez consecutiva o no para el mismo cargo
@@ -62,6 +63,9 @@ Elecciones.lean,302,constitucion-2008,15,sí,sí,1.0,113,113,sí,sentencia conde
 Elecciones.lean,304,constitucion-2008,8,sí,sí,1.0,113,113,sí,hayan ejercido autoridad ejecutiva en gobiernos de facto
 Elecciones.lean,305,constitucion-2008,13,sí,sí,1.0,113,113 152,sí,miembros de las fuerzas armadas y de la policía nacional en servicio activo
 Elecciones.lean,330,constitucion-2008,17,sí,sí,1.0,117,117,sí,se prohíbe realizar reformas legales en materia electoral durante el año anterior a la celebración de elecciones
+EmpresasPublicas.lean,14,constitucion-2008,20,sí,sí,1.0,316,316,sí,podrá delegar la participación en los sectores estratégicos y servicios públicos a empresas mixtas en las cuales tenga m
+EmpresasPublicas.lean,23,constitucion-2008,15,sí,sí,1.0,316,316,sí,de forma excepcional delegar a la iniciativa privada y a la economía popular y solidaria
+EmpresasPublicas.lean,24,constitucion-2008,7,sí,sí,1.0,316,316,sí,en los casos que establezca la ley
 EstadoExcepcion.lean,15,constitucion-2008,17,sí,sí,1.0,164,164,sí,en caso de agresión conflicto armado internacional o interno grave conmoción interna calamidad pública o desastre natura
 EstadoExcepcion.lean,39,constitucion-2008,14,sí,sí,1.0,166,166,sí,dentro de las cuarenta y ocho horas siguientes a la firma del decreto correspondiente
 EstadoExcepcion.lean,43,constitucion-2008,33,sí,sí,1.0,166,166,sí,el decreto de estado de excepción tendrá vigencia hasta un plazo máximo de sesenta días si las causas que lo motivaron p
@@ -86,6 +90,7 @@ FinanzasPublicas.lean,156,constitucion-2008,22,sí,sí,1.0,295,295,sí,las obser
 FinanzasPublicas.lean,181,constitucion-2008,24,sí,sí,1.0,298,298,sí,destinadas a los gobiernos autónomos descentralizados al sector salud al sector educación a la educación superior y a la
 FinanzasPublicas.lean,183,constitucion-2008,6,sí,sí,1.0,298,298,sí,se prohíbe crear otras preasignaciones presupuestarias
 FinanzasPublicas.lean,207,constitucion-2008,40,sí,sí,1.0,301,301,sí,sólo por iniciativa de la función ejecutiva y mediante ley sancionada por la asamblea nacional se podrá establecer modif
+FinanzasPublicas.lean,228,constitucion-2008,13,sí,sí,1.0,296,296,sí,presentará cada semestre a la asamblea nacional el informe sobre la ejecución presupuestaria
 FuerzasArmadas.lean,22,constitucion-2008,41,sí,sí,1.0,160,160,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función judicial en el
 FuerzasArmadas.lean,25,constitucion-2008,7,sí,sí,1.0,160,160,sí,los órganos competentes establecidos en la ley
 FuerzasArmadas.lean,41,constitucion-2008,14,sí,sí,1.0,162,162,sí,las fuerzas armadas sólo podrán participar en actividades económicas relacionadas con la defensa nacional
@@ -205,6 +210,10 @@ ServicioPublico.lean,15,constitucion-2008,19,sí,sí,1.0,230,230,sí,desempeñar
 ServicioPublico.lean,29,constitucion-2008,10,sí,sí,1.0,231,231,sí,quienes incumplan este deber no podrán posesionarse en sus cargos
 ServicioPublico.lean,34,constitucion-2008,24,sí,sí,1.0,231,231,sí,la falta de presentación de la declaración al término de las funciones o la inconsistencia no justificada entre las decl
 ServicioPublico.lean,45,constitucion-2008,42,sí,sí,1.0,232,232,sí,no podrán ser funcionarias ni funcionarios ni miembros de organismos directivos de entidades que ejerzan la potestad est
+ServicioPublico.lean,60,constitucion-2008,22,sí,sí,1.0,225,225,sí,el sector público comprende 1 los organismos y dependencias de las funciones ejecutiva legislativa judicial electoral y 
+ServicioPublico.lean,62,constitucion-2008,8,sí,sí,1.0,225,225,sí,las entidades que integran el régimen autónomo descentralizado
+ServicioPublico.lean,63,constitucion-2008,11,sí,sí,1.0,225,225,sí,los organismos y entidades creados por la constitución o la ley
+ServicioPublico.lean,63,constitucion-2008,12,sí,sí,1.0,225,225,sí,las personas jurídicas creadas por acto normativo de los gobiernos autónomos descentralizados
 Territorio.lean,15,constitucion-2008,14,sí,sí,1.0,243,243,sí,dos o más regiones provincias cantones o parroquias contiguas podrán agruparse y formar mancomunidades
 Territorio.lean,22,constitucion-2008,41,sí,sí,1.0,244,244,sí,dos o más provincias con continuidad territorial superficie regional mayor a veinte mil kilómetros cuadrados y un número
 Territorio.lean,40,constitucion-2008,6,sí,sí,1.0,251,251,sí,por un período de cuatro años

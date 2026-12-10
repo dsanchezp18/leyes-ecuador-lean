@@ -1,7 +1,7 @@
 import LeyesEcuador.Constitucion.Asamblea
 
 /-!
-# Finanzas públicas (Constitución, Arts. 140, 286, 290, 295, 298 y 301)
+# Finanzas públicas (Constitución, Arts. 140, 286, 290, 295, 296, 298 y 301)
 
 Autor: Daniel Sánchez
 
@@ -222,5 +222,21 @@ theorem impuesto_requiere_ejecutivo :
 theorem ordenanza_tasa_no_impuesto :
     instrumentoValido .impuesto .actoNormativoCompetente = false ∧
       instrumentoValido .tasa .actoNormativoCompetente = true := ⟨rfl, rfl⟩
+
+/-! ## Art. 296: informes semestrales de ejecución presupuestaria -/
+
+/-- Art. 296: la Función Ejecutiva "presentará cada semestre a la Asamblea Nacional el
+informe sobre la ejecución presupuestaria". Un semestre son seis meses (I-45). -/
+def mesesPorSemestre : Nat := 6
+
+def informesSemestralesAlAnio : Nat := 12 / mesesPorSemestre
+
+theorem dos_informes_al_anio : informesSemestralesAlAnio = 2 := rfl
+
+/-- Un informe presentado a más de seis meses del anterior llega tarde. -/
+def informeAlDia (mesesDesdeElUltimo : Nat) : Bool := mesesDesdeElUltimo ≤ mesesPorSemestre
+
+example : informeAlDia 6 = true := by decide
+example : informeAlDia 7 = false := by decide
 
 end LeyesEcuador.Constitucion

@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Servicio público (Constitución, Arts. 230 a 232)
+# Servicio público (Constitución, Arts. 225 y 230 a 232)
 
 Autor: Daniel Sánchez
 
@@ -54,5 +54,23 @@ a quien los tenga. -/
 theorem control_sin_intereses (t r : Bool) (h : puedeSerFuncionarioDeControl t r = true) :
     t = false ∧ r = false := by
   cases t <;> cases r <;> simp_all [puedeSerFuncionarioDeControl]
+
+/-! ## Art. 225: sector público -/
+
+/-- Art. 225: "El sector público comprende: 1. Los organismos y dependencias de las
+funciones Ejecutiva, Legislativa, Judicial, Electoral y de Transparencia y Control
+Social." Y también "Las entidades que integran el régimen autónomo descentralizado",
+"Los organismos y entidades creados por la Constitución o la ley" y "Las personas
+jurídicas creadas por acto normativo de los gobiernos autónomos descentralizados".
+Basta una de las cuatro categorías. -/
+def esSectorPublico (funcionDelEstado regimenAutonomo creadaPorLey personaDeGAD : Bool) : Bool :=
+  funcionDelEstado || regimenAutonomo || creadaPorLey || personaDeGAD
+
+/-- Una persona jurídica creada por un gobierno autónomo descentralizado es sector público
+aunque no sea de ninguna función ni de un régimen autónomo. -/
+theorem persona_de_gad_es_sector_publico :
+    esSectorPublico false false false true = true := rfl
+
+example : esSectorPublico false false false false = false := by decide
 
 end LeyesEcuador.Constitucion

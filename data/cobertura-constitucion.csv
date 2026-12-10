@@ -217,13 +217,13 @@ articulo,estado,archivo,nota
 216,formalizado,FuncionJudicial.lean,Defensoría del Pueblo: requisitos de juez nacional y trayectoria
 217,sin_regla,,declaración o principio
 218,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
-219,pendiente,,funciones del Consejo Nacional Electoral
+219,sin_regla,,lista de funciones del CNE sin cifra; la regla de elección y renovación está en el Art. 218 (Elecciones.lean)
 220,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 221,sin_regla,,declaración o principio
 222,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 223,sin_regla,,declaración o principio
 224,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
-225,pendiente,,lista cerrada del sector público
+225,formalizado,ServicioPublico.lean,sector público: cuatro categorías
 226,sin_regla,,declaración o principio
 227,sin_regla,,declaración o principio
 228,sin_regla,,declaración o principio
@@ -294,7 +294,7 @@ articulo,estado,archivo,nota
 293,sin_regla,,declaración o principio
 294,sin_regla,,declaración o principio
 295,formalizado,FinanzasPublicas.lean,
-296,pendiente,,informe semestral de ejecución presupuestaria
+296,formalizado,FinanzasPublicas.lean,informes semestrales de ejecución presupuestaria
 297,sin_regla,,declaración o principio
 298,formalizado,FinanzasPublicas.lean,
 299,sin_regla,,declaración o principio
@@ -314,7 +314,7 @@ articulo,estado,archivo,nota
 313,sin_regla,,declaración o principio
 314,sin_regla,,declaración o principio
 315,sin_regla,,declaración o principio
-316,pendiente,,mayoría accionaria en empresas mixtas
+316,formalizado,EmpresasPublicas.lean,empresas mixtas con mayoría accionaria y delegación privada
 317,sin_regla,,declaración o principio
 318,sin_regla,,declaración o principio
 319,sin_regla,,declaración o principio
@@ -354,7 +354,7 @@ articulo,estado,archivo,nota
 353,sin_regla,,declaración o principio
 354,sin_regla,,declaración o principio
 355,sin_regla,,declaración o principio
-356,pendiente,,gratuidad de la educación superior hasta el tercer nivel
+356,formalizado,Educacion.lean,gratuidad hasta el tercer nivel
 357,sin_regla,,declaración o principio
 358,sin_regla,,declaración o principio
 359,sin_regla,,declaración o principio
