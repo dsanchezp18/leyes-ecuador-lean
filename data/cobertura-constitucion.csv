@@ -216,13 +216,13 @@ articulo,estado,archivo,nota
 215,sin_regla,,declaración o principio
 216,pendiente,,requisitos del Defensor del Pueblo
 217,sin_regla,,declaración o principio
-218,pendiente,,"Consejo Nacional Electoral: cinco consejeros, seis años"
+218,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 219,pendiente,,funciones del Consejo Nacional Electoral
-220,pendiente,,"Tribunal Contencioso Electoral: cinco miembros, seis años"
+220,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 221,sin_regla,,declaración o principio
-222,pendiente,,enjuiciamiento político y plazos
+222,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 223,sin_regla,,declaración o principio
-224,pendiente,,designación de consejeros electorales
+224,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 225,pendiente,,lista cerrada del sector público
 226,sin_regla,,declaración o principio
 227,sin_regla,,declaración o principio

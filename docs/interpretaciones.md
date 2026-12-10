@@ -37,3 +37,4 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-24 | CRE 77.9 | La clase del delito (prisión o reclusión) se decide por el máximo de la pena del tipo penal, con la regla del COIP, Art. 541.4: más de cinco años es reclusión. | Abierta |
 | I-25 | CRE 122 | Los cuatro vocales de la directiva deben salir de bancadas distintas. El texto no dice cómo se llena la directiva si hay menos de cuatro bancadas; el modelo lo trata como imposible (`puedeLlenarVocales`). | Abierta |
 | I-26 | CRE 133 | El texto fija la mayoría de las leyes orgánicas (absoluta) pero no la de las leyes ordinarias. El modelo no codifica la mayoría de las ordinarias. | Abierta |
+| I-27 | CRE 222, 224 | El Art. 222 excluye a la Función Legislativa de designar reemplazos, pero no dice quién los designa. El modelo supone que el Consejo de Participación los designa por el procedimiento del Art. 224. | Abierta |
