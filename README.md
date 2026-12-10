@@ -50,8 +50,8 @@ LeyesEcuador/
 ├── Constitucion/
 │   ├── Jerarquia.lean              Arts. 424, 425
 │   ├── DerechosPoliticos.lean      Art. 62
-│   ├── FuncionEjecutiva.lean       Arts. 142, 144
-│   ├── Asamblea.lean               Arts. 118, 119, 121 a 124, 126, 128, 129, 130, 131, 148
+│   ├── FuncionEjecutiva.lean       Arts. 142, 144, 146, 149
+│   ├── Asamblea.lean               Arts. 118, 119, 121 a 124, 126, 128, 129, 130, 131, 145, 148, 150
 │   ├── Participacion.lean          Arts. 103, 104, 441, 442, 444
 │   ├── Elecciones.lean             Arts. 105, 106, 114, 143, 218, 220, 222, 224
 │   ├── Legislacion.lean            Arts. 133, 137, 138
@@ -105,7 +105,7 @@ python scripts/verificar_remisiones.py
 
 | Norma | Formalizado | Citado sin regla |
 |-------|-------------|------------------|
-| Constitución | 6 (inciso 3), 7, 8, 46.2, 62, 77.1 (flagrancia), 77.9, 103, 104 (incisos 3 y 5), 105, 106 (plazos y mayorías), 114 (inciso 1), 118 (numerales 1 y 2), 119, 120.1 (fecha de posesión), 121 a 124 (directiva, sesiones, bancadas), 126 (reglamento), 128 (fuero), 129 (mayorías), 130 (mayoría y plazo), 131 (juicio político), 133 (leyes orgánicas), 137 (plazo de objeción), 138, 218, 220, 222, 224 (CNE y TCE), 140, 142, 143 (incisos 2 y 3), 144, 148 (plazo), 164 (causales), 166 (notificación y plazos), 179 (integración y período), 182 (integración y períodos), 183, 196 (requisitos y período), 200 (requisitos y período), 271, 286, 290 (numerales 1 y 3), 295, 298, 301, 326.2, 326.3, 328 (inembargabilidad, utilidades), 424, 425, 432 (inciso 1), 433, 441, 442 (iniciativa y referéndum), 444 | 33 |
+| Constitución | 6 (inciso 3), 7, 8, 46.2, 62, 77.1 (flagrancia), 77.9, 103, 104 (incisos 3 y 5), 105, 106 (plazos y mayorías), 114 (inciso 1), 118 (numerales 1 y 2), 119, 120.1 (fecha de posesión), 121 a 124 (directiva, sesiones, bancadas), 126 (reglamento), 128 (fuero), 129 (mayorías), 130 (mayoría y plazo), 131 (juicio político), 133 (leyes orgánicas), 137 (plazo de objeción), 138, 140, 142, 143 (incisos 2 y 3), 144, 145, 146, 148 (plazo), 149, 150, 218, 220, 222, 224 (CNE y TCE), 164 (causales), 166 (notificación y plazos), 179 (integración y período), 182 (integración y períodos), 183, 196 (requisitos y período), 200 (requisitos y período), 271, 286, 290 (numerales 1 y 3), 295, 298, 301, 326.2, 326.3, 328 (inembargabilidad, utilidades), 424, 425, 432 (inciso 1), 433, 441, 442 (iniciativa y referéndum), 444 | 33 |
 | Código del Trabajo | 4, 7, 15, 47 (inciso 1), 55 (numerales 1, 2, 4), 69, 97, 111, 113 (inciso 1), 134, 136, 185 (inciso 1), 188 (incisos 1 a 4) | |
 
 El estado de cada artículo de la Constitución (1 a 444) está en

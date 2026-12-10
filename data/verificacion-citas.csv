@@ -20,6 +20,9 @@ Asamblea.lean,284,constitucion-2008,22,sí,sí,1.0,128,128,sí,requerirá autori
 Asamblea.lean,304,constitucion-2008,54,sí,sí,1.0,131,131,sí,para proceder a su censura y destitución se requerirá el voto favorable de la mayoría absoluta de los miembros de la asa
 Asamblea.lean,313,constitucion-2008,11,sí,sí,1.0,131,131,sí,a solicitud de al menos una cuarta parte de sus miembros
 Asamblea.lean,318,constitucion-2008,13,sí,sí,1.0,131,131,sí,durante el ejercicio de su cargo y hasta un año después de terminado
+Asamblea.lean,366,constitucion-2008,11,sí,sí,1.0,130 145,145,sí,con los votos de las dos terceras partes de sus integrantes
+Asamblea.lean,389,constitucion-2008,36,sí,sí,1.0,150,150,sí,en caso de falta definitiva de la vicepresidenta o vicepresidente de la república la asamblea nacional con el voto confo
+Asamblea.lean,394,constitucion-2008,26,sí,sí,1.0,150,150,sí,si la asamblea nacional omite pronunciarse en el plazo de treinta días de notificada la petición se entenderá elegida la
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 Elecciones.lean,26,constitucion-2008,18,sí,sí,1.0,143,143,sí,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
 Elecciones.lean,32,constitucion-2008,45,sí,sí,1.0,143,143,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
@@ -60,8 +63,12 @@ FinanzasPublicas.lean,156,constitucion-2008,22,sí,sí,1.0,295,295,sí,las obser
 FinanzasPublicas.lean,181,constitucion-2008,24,sí,sí,1.0,298,298,sí,destinadas a los gobiernos autónomos descentralizados al sector salud al sector educación a la educación superior y a la
 FinanzasPublicas.lean,183,constitucion-2008,6,sí,sí,1.0,298,298,sí,se prohíbe crear otras preasignaciones presupuestarias
 FinanzasPublicas.lean,207,constitucion-2008,40,sí,sí,1.0,301,301,sí,sólo por iniciativa de la función ejecutiva y mediante ley sancionada por la asamblea nacional se podrá establecer modif
-FuncionEjecutiva.lean,28,constitucion-2008,50,sí,sí,1.0,142,142,sí,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
-FuncionEjecutiva.lean,37,constitucion-2008,21,sí,sí,1.0,144,144,sí,la presidenta o presidente de la república permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola ve
+FuncionEjecutiva.lean,29,constitucion-2008,50,sí,sí,1.0,142,142,sí,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
+FuncionEjecutiva.lean,38,constitucion-2008,21,sí,sí,1.0,144,144,sí,la presidenta o presidente de la república permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola ve
+FuncionEjecutiva.lean,63,constitucion-2008,33,sí,sí,1.0,146,146 148,sí,se considerará ausencia temporal la enfermedad u otra circunstancia de fuerza mayor que le impida ejercer su función dur
+FuncionEjecutiva.lean,84,constitucion-2008,29,sí,sí,1.0,146,146 148,sí,en el caso de que faltare un año o menos la presidenta o presidente de la asamblea nacional asumirá la presidencia de la
+FuncionEjecutiva.lean,86,constitucion-2008,8,sí,sí,1.0,146,146 148,sí,en el término de cuarenta y ocho horas
+FuncionEjecutiva.lean,102,constitucion-2008,28,sí,sí,1.0,149,149,sí,cumplirá los mismos requisitos estará sujeto a las mismas inhabilidades y prohibiciones establecidas para la presidenta 
 FuncionJudicial.lean,24,constitucion-2008,16,sí,no,1.0,77,77,sí,no podrá mantenerse a la persona detenida sin formula de juicio por más de veinticuatro horas
 FuncionJudicial.lean,42,constitucion-2008,29,sí,sí,1.0,77,77,sí,la prisión preventiva no podrá exceder de seis meses en las causas por delitos sancionados con prisión ni de un año en l
 FuncionJudicial.lean,50,constitucion-2008,13,sí,sí,1.0,77,77,sí,si se exceden estos plazos la orden de prisión preventiva quedará sin efecto

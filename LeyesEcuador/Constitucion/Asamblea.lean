@@ -2,7 +2,7 @@ import LeyesEcuador.Basico
 import LeyesEcuador.Constitucion.FuncionEjecutiva
 
 /-!
-# Asamblea Nacional (Constitución, Arts. 118, 119, 121 a 124, 126, 128, 129, 130, 131 y 148)
+# Asamblea Nacional (Constitución, Arts. 118, 119, 121 a 124, 126, 128, 129, 130, 131, 145, 148 y 150)
 
 Autor: Daniel Sánchez
 
@@ -344,5 +344,74 @@ example : votosParaCensurar .otro 75 151 = false := by decide
 example : votosParaCensurar .otro 76 151 = true := by decide
 example : juzgablePorCese false 365 = true := by decide
 example : juzgablePorCese false 366 = false := by decide
+
+/-! ## Arts. 145 y 150: vacantes de la Presidencia y de la Vicepresidencia -/
+
+/-- Art. 145: las causas por las que la Presidencia queda vacante. -/
+inductive CausaVacante where
+  /-- Por terminación del período presidencial. -/
+  | terminacionPeriodo
+  /-- Por renuncia voluntaria aceptada por la Asamblea Nacional. -/
+  | renuncia
+  /-- Por destitución, de acuerdo a lo dispuesto en la Constitución. -/
+  | destitucion
+  /-- Por incapacidad física o mental permanente. -/
+  | incapacidad
+  /-- Por abandono del cargo. -/
+  | abandono
+  /-- Por revocatoria del mandato. -/
+  | revocatoria
+  deriving Repr, DecidableEq
+
+/-- Art. 145, numerales 4 y 5: la incapacidad y el abandono se declaran "con los
+votos de las dos terceras partes de sus integrantes". La destitución remite al
+Art. 130, que también exige dos tercios. -/
+def requiereDosTercios : CausaVacante → Bool
+  | .incapacidad => true
+  | .abandono => true
+  | .destitucion => true
+  | _ => false
+
+/-- Una declaración de vacante es válida si, cuando la causa lo exige, reúne dos
+tercios. La renuncia no fija mayoría (I-28). -/
+def declaracionValida (c : CausaVacante) (votos miembros : Nat) : Bool :=
+  !requiereDosTercios c || alMenos 2 3 votos miembros
+
+/-- Dos tercios bastan para cualquier causa que exige dos tercios. -/
+theorem dos_tercios_basta_para_vacante (c : CausaVacante) (votos miembros : Nat)
+    (h : alMenos 2 3 votos miembros = true) : declaracionValida c votos miembros = true := by
+  simp [declaracionValida, h]
+
+example : declaracionValida .incapacidad 100 151 = false := by decide
+example : declaracionValida .incapacidad 101 151 = true := by decide
+example : declaracionValida .abandono 100 151 = false := by decide
+
+/-- Art. 150: "En caso de falta definitiva de la Vicepresidenta o Vicepresidente de
+la República, la Asamblea Nacional, con el voto conforme de la mayoría de sus
+integrantes, elegirá su reemplazo de una terna presentada por la Presidencia". -/
+def eligeVicepresidenciaPorVoto (votos miembros : Nat) : Bool := mayoriaAbsoluta votos miembros
+
+/-- Art. 150: "Si la Asamblea Nacional omite pronunciarse en el plazo de treinta
+días de notificada la petición, se entenderá elegida la primera persona que
+conforme la terna." -/
+def plazoTerna : Nat := 30
+
+/-- La primera persona de la terna queda elegida por silencio: no hubo votación
+y pasaron más de treinta días desde la notificación. -/
+def elegidaPrimeraPorSilencio (dias : Nat) (huboVotacion : Bool) : Bool :=
+  !huboVotacion && plazoTerna < dias
+
+/-- Antes de treinta días el silencio no elige a nadie. -/
+theorem sin_silencio_antes_del_plazo (dias : Nat) (h : dias ≤ 30) (hv : Bool) :
+    elegidaPrimeraPorSilencio dias hv = false := by
+  unfold elegidaPrimeraPorSilencio plazoTerna
+  cases hv <;> simp <;> omega
+
+/-- Si la Asamblea votó, el silencio no cuenta: la elección es la de la votación. -/
+theorem votacion_impide_silencio (dias : Nat) : elegidaPrimeraPorSilencio dias true = false := by
+  simp [elegidaPrimeraPorSilencio]
+
+example : elegidaPrimeraPorSilencio 31 false = true := by decide
+example : eligeVicepresidenciaPorVoto 76 151 = true := by decide
 
 end LeyesEcuador.Constitucion

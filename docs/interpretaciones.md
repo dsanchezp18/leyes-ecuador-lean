@@ -38,3 +38,6 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-25 | CRE 122 | Los cuatro vocales de la directiva deben salir de bancadas distintas. El texto no dice cómo se llena la directiva si hay menos de cuatro bancadas; el modelo lo trata como imposible (`puedeLlenarVocales`). | Abierta |
 | I-26 | CRE 133 | El texto fija la mayoría de las leyes orgánicas (absoluta) pero no la de las leyes ordinarias. El modelo no codifica la mayoría de las ordinarias. | Abierta |
 | I-27 | CRE 222, 224 | El Art. 222 excluye a la Función Legislativa de designar reemplazos, pero no dice quién los designa. El modelo supone que el Consejo de Participación los designa por el procedimiento del Art. 224. | Abierta |
+| I-28 | CRE 145 | El numeral 2 del Art. 145 ("aceptada por la Asamblea Nacional") no fija mayoría para aceptar la renuncia. El modelo no exige ninguna. | Abierta |
+| I-29 | CRE 146 | "Un período máximo de tres meses" se cuenta como 90 días, con la misma regla de meses de I-23. | Abierta |
+| I-30 | CRE 149, 144 | El límite de reelección del Art. 144 es para la Presidencia. El Art. 149 no lo repite, así que el modelo no lo aplica a la Vicepresidencia. | Abierta |

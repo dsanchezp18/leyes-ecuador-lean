@@ -143,12 +143,12 @@ articulo,estado,archivo,nota
 142,formalizado,FuncionEjecutiva.lean,
 143,formalizado,Elecciones.lean,
 144,formalizado,FuncionEjecutiva.lean,
-145,pendiente,,causales de cesación del Presidente
-146,pendiente,,ausencia temporal y plazos
+145,formalizado,Asamblea.lean,vacantes de la Presidencia y reemplazo de la Vicepresidencia
+146,formalizado,FuncionEjecutiva.lean,ausencias y reemplazos; requisitos de la Vicepresidencia
 147,pendiente,,atribuciones del Presidente
 148,formalizado,Asamblea.lean,
-149,pendiente,,requisitos del Vicepresidente
-150,pendiente,,ausencia del Vicepresidente y plazos
+149,formalizado,FuncionEjecutiva.lean,ausencias y reemplazos; requisitos de la Vicepresidencia
+150,formalizado,Asamblea.lean,vacantes de la Presidencia y reemplazo de la Vicepresidencia
 151,pendiente,,nombramiento y remoción de ministros
 152,pendiente,,"inhabilidades para ministros, parentesco"
 153,pendiente,,cesación de funcionarios de nivel superior
