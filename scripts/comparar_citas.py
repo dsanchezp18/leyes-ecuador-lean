@@ -8,6 +8,10 @@
 #          2024-05-30) y el texto original del Registro Oficial. Una cita que
 #          solo está en el original quedó desactualizada por una reforma.
 #          Las citas con "[...]" se parten en fragmentos y se busca cada uno.
+#          También comprueba que la cita esté en el artículo que nombra el
+#          comentario donde aparece ("Art. 7, numeral 2:" o "Arts. 442 y
+#          444"); si el comentario no nombra ninguno, cuentan los que nombra
+#          el encabezado del archivo.
 #          La comparación es por palabras: se ignoran mayúsculas, puntuación,
 #          saltos de línea, guiones de corte de palabra, pies de página y las
 #          notas de reforma entre paréntesis.
@@ -48,6 +52,34 @@ def to_words(text: str) -> str:
     return " ".join(re.findall(r"[0-9a-záéíóúñü]+", text))
 
 
+def split_articles(text: str) -> dict[int, str]:
+    """Texto de cada artículo, en palabras, por su número. Un encabezado
+    "Art. N.-" cuenta solo si N sigue al anterior (con saltos de hasta cinco,
+    o repetido): las notas de Lexis copian artículos de otras normas, y el
+    Régimen de Transición de la Constitución vuelve a numerar desde 1. Lo
+    demás queda dentro del artículo en curso."""
+    parts = re.split(r"\bArt\. (\d+)\.\s?-", text)
+    articles: dict[int, str] = {}
+    current = 0
+    for heading, body in zip(parts[1::2], parts[2::2], strict=True):
+        number = int(heading)
+        if current <= number <= current + 5:
+            current = number
+        else:
+            body = f"Art. {heading}.- {body}"
+        articles[current] = articles.get(current, "") + " " + to_words(body)
+    return articles
+
+
+def cited_articles(text: str) -> set[int]:
+    """Números de artículo que nombra un comentario ("Art. 7.2" cuenta 7)."""
+    numbers = set()
+    listings = re.findall(r"Arts?\.\s*((?:\d+(?:\.\d+)?(?:,\s*|\s+y\s+)?)+)", text)
+    for listing in listings:
+        numbers |= {int(n) for n in re.findall(r"(\d+)(?:\.\d+)?", listing)}
+    return numbers
+
+
 # %% 1. Read inputs
 # Del texto consolidado se quitan los pies de página y las notas de reforma
 # que Lexis intercala entre paréntesis ("(Reformado por ... R.O. 181-S)"),
@@ -83,16 +115,23 @@ for norm, file_name in current_files.items():
         flags=re.DOTALL,
     )
     base = (text_dir / f"{norm}.txt").read_text(encoding="utf-8")
-    sources[norm] = {"vigente": to_words(current), "original": to_words(base)}
+    sources[norm] = {
+        "vigente": to_words(current),
+        "original": to_words(base),
+        "articulos": split_articles(current),
+    }
 
 # %% 2. Collect the quotes in the Lean comments
 quotes = []
 for folder, norm in lean_dirs.items():
     for lean_path in sorted((project_root / "LeyesEcuador" / folder).glob("*.lean")):
         source = lean_path.read_text(encoding="utf-8")
+        header = re.search(r"/-!.*?-/", source, flags=re.DOTALL)
+        header_articles = cited_articles(header.group(0)) if header else set()
         for comment in re.finditer(r"/-.*?-/", source, flags=re.DOTALL):
             start_line = source[: comment.start()].count("\n") + 1
             body = comment.group(0)
+            claimed = cited_articles(body) or header_articles
 
             # Bloques de líneas que empiezan con "> ", y frases entre comillas.
             blocks = re.finditer(r"(?:^> .*\n?)+", body, flags=re.MULTILINE)
@@ -103,11 +142,11 @@ for folder, norm in lean_dirs.items():
                 for fragment in re.split(r"\[\.\.\.\]|\[…\]", text):
                     words = to_words(fragment)
                     if len(words.split()) >= min_words:
-                        quotes.append((lean_path.name, line, norm, words))
+                        quotes.append((lean_path.name, line, norm, words, claimed))
 
 # %% 3. Find each quote in the current and original texts
 rows = []
-for file_name, line, folder_norm, words in quotes:
+for file_name, line, folder_norm, words, claimed in quotes:
     # Un archivo del Código del Trabajo también cita la Constitución (Art.
     # 328 en Remuneraciones.lean): la cita se atribuye a la norma donde
     # aparece, empezando por la de su carpeta.
@@ -125,6 +164,15 @@ for file_name, line, folder_norm, words in quotes:
     tokens = words.split()
     spans = [" ".join(tokens[i : i + 5]) for i in range(len(tokens) - 4)]
     current = sources[norm]["vigente"]
+
+    # Artículos del texto vigente que contienen la cita. Una cita que empieza
+    # con el encabezado ("Art. 62.- Las personas...") se busca sin él.
+    body_words = re.sub(r"^art \d+ ", "", words)
+    found = sorted(
+        number
+        for number, text in sources[norm]["articulos"].items()
+        if body_words in text
+    )
     rows.append(
         {
             "archivo": file_name,
@@ -136,6 +184,9 @@ for file_name, line, folder_norm, words in quotes:
             "coincidencia_vigente": round(
                 sum(span in current for span in spans) / len(spans), 2
             ),
+            "articulos_citados": " ".join(map(str, sorted(claimed))),
+            "articulo_encontrado": " ".join(map(str, found)),
+            "en_articulo_citado": "sí" if set(found) & claimed else "no",
             "cita": words[:120],
         }
     )
@@ -147,8 +198,10 @@ with output_path.open("w", newline="", encoding="utf-8") as handle:
     writer.writerows(rows)
 
 logger.info(
-    "%d citas, %d en el texto vigente, %d solo en el original",
+    "%d citas, %d en el texto vigente, %d solo en el original, "
+    "%d fuera del artículo que nombra el comentario",
     len(rows),
     sum(r["en_vigente"] == "sí" for r in rows),
     sum(r["en_vigente"] == "no" and r["en_original"] == "sí" for r in rows),
+    sum(r["en_articulo_citado"] == "no" for r in rows),
 )

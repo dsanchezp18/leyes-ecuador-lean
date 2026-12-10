@@ -11,6 +11,7 @@ import LeyesEcuador.Constitucion.EstadoExcepcion
 import LeyesEcuador.Constitucion.Organismos
 import LeyesEcuador.Constitucion.Nacionalidad
 import LeyesEcuador.Constitucion.FinanzasPublicas
+import LeyesEcuador.Constitucion.FuncionJudicial
 import LeyesEcuador.Acuerdos.SalarioBasico
 import LeyesEcuador.CodigoTrabajo.Principios
 import LeyesEcuador.CodigoTrabajo.Contratos

@@ -1,0 +1,190 @@
+import LeyesEcuador.Constitucion.Organismos
+
+/-!
+# Función Judicial (Constitución, Arts. 77, 179, 182, 183, 196 y 200)
+
+Autor: Daniel Sánchez
+
+Los plazos de la detención en flagrancia y de la prisión preventiva, la
+integración de la Corte Nacional de Justicia y del Consejo de la Judicatura,
+y los requisitos y períodos de jueces nacionales, Fiscal General y notarios.
+
+El Art. 179 rige con el texto aprobado en el referéndum del 7-V-2011
+(R.O.-S. 490, 13-VII-2011). En 2008 el Consejo tenía nueve vocales, que no
+podían ser reelegidos; el texto de 2011 tiene cinco delegados y ya no
+prohíbe la reelección. El mismo referéndum sustituyó el Art. 77.1 (el plazo
+de veinticuatro horas no cambió) y agregó al Art. 77.9 la suspensión del
+plazo cuando la persona procesada demora el juicio.
+-/
+
+namespace LeyesEcuador.Constitucion
+
+/-! ## Art. 77: detención y prisión preventiva -/
+
+/-- Art. 77, numeral 1: en los delitos flagrantes "no podrá mantenerse a la
+persona detenida sin formula de juicio por más de veinticuatro horas". -/
+def detencionFlagranteValida (horas : Nat) : Bool := horas ≤ 24
+
+/-- Las dos clases de delito del Art. 77.9. El Código Orgánico Integral
+Penal ya no usa esta división; su Art. 541, numeral 4 (texto de 2014), la
+traduce: son de reclusión los delitos con pena privativa de libertad de más
+de cinco años, y de prisión los demás. -/
+inductive ClaseDelito where
+  | prision
+  | reclusion
+  deriving Repr, DecidableEq
+
+/-- La clase según la pena máxima en meses, con la regla del COIP. Se usa el
+máximo de la pena del delito (I-24). -/
+def claseSegunPena (penaMaximaMeses : Nat) : ClaseDelito :=
+  if 60 < penaMaximaMeses then .reclusion else .prision
+
+/-- Art. 77, numeral 9: "la prisión preventiva no podrá exceder de seis meses
+en las causas por delitos sancionados con prisión, ni de un año en los casos
+de delitos sancionados con reclusión". Seis meses se cuentan como 180 días y
+un año como 365 (I-23). -/
+def limitePrisionPreventiva : ClaseDelito → Nat
+  | .prision => 180
+  | .reclusion => 365
+
+/-- Art. 77, numeral 9: "Si se exceden estos plazos, la orden de prisión
+preventiva quedará sin efecto." El plazo "se suspenderá ipso jure" mientras
+la persona procesada demora su juzgamiento: esos días no cuentan.
+`diasPreso` cuenta desde que se hizo efectiva la orden. -/
+def prisionCaducada (c : ClaseDelito) (diasPreso diasDemoraProcesado : Nat) : Bool :=
+  limitePrisionPreventiva c < diasPreso - diasDemoraProcesado
+
+/-- Sin demoras del procesado, nadie pasa más de un año en prisión
+preventiva: al día 366 la orden caducó, sea cual sea el delito. -/
+theorem a_lo_sumo_un_anio (c : ClaseDelito) (dias : Nat) (h : 365 < dias) :
+    prisionCaducada c dias 0 = true := by
+  unfold prisionCaducada
+  cases c <;> exact decide_eq_true (by simp [limitePrisionPreventiva]; omega)
+
+/-- La demora del procesado alarga el plazo exactamente en los días que
+duró, ni uno más. -/
+theorem demora_alarga_lo_justo (c : ClaseDelito) (dias demora : Nat) :
+    prisionCaducada c (dias + demora) demora = prisionCaducada c dias 0 := by
+  simp [prisionCaducada]
+
+/-- Un delito con pena máxima de cinco años es de prisión: la orden caduca a
+los seis meses. Con un mes más de pena, al año. -/
+example : limitePrisionPreventiva (claseSegunPena 60) = 180 := by decide
+example : limitePrisionPreventiva (claseSegunPena 61) = 365 := by decide
+
+/-! ## Arts. 179 y 182: Consejo de la Judicatura y Corte Nacional de Justicia -/
+
+/-- Art. 179: "El Consejo de la Judicatura se integrará por 5 delegados y sus
+respectivos suplentes", elegidos de ternas enviadas por cinco autoridades. -/
+inductive ProponenteConsejo where
+  | presidenteCorteNacional
+  | fiscalGeneral
+  | defensorPublico
+  | funcionEjecutiva
+  | asambleaNacional
+  deriving Repr, DecidableEq
+
+def proponentesConsejo : List ProponenteConsejo :=
+  [.presidenteCorteNacional, .fiscalGeneral, .defensorPublico, .funcionEjecutiva,
+    .asambleaNacional]
+
+def delegadosConsejo : Nat := 5
+
+/-- Un delegado por cada autoridad que envía terna. -/
+theorem un_delegado_por_proponente : proponentesConsejo.length = delegadosConsejo := rfl
+
+/-- Art. 179: los miembros "durarán en el ejercicio de sus funciones 6
+años". -/
+def aniosConsejo : Nat := 6
+
+/-- Art. 182: "La Corte Nacional de Justicia estará integrada por juezas y
+jueces en el número de veinte y uno", designados "para un periodo de nueve
+años; no podrán ser reelectos y se renovarán por tercios cada tres años". -/
+def juecesCorteNacional : Nat := 21
+
+def aniosCorteNacional : Nat := 9
+
+/-- Siete jueces nacionales cambian en cada renovación. -/
+theorem siete_por_renovacion : juecesCorteNacional / 3 = 7 := rfl
+
+/-- La Corte Nacional y la Corte Constitucional (Art. 432) se renuevan con el
+mismo esquema: períodos de nueve años y un tercio cada tres años. -/
+theorem mismo_esquema_que_corte_constitucional :
+    aniosCorteNacional = aniosPeriodoCorte ∧ juecesCorteNacional % 3 = miembrosCorte % 3 :=
+  ⟨rfl, rfl⟩
+
+/-- Art. 182: la presidencia de la Corte Nacional "durará en sus funciones
+tres años", lo mismo que separa dos renovaciones. -/
+def aniosPresidenciaCorteNacional : Nat := 3
+
+theorem presidencia_entre_renovaciones :
+    aniosPresidenciaCorteNacional = aniosEntreRenovaciones := rfl
+
+/-! ## Arts. 183, 196 y 200: requisitos y períodos -/
+
+/-- Lo que los Arts. 183, 196 y 200 necesitan saber de una abogada o un
+abogado. Los años de ejercicio cuentan la abogacía, la judicatura y la
+docencia universitaria en ciencias jurídicas; los de materia penal y los de
+abogacía son parte de ellos. -/
+structure Abogado where
+  ecuatoriano : Bool
+  enGoceDerechosPoliticos : Bool
+  tituloTercerNivelDerecho : Bool
+  aniosEjercicio : Nat
+  aniosEjercicioPenal : Nat
+  aniosAbogacia : Nat
+  probidadNotoria : Bool
+  conocimientosGestion : Bool := false
+  deriving Repr
+
+/-- Art. 183: ser ecuatoriano "y hallarse en goce de los derechos políticos",
+título en Derecho y haber ejercido "con probidad notoria la profesión de
+abogada o abogado, la judicatura o la docencia universitaria en ciencias
+jurídicas, por un lapso mínimo de diez años". -/
+def cumpleArt183 (a : Abogado) : Bool :=
+  a.ecuatoriano && a.enGoceDerechosPoliticos && a.tituloTercerNivelDerecho
+    && a.probidadNotoria && 10 ≤ a.aniosEjercicio
+
+/-- Art. 196: lo mismo, más "conocimientos en gestión administrativa", con
+los diez años "en materia penal". -/
+def cumpleArt196 (a : Abogado) : Bool :=
+  a.ecuatoriano && a.enGoceDerechosPoliticos && a.tituloTercerNivelDerecho
+    && a.conocimientosGestion && a.probidadNotoria && 10 ≤ a.aniosEjercicioPenal
+
+/-- Art. 200: "Para ser notaria o notario se requerirá tener título de tercer
+nivel en Derecho legalmente reconocido en el país, y haber ejercido con
+probidad notoria la profesión de abogada o abogado por un lapso no menor de
+tres años." -/
+def cumpleArt200 (a : Abogado) : Bool :=
+  a.tituloTercerNivelDerecho && a.probidadNotoria && 3 ≤ a.aniosAbogacia
+
+/-- Quien puede ser Fiscal General puede ser juez nacional: los diez años en
+materia penal son diez años de ejercicio. -/
+theorem fiscal_puede_ser_juez (a : Abogado) (hp : a.aniosEjercicioPenal ≤ a.aniosEjercicio)
+    (h : cumpleArt196 a = true) : cumpleArt183 a = true := by
+  simp only [cumpleArt196, cumpleArt183, Bool.and_eq_true, decide_eq_true_eq] at h ⊢
+  obtain ⟨⟨⟨⟨⟨h1, h2⟩, h3⟩, _⟩, h5⟩, h6⟩ := h
+  exact ⟨⟨⟨⟨h1, h2⟩, h3⟩, h5⟩, by omega⟩
+
+/-- El Art. 200 no pide la nacionalidad ecuatoriana ni los derechos
+políticos: una abogada extranjera con título reconocido y tres años de
+ejercicio cumple los requisitos constitucionales para ser notaria. -/
+example :
+    cumpleArt200 ⟨false, false, true, 3, 0, 3, true, false⟩ = true ∧
+      cumpleArt183 ⟨false, false, true, 3, 0, 3, true, false⟩ = false := by
+  decide
+
+/-- Art. 196: el Fiscal General "desempeñará sus funciones durante seis años
+y no podrá ser reelegido". Art. 200: los notarios "permanecerán en sus
+funciones seis años y podrán ser reelegidos por una sola vez". -/
+def aniosFiscalGeneral : Nat := 6
+
+def aniosMaximosNotario : Nat := 6 * 2
+
+/-- Un notario puede estar más tiempo en el cargo que un juez de la Corte
+Nacional (nueve años, sin reelección) o el Fiscal General. -/
+theorem notario_mas_que_juez :
+    aniosCorteNacional < aniosMaximosNotario ∧ aniosFiscalGeneral < aniosMaximosNotario := by
+  decide
+
+end LeyesEcuador.Constitucion

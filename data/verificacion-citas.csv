@@ -1,119 +1,132 @@
-archivo,linea,norma,palabras,en_vigente,en_original,coincidencia_vigente,cita
-Asamblea.lean,45,constitucion-2008,21,sí,sí,1.0,la función legislativa se ejerce por la asamblea nacional que se integrará por asambleístas elegidos para un periodo de 
-Asamblea.lean,52,constitucion-2008,6,sí,sí,1.0,quince asambleístas elegidos en circunscripción nacional
-Asamblea.lean,58,constitucion-2008,31,sí,sí,1.0,dos asambleístas elegidos por cada provincia y uno más por cada doscientos mil habitantes o fracción que supere los cien
-Asamblea.lean,109,constitucion-2008,30,sí,sí,1.0,para ser asambleísta se requerirá tener nacionalidad ecuatoriana haber cumplido dieciocho años de edad al momento de la 
-Asamblea.lean,129,constitucion-2008,11,sí,sí,1.0,a solicitud de al menos una tercera parte de sus miembros
-Asamblea.lean,133,constitucion-2008,24,sí,sí,1.0,para proceder a la censura y destitución se requerirá el voto favorable de las dos terceras partes de los miembros de la
-Asamblea.lean,151,constitucion-2008,11,sí,sí,1.0,el voto favorable de las dos terceras partes de los miembros
-Asamblea.lean,157,constitucion-2008,17,sí,sí,1.0,esta facultad podrá ser ejercida por una sola vez en los tres primeros años de su mandato
-DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
-Elecciones.lean,25,constitucion-2008,18,sí,sí,1.0,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
-Elecciones.lean,31,constitucion-2008,45,sí,sí,1.0,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
-Elecciones.lean,67,constitucion-2008,18,sí,sí,1.0,las autoridades de elección popular podrán reelegirse por una sola vez consecutiva o no para el mismo cargo
-Elecciones.lean,78,constitucion-2008,22,sí,sí,1.0,podrá presentarse una vez cumplido el primero y antes del último año del periodo para el que fue electa la autoridad cue
-Elecciones.lean,89,constitucion-2008,16,sí,sí,1.0,un número no inferior al diez por ciento de personas inscritas en el registro electoral correspondiente
-Elecciones.lean,90,constitucion-2008,14,sí,sí,1.0,un número no inferior al quince por ciento de inscritos en el registro electoral
-Elecciones.lean,100,constitucion-2008,17,sí,sí,1.0,durante el periodo de gestión de una autoridad podrá realizarse sólo un proceso de revocatoria del mandato
-Elecciones.lean,117,constitucion-2008,46,sí,sí,1.0,para la aprobación de un asunto propuesto a referéndum consulta popular o revocatoria del mandato se requerirá la mayorí
-Elecciones.lean,143,constitucion-2008,23,sí,sí,1.0,convocará en el plazo de quince días a referéndum consulta popular o revocatoria del mandato que deberá efectuarse en lo
-EstadoExcepcion.lean,15,constitucion-2008,17,sí,sí,1.0,en caso de agresión conflicto armado internacional o interno grave conmoción interna calamidad pública o desastre natura
-EstadoExcepcion.lean,39,constitucion-2008,14,sí,sí,1.0,dentro de las cuarenta y ocho horas siguientes a la firma del decreto correspondiente
-EstadoExcepcion.lean,43,constitucion-2008,33,sí,sí,1.0,el decreto de estado de excepción tendrá vigencia hasta un plazo máximo de sesenta días si las causas que lo motivaron p
-EstadoExcepcion.lean,55,constitucion-2008,19,sí,sí,1.0,si el presidente no renueva el decreto de estado de excepción o no lo notifica éste se entenderá caducado
-FinanzasPublicas.lean,27,constitucion-2008,8,sí,sí,1.0,los egresos permanentes se financiarán con ingresos permanentes
-FinanzasPublicas.lean,31,constitucion-2008,21,sí,sí,1.0,los egresos permanentes para salud educación y justicia serán prioritarios y de manera excepcional podrán ser financiado
-FinanzasPublicas.lean,55,constitucion-2008,19,sí,sí,1.0,se recurrirá al endeudamiento público solo cuando los ingresos fiscales y los recursos provenientes de cooperación inter
-FinanzasPublicas.lean,70,constitucion-2008,20,sí,sí,1.0,con endeudamiento público se financiarán exclusivamente programas y proyectos de inversión para infraestructura o que te
-FinanzasPublicas.lean,82,constitucion-2008,28,sí,sí,1.0,mientras se discuta un proyecto calificado de urgente la presidenta o presidente de la república no podrá enviar otro sa
-FinanzasPublicas.lean,88,constitucion-2008,13,sí,sí,1.0,dentro de un plazo máximo de treinta días a partir de su recepción
-FinanzasPublicas.lean,97,constitucion-2008,22,sí,sí,1.0,durante los primeros noventa días de su gestión y en los años siguientes sesenta días antes del inicio del año fiscal re
-FinanzasPublicas.lean,104,constitucion-2008,5,sí,sí,1.0,en los treinta días siguientes
-FinanzasPublicas.lean,105,constitucion-2008,6,sí,sí,1.0,en el plazo de diez días
-FinanzasPublicas.lean,106,constitucion-2008,5,sí,sí,1.0,en los diez días siguientes
-FinanzasPublicas.lean,113,constitucion-2008,11,sí,sí,1.0,tendrá lugar el veinticuatro de mayo del año de su elección
-FinanzasPublicas.lean,118,constitucion-2008,23,sí,sí,1.0,hasta que se apruebe el presupuesto del año en que se posesiona la presidenta o presidente de la república regirá el pre
-FinanzasPublicas.lean,139,constitucion-2008,23,sí,sí,1.0,si transcurrido este plazo la asamblea nacional no se pronuncia entrarán en vigencia la proforma y la programación elabo
-FinanzasPublicas.lean,141,constitucion-2008,35,sí,sí,1.0,podrá ratificar sus observaciones en un solo debate con el voto de dos tercios de sus integrantes de lo contrario entrar
-FinanzasPublicas.lean,156,constitucion-2008,22,sí,sí,1.0,las observaciones de la asamblea nacional serán sólo por sectores de ingresos y gastos sin alterar el monto global de la
-FinanzasPublicas.lean,181,constitucion-2008,24,sí,sí,1.0,destinadas a los gobiernos autónomos descentralizados al sector salud al sector educación a la educación superior y a la
-FinanzasPublicas.lean,183,constitucion-2008,6,sí,sí,1.0,se prohíbe crear otras preasignaciones presupuestarias
-FinanzasPublicas.lean,207,constitucion-2008,40,sí,sí,1.0,sólo por iniciativa de la función ejecutiva y mediante ley sancionada por la asamblea nacional se podrá establecer modif
-FuncionEjecutiva.lean,28,constitucion-2008,50,sí,sí,1.0,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
-FuncionEjecutiva.lean,37,constitucion-2008,21,sí,sí,1.0,la presidenta o presidente de la república permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola ve
-Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
-Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
-Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico
-Jerarquia.lean,112,constitucion-2008,5,sí,sí,1.0,sobre cualquier otra norma jurídica
-Jerarquia.lean,113,constitucion-2008,9,sí,sí,1.0,en caso de conflicto entre normas de distinta jerarquía
-Jerarquia.lean,113,constitucion-2008,10,sí,sí,1.0,lo resolverán mediante la aplicación de la norma jerárquica superior
-Legislacion.lean,19,constitucion-2008,34,sí,sí,1.0,sancionado el proyecto de ley o de no haber objeciones dentro del plazo de treinta días posteriores a su recepción por p
-Legislacion.lean,31,constitucion-2008,57,sí,sí,1.0,si la presidenta o presidente de la república objeta totalmente el proyecto de ley la asamblea podrá volver a considerar
-Legislacion.lean,49,constitucion-2008,19,sí,sí,1.0,allanarse a ella y enmendar el proyecto con el voto favorable de la mayoría de asistentes a la sesión
-Legislacion.lean,52,constitucion-2008,12,sí,no,1.0,ratificar el proyecto inicialmente aprobado con el voto de su mayoría absoluta
-Legislacion.lean,67,constitucion-2008,15,sí,sí,1.0,dentro del plazo de treinta días contados a partir de la fecha de su entrega
-Legislacion.lean,68,constitucion-2008,19,sí,sí,1.0,si la asamblea no considera la objeción en el plazo señalado se entenderá que se ha allanado a ésta
-Nacionalidad.lean,43,constitucion-2008,23,sí,sí,1.0,las personas nacidas en el extranjero de madre o padre nacidos en el ecuador y sus descendientes hasta el tercer grado d
-Nacionalidad.lean,54,constitucion-2008,13,sí,sí,1.0,son ecuatorianas y ecuatorianos por nacimiento 1 las personas nacidas en el ecuador
-Nacionalidad.lean,55,constitucion-2008,20,sí,sí,1.0,3 las personas pertenecientes a comunidades pueblos o nacionalidades reconocidos por el ecuador con presencia en las zon
-Nacionalidad.lean,61,constitucion-2008,5,sí,sí,1.0,mientras no expresen voluntad contraria
-Nacionalidad.lean,62,constitucion-2008,6,sí,sí,1.0,mientras aquéllas sean menores de edad
-Nacionalidad.lean,63,constitucion-2008,5,sí,sí,1.0,si no expresan voluntad contraria
-Nacionalidad.lean,64,constitucion-2008,11,sí,sí,1.0,la nacionalidad ecuatoriana adquirida por naturalización se perderá por renuncia expresa
-Nacionalidad.lean,76,constitucion-2008,16,sí,sí,1.0,no se perderá por el matrimonio o su disolución ni por la adquisición de otra nacionalidad
-Nacionalidad.lean,78,constitucion-2008,10,sí,sí,1.0,no estarán obligados a renunciar a su nacionalidad de origen
-Organismos.lean,27,constitucion-2008,38,sí,sí,1.0,los gobiernos autónomos descentralizados participarán de al menos el quince por ciento de ingresos permanentes y de un m
-Organismos.lean,52,constitucion-2008,8,sí,sí,1.0,la corte constitucional estará integrada por nueve miembros
-Organismos.lean,55,constitucion-2008,20,sí,sí,1.0,desempeñarán sus cargos por un periodo de nueve años sin reelección inmediata y serán renovados por tercios cada tres añ
-Organismos.lean,98,constitucion-2008,19,sí,sí,1.0,no pertenecer ni haber pertenecido en los últimos diez años a la directiva de ningún partido o movimiento político
-Organismos.lean,104,constitucion-2008,6,sí,sí,1.0,en ejercicio de sus derechos políticos
-Organismos.lean,105,constitucion-2008,12,sí,sí,1.0,tener título de tercer nivel en derecho legalmente reconocido en el país
-Organismos.lean,106,constitucion-2008,7,sí,sí,1.0,por un lapso mínimo de diez años
-Participacion.lean,40,constitucion-2008,24,sí,sí,1.0,un número no inferior al cero punto veinte y cinco por ciento de las personas inscritas en el registro electoral de la j
-Participacion.lean,43,constitucion-2008,21,sí,sí,1.0,cuando sea de carácter local el respaldo será de un número no inferior al diez por ciento del correspondiente registro e
-Participacion.lean,46,constitucion-2008,24,sí,sí,1.0,a solicitud de la ciudadanía con el respaldo de al menos el uno por ciento de ciudadanas y ciudadanos inscritos en el re
-Participacion.lean,48,constitucion-2008,21,sí,sí,1.0,por la ciudadanía con el respaldo de al menos el ocho por ciento de las personas inscritas en el registro electoral
-Participacion.lean,50,constitucion-2008,13,sí,sí,1.0,por el doce por ciento de las personas inscritas en el registro electoral
-Participacion.lean,103,constitucion-2008,29,sí,sí,1.0,para la presentación de propuestas de reforma constitucional se requerirá el respaldo de un número no inferior al uno po
-Participacion.lean,113,constitucion-2008,17,sí,sí,1.0,sin necesidad de presentar el ocho por ciento de respaldo de los inscritos en el registro electoral
-Participacion.lean,123,constitucion-2008,11,sí,sí,1.0,con la decisión de las tres cuartas partes de sus integrantes
-Participacion.lean,126,constitucion-2008,15,sí,sí,1.0,un número no inferior a la tercera parte de los miembros de la asamblea nacional
-Participacion.lean,127,constitucion-2008,19,sí,sí,1.0,sólo se aprobará si obtiene el respaldo de las dos terceras partes de los miembros de la asamblea nacional
-Participacion.lean,134,constitucion-2008,13,sí,sí,1.0,mediante resolución aprobada por la mayoría de los integrantes de la asamblea nacional
-Participacion.lean,138,constitucion-2008,8,sí,sí,1.0,las dos terceras partes de la asamblea nacional
-Participacion.lean,149,constitucion-2008,8,sí,sí,1.0,la mitad más uno de los votos válidos
-Trabajo.lean,9,constitucion-2008,9,sí,sí,1.0,el trabajo es un derecho y un deber social
-Trabajo.lean,18,constitucion-2008,19,sí,sí,1.0,se prohíbe el trabajo de menores de quince años y se implementarán políticas de erradicación progresiva del trabajo infa
-Trabajo.lean,25,constitucion-2008,13,sí,sí,1.0,los derechos laborales son irrenunciables e intangibles será nula toda estipulación en contrario
-Trabajo.lean,46,constitucion-2008,29,sí,sí,1.0,en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contractuales en materia laboral estas se
-Trabajo.lean,90,constitucion-2008,10,sí,sí,1.0,será inembargable salvo para el pago de pensiones por alimentos
-Trabajo.lean,96,constitucion-2008,22,sí,sí,1.0,las personas trabajadoras del sector privado tienen derecho a participar de las utilidades líquidas de las empresas de a
-Trabajo.lean,96,constitucion-2008,16,sí,sí,1.0,en las empresas en las cuales el estado tenga participación mayoritaria no habrá pago de utilidades
-Contratos.lean,11,codigo-trabajo,70,sí,no,1.0,en todo contrato de plazo indefinido cuando se celebre por primera vez podrá señalarse un tiempo de prueba de duración m
-Contratos.lean,11,codigo-trabajo,62,sí,no,1.0,el empleador no podrá mantener simultáneamente trabajadores con período a prueba por un número que exceda al quince por 
-Jornada.lean,13,codigo-trabajo,26,sí,sí,1.0,la jornada máxima de trabajo será de ocho horas diarias de manera que no exceda de cuarenta horas semanales salvo dispos
-Jornada.lean,20,codigo-trabajo,17,sí,sí,1.0,las horas suplementarias no podrán exceder de cuatro en un día ni de doce en la semana
-Jornada.lean,37,codigo-trabajo,7,sí,sí,1.0,durante el día o hasta las 24h00
-Jornada.lean,39,codigo-trabajo,6,sí,sí,1.0,entre las 24h00 y las 06h00
-Jornada.lean,49,codigo-trabajo,20,sí,sí,1.0,el trabajo que se ejecutare el sábado o el domingo deberá ser pagado con el ciento por ciento de recargo
-Jornada.lean,54,codigo-trabajo,10,sí,sí,1.0,la remuneración que corresponda a la hora de trabajo diurno
-Menores.lean,17,codigo-trabajo,35,sí,no,1.0,prohíbese toda clase de trabajo por cuenta ajena a los niños niñas y adolescentes menores de quince años el empleador qu
-Menores.lean,40,codigo-trabajo,22,sí,no,1.0,el trabajo de los adolescentes que han cumplido quince años no podrá exceder de seis horas diarias y de treinta horas se
-Principios.lean,33,codigo-trabajo,15,sí,sí,1.0,irrenunciabilidad de derechos los derechos del trabajador son irrenunciables será nula toda estipulación en contrario
-Principios.lean,46,codigo-trabajo,36,sí,sí,1.0,aplicación favorable al trabajador en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contra
-Remuneraciones.lean,19,codigo-trabajo,19,sí,sí,1.0,el empleador o empresa reconocerá en beneficio de sus trabajadores el quince por ciento 15 de las utilidades líquidas
-Remuneraciones.lean,24,codigo-trabajo,19,sí,sí,1.0,se dividirá para los trabajadores de la empresa sin consideración a las remuneraciones recibidas por cada uno de ellos
-Remuneraciones.lean,29,codigo-trabajo,6,sí,sí,1.0,en proporción a sus cargas familiares
-Remuneraciones.lean,44,codigo-trabajo,19,sí,sí,1.0,quienes no hubieren trabajado durante el año completo recibirán por tales participaciones la parte proporcional al tiemp
-Remuneraciones.lean,48,codigo-trabajo,20,sí,sí,1.0,cónyuge o conviviente en unión de hecho los hijos menores de dieciocho años y los hijos minusválidos de cualquier edad
-Remuneraciones.lean,85,constitucion-2008,16,sí,sí,1.0,en las empresas en las cuales el estado tenga participación mayoritaria no habrá pago de utilidades
-Remuneraciones.lean,93,codigo-trabajo,27,sí,no,1.0,los trabajadores tienen derecho a que sus empleadores les paguen mensualmente la parte proporcional a la doceava parte d
-Remuneraciones.lean,99,codigo-trabajo,26,sí,no,1.0,a pedido escrito de la trabajadora o el trabajador este valor podrá recibirse de forma acumulada hasta el veinte y cuatr
-Remuneraciones.lean,114,codigo-trabajo,19,sí,no,1.0,una bonificación mensual equivalente a la doceava parte de la remuneración básica mínima unificada para los trabajadores
-Terminacion.lean,17,codigo-trabajo,10,sí,sí,1.0,la fracción de un año se considerará como año completo
-Terminacion.lean,23,codigo-trabajo,49,sí,sí,1.0,hasta tres años de servicio con el valor correspondiente a tres meses de remuneración y de más de tres años con el valor
-Terminacion.lean,31,codigo-trabajo,22,sí,sí,1.0,el cálculo de estas indemnizaciones se hará en base de la remuneración que hubiere estado percibiendo el trabajador al m
-Terminacion.lean,65,codigo-trabajo,32,sí,sí,1.0,el empleador bonificará al trabajador con el veinticinco por ciento del equivalente a la última remuneración mensual por
-Terminacion.lean,95,codigo-trabajo,17,sí,sí,1.0,sin perjuicio de pagar las bonificaciones a las que se alude en el caso del artículo 185
-Vacaciones.lean,8,codigo-trabajo,57,sí,sí,1.0,todo trabajador tendrá derecho a gozar anualmente de un período ininterrumpido de quince días de descanso incluidos los 
-Vacaciones.lean,8,codigo-trabajo,55,sí,sí,1.0,los trabajadores menores de dieciséis años tendrán derecho a veinte días de vacaciones y los mayores de dieciséis y meno
+archivo,linea,norma,palabras,en_vigente,en_original,coincidencia_vigente,articulos_citados,articulo_encontrado,en_articulo_citado,cita
+Asamblea.lean,45,constitucion-2008,21,sí,sí,1.0,118,118,sí,la función legislativa se ejerce por la asamblea nacional que se integrará por asambleístas elegidos para un periodo de 
+Asamblea.lean,52,constitucion-2008,6,sí,sí,1.0,118,118,sí,quince asambleístas elegidos en circunscripción nacional
+Asamblea.lean,58,constitucion-2008,31,sí,sí,1.0,118,118,sí,dos asambleístas elegidos por cada provincia y uno más por cada doscientos mil habitantes o fracción que supere los cien
+Asamblea.lean,109,constitucion-2008,30,sí,sí,1.0,119,119,sí,para ser asambleísta se requerirá tener nacionalidad ecuatoriana haber cumplido dieciocho años de edad al momento de la 
+Asamblea.lean,129,constitucion-2008,11,sí,sí,1.0,129,129,sí,a solicitud de al menos una tercera parte de sus miembros
+Asamblea.lean,133,constitucion-2008,24,sí,sí,1.0,129,129,sí,para proceder a la censura y destitución se requerirá el voto favorable de las dos terceras partes de los miembros de la
+Asamblea.lean,151,constitucion-2008,11,sí,sí,1.0,130,129 130 146 148,sí,el voto favorable de las dos terceras partes de los miembros
+Asamblea.lean,157,constitucion-2008,17,sí,sí,1.0,148,148,sí,esta facultad podrá ser ejercida por una sola vez en los tres primeros años de su mandato
+DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
+Elecciones.lean,25,constitucion-2008,18,sí,sí,1.0,143,143,sí,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
+Elecciones.lean,31,constitucion-2008,45,sí,sí,1.0,143,143,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
+Elecciones.lean,67,constitucion-2008,18,sí,sí,1.0,114,114 146 148,sí,las autoridades de elección popular podrán reelegirse por una sola vez consecutiva o no para el mismo cargo
+Elecciones.lean,78,constitucion-2008,22,sí,sí,1.0,105,105,sí,podrá presentarse una vez cumplido el primero y antes del último año del periodo para el que fue electa la autoridad cue
+Elecciones.lean,89,constitucion-2008,16,sí,sí,1.0,105,105,sí,un número no inferior al diez por ciento de personas inscritas en el registro electoral correspondiente
+Elecciones.lean,90,constitucion-2008,14,sí,sí,1.0,105,105,sí,un número no inferior al quince por ciento de inscritos en el registro electoral
+Elecciones.lean,100,constitucion-2008,17,sí,sí,1.0,105,105,sí,durante el periodo de gestión de una autoridad podrá realizarse sólo un proceso de revocatoria del mandato
+Elecciones.lean,117,constitucion-2008,46,sí,sí,1.0,106,106,sí,para la aprobación de un asunto propuesto a referéndum consulta popular o revocatoria del mandato se requerirá la mayorí
+Elecciones.lean,143,constitucion-2008,23,sí,sí,1.0,106,106,sí,convocará en el plazo de quince días a referéndum consulta popular o revocatoria del mandato que deberá efectuarse en lo
+EstadoExcepcion.lean,15,constitucion-2008,17,sí,sí,1.0,164,164,sí,en caso de agresión conflicto armado internacional o interno grave conmoción interna calamidad pública o desastre natura
+EstadoExcepcion.lean,39,constitucion-2008,14,sí,sí,1.0,166,166,sí,dentro de las cuarenta y ocho horas siguientes a la firma del decreto correspondiente
+EstadoExcepcion.lean,43,constitucion-2008,33,sí,sí,1.0,166,166,sí,el decreto de estado de excepción tendrá vigencia hasta un plazo máximo de sesenta días si las causas que lo motivaron p
+EstadoExcepcion.lean,55,constitucion-2008,19,sí,sí,1.0,164 166,166,sí,si el presidente no renueva el decreto de estado de excepción o no lo notifica éste se entenderá caducado
+FinanzasPublicas.lean,27,constitucion-2008,8,sí,sí,1.0,286,286,sí,los egresos permanentes se financiarán con ingresos permanentes
+FinanzasPublicas.lean,31,constitucion-2008,21,sí,sí,1.0,286,286,sí,los egresos permanentes para salud educación y justicia serán prioritarios y de manera excepcional podrán ser financiado
+FinanzasPublicas.lean,55,constitucion-2008,19,sí,sí,1.0,290,290,sí,se recurrirá al endeudamiento público solo cuando los ingresos fiscales y los recursos provenientes de cooperación inter
+FinanzasPublicas.lean,70,constitucion-2008,20,sí,sí,1.0,290,290,sí,con endeudamiento público se financiarán exclusivamente programas y proyectos de inversión para infraestructura o que te
+FinanzasPublicas.lean,82,constitucion-2008,28,sí,sí,1.0,140,140,sí,mientras se discuta un proyecto calificado de urgente la presidenta o presidente de la república no podrá enviar otro sa
+FinanzasPublicas.lean,88,constitucion-2008,13,sí,sí,1.0,140,140,sí,dentro de un plazo máximo de treinta días a partir de su recepción
+FinanzasPublicas.lean,97,constitucion-2008,22,sí,sí,1.0,295,295,sí,durante los primeros noventa días de su gestión y en los años siguientes sesenta días antes del inicio del año fiscal re
+FinanzasPublicas.lean,104,constitucion-2008,5,sí,sí,1.0,295,295 441,sí,en los treinta días siguientes
+FinanzasPublicas.lean,105,constitucion-2008,6,sí,sí,1.0,295,295,sí,en el plazo de diez días
+FinanzasPublicas.lean,106,constitucion-2008,5,sí,sí,1.0,295,295,sí,en los diez días siguientes
+FinanzasPublicas.lean,113,constitucion-2008,11,sí,sí,1.0,120,120,sí,tendrá lugar el veinticuatro de mayo del año de su elección
+FinanzasPublicas.lean,118,constitucion-2008,23,sí,sí,1.0,148 295,295,sí,hasta que se apruebe el presupuesto del año en que se posesiona la presidenta o presidente de la república regirá el pre
+FinanzasPublicas.lean,139,constitucion-2008,23,sí,sí,1.0,295,295,sí,si transcurrido este plazo la asamblea nacional no se pronuncia entrarán en vigencia la proforma y la programación elabo
+FinanzasPublicas.lean,141,constitucion-2008,35,sí,sí,1.0,295,295,sí,podrá ratificar sus observaciones en un solo debate con el voto de dos tercios de sus integrantes de lo contrario entrar
+FinanzasPublicas.lean,156,constitucion-2008,22,sí,sí,1.0,295,295,sí,las observaciones de la asamblea nacional serán sólo por sectores de ingresos y gastos sin alterar el monto global de la
+FinanzasPublicas.lean,181,constitucion-2008,24,sí,sí,1.0,298,298,sí,destinadas a los gobiernos autónomos descentralizados al sector salud al sector educación a la educación superior y a la
+FinanzasPublicas.lean,183,constitucion-2008,6,sí,sí,1.0,298,298,sí,se prohíbe crear otras preasignaciones presupuestarias
+FinanzasPublicas.lean,207,constitucion-2008,40,sí,sí,1.0,301,301,sí,sólo por iniciativa de la función ejecutiva y mediante ley sancionada por la asamblea nacional se podrá establecer modif
+FuncionEjecutiva.lean,28,constitucion-2008,50,sí,sí,1.0,142,142,sí,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
+FuncionEjecutiva.lean,37,constitucion-2008,21,sí,sí,1.0,144,144,sí,la presidenta o presidente de la república permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola ve
+FuncionJudicial.lean,23,constitucion-2008,16,sí,no,1.0,77,77,sí,no podrá mantenerse a la persona detenida sin formula de juicio por más de veinticuatro horas
+FuncionJudicial.lean,41,constitucion-2008,29,sí,sí,1.0,77,77,sí,la prisión preventiva no podrá exceder de seis meses en las causas por delitos sancionados con prisión ni de un año en l
+FuncionJudicial.lean,49,constitucion-2008,13,sí,sí,1.0,77,77,sí,si se exceden estos plazos la orden de prisión preventiva quedará sin efecto
+FuncionJudicial.lean,76,constitucion-2008,14,sí,no,1.0,179,179,sí,el consejo de la judicatura se integrará por 5 delegados y sus respectivos suplentes
+FuncionJudicial.lean,95,constitucion-2008,9,sí,no,1.0,179,179,sí,durarán en el ejercicio de sus funciones 6 años
+FuncionJudicial.lean,99,constitucion-2008,18,sí,sí,1.0,182,182,sí,la corte nacional de justicia estará integrada por juezas y jueces en el número de veinte y uno
+FuncionJudicial.lean,100,constitucion-2008,18,sí,sí,1.0,182,182,sí,para un periodo de nueve años no podrán ser reelectos y se renovarán por tercios cada tres años
+FuncionJudicial.lean,115,constitucion-2008,6,sí,sí,1.0,182,182,sí,durará en sus funciones tres años
+FuncionJudicial.lean,139,constitucion-2008,8,sí,sí,1.0,183,183,sí,y hallarse en goce de los derechos políticos
+FuncionJudicial.lean,140,constitucion-2008,25,sí,sí,1.0,183,183 220 433,sí,con probidad notoria la profesión de abogada o abogado la judicatura o la docencia universitaria en ciencias jurídicas p
+FuncionJudicial.lean,153,constitucion-2008,39,sí,sí,1.0,200,200,sí,para ser notaria o notario se requerirá tener título de tercer nivel en derecho legalmente reconocido en el país y haber
+FuncionJudicial.lean,176,constitucion-2008,11,sí,sí,1.0,196 200,192 196,sí,desempeñará sus funciones durante seis años y no podrá ser reelegido
+FuncionJudicial.lean,177,constitucion-2008,14,sí,sí,1.0,196 200,200,sí,permanecerán en sus funciones seis años y podrán ser reelegidos por una sola vez
+Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,424 425,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
+Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
+Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico
+Jerarquia.lean,112,constitucion-2008,5,sí,sí,1.0,424 425,424,sí,sobre cualquier otra norma jurídica
+Jerarquia.lean,113,constitucion-2008,9,sí,sí,1.0,424 425,425,sí,en caso de conflicto entre normas de distinta jerarquía
+Jerarquia.lean,113,constitucion-2008,10,sí,sí,1.0,424 425,425,sí,lo resolverán mediante la aplicación de la norma jerárquica superior
+Legislacion.lean,19,constitucion-2008,34,sí,sí,1.0,137,137,sí,sancionado el proyecto de ley o de no haber objeciones dentro del plazo de treinta días posteriores a su recepción por p
+Legislacion.lean,31,constitucion-2008,57,sí,sí,1.0,138,138,sí,si la presidenta o presidente de la república objeta totalmente el proyecto de ley la asamblea podrá volver a considerar
+Legislacion.lean,49,constitucion-2008,19,sí,sí,1.0,137 138,138,sí,allanarse a ella y enmendar el proyecto con el voto favorable de la mayoría de asistentes a la sesión
+Legislacion.lean,52,constitucion-2008,12,sí,no,1.0,137 138,138,sí,ratificar el proyecto inicialmente aprobado con el voto de su mayoría absoluta
+Legislacion.lean,67,constitucion-2008,15,sí,sí,1.0,138,138,sí,dentro del plazo de treinta días contados a partir de la fecha de su entrega
+Legislacion.lean,68,constitucion-2008,19,sí,sí,1.0,138,138,sí,si la asamblea no considera la objeción en el plazo señalado se entenderá que se ha allanado a ésta
+Nacionalidad.lean,43,constitucion-2008,23,sí,sí,1.0,7,7,sí,las personas nacidas en el extranjero de madre o padre nacidos en el ecuador y sus descendientes hasta el tercer grado d
+Nacionalidad.lean,54,constitucion-2008,13,sí,sí,1.0,7,7,sí,son ecuatorianas y ecuatorianos por nacimiento 1 las personas nacidas en el ecuador
+Nacionalidad.lean,55,constitucion-2008,20,sí,sí,1.0,7,7,sí,3 las personas pertenecientes a comunidades pueblos o nacionalidades reconocidos por el ecuador con presencia en las zon
+Nacionalidad.lean,61,constitucion-2008,5,sí,sí,1.0,8,8,sí,mientras no expresen voluntad contraria
+Nacionalidad.lean,62,constitucion-2008,6,sí,sí,1.0,8,8,sí,mientras aquéllas sean menores de edad
+Nacionalidad.lean,63,constitucion-2008,5,sí,sí,1.0,8,8,sí,si no expresan voluntad contraria
+Nacionalidad.lean,64,constitucion-2008,11,sí,sí,1.0,8,8,sí,la nacionalidad ecuatoriana adquirida por naturalización se perderá por renuncia expresa
+Nacionalidad.lean,76,constitucion-2008,16,sí,sí,1.0,6 8,6,sí,no se perderá por el matrimonio o su disolución ni por la adquisición de otra nacionalidad
+Nacionalidad.lean,78,constitucion-2008,10,sí,sí,1.0,6 8,8,sí,no estarán obligados a renunciar a su nacionalidad de origen
+Organismos.lean,27,constitucion-2008,38,sí,sí,1.0,271,271,sí,los gobiernos autónomos descentralizados participarán de al menos el quince por ciento de ingresos permanentes y de un m
+Organismos.lean,52,constitucion-2008,8,sí,sí,1.0,432,432,sí,la corte constitucional estará integrada por nueve miembros
+Organismos.lean,55,constitucion-2008,20,sí,sí,1.0,432,432,sí,desempeñarán sus cargos por un periodo de nueve años sin reelección inmediata y serán renovados por tercios cada tres añ
+Organismos.lean,98,constitucion-2008,19,sí,sí,1.0,433,433,sí,no pertenecer ni haber pertenecido en los últimos diez años a la directiva de ningún partido o movimiento político
+Organismos.lean,104,constitucion-2008,6,sí,sí,1.0,433,433,sí,en ejercicio de sus derechos políticos
+Organismos.lean,105,constitucion-2008,12,sí,sí,1.0,433,180 183 192 196 200 220 433,sí,tener título de tercer nivel en derecho legalmente reconocido en el país
+Organismos.lean,106,constitucion-2008,7,sí,sí,1.0,433,180 183 192 196 220 433,sí,por un lapso mínimo de diez años
+Participacion.lean,40,constitucion-2008,24,sí,sí,1.0,103 104 441 442 444,103,sí,un número no inferior al cero punto veinte y cinco por ciento de las personas inscritas en el registro electoral de la j
+Participacion.lean,43,constitucion-2008,21,sí,sí,1.0,103 104 441 442 444,104,sí,cuando sea de carácter local el respaldo será de un número no inferior al diez por ciento del correspondiente registro e
+Participacion.lean,46,constitucion-2008,24,sí,sí,1.0,103 104 441 442 444,442,sí,a solicitud de la ciudadanía con el respaldo de al menos el uno por ciento de ciudadanas y ciudadanos inscritos en el re
+Participacion.lean,48,constitucion-2008,21,sí,sí,1.0,103 104 441 442 444,441,sí,por la ciudadanía con el respaldo de al menos el ocho por ciento de las personas inscritas en el registro electoral
+Participacion.lean,50,constitucion-2008,13,sí,sí,1.0,103 104 441 442 444,444,sí,por el doce por ciento de las personas inscritas en el registro electoral
+Participacion.lean,103,constitucion-2008,29,sí,sí,1.0,103,103,sí,para la presentación de propuestas de reforma constitucional se requerirá el respaldo de un número no inferior al uno po
+Participacion.lean,113,constitucion-2008,17,sí,sí,1.0,103 441,103,sí,sin necesidad de presentar el ocho por ciento de respaldo de los inscritos en el registro electoral
+Participacion.lean,123,constitucion-2008,11,sí,sí,1.0,104,104,sí,con la decisión de las tres cuartas partes de sus integrantes
+Participacion.lean,126,constitucion-2008,15,sí,sí,1.0,441,441,sí,un número no inferior a la tercera parte de los miembros de la asamblea nacional
+Participacion.lean,127,constitucion-2008,19,sí,sí,1.0,441,441,sí,sólo se aprobará si obtiene el respaldo de las dos terceras partes de los miembros de la asamblea nacional
+Participacion.lean,134,constitucion-2008,13,sí,sí,1.0,442,442,sí,mediante resolución aprobada por la mayoría de los integrantes de la asamblea nacional
+Participacion.lean,138,constitucion-2008,8,sí,sí,1.0,444,444,sí,las dos terceras partes de la asamblea nacional
+Participacion.lean,149,constitucion-2008,8,sí,sí,1.0,442 444,442 444,sí,la mitad más uno de los votos válidos
+Trabajo.lean,9,constitucion-2008,9,sí,sí,1.0,33 46 326 328,33,sí,el trabajo es un derecho y un deber social
+Trabajo.lean,18,constitucion-2008,19,sí,sí,1.0,46,46,sí,se prohíbe el trabajo de menores de quince años y se implementarán políticas de erradicación progresiva del trabajo infa
+Trabajo.lean,25,constitucion-2008,13,sí,sí,1.0,326,326,sí,los derechos laborales son irrenunciables e intangibles será nula toda estipulación en contrario
+Trabajo.lean,46,constitucion-2008,29,sí,sí,1.0,326,326,sí,en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contractuales en materia laboral estas se
+Trabajo.lean,90,constitucion-2008,10,sí,sí,1.0,328,328,sí,será inembargable salvo para el pago de pensiones por alimentos
+Trabajo.lean,96,constitucion-2008,22,sí,sí,1.0,328,328,sí,las personas trabajadoras del sector privado tienen derecho a participar de las utilidades líquidas de las empresas de a
+Trabajo.lean,96,constitucion-2008,16,sí,sí,1.0,328,328,sí,en las empresas en las cuales el estado tenga participación mayoritaria no habrá pago de utilidades
+Contratos.lean,11,codigo-trabajo,70,sí,no,1.0,3 15,15,sí,en todo contrato de plazo indefinido cuando se celebre por primera vez podrá señalarse un tiempo de prueba de duración m
+Contratos.lean,11,codigo-trabajo,62,sí,no,1.0,3 15,15,sí,el empleador no podrá mantener simultáneamente trabajadores con período a prueba por un número que exceda al quince por 
+Jornada.lean,13,codigo-trabajo,26,sí,sí,1.0,47,47,sí,la jornada máxima de trabajo será de ocho horas diarias de manera que no exceda de cuarenta horas semanales salvo dispos
+Jornada.lean,20,codigo-trabajo,17,sí,sí,1.0,55,55,sí,las horas suplementarias no podrán exceder de cuatro en un día ni de doce en la semana
+Jornada.lean,37,codigo-trabajo,7,sí,sí,1.0,47 55,55,sí,durante el día o hasta las 24h00
+Jornada.lean,39,codigo-trabajo,6,sí,sí,1.0,47 55,55,sí,entre las 24h00 y las 06h00
+Jornada.lean,49,codigo-trabajo,20,sí,sí,1.0,55,55,sí,el trabajo que se ejecutare el sábado o el domingo deberá ser pagado con el ciento por ciento de recargo
+Jornada.lean,54,codigo-trabajo,10,sí,sí,1.0,47 55,55,sí,la remuneración que corresponda a la hora de trabajo diurno
+Menores.lean,17,codigo-trabajo,35,sí,no,1.0,134,134,sí,prohíbese toda clase de trabajo por cuenta ajena a los niños niñas y adolescentes menores de quince años el empleador qu
+Menores.lean,40,codigo-trabajo,22,sí,no,1.0,136,136,sí,el trabajo de los adolescentes que han cumplido quince años no podrá exceder de seis horas diarias y de treinta horas se
+Principios.lean,33,codigo-trabajo,15,sí,sí,1.0,4,4,sí,irrenunciabilidad de derechos los derechos del trabajador son irrenunciables será nula toda estipulación en contrario
+Principios.lean,46,codigo-trabajo,36,sí,sí,1.0,7 326,7,sí,aplicación favorable al trabajador en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contra
+Remuneraciones.lean,19,codigo-trabajo,19,sí,sí,1.0,97,97,sí,el empleador o empresa reconocerá en beneficio de sus trabajadores el quince por ciento 15 de las utilidades líquidas
+Remuneraciones.lean,24,codigo-trabajo,19,sí,sí,1.0,97 111 113,97,sí,se dividirá para los trabajadores de la empresa sin consideración a las remuneraciones recibidas por cada uno de ellos
+Remuneraciones.lean,29,codigo-trabajo,6,sí,sí,1.0,97 111 113,97,sí,en proporción a sus cargas familiares
+Remuneraciones.lean,44,codigo-trabajo,19,sí,sí,1.0,97 111 113,97,sí,quienes no hubieren trabajado durante el año completo recibirán por tales participaciones la parte proporcional al tiemp
+Remuneraciones.lean,48,codigo-trabajo,20,sí,sí,1.0,97 111 113,97,sí,cónyuge o conviviente en unión de hecho los hijos menores de dieciocho años y los hijos minusválidos de cualquier edad
+Remuneraciones.lean,85,constitucion-2008,16,sí,sí,1.0,328,328,sí,en las empresas en las cuales el estado tenga participación mayoritaria no habrá pago de utilidades
+Remuneraciones.lean,93,codigo-trabajo,27,sí,no,1.0,111,111,sí,los trabajadores tienen derecho a que sus empleadores les paguen mensualmente la parte proporcional a la doceava parte d
+Remuneraciones.lean,99,codigo-trabajo,26,sí,no,1.0,111,111,sí,a pedido escrito de la trabajadora o el trabajador este valor podrá recibirse de forma acumulada hasta el veinte y cuatr
+Remuneraciones.lean,114,codigo-trabajo,19,sí,no,1.0,113,113,sí,una bonificación mensual equivalente a la doceava parte de la remuneración básica mínima unificada para los trabajadores
+Terminacion.lean,17,codigo-trabajo,10,sí,sí,1.0,188,188,sí,la fracción de un año se considerará como año completo
+Terminacion.lean,23,codigo-trabajo,49,sí,sí,1.0,188,188,sí,hasta tres años de servicio con el valor correspondiente a tres meses de remuneración y de más de tres años con el valor
+Terminacion.lean,31,codigo-trabajo,22,sí,sí,1.0,188,188,sí,el cálculo de estas indemnizaciones se hará en base de la remuneración que hubiere estado percibiendo el trabajador al m
+Terminacion.lean,65,codigo-trabajo,32,sí,sí,1.0,185,185,sí,el empleador bonificará al trabajador con el veinticinco por ciento del equivalente a la última remuneración mensual por
+Terminacion.lean,95,codigo-trabajo,17,sí,sí,1.0,188,188,sí,sin perjuicio de pagar las bonificaciones a las que se alude en el caso del artículo 185
+Vacaciones.lean,8,codigo-trabajo,57,sí,sí,1.0,69,69,sí,todo trabajador tendrá derecho a gozar anualmente de un período ininterrumpido de quince días de descanso incluidos los 
+Vacaciones.lean,8,codigo-trabajo,55,sí,sí,1.0,69,69,sí,los trabajadores menores de dieciséis años tendrán derecho a veinte días de vacaciones y los mayores de dieciséis y meno

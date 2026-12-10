@@ -34,6 +34,12 @@ Notas sobre artículos formalizados:
   confirmar la cita. `scripts/descargar_registro_oficial.py` baja la edición,
   pero ningún script repite el OCR.
 
+- **Arts. 77 y 179.** El referéndum del 7-V-2011 (R.O.-S. 490,
+  13-VII-2011) sustituyó el Art. 77.1 y el Art. 179 y reformó el Art. 77.9.
+  Las citas de `FuncionJudicial.lean` se confirmaron en esa edición.
+  El Art. 77.1 de 2008 escribía "fórmula"; el texto de 2011 escribe
+  "formula".
+
 ## Código del Trabajo
 
 Codificación 2005-017, R.O.-S. 167, 16-XII-2005.

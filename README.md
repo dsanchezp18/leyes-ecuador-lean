@@ -59,6 +59,7 @@ LeyesEcuador/
 │   ├── Organismos.lean             Arts. 271, 432, 433
 │   ├── Nacionalidad.lean           Arts. 6, 7, 8
 │   ├── FinanzasPublicas.lean       Arts. 140, 286, 290, 295, 298, 301
+│   ├── FuncionJudicial.lean        Arts. 77.1, 77.9, 179, 182, 183, 196, 200
 │   └── Trabajo.lean                Arts. 33, 46.2, 326.2, 326.3, 328
 ├── Acuerdos/
 │   └── SalarioBasico.lean          salario básico 2024-2026
@@ -74,7 +75,8 @@ LeyesEcuador/
 scripts/
 ├── descargar_registro_oficial.py   baja las ediciones de data/ediciones.csv
 ├── extraer_texto.py                PDF a texto, columna por columna
-├── comparar_citas.py               busca las citas de los .lean en el R.O.
+├── comparar_citas.py               busca las citas de los .lean y su artículo
+├── remisiones_constitucion.py      remisiones y leyes que nombra la Constitución
 └── verificar_remisiones.py         chequeos 1 y 2; escribe Remisiones.lean
 data/
 ├── ediciones.csv                   ediciones del R.O. a bajar (base y reformas)
@@ -85,7 +87,7 @@ data/
 └── raw/                            PDF (fuera de git)
 docs/
 ├── fuentes.md                      fuentes de cada texto y sus fechas
-├── chequeos.md                     resultados de los chequeos 1 y 2
+├── chequeos.md                     resultados de los chequeos
 └── interpretaciones.md             decisiones de interpretación (I-01, ...)
 ```
 
@@ -102,7 +104,7 @@ python scripts/verificar_remisiones.py
 
 | Norma | Formalizado | Citado sin regla |
 |-------|-------------|------------------|
-| Constitución | 6 (inciso 3), 7, 8, 46.2, 62, 103, 104 (incisos 3 y 5), 105, 106 (plazos y mayorías), 114 (inciso 1), 118 (numerales 1 y 2), 119, 120.1 (fecha de posesión), 129 (mayorías), 130 (mayoría y plazo), 137 (plazo de objeción), 138, 140, 142, 143 (incisos 2 y 3), 144, 148 (plazo), 164 (causales), 166 (notificación y plazos), 271, 286, 290 (numerales 1 y 3), 295, 298, 301, 326.2, 326.3, 328 (inembargabilidad, utilidades), 424, 425, 432 (inciso 1), 433, 441, 442 (iniciativa y referéndum), 444 | 33 |
+| Constitución | 6 (inciso 3), 7, 8, 46.2, 62, 77.1 (flagrancia), 77.9, 103, 104 (incisos 3 y 5), 105, 106 (plazos y mayorías), 114 (inciso 1), 118 (numerales 1 y 2), 119, 120.1 (fecha de posesión), 129 (mayorías), 130 (mayoría y plazo), 137 (plazo de objeción), 138, 140, 142, 143 (incisos 2 y 3), 144, 148 (plazo), 164 (causales), 166 (notificación y plazos), 179 (integración y período), 182 (integración y períodos), 183, 196 (requisitos y período), 200 (requisitos y período), 271, 286, 290 (numerales 1 y 3), 295, 298, 301, 326.2, 326.3, 328 (inembargabilidad, utilidades), 424, 425, 432 (inciso 1), 433, 441, 442 (iniciativa y referéndum), 444 | 33 |
 | Código del Trabajo | 4, 7, 15, 47 (inciso 1), 55 (numerales 1, 2, 4), 69, 97, 111, 113 (inciso 1), 134, 136, 185 (inciso 1), 188 (incisos 1 a 4) | |
 
 ## Cómo agregar un artículo

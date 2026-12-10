@@ -1,4 +1,4 @@
-# Chequeos del Código del Trabajo
+# Chequeos
 
 ## Citas de los archivos Lean
 
@@ -11,15 +11,45 @@ de reforma que Lexis pone entre paréntesis. Cada cita se atribuye a la norma
 donde aparece, porque algunos archivos del Código del Trabajo citan la
 Constitución.
 
-Las 118 citas aparecen palabra por palabra en el texto vigente
-(`data/verificacion-citas.csv`). Ninguna quedó desactualizada por una
-reforma. Las que vienen de reformas también aparecen en la edición oficial
+El script también comprueba que cada cita esté dentro del artículo que
+nombra su comentario (o, si el comentario no nombra ninguno, alguno de los
+que nombra el encabezado del archivo). Para eso parte el texto vigente por
+encabezados "Art. N.-", y descarta los que no siguen la numeración, como los
+de las notas de Lexis que copian artículos de otras normas.
+
+Las 131 citas aparecen palabra por palabra en el texto vigente, cada una en
+el artículo que dice citar (`data/verificacion-citas.csv`). Ninguna quedó
+desactualizada por una reforma. Las que vienen de reformas también aparecen en la edición oficial
 de la reforma:
 
 - 6 en la Ley Orgánica para la Justicia Laboral (R.O.-3S. 483, 2015):
   Arts. 15, 97, 111 y 113.
 - 2 en la Ley 39 (R.O. 250, 2006): Arts. 134 y 136.
 - 1 en la enmienda constitucional del R.O.-3S. 568, 2024: Art. 138 de la
+  Constitución.
+- 3 en el referéndum del 7-V-2011 (R.O.-S. 490, 13-VII-2011): Arts. 77.1 y
+  179 de la Constitución.
+
+## Remisiones de la Constitución
+
+`scripts/remisiones_constitucion.py` busca en la Constitución las remisiones
+a artículos por número y las leyes que nombra, en el texto de 2008 y en los
+22 artículos que Lexis anota como reformados. Escribe
+`data/remisiones/constitucion.csv`.
+
+- Los Arts. 1 a 444 no se remiten a ningún otro artículo por su número: las
+  remisiones son por materia ("la ley", "esta Constitución"). Tampoco las
+  agregaron las reformas. No hay remisiones rotas que buscar.
+- Nombran dos leyes. El Art. 229 dice "Código de Trabajo" y el Art. 326.16,
+  "Código del Trabajo"; los dos se refieren al mismo código, vigente.
+- El Régimen de Transición (Arts. 3, 8, 12 y 15, numerados desde 1) nombra
+  tres leyes que ya están derogadas: la Ley Orgánica de Régimen Municipal
+  (por el COOTAD, R.O.-S. 303, 2010) y la Ley Orgánica de Elecciones y la Ley
+  Orgánica de Control del Gasto Electoral (por el Código de la Democracia,
+  R.O.-S. 578, 2009). Son normas para las elecciones de 2009, ya cumplidas.
+- Las citas entre artículos que aparecen en el texto de Lexis están en la
+  jurisprudencia que Lexis copia (las interpretaciones de la Corte
+  Constitucional de los Arts. 114, 130, 146, 148, 313, 315 y 316), no en la
   Constitución.
 
 ## Remisiones
