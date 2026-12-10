@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Estado de excepción (Constitución, Arts. 164 y 166)
+# Estado de excepción (Constitución, Arts. 164, 165 y 166)
 
 Autor: Daniel Sánchez
 
@@ -82,5 +82,51 @@ theorem rige_lo_decretado (d : DecretoExcepcion) (h : plazosValidos d = true)
 
 example : diasVigencia ⟨.graveConmocionInterna, 60, 24, 30, true⟩ = 90 := by decide
 example : diasVigencia ⟨.graveConmocionInterna, 60, 24, 30, false⟩ = 60 := by decide
+
+/-! ## Art. 165: derechos suspendibles y medidas durante el estado de excepción -/
+
+/-- Derechos y medidas que menciona el Art. 165. -/
+inductive DerechoExcepcion where
+  | domicilio
+  | correspondencia
+  | transito
+  | asociacionReunion
+  | informacion
+  | vida
+  | debidoProceso
+  deriving Repr, DecidableEq
+
+/-- Art. 165: "únicamente podrá suspender o limitar el ejercicio del derecho a la
+inviolabilidad de domicilio, inviolabilidad de correspondencia, libertad de
+tránsito, libertad de asociación y reunión, y libertad de información". Todo lo
+demás queda fuera. -/
+def suspendible : DerechoExcepcion → Bool
+  | .domicilio | .correspondencia | .transito | .asociacionReunion | .informacion => true
+  | _ => false
+
+/-- Destino de un fondo público. -/
+inductive DestinoFondos where
+  | salud
+  | educacion
+  | otro
+  deriving Repr, DecidableEq
+
+/-- Art. 165, numeral 2: "Utilizar los fondos públicos destinados a otros fines,
+excepto los correspondientes a salud y educación." -/
+def puedeReasignarFondos : DestinoFondos → Bool
+  | .otro => true
+  | _ => false
+
+/-- La vida y el debido proceso no pueden suspenderse en un estado de excepción
+(Art. 165). -/
+theorem vida_no_suspendible : suspendible .vida = false := rfl
+
+/-- Los fondos de salud y educación no pueden reasignarse (Art. 165, numeral 2). -/
+theorem salud_y_educacion_protegidos :
+    puedeReasignarFondos .salud = false ∧ puedeReasignarFondos .educacion = false :=
+  ⟨rfl, rfl⟩
+
+example : suspendible .transito = true := by decide
+example : puedeReasignarFondos .otro = true := by decide
 
 end LeyesEcuador.Constitucion

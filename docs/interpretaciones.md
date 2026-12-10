@@ -46,3 +46,4 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-33 | CRE 434 | El texto no dice cómo decide la comisión calificadora. El modelo solo muestra que una función, con sus dos personas, no reúne la mayoría absoluta de los seis integrantes. | Abierta |
 | I-34 | CRE 151, 152 | El Art. 151 pide "ninguno de los casos de inhabilidad o incompatibilidad previstos en la Constitución". El modelo toma esas inhabilidades del Art. 152. | Abierta |
 | I-35 | CRE 153 | "Durante los siguientes dos años" se cuenta en años desde el cese, sin precisar desde qué día. El modelo usa años completos desde el cese. | Abierta |
+| I-36 | CRE 160 | Un hecho que es a la vez infracción disciplinaria y delito en misión: el texto no dice qué órgano lo juzga. El modelo da prioridad a la disciplinaria. | Abierta |

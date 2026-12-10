@@ -155,15 +155,15 @@ articulo,estado,archivo,nota
 154,sin_regla,,atribuciones generales remitidas a la ley; el enjuiciamiento de ministros está en el Art. 131 (Asamblea.lean)
 155,sin_regla,,declaración o principio
 156,sin_regla,,declaración o principio
-157,pendiente,,composición paritaria de consejos
+157,formalizado,FuncionEjecutiva.lean,consejos de igualdad: integración paritaria
 158,sin_regla,,declaración o principio
 159,sin_regla,,declaración o principio
-160,pendiente,,requisitos de ingreso militar y policial
+160,formalizado,FuerzasArmadas.lean,jurisdicción y actividades económicas de las Fuerzas Armadas
 161,sin_regla,,declaración o principio
-162,pendiente,,actividades económicas de las Fuerzas Armadas
+162,formalizado,FuerzasArmadas.lean,jurisdicción y actividades económicas de las Fuerzas Armadas
 163,sin_regla,,declaración o principio
 164,formalizado,EstadoExcepcion.lean,
-165,pendiente,,derechos suspendibles en estado de excepción
+165,formalizado,EstadoExcepcion.lean,derechos suspendibles y uso de fondos en el estado de excepción
 166,formalizado,EstadoExcepcion.lean,
 167,sin_regla,,declaración o principio
 168,sin_regla,,declaración o principio

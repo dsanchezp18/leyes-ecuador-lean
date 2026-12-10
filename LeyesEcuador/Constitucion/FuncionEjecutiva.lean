@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Presidencia de la República y ministros (Constitución, Arts. 142, 144, 146, 149 y 151 a 153)
+# Presidencia, ministros y consejos de igualdad (Constitución, Arts. 142, 144, 146, 149, 151 a 153 y 157)
 
 Autor: Daniel Sánchez
 
@@ -178,5 +178,21 @@ theorem restriccion_termina_a_los_dos_anios (aniosDesdeCese : Nat) (h : 2 ≤ an
 ministro no lo está (I-35). -/
 example : restringidoTrasCese true 1 = true := by decide
 example : restringidoTrasCese false 1 = false := by decide
+
+/-! ## Art. 157: consejos nacionales para la igualdad -/
+
+/-- Art. 157: los consejos "se integrarán de forma paritaria, por representantes
+de la sociedad civil y del Estado". Paritaria es igual número de cada lado. -/
+def integracionParitaria (civil estado : Nat) : Bool := civil == estado
+
+/-- En un consejo paritario el Estado nunca tiene más de la mitad de los
+asientos. -/
+theorem estado_no_es_mayoria (civil estado : Nat) (h : integracionParitaria civil estado = true) :
+    estado * 2 ≤ civil + estado := by
+  simp [integracionParitaria] at h
+  omega
+
+example : integracionParitaria 4 4 = true := by decide
+example : integracionParitaria 4 3 = false := by decide
 
 end LeyesEcuador.Constitucion

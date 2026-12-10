@@ -44,7 +44,9 @@ Elecciones.lean,226,constitucion-2008,13,sí,sí,1.0,222 224,222,sí,la función
 EstadoExcepcion.lean,15,constitucion-2008,17,sí,sí,1.0,164,164,sí,en caso de agresión conflicto armado internacional o interno grave conmoción interna calamidad pública o desastre natura
 EstadoExcepcion.lean,39,constitucion-2008,14,sí,sí,1.0,166,166,sí,dentro de las cuarenta y ocho horas siguientes a la firma del decreto correspondiente
 EstadoExcepcion.lean,43,constitucion-2008,33,sí,sí,1.0,166,166,sí,el decreto de estado de excepción tendrá vigencia hasta un plazo máximo de sesenta días si las causas que lo motivaron p
-EstadoExcepcion.lean,55,constitucion-2008,19,sí,sí,1.0,164 166,166,sí,si el presidente no renueva el decreto de estado de excepción o no lo notifica éste se entenderá caducado
+EstadoExcepcion.lean,55,constitucion-2008,19,sí,sí,1.0,164 165 166,166,sí,si el presidente no renueva el decreto de estado de excepción o no lo notifica éste se entenderá caducado
+EstadoExcepcion.lean,99,constitucion-2008,29,sí,sí,1.0,165,165,sí,únicamente podrá suspender o limitar el ejercicio del derecho a la inviolabilidad de domicilio inviolabilidad de corresp
+EstadoExcepcion.lean,114,constitucion-2008,15,sí,sí,1.0,165,165,sí,utilizar los fondos públicos destinados a otros fines excepto los correspondientes a salud y educación
 FinanzasPublicas.lean,27,constitucion-2008,8,sí,sí,1.0,286,286,sí,los egresos permanentes se financiarán con ingresos permanentes
 FinanzasPublicas.lean,31,constitucion-2008,21,sí,sí,1.0,286,286,sí,los egresos permanentes para salud educación y justicia serán prioritarios y de manera excepcional podrán ser financiado
 FinanzasPublicas.lean,55,constitucion-2008,19,sí,sí,1.0,290,290,sí,se recurrirá al endeudamiento público solo cuando los ingresos fiscales y los recursos provenientes de cooperación inter
@@ -63,6 +65,10 @@ FinanzasPublicas.lean,156,constitucion-2008,22,sí,sí,1.0,295,295,sí,las obser
 FinanzasPublicas.lean,181,constitucion-2008,24,sí,sí,1.0,298,298,sí,destinadas a los gobiernos autónomos descentralizados al sector salud al sector educación a la educación superior y a la
 FinanzasPublicas.lean,183,constitucion-2008,6,sí,sí,1.0,298,298,sí,se prohíbe crear otras preasignaciones presupuestarias
 FinanzasPublicas.lean,207,constitucion-2008,40,sí,sí,1.0,301,301,sí,sólo por iniciativa de la función ejecutiva y mediante ley sancionada por la asamblea nacional se podrá establecer modif
+FuerzasArmadas.lean,21,constitucion-2008,41,sí,sí,1.0,160,160,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función judicial en el
+FuerzasArmadas.lean,24,constitucion-2008,7,sí,sí,1.0,160,160,sí,los órganos competentes establecidos en la ley
+FuerzasArmadas.lean,40,constitucion-2008,14,sí,sí,1.0,162,162,sí,las fuerzas armadas sólo podrán participar en actividades económicas relacionadas con la defensa nacional
+FuerzasArmadas.lean,44,constitucion-2008,14,sí,sí,1.0,162,162,sí,podrán aportar su contingente para apoyar el desarrollo nacional de acuerdo con la ley
 FuncionEjecutiva.lean,29,constitucion-2008,50,sí,sí,1.0,142,142,sí,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
 FuncionEjecutiva.lean,38,constitucion-2008,21,sí,sí,1.0,144,144,sí,la presidenta o presidente de la república permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola ve
 FuncionEjecutiva.lean,63,constitucion-2008,33,sí,sí,1.0,146,146 148,sí,se considerará ausencia temporal la enfermedad u otra circunstancia de fuerza mayor que le impida ejercer su función dur
@@ -73,6 +79,7 @@ FuncionEjecutiva.lean,130,constitucion-2008,23,sí,sí,1.0,152,152,sí,los parie
 FuncionEjecutiva.lean,141,constitucion-2008,12,sí,sí,1.0,151 152,151,sí,ninguno de los casos de inhabilidad o incompatibilidad previstos en la constitución
 FuncionEjecutiva.lean,162,constitucion-2008,9,sí,sí,1.0,153,153,sí,hayan ejercido la titularidad de los ministerios de estado
 FuncionEjecutiva.lean,163,constitucion-2008,13,sí,sí,1.0,153,153,sí,una vez hayan cesado en su cargo y durante los siguientes dos años
+FuncionEjecutiva.lean,184,constitucion-2008,14,sí,sí,1.0,157,157,sí,se integrarán de forma paritaria por representantes de la sociedad civil y del estado
 FuncionJudicial.lean,24,constitucion-2008,16,sí,no,1.0,77,77,sí,no podrá mantenerse a la persona detenida sin formula de juicio por más de veinticuatro horas
 FuncionJudicial.lean,42,constitucion-2008,29,sí,sí,1.0,77,77,sí,la prisión preventiva no podrá exceder de seis meses en las causas por delitos sancionados con prisión ni de un año en l
 FuncionJudicial.lean,50,constitucion-2008,13,sí,sí,1.0,77,77,sí,si se exceden estos plazos la orden de prisión preventiva quedará sin efecto
