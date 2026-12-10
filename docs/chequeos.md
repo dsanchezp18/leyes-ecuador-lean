@@ -179,20 +179,14 @@ Hay cuatro, para revisar a mano (`data/fallas/codigo-trabajo.csv`):
 
 ## Cobertura de la Constitución
 
-`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre: 132
-formalizados, 312 sin regla y 0 pendientes. `scripts/cobertura_constitucion.py`
+`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre: 140 formalizados, 304 sin regla y 0 pendientes. `scripts/cobertura_constitucion.py`
 cuenta el ledger y confirma que cada formalizado aparece en el texto que cita
-su módulo. Las 286 citas de los módulos están en el texto vigente y ninguna
+su módulo. Las 295 citas de los módulos están en el texto vigente y ninguna
 queda fuera de su artículo.
 
-**Formalizados (132):** 6–8, 36, 46, 62–64, 68, 76–77, 86, 89, 103–107, 109–110,
-112–114, 117–124, 126, 128–131, 133–140, 142–146, 148–153, 157, 160, 162,
-164–166, 174, 179–189, 192, 196, 200, 203, 205, 207–210, 216, 218, 220, 222,
-224–225, 230–232, 236–237, 243–245, 247, 249, 251–256, 261–264, 267, 269, 271,
-286, 290, 295–296, 298, 301, 316, 326, 328, 356, 419, 424–425, 432–434, 436,
-438, 441–442, 444.
+**Formalizados (140):** 6–8, 36, 46, 62–64, 68, 76–77, 86, 89, 103–107, 109–110, 112–114, 117–124, 126, 128–131, 133–140, 142–146, 148–153, 157, 160, 162, 164–166, 174, 179–189, 192, 196, 200, 203, 205, 207–210, 216, 218, 220, 222, 224–225, 230–232, 235–237, 243–245, 247, 249, 251–257, 261–264, 267, 269, 271, 286, 290, 295–296, 298, 301, 315–316, 326, 328, 356, 418–419, 424–425, 428, 431–438, 441–442, 444.
 
-**Sin regla (312):** principios, declaraciones de derechos sin condición
+**Sin regla (304):** principios, declaraciones de derechos sin condición
 computable, y los artículos que son solo organización o remisión a la ley.
 
 **Reclasificados de pendiente a sin regla (18):**

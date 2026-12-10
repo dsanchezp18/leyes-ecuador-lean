@@ -76,6 +76,7 @@ Elecciones.lean,353,constitucion-2008,56,sí,sí,1.0,107,107,sí,los gastos que 
 EmpresasPublicas.lean,14,constitucion-2008,20,sí,sí,1.0,316,313 316,sí,podrá delegar la participación en los sectores estratégicos y servicios públicos a empresas mixtas en las cuales tenga m
 EmpresasPublicas.lean,23,constitucion-2008,15,sí,sí,1.0,316,313 316,sí,de forma excepcional delegar a la iniciativa privada y a la economía popular y solidaria
 EmpresasPublicas.lean,24,constitucion-2008,7,sí,sí,1.0,316,313 316,sí,en los casos que establezca la ley
+EmpresasPublicas.lean,31,constitucion-2008,7,sí,sí,1.0,315 316,315,sí,el estado siempre tendrá la mayoría accionaria
 EstadoExcepcion.lean,15,constitucion-2008,17,sí,sí,1.0,164,164,sí,en caso de agresión conflicto armado internacional o interno grave conmoción interna calamidad pública o desastre natura
 EstadoExcepcion.lean,39,constitucion-2008,14,sí,sí,1.0,166,166,sí,dentro de las cuarenta y ocho horas siguientes a la firma del decreto correspondiente
 EstadoExcepcion.lean,43,constitucion-2008,33,sí,sí,1.0,166,166,sí,el decreto de estado de excepción tendrá vigencia hasta un plazo máximo de sesenta días si las causas que lo motivaron p
@@ -172,6 +173,7 @@ Jerarquia.lean,177,constitucion-2008,20,sí,sí,1.0,419,419,sí,la ratificación
 Jerarquia.lean,179,constitucion-2008,10,sí,sí,1.0,419,419,sí,comprometan al país en acuerdos de integración y de comercio
 Jerarquia.lean,186,constitucion-2008,6,sí,sí,1.0,438,438,sí,dictamen previo y vinculante de constitucionalidad
 Jerarquia.lean,187,constitucion-2008,12,sí,sí,1.0,438,438,sí,tratados internacionales previamente a su ratificación por parte de la asamblea nacional
+Jerarquia.lean,210,constitucion-2008,25,sí,sí,1.0,418,418,sí,un tratado sólo podrá ser ratificado para su posterior canje o depósito diez días después de que la asamblea haya sido n
 Legislacion.lean,21,constitucion-2008,34,sí,sí,1.0,137,137,sí,sancionado el proyecto de ley o de no haber objeciones dentro del plazo de treinta días posteriores a su recepción por p
 Legislacion.lean,33,constitucion-2008,57,sí,sí,1.0,138,138,sí,si la presidenta o presidente de la república objeta totalmente el proyecto de ley la asamblea podrá volver a considerar
 Legislacion.lean,51,constitucion-2008,19,sí,sí,1.0,133 138,138,sí,allanarse a ella y enmendar el proyecto con el voto favorable de la mayoría de asistentes a la sesión
@@ -214,6 +216,12 @@ Organismos.lean,155,constitucion-2008,26,sí,sí,1.0,436,436,sí,efectuar de ofi
 Organismos.lean,165,constitucion-2008,13,sí,sí,1.0,236,236,sí,deberán reunir los mismos requisitos exigidos para ser miembros de la corte constitucional
 Organismos.lean,172,constitucion-2008,29,sí,no,1.0,237,237,sí,con carácter vinculante sobre la inteligencia o aplicación de la ley en aquellos temas en que la constitución o la ley n
 Organismos.lean,181,constitucion-2008,25,sí,sí,1.0,436,436 444,sí,si transcurrido el plazo la omisión persiste la corte de manera provisional expedirá la norma o ejecutará el acto omitid
+Organismos.lean,199,constitucion-2008,7,sí,sí,1.0,235,235,sí,designado para un período de cuatro años
+Organismos.lean,204,constitucion-2008,17,sí,sí,1.0,428,428,sí,en un plazo no mayor a cuarenta y cinco días resolverá sobre la constitucionalidad de la norma
+Organismos.lean,208,constitucion-2008,17,sí,sí,1.0,428,428,sí,si transcurrido el plazo previsto la corte no se pronuncia el perjudicado podrá interponer la acción correspondiente
+Organismos.lean,219,constitucion-2008,16,sí,sí,1.0,431,431,sí,su destitución será decidida por las dos terceras partes de los integrantes de la corte constitucional
+Organismos.lean,226,constitucion-2008,14,sí,sí,1.0,435,435,sí,desempeñarán sus funciones durante tres años y no podrán ser reelegidos de forma inmediata
+Organismos.lean,233,constitucion-2008,10,sí,sí,1.0,437,437,sí,el debido proceso u otros derechos reconocidos en la constitución
 Participacion.lean,40,constitucion-2008,24,sí,sí,1.0,103 104 441 442 444,103,sí,un número no inferior al cero punto veinte y cinco por ciento de las personas inscritas en el registro electoral de la j
 Participacion.lean,43,constitucion-2008,21,sí,sí,1.0,103 104 441 442 444,104,sí,cuando sea de carácter local el respaldo será de un número no inferior al diez por ciento del correspondiente registro e
 Participacion.lean,46,constitucion-2008,24,sí,sí,1.0,103 104 441 442 444,442,sí,a solicitud de la ciudadanía con el respaldo de al menos el uno por ciento de ciudadanas y ciudadanos inscritos en el re
@@ -250,6 +258,7 @@ Territorio.lean,100,constitucion-2008,8,sí,sí,1.0,245,245 444,sí,en un plazo 
 Territorio.lean,104,constitucion-2008,12,sí,sí,1.0,245,245,sí,requerirá de los votos de las dos terceras partes de sus integrantes
 Territorio.lean,121,constitucion-2008,17,sí,sí,1.0,245,245,sí,si la consulta fuera aprobada por la mayoría absoluta de los votos válidamente emitidos en cada provincia
 Territorio.lean,130,constitucion-2008,11,sí,sí,1.0,269,269,sí,excepto aquellas que por su naturaleza no sean susceptibles de transferencia
+Territorio.lean,137,constitucion-2008,16,sí,sí,1.0,257,257,sí,luego de una consulta aprobada por al menos las dos terceras partes de los votos válidos
 Trabajo.lean,9,constitucion-2008,9,sí,sí,1.0,33 46 326 328,33,sí,el trabajo es un derecho y un deber social
 Trabajo.lean,18,constitucion-2008,19,sí,sí,1.0,46,46,sí,se prohíbe el trabajo de menores de quince años y se implementarán políticas de erradicación progresiva del trabajo infa
 Trabajo.lean,25,constitucion-2008,13,sí,sí,1.0,326,326,sí,los derechos laborales son irrenunciables e intangibles será nula toda estipulación en contrario

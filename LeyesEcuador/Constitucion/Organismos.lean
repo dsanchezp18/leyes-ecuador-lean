@@ -194,4 +194,47 @@ theorem sin_provisional_antes_del_plazo (omisionPersiste : Bool) :
     expideProvisional false omisionPersiste = false := by
   simp [expideProvisional]
 
+/-! ## Arts. 235, 428, 431, 435 y 437: Procuraduría y Corte Constitucional -/
+
+/-- Art. 235: el Procurador "designado para un período de cuatro años". -/
+def aniosProcurador : Nat := 4
+
+theorem procurador_como_el_presidente : aniosProcurador = aniosPeriodo := rfl
+
+/-- Art. 428: "en un plazo no mayor a cuarenta y cinco días, resolverá sobre la
+constitucionalidad de la norma". -/
+def plazoCorteConsulta : Nat := 45
+
+/-- Art. 428: "Si transcurrido el plazo previsto la Corte no se pronuncia, el perjudicado
+podrá interponer la acción correspondiente." -/
+def puedeAccionarPerjudicado (dias : Nat) (seHaPronunciado : Bool) : Bool :=
+  !seHaPronunciado && decide (plazoCorteConsulta < dias)
+
+theorem sin_pronunciamiento_antes_del_plazo (dias : Nat) (h : dias ≤ 45) :
+    puedeAccionarPerjudicado dias false = false := by
+  unfold puedeAccionarPerjudicado plazoCorteConsulta
+  simp only [Bool.not_false, Bool.true_and, decide_eq_false_iff_not]
+  omega
+
+/-- Art. 431: "Su destitución será decidida por las dos terceras partes de los integrantes de
+la Corte Constitucional". -/
+def puedeDestituirMiembroCC (votos miembros : Nat) : Bool := alMenos 2 3 votos miembros
+
+example : puedeDestituirMiembroCC 6 9 = true := by decide
+example : puedeDestituirMiembroCC 5 9 = false := by decide
+
+/-- Art. 435: el Presidente y el Vicepresidente de la Corte "desempeñarán sus funciones
+durante tres años, y no podrán ser reelegidos de forma inmediata". -/
+def aniosPresidenciaCC : Nat := 3
+
+theorem tres_presidencias_en_el_periodo : aniosPresidenciaCC * 3 = aniosPeriodoCorte := rfl
+
+/-- Art. 437: para admitir la acción extraordinaria, la Corte constata que las decisiones
+sean "firmes o ejecutoriados" y que se haya violado "el debido proceso u otros derechos
+reconocidos en la Constitución". -/
+def admiteAccionExtraordinaria (firme violacionDeDerechos : Bool) : Bool :=
+  firme && violacionDeDerechos
+
+theorem sin_firmeza_no_se_admite (v : Bool) : admiteAccionExtraordinaria false v = false := rfl
+
 end LeyesEcuador.Constitucion

@@ -233,7 +233,7 @@ articulo,estado,archivo,nota
 232,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
 233,sin_regla,,declaración o principio
 234,sin_regla,,declaración o principio
-235,sin_regla,,declaración o principio
+235,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 236,formalizado,Organismos.lean,terna de la Procuraduría y asesoría vinculante
 237,formalizado,Organismos.lean,terna de la Procuraduría y asesoría vinculante
 238,sin_regla,,declaración o principio
@@ -255,7 +255,7 @@ articulo,estado,archivo,nota
 254,formalizado,Territorio.lean,"distritos metropolitanos, frontera, consejos y gabinete territorial"
 255,formalizado,Territorio.lean,"distritos metropolitanos, frontera, consejos y gabinete territorial"
 256,formalizado,Territorio.lean,"distritos metropolitanos, frontera, consejos y gabinete territorial"
-257,sin_regla,,declaración o principio
+257,formalizado,Territorio.lean,consulta de circunscripciones con dos tercios
 258,sin_regla,,declaración o principio
 259,sin_regla,,declaración o principio
 260,sin_regla,,declaración o principio
@@ -313,7 +313,7 @@ articulo,estado,archivo,nota
 312,sin_regla,,declaración o principio
 313,sin_regla,,declaración o principio
 314,sin_regla,,declaración o principio
-315,sin_regla,,declaración o principio
+315,formalizado,EmpresasPublicas.lean,mayoría accionaria del Estado en empresas mixtas
 316,formalizado,EmpresasPublicas.lean,empresas mixtas con mayoría accionaria y delegación privada
 317,sin_regla,,declaración o principio
 318,sin_regla,,declaración o principio
@@ -416,7 +416,7 @@ articulo,estado,archivo,nota
 415,sin_regla,,declaración o principio
 416,sin_regla,,declaración o principio
 417,sin_regla,,declaración o principio
-418,sin_regla,,declaración o principio
+418,formalizado,Jerarquia.lean,ratificación de tratados tras diez días
 419,formalizado,Jerarquia.lean,tratados que requieren aprobación de la Asamblea y dictamen de la Corte
 420,sin_regla,,declaración o principio
 421,sin_regla,,declaración o principio
@@ -426,16 +426,16 @@ articulo,estado,archivo,nota
 425,formalizado,Jerarquia.lean,
 426,sin_regla,,declaración o principio
 427,sin_regla,,declaración o principio
-428,sin_regla,,declaración o principio
+428,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 429,sin_regla,,declaración o principio
 430,sin_regla,,declaración o principio
-431,sin_regla,,declaración o principio
+431,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 432,formalizado,Organismos.lean,
 433,formalizado,Organismos.lean,
 434,formalizado,Organismos.lean,comisión calificadora y atribuciones de la Corte
-435,sin_regla,,declaración o principio
+435,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 436,formalizado,Organismos.lean,comisión calificadora y atribuciones de la Corte
-437,sin_regla,,declaración o principio
+437,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 438,formalizado,Jerarquia.lean,tratados que requieren aprobación de la Asamblea y dictamen de la Corte
 439,sin_regla,,declaración o principio
 440,sin_regla,,declaración o principio

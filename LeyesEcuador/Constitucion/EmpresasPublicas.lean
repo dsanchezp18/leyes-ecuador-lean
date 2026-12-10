@@ -28,4 +28,9 @@ def delegacionExcepcionalPrivada (casoPrevistoEnLaLey : Bool) : Bool := casoPrev
 /-- Sin un caso previsto en la ley no hay delegación a la iniciativa privada. -/
 theorem sin_ley_no_hay_delegacion_privada : delegacionExcepcionalPrivada false = false := rfl
 
+/-- Art. 315: en las empresas mixtas "el Estado siempre tendrá la mayoría accionaria". Es la
+misma condición del Art. 316: más de la mitad de las acciones. -/
+def estadoSiempreMayoritario (accionesDelEstado accionesTotales : Nat) : Bool :=
+  puedeDelegarEnMixta accionesDelEstado accionesTotales
+
 end LeyesEcuador.Constitucion

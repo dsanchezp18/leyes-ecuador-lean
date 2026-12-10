@@ -132,4 +132,13 @@ def asignaResidualAGAD (noTransferible : Bool) : Bool := !noTransferible
 
 theorem no_transferible_no_se_asigna : asignaResidualAGAD true = false := rfl
 
+/-! ## Art. 257: circunscripciones territoriales indígenas o afroecuatorianas -/
+
+/-- Art. 257: un territorio adopta el régimen "luego de una consulta aprobada por al menos las
+dos terceras partes de los votos válidos". -/
+def aprobaRegimenIndigena (votosSi votosValidos : Nat) : Bool := alMenos 2 3 votosSi votosValidos
+
+example : aprobaRegimenIndigena 67 100 = true := by decide
+example : aprobaRegimenIndigena 66 100 = false := by decide
+
 end LeyesEcuador.Constitucion

@@ -205,4 +205,13 @@ example : requiereAprobacionAsamblea
 example : requiereAprobacionAsamblea
     ⟨false, false, false, false, false, true, false, false⟩ = true := by decide
 
+/-! ## Art. 418: ratificación de tratados -/
+
+/-- Art. 418: "Un tratado sólo podrá ser ratificado, para su posterior canje o depósito, diez
+días después de que la Asamblea haya sido notificada sobre el mismo." -/
+def puedeRatificarTratado (diasDesdeLaNotificacion : Nat) : Bool := 10 ≤ diasDesdeLaNotificacion
+
+example : puedeRatificarTratado 9 = false := by decide
+example : puedeRatificarTratado 10 = true := by decide
+
 end LeyesEcuador.Constitucion
