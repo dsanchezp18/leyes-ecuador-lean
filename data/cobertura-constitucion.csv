@@ -1,0 +1,445 @@
+articulo,estado,archivo,nota
+1,sin_regla,,declaración o principio
+2,sin_regla,,declaración o principio
+3,sin_regla,,declaración o principio
+4,sin_regla,,declaración o principio
+5,sin_regla,,prohibición sin condición
+6,formalizado,Nacionalidad.lean,
+7,formalizado,Nacionalidad.lean,
+8,formalizado,Nacionalidad.lean,
+9,sin_regla,,declaración o principio
+10,sin_regla,,declaración o principio
+11,sin_regla,,principios de ejercicio de derechos
+12,sin_regla,,declaración o principio
+13,sin_regla,,declaración o principio
+14,sin_regla,,declaración o principio
+15,sin_regla,,declaración o principio
+16,sin_regla,,declaración o principio
+17,pendiente,,fracción del espectro radioeléctrico (verificar cifra)
+18,sin_regla,,declaración o principio
+19,sin_regla,,declaración o principio
+20,sin_regla,,declaración o principio
+21,sin_regla,,declaración o principio
+22,sin_regla,,declaración o principio
+23,sin_regla,,declaración o principio
+24,sin_regla,,declaración o principio
+25,sin_regla,,declaración o principio
+26,sin_regla,,declaración o principio
+27,sin_regla,,declaración o principio
+28,sin_regla,,declaración o principio
+29,sin_regla,,declaración o principio
+30,sin_regla,,declaración o principio
+31,sin_regla,,declaración o principio
+32,sin_regla,,declaración o principio
+33,sin_regla,,principio del trabajo; ver Trabajo.lean
+34,sin_regla,,declaración o principio
+35,sin_regla,,grupos de atención prioritaria
+36,pendiente,,edad de adulto mayor (verificar)
+37,pendiente,,derechos de adultos mayores con condiciones (verificar)
+38,sin_regla,,declaración o principio
+39,pendiente,,edad de jóvenes (verificar)
+40,sin_regla,,declaración o principio
+41,sin_regla,,declaración o principio
+42,sin_regla,,declaración o principio
+43,pendiente,,licencia y periodo de lactancia (verificar)
+44,sin_regla,,declaración o principio
+45,sin_regla,,declaración o principio
+46,formalizado,Trabajo.lean,derechos de menores de quince años (Trabajo.lean)
+47,sin_regla,,declaración o principio
+48,sin_regla,,declaración o principio
+49,sin_regla,,declaración o principio
+50,sin_regla,,declaración o principio
+51,sin_regla,,declaración o principio
+52,pendiente,,plazos (verificar)
+53,pendiente,,plazos o años (verificar)
+54,sin_regla,,declaración o principio
+55,sin_regla,,declaración o principio
+56,sin_regla,,declaración o principio
+57,pendiente,,derechos colectivos con plazos (verificar)
+58,sin_regla,,declaración o principio
+59,sin_regla,,declaración o principio
+60,sin_regla,,declaración o principio
+61,sin_regla,,declaración o principio
+62,formalizado,DerechosPoliticos.lean,
+63,pendiente,,voto en el exterior y circunscripción (verificar)
+64,pendiente,,causales de suspensión de derechos políticos
+65,sin_regla,,declaración o principio
+66,sin_regla,,declaración o principio
+67,sin_regla,,declaración o principio
+68,pendiente,,requisitos de la unión de hecho
+69,pendiente,,obligaciones de madre y padre (verificar)
+70,sin_regla,,declaración o principio
+71,sin_regla,,declaración o principio
+72,sin_regla,,declaración o principio
+73,sin_regla,,declaración o principio
+74,sin_regla,,declaración o principio
+75,sin_regla,,declaración o principio
+76,pendiente,,reglas del debido proceso (verificar)
+77,formalizado,FuncionJudicial.lean,
+78,sin_regla,,declaración o principio
+79,sin_regla,,prohibición de extraditar sin condición
+80,sin_regla,,imprescriptibilidad: no hay plazo que computar
+81,pendiente,,plazos de juzgamiento (verificar)
+82,sin_regla,,declaración o principio
+83,sin_regla,,declaración o principio
+84,sin_regla,,declaración o principio
+85,sin_regla,,declaración o principio
+86,pendiente,,garantías jurisdiccionales y plazos (verificar)
+87,sin_regla,,declaración o principio
+88,sin_regla,,declaración o principio
+89,pendiente,,"hábeas corpus, plazos (verificar)"
+90,sin_regla,,declaración o principio
+91,sin_regla,,declaración o principio
+92,sin_regla,,declaración o principio
+93,sin_regla,,declaración o principio
+94,sin_regla,,declaración o principio
+95,sin_regla,,declaración o principio
+96,sin_regla,,declaración o principio
+97,pendiente,,plazos o años (verificar)
+98,sin_regla,,declaración o principio
+99,sin_regla,,declaración o principio
+100,sin_regla,,declaración o principio
+101,sin_regla,,declaración o principio
+102,sin_regla,,declaración o principio
+103,formalizado,Participacion.lean,
+104,formalizado,Participacion.lean,
+105,formalizado,Elecciones.lean,
+106,formalizado,Elecciones.lean,
+107,pendiente,,gastos de consultas (verificar)
+108,sin_regla,,declaración o principio
+109,pendiente,,requisitos y porcentajes de partidos
+110,pendiente,,financiamiento de partidos y porcentajes
+111,sin_regla,,declaración o principio
+112,pendiente,,candidaturas y porcentajes
+113,pendiente,,inhabilidades para candidaturas
+114,formalizado,Elecciones.lean,
+115,sin_regla,,declaración o principio
+116,sin_regla,,declaración o principio
+117,pendiente,,"reforma electoral prohibida el año anterior, plazo"
+118,formalizado,Asamblea.lean,
+119,formalizado,Asamblea.lean,
+120,formalizado,FinanzasPublicas.lean,
+121,pendiente,,período de la presidencia de la Asamblea
+122,pendiente,,integración del consejo directivo
+123,pendiente,,instalación y mayorías
+124,pendiente,,bancadas y porcentaje
+125,pendiente,,comisiones especializadas y número
+126,pendiente,,mayoría para reformas al reglamento
+127,sin_regla,,declaración o principio
+128,pendiente,,fuero y plazos
+129,formalizado,Asamblea.lean,
+130,formalizado,Asamblea.lean,
+131,pendiente,,"juicio político de otros funcionarios, cuartas partes y mayorías"
+132,sin_regla,,declaración o principio
+133,pendiente,,mayoría absoluta de leyes orgánicas
+134,pendiente,,iniciativa legislativa y porcentajes
+135,pendiente,,iniciativa exclusiva para impuestos
+136,pendiente,,requisitos formales de los proyectos
+137,formalizado,Legislacion.lean,
+138,formalizado,Legislacion.lean,
+139,pendiente,,plazo del dictamen de inconstitucionalidad
+140,formalizado,FinanzasPublicas.lean,
+141,sin_regla,,declaración o principio
+142,formalizado,FuncionEjecutiva.lean,
+143,formalizado,Elecciones.lean,
+144,formalizado,FuncionEjecutiva.lean,
+145,pendiente,,causales de cesación del Presidente
+146,pendiente,,ausencia temporal y plazos
+147,pendiente,,atribuciones del Presidente
+148,formalizado,Asamblea.lean,
+149,pendiente,,requisitos del Vicepresidente
+150,pendiente,,ausencia del Vicepresidente y plazos
+151,pendiente,,nombramiento y remoción de ministros
+152,pendiente,,"inhabilidades para ministros, parentesco"
+153,pendiente,,cesación de funcionarios de nivel superior
+154,pendiente,,atribuciones de ministros
+155,sin_regla,,declaración o principio
+156,sin_regla,,declaración o principio
+157,pendiente,,composición paritaria de consejos
+158,sin_regla,,declaración o principio
+159,sin_regla,,declaración o principio
+160,pendiente,,requisitos de ingreso militar y policial
+161,sin_regla,,declaración o principio
+162,pendiente,,actividades económicas de las Fuerzas Armadas
+163,sin_regla,,declaración o principio
+164,formalizado,EstadoExcepcion.lean,
+165,pendiente,,derechos suspendibles en estado de excepción
+166,formalizado,EstadoExcepcion.lean,
+167,sin_regla,,declaración o principio
+168,sin_regla,,declaración o principio
+169,sin_regla,,declaración o principio
+170,sin_regla,,declaración o principio
+171,sin_regla,,declaración o principio
+172,sin_regla,,declaración o principio
+173,sin_regla,,declaración o principio
+174,pendiente,,prohibición de ejercer la abogacía y excepciones
+175,sin_regla,,declaración o principio
+176,sin_regla,,declaración o principio
+177,sin_regla,,declaración o principio
+178,sin_regla,,declaración o principio
+179,formalizado,FuncionJudicial.lean,
+180,pendiente,,requisitos de vocales del Consejo de la Judicatura
+181,pendiente,,funciones del Consejo de la Judicatura
+182,formalizado,FuncionJudicial.lean,
+183,formalizado,FuncionJudicial.lean,
+184,pendiente,,funciones de la Corte Nacional
+185,pendiente,,sentencias reiteradas tres veces
+186,pendiente,,cortes provinciales y número de juezas y jueces
+187,pendiente,,permanencia de servidores judiciales
+188,pendiente,,juzgamiento de militares y policías
+189,pendiente,,"jueces de paz, competencias"
+190,sin_regla,,declaración o principio
+191,sin_regla,,declaración o principio
+192,pendiente,,requisitos del Defensor Público General
+193,sin_regla,,declaración o principio
+194,sin_regla,,declaración o principio
+195,sin_regla,,declaración o principio
+196,formalizado,FuncionJudicial.lean,
+197,sin_regla,,declaración o principio
+198,sin_regla,,declaración o principio
+199,pendiente,,número de notarías
+200,formalizado,FuncionJudicial.lean,
+201,sin_regla,,declaración o principio
+202,sin_regla,,declaración o principio
+203,pendiente,,directrices del sistema de rehabilitación
+204,sin_regla,,declaración o principio
+205,pendiente,,fuero y plazos de la Función de Transparencia (verificar)
+206,sin_regla,,declaración o principio
+207,pendiente,,composición del Consejo de Participación
+208,pendiente,,funciones del Consejo de Participación
+209,pendiente,,comisiones ciudadanas de selección
+210,pendiente,,concursos del Consejo de Participación y plazos
+211,sin_regla,,declaración o principio
+212,pendiente,,funciones de la Contraloría
+213,sin_regla,,declaración o principio
+214,sin_regla,,declaración o principio
+215,sin_regla,,declaración o principio
+216,pendiente,,requisitos del Defensor del Pueblo
+217,sin_regla,,declaración o principio
+218,pendiente,,"Consejo Nacional Electoral: cinco consejeros, seis años"
+219,pendiente,,funciones del Consejo Nacional Electoral
+220,pendiente,,"Tribunal Contencioso Electoral: cinco miembros, seis años"
+221,sin_regla,,declaración o principio
+222,pendiente,,enjuiciamiento político y plazos
+223,sin_regla,,declaración o principio
+224,pendiente,,designación de consejeros electorales
+225,pendiente,,lista cerrada del sector público
+226,sin_regla,,declaración o principio
+227,sin_regla,,declaración o principio
+228,sin_regla,,declaración o principio
+229,sin_regla,,declaración o principio
+230,pendiente,,prohibiciones del servicio público y excepciones
+231,pendiente,,declaración patrimonial y periodicidad
+232,pendiente,,incompatibilidades de funcionarios de control
+233,sin_regla,,declaración o principio
+234,sin_regla,,declaración o principio
+235,sin_regla,,declaración o principio
+236,pendiente,,Procurador General designado desde terna
+237,pendiente,,funciones de la Procuraduría
+238,sin_regla,,declaración o principio
+239,sin_regla,,declaración o principio
+240,sin_regla,,declaración o principio
+241,sin_regla,,declaración o principio
+242,pendiente,,niveles territoriales (lista cerrada)
+243,pendiente,,mancomunidades: dos o más circunscripciones
+244,pendiente,,regiones autónomas: superficie y habitantes
+245,pendiente,,iniciativa y consulta para regiones autónomas
+246,sin_regla,,declaración o principio
+247,pendiente,,conurbaciones: 7 % de la población
+248,sin_regla,,declaración o principio
+249,pendiente,,franja fronteriza de cuarenta kilómetros
+250,sin_regla,,declaración o principio
+251,pendiente,,consejo regional: cuatro años
+252,pendiente,,consejo provincial: integración
+253,pendiente,,concejo cantonal: integración
+254,pendiente,,concejo metropolitano: integración
+255,pendiente,,junta parroquial: integración
+256,pendiente,,gabinete territorial y plazos
+257,sin_regla,,declaración o principio
+258,sin_regla,,declaración o principio
+259,sin_regla,,declaración o principio
+260,sin_regla,,declaración o principio
+261,pendiente,,competencias exclusivas del Estado central (lista cerrada)
+262,pendiente,,competencias exclusivas regionales (lista cerrada)
+263,pendiente,,competencias exclusivas provinciales (lista cerrada)
+264,pendiente,,competencias exclusivas municipales (lista cerrada)
+265,sin_regla,,declaración o principio
+266,sin_regla,,declaración o principio
+267,pendiente,,competencias exclusivas parroquiales (lista cerrada)
+268,sin_regla,,declaración o principio
+269,pendiente,,organismo técnico de competencias
+270,sin_regla,,declaración o principio
+271,formalizado,Organismos.lean,
+272,pendiente,,criterios de reparto de recursos
+273,sin_regla,,declaración o principio
+274,sin_regla,,declaración o principio
+275,sin_regla,,declaración o principio
+276,sin_regla,,declaración o principio
+277,sin_regla,,declaración o principio
+278,sin_regla,,declaración o principio
+279,sin_regla,,declaración o principio
+280,sin_regla,,declaración o principio
+281,sin_regla,,declaración o principio
+282,sin_regla,,declaración o principio
+283,sin_regla,,declaración o principio
+284,sin_regla,,declaración o principio
+285,sin_regla,,declaración o principio
+286,formalizado,FinanzasPublicas.lean,
+287,sin_regla,,declaración o principio
+288,sin_regla,,declaración o principio
+289,sin_regla,,declaración o principio
+290,formalizado,FinanzasPublicas.lean,
+291,sin_regla,,declaración o principio
+292,sin_regla,,declaración o principio
+293,sin_regla,,declaración o principio
+294,sin_regla,,declaración o principio
+295,formalizado,FinanzasPublicas.lean,
+296,pendiente,,informe semestral de ejecución presupuestaria
+297,sin_regla,,declaración o principio
+298,formalizado,FinanzasPublicas.lean,
+299,sin_regla,,declaración o principio
+300,sin_regla,,declaración o principio
+301,formalizado,FinanzasPublicas.lean,
+302,sin_regla,,declaración o principio
+303,sin_regla,,declaración o principio
+304,sin_regla,,declaración o principio
+305,sin_regla,,declaración o principio
+306,sin_regla,,declaración o principio
+307,sin_regla,,declaración o principio
+308,sin_regla,,declaración o principio
+309,sin_regla,,declaración o principio
+310,sin_regla,,declaración o principio
+311,sin_regla,,declaración o principio
+312,sin_regla,,declaración o principio
+313,sin_regla,,declaración o principio
+314,sin_regla,,declaración o principio
+315,sin_regla,,declaración o principio
+316,pendiente,,mayoría accionaria en empresas mixtas
+317,sin_regla,,declaración o principio
+318,sin_regla,,declaración o principio
+319,sin_regla,,declaración o principio
+320,sin_regla,,declaración o principio
+321,sin_regla,,declaración o principio
+322,sin_regla,,declaración o principio
+323,sin_regla,,declaración o principio
+324,sin_regla,,declaración o principio
+325,sin_regla,,declaración o principio
+326,formalizado,Trabajo.lean,
+327,sin_regla,,declaración o principio
+328,formalizado,Trabajo.lean,
+329,sin_regla,,declaración o principio
+330,sin_regla,,declaración o principio
+331,sin_regla,,declaración o principio
+332,sin_regla,,declaración o principio
+333,sin_regla,,declaración o principio
+334,sin_regla,,declaración o principio
+335,sin_regla,,declaración o principio
+336,sin_regla,,declaración o principio
+337,sin_regla,,declaración o principio
+338,sin_regla,,declaración o principio
+339,sin_regla,,declaración o principio
+340,sin_regla,,declaración o principio
+341,sin_regla,,declaración o principio
+342,sin_regla,,declaración o principio
+343,sin_regla,,declaración o principio
+344,sin_regla,,declaración o principio
+345,sin_regla,,declaración o principio
+346,sin_regla,,declaración o principio
+347,sin_regla,,declaración o principio
+348,sin_regla,,declaración o principio
+349,sin_regla,,declaración o principio
+350,sin_regla,,declaración o principio
+351,sin_regla,,declaración o principio
+352,sin_regla,,declaración o principio
+353,sin_regla,,declaración o principio
+354,sin_regla,,declaración o principio
+355,sin_regla,,declaración o principio
+356,pendiente,,gratuidad de la educación superior hasta el tercer nivel
+357,sin_regla,,declaración o principio
+358,sin_regla,,declaración o principio
+359,sin_regla,,declaración o principio
+360,sin_regla,,declaración o principio
+361,sin_regla,,declaración o principio
+362,sin_regla,,declaración o principio
+363,sin_regla,,declaración o principio
+364,sin_regla,,declaración o principio
+365,sin_regla,,declaración o principio
+366,sin_regla,,declaración o principio
+367,sin_regla,,declaración o principio
+368,sin_regla,,declaración o principio
+369,sin_regla,,declaración o principio
+370,sin_regla,,declaración o principio
+371,sin_regla,,declaración o principio
+372,sin_regla,,declaración o principio
+373,sin_regla,,declaración o principio
+374,sin_regla,,declaración o principio
+375,sin_regla,,declaración o principio
+376,sin_regla,,declaración o principio
+377,sin_regla,,declaración o principio
+378,sin_regla,,declaración o principio
+379,sin_regla,,declaración o principio
+380,sin_regla,,declaración o principio
+381,sin_regla,,declaración o principio
+382,sin_regla,,declaración o principio
+383,sin_regla,,declaración o principio
+384,sin_regla,,declaración o principio
+385,sin_regla,,declaración o principio
+386,sin_regla,,declaración o principio
+387,sin_regla,,declaración o principio
+388,sin_regla,,declaración o principio
+389,sin_regla,,declaración o principio
+390,sin_regla,,declaración o principio
+391,sin_regla,,declaración o principio
+392,sin_regla,,declaración o principio
+393,sin_regla,,declaración o principio
+394,sin_regla,,declaración o principio
+395,sin_regla,,declaración o principio
+396,sin_regla,,declaración o principio
+397,sin_regla,,declaración o principio
+398,sin_regla,,declaración o principio
+399,sin_regla,,declaración o principio
+400,sin_regla,,declaración o principio
+401,sin_regla,,declaración o principio
+402,sin_regla,,declaración o principio
+403,sin_regla,,declaración o principio
+404,sin_regla,,declaración o principio
+405,sin_regla,,declaración o principio
+406,sin_regla,,declaración o principio
+407,sin_regla,,declaración o principio
+408,sin_regla,,declaración o principio
+409,sin_regla,,declaración o principio
+410,sin_regla,,declaración o principio
+411,sin_regla,,declaración o principio
+412,sin_regla,,declaración o principio
+413,sin_regla,,declaración o principio
+414,sin_regla,,declaración o principio
+415,sin_regla,,declaración o principio
+416,sin_regla,,declaración o principio
+417,sin_regla,,declaración o principio
+418,sin_regla,,declaración o principio
+419,pendiente,,casos de ratificación de tratados
+420,sin_regla,,declaración o principio
+421,sin_regla,,declaración o principio
+422,sin_regla,,declaración o principio
+423,sin_regla,,declaración o principio
+424,formalizado,Jerarquia.lean,
+425,formalizado,Jerarquia.lean,
+426,sin_regla,,declaración o principio
+427,sin_regla,,declaración o principio
+428,sin_regla,,declaración o principio
+429,sin_regla,,declaración o principio
+430,sin_regla,,declaración o principio
+431,sin_regla,,declaración o principio
+432,formalizado,Organismos.lean,
+433,formalizado,Organismos.lean,
+434,pendiente,,comisión calificadora: dos integrantes por cada función
+435,sin_regla,,declaración o principio
+436,pendiente,,atribuciones de la Corte Constitucional (lista cerrada)
+437,sin_regla,,declaración o principio
+438,pendiente,,dictamen previo y vinculante: casos
+439,sin_regla,,declaración o principio
+440,sin_regla,,declaración o principio
+441,formalizado,Participacion.lean,
+442,formalizado,Participacion.lean,
+443,sin_regla,,declaración o principio
+444,formalizado,Participacion.lean,
