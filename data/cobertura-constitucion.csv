@@ -124,14 +124,14 @@ articulo,estado,archivo,nota
 123,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
 124,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
 125,sin_regla,,delega en la ley el número y la composición de las comisiones
-126,pendiente,,mayoría para reformas al reglamento
+126,formalizado,Asamblea.lean,"reglamento, fuero y juicio político de otras autoridades"
 127,sin_regla,,declaración o principio
-128,pendiente,,fuero y plazos
+128,formalizado,Asamblea.lean,"reglamento, fuero y juicio político de otras autoridades"
 129,formalizado,Asamblea.lean,
 130,formalizado,Asamblea.lean,
-131,pendiente,,"juicio político de otros funcionarios, cuartas partes y mayorías"
+131,formalizado,Asamblea.lean,"reglamento, fuero y juicio político de otras autoridades"
 132,sin_regla,,declaración o principio
-133,pendiente,,mayoría absoluta de leyes orgánicas
+133,formalizado,Legislacion.lean,leyes orgánicas y ordinarias
 134,pendiente,,iniciativa legislativa y porcentajes
 135,pendiente,,iniciativa exclusiva para impuestos
 136,pendiente,,requisitos formales de los proyectos

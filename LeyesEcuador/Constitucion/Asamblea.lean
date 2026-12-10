@@ -2,14 +2,14 @@ import LeyesEcuador.Basico
 import LeyesEcuador.Constitucion.FuncionEjecutiva
 
 /-!
-# Asamblea Nacional (Constitución, Arts. 118, 119, 121 a 124, 129, 130 y 148)
+# Asamblea Nacional (Constitución, Arts. 118, 119, 121 a 124, 126, 128, 129, 130, 131 y 148)
 
 Autor: Daniel Sánchez
 
 Cuántos asambleístas elige cada provincia, quién puede ser candidato, cuánto
-dura la directiva, cuántas bancadas pueden formarse, y las mayorías y plazos
-del juicio político, la destitución del Presidente y la disolución de la
-Asamblea.
+dura la directiva, cuántas bancadas pueden formarse, la mayoría para reformar
+el reglamento, el fuero de los asambleístas, y las mayorías y plazos del
+juicio político, la destitución del Presidente y la disolución de la Asamblea.
 -/
 
 namespace LeyesEcuador.Constitucion
@@ -242,5 +242,107 @@ theorem sin_muerte_cruzada_ultimo_anio (votos miembros : Nat) (usada : Bool) :
 theorem una_sola_vez (votos miembros anio : Nat) :
     puedeDestituir votos miembros anio true = false ∧ puedeDisolver anio true = false := by
   simp [puedeDestituir, puedeDisolver, dentroDePlazo]
+
+/-! ## Arts. 126, 128 y 131: reglamento, fuero y juicio político de otras autoridades -/
+
+/-- Art. 126: para reformar o codificar la ley que rige a la Asamblea "se
+requerirá la mayoría absoluta de los miembros de la Asamblea". -/
+def reformaReglamento (votos miembros : Nat) : Bool := mayoriaAbsoluta votos miembros
+
+/-- Dos tercios son más que la mitad: con ellos también se reforma el
+reglamento. -/
+theorem dos_tercios_reforman_reglamento (votos miembros : Nat) (hm : 0 < miembros)
+    (h : alMenos 2 3 votos miembros = true) : reformaReglamento votos miembros = true :=
+  dos_tercios_es_mayoria votos miembros hm h
+
+/-- Art. 128: "Si la solicitud de la jueza o juez competente en la que pide la
+autorización para el enjuiciamiento no se contesta en el plazo de treinta días,
+se entenderá concedida." -/
+def plazoAutorizacionFuero : Nat := 30
+
+/-- Art. 128: "Durante los periodos de receso se suspenderá el decurso del plazo
+mencionado." `diasTranscurridos` cuenta desde la solicitud y `diasDeReceso` son
+los que cayeron en receso. -/
+def autorizacionTacita (diasTranscurridos diasDeReceso : Nat) : Bool :=
+  plazoAutorizacionFuero ≤ diasTranscurridos - diasDeReceso
+
+/-- Un día de receso no cuenta para el plazo: sea cual sea la cantidad de días
+en receso, el resultado es el que daría el plazo sin ellos. -/
+theorem receso_no_cuenta (dias receso : Nat) :
+    autorizacionTacita (dias + receso) receso = autorizacionTacita dias 0 := by
+  simp [autorizacionTacita]
+
+example : autorizacionTacita 30 0 = true := by decide
+example : autorizacionTacita 30 5 = false := by decide
+example : autorizacionTacita 35 5 = true := by decide
+
+/-- Art. 128: "Solo se les podrá privar de libertad en caso de delito flagrante
+o sentencia ejecutoriada." -/
+def puedePrivarDeLibertad (flagrante sentenciaEjecutoriada : Bool) : Bool :=
+  flagrante || sentenciaEjecutoriada
+
+/-- Art. 128: para iniciar causa penal se "requerirá autorización previa de la
+Asamblea Nacional, excepto en los casos que no se encuentren relacionados con el
+ejercicio de sus funciones". -/
+def puedeIniciarCausa (relacionadaConElCargo autorizada : Bool) : Bool :=
+  !relacionadaConElCargo || autorizada
+
+example : puedeIniciarCausa true false = false := by decide
+example : puedeIniciarCausa false false = true := by decide
+
+/-- Art. 131: las autoridades que puede juzgar la Asamblea. -/
+inductive CargoJuicio where
+  /-- Ministras y ministros de Estado: censura con dos terceras partes. -/
+  | ministro
+  /-- Miembros de la Función Electoral y del Consejo de la Judicatura: censura
+  con dos terceras partes. -/
+  | electoralOJudicatura
+  /-- Las demás autoridades del artículo: censura con mayoría absoluta. -/
+  | otro
+  deriving Repr, DecidableEq
+
+/-- Art. 131: "Para proceder a su censura y destitución se requerirá el voto
+favorable de la mayoría absoluta de los miembros de la Asamblea Nacional, con
+excepción de las ministras o ministros de Estado y los miembros de la Función
+Electoral y del Consejo de la Judicatura, en cuyo caso se requerirá las dos
+terceras partes." -/
+def votosParaCensurar : CargoJuicio → Nat → Nat → Bool
+  | .otro, votos, miembros => mayoriaAbsoluta votos miembros
+  | _, votos, miembros => alMenos 2 3 votos miembros
+
+/-- Art. 131: el juicio se pide "a solicitud de al menos una cuarta parte de sus
+miembros". -/
+def puedeSolicitarJuicioAutoridad (firmantes miembros : Nat) : Bool :=
+  alMenos 1 4 firmantes miembros
+
+/-- Art. 131: el juicio cabe "durante el ejercicio de su cargo y hasta un año
+después de terminado". Un año son 365 días (I-02). -/
+def juzgablePorCese (enElCargo : Bool) (diasDesdeQueCesa : Nat) : Bool :=
+  enElCargo || diasDesdeQueCesa ≤ 365
+
+/-- Censurar a un ministro exige más que censurar a cualquier otra autoridad
+del artículo: lo que alcanza para el ministro alcanza también para el resto. -/
+theorem ministro_mas_exigente (votos miembros : Nat) (hm : 0 < miembros)
+    (h : votosParaCensurar .ministro votos miembros = true) :
+    votosParaCensurar .otro votos miembros = true := by
+  simp only [votosParaCensurar, alMenos, mayoriaAbsoluta, decide_eq_true_eq] at h ⊢
+  omega
+
+/-- Quien reúne los votos para censurar reúne también una cuarta parte para
+pedir el juicio, en cualquier caso del artículo. -/
+theorem censura_alcanza_solicitud_autoridad (c : CargoJuicio) (votos miembros : Nat)
+    (h : votosParaCensurar c votos miembros = true) :
+    puedeSolicitarJuicioAutoridad votos miembros = true := by
+  cases c <;> simp only [votosParaCensurar, alMenos, mayoriaAbsoluta,
+    puedeSolicitarJuicioAutoridad, decide_eq_true_eq] at h ⊢ <;> omega
+
+example : puedeSolicitarJuicioAutoridad 37 151 = false := by decide
+example : puedeSolicitarJuicioAutoridad 38 151 = true := by decide
+example : votosParaCensurar .ministro 100 151 = false := by decide
+example : votosParaCensurar .ministro 101 151 = true := by decide
+example : votosParaCensurar .otro 75 151 = false := by decide
+example : votosParaCensurar .otro 76 151 = true := by decide
+example : juzgablePorCese false 365 = true := by decide
+example : juzgablePorCese false 366 = false := by decide
 
 end LeyesEcuador.Constitucion

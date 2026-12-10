@@ -1,12 +1,13 @@
 import LeyesEcuador.Constitucion.Asamblea
 
 /-!
-# Sanción y objeción de las leyes (Constitución, Arts. 137 y 138)
+# Leyes: clases, sanción y objeción (Constitución, Arts. 133, 137 y 138)
 
 Autor: Daniel Sánchez
 
-Qué pasa con un proyecto de ley aprobado por la Asamblea según lo que haga
-el Presidente: sancionarlo, callar u objetarlo total o parcialmente.
+Qué clase de ley es cada proyecto, y qué pasa con un proyecto de ley aprobado
+por la Asamblea según lo que haga el Presidente: sancionarlo, callar u
+objetarlo total o parcialmente.
 
 El texto del Art. 138 es el de la enmienda publicada en el R.O.-3S. 568,
 30-V-2024. Antes de ella, ratificar el proyecto frente a una objeción parcial
@@ -96,5 +97,55 @@ theorem total_pide_mas_que_parcial (dias votos miembros : Nat) (hm : 0 < miembro
   simp [ratificaTrasObjecionTotal] at h
   have := dos_tercios_es_mayoria votos miembros hm h.2
   simp [textoTrasObjecionParcial, plazoObjecion, this]
+
+/-! ## Art. 133: leyes orgánicas y ordinarias -/
+
+/-- Las materias que el Art. 133 reserva a las leyes orgánicas, y las demás. -/
+inductive MateriaLey where
+  /-- "Las que regulen la organización y funcionamiento de las instituciones
+  creadas por la Constitución." -/
+  | institucionesConstitucionales
+  /-- "Las que regulen el ejercicio de los derechos y garantías
+  constitucionales." -/
+  | derechosYGarantias
+  /-- "Las que regulen la organización, competencias, facultades y
+  funcionamiento de los gobiernos autónomos descentralizados." -/
+  | gobiernosAutonomos
+  /-- "Las relativas al régimen de partidos políticos y al sistema electoral." -/
+  | partidosYElectoral
+  /-- "Las demás serán leyes ordinarias". -/
+  | otra
+  deriving Repr, DecidableEq
+
+def esOrganica : MateriaLey → Bool
+  | .otra => false
+  | _ => true
+
+/-- Art. 133: la expedición, reforma, derogación e interpretación de las leyes
+orgánicas "requerirán mayoría absoluta de los miembros de la Asamblea Nacional".
+El texto no fija la mayoría de las leyes ordinarias (I-26). -/
+def aprobaLeyOrganica (votos miembros : Nat) : Bool := mayoriaAbsoluta votos miembros
+
+/-- Art. 133: "Las demás serán leyes ordinarias, que no podrán modificar ni
+prevalecer sobre una ley orgánica." Una ley puede modificar a otra si es
+orgánica o si la modificada es ordinaria. -/
+def puedeModificar (dictada modificada : MateriaLey) : Bool :=
+  esOrganica dictada || !esOrganica modificada
+
+/-- Una ley ordinaria no modifica una orgánica. -/
+theorem ordinaria_no_modifica_organica (dictada modificada : MateriaLey)
+    (hd : esOrganica dictada = false) (hm : esOrganica modificada = true) :
+    puedeModificar dictada modificada = false := by
+  simp [puedeModificar, hd, hm]
+
+/-- Solo "las demás" materias son ordinarias: toda otra es orgánica. -/
+theorem solo_otra_es_ordinaria (m : MateriaLey) (h : esOrganica m = false) :
+    m = .otra := by
+  cases m <;> simp_all [esOrganica]
+
+example : aprobaLeyOrganica 75 151 = false := by decide
+example : aprobaLeyOrganica 76 151 = true := by decide
+example : puedeModificar .otra .partidosYElectoral = false := by decide
+example : puedeModificar .partidosYElectoral .otra = true := by decide
 
 end LeyesEcuador.Constitucion

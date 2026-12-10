@@ -12,6 +12,14 @@ Asamblea.lean,203,constitucion-2008,11,sí,sí,1.0,129,129,sí,a solicitud de al
 Asamblea.lean,207,constitucion-2008,24,sí,sí,1.0,129,129,sí,para proceder a la censura y destitución se requerirá el voto favorable de las dos terceras partes de los miembros de la
 Asamblea.lean,225,constitucion-2008,11,sí,sí,1.0,130,129 130 146 148,sí,el voto favorable de las dos terceras partes de los miembros
 Asamblea.lean,231,constitucion-2008,17,sí,sí,1.0,148,148,sí,esta facultad podrá ser ejercida por una sola vez en los tres primeros años de su mandato
+Asamblea.lean,248,constitucion-2008,11,sí,sí,1.0,126,126,sí,se requerirá la mayoría absoluta de los miembros de la asamblea
+Asamblea.lean,258,constitucion-2008,30,sí,sí,1.0,128,128,sí,si la solicitud de la jueza o juez competente en la que pide la autorización para el enjuiciamiento no se contesta en el
+Asamblea.lean,263,constitucion-2008,12,sí,sí,1.0,128,128,sí,durante los periodos de receso se suspenderá el decurso del plazo mencionado
+Asamblea.lean,279,constitucion-2008,15,sí,sí,1.0,128,128,sí,solo se les podrá privar de libertad en caso de delito flagrante o sentencia ejecutoriada
+Asamblea.lean,284,constitucion-2008,22,sí,sí,1.0,128,128,sí,requerirá autorización previa de la asamblea nacional excepto en los casos que no se encuentren relacionados con el ejer
+Asamblea.lean,304,constitucion-2008,54,sí,sí,1.0,131,131,sí,para proceder a su censura y destitución se requerirá el voto favorable de la mayoría absoluta de los miembros de la asa
+Asamblea.lean,313,constitucion-2008,11,sí,sí,1.0,131,131,sí,a solicitud de al menos una cuarta parte de sus miembros
+Asamblea.lean,318,constitucion-2008,13,sí,sí,1.0,131,131,sí,durante el ejercicio de su cargo y hasta un año después de terminado
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 Elecciones.lean,25,constitucion-2008,18,sí,sí,1.0,143,143,sí,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
 Elecciones.lean,31,constitucion-2008,45,sí,sí,1.0,143,143,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
@@ -65,12 +73,19 @@ Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución 
 Jerarquia.lean,112,constitucion-2008,5,sí,sí,1.0,424 425,424,sí,sobre cualquier otra norma jurídica
 Jerarquia.lean,113,constitucion-2008,9,sí,sí,1.0,424 425,425,sí,en caso de conflicto entre normas de distinta jerarquía
 Jerarquia.lean,113,constitucion-2008,10,sí,sí,1.0,424 425,425,sí,lo resolverán mediante la aplicación de la norma jerárquica superior
-Legislacion.lean,19,constitucion-2008,34,sí,sí,1.0,137,137,sí,sancionado el proyecto de ley o de no haber objeciones dentro del plazo de treinta días posteriores a su recepción por p
-Legislacion.lean,31,constitucion-2008,57,sí,sí,1.0,138,138,sí,si la presidenta o presidente de la república objeta totalmente el proyecto de ley la asamblea podrá volver a considerar
-Legislacion.lean,49,constitucion-2008,19,sí,sí,1.0,137 138,138,sí,allanarse a ella y enmendar el proyecto con el voto favorable de la mayoría de asistentes a la sesión
-Legislacion.lean,52,constitucion-2008,12,sí,no,1.0,137 138,138,sí,ratificar el proyecto inicialmente aprobado con el voto de su mayoría absoluta
-Legislacion.lean,67,constitucion-2008,15,sí,sí,1.0,138,138,sí,dentro del plazo de treinta días contados a partir de la fecha de su entrega
-Legislacion.lean,68,constitucion-2008,19,sí,sí,1.0,138,138,sí,si la asamblea no considera la objeción en el plazo señalado se entenderá que se ha allanado a ésta
+Legislacion.lean,20,constitucion-2008,34,sí,sí,1.0,137,137,sí,sancionado el proyecto de ley o de no haber objeciones dentro del plazo de treinta días posteriores a su recepción por p
+Legislacion.lean,32,constitucion-2008,57,sí,sí,1.0,138,138,sí,si la presidenta o presidente de la república objeta totalmente el proyecto de ley la asamblea podrá volver a considerar
+Legislacion.lean,50,constitucion-2008,19,sí,sí,1.0,133 137 138,138,sí,allanarse a ella y enmendar el proyecto con el voto favorable de la mayoría de asistentes a la sesión
+Legislacion.lean,53,constitucion-2008,12,sí,no,1.0,133 137 138,138,sí,ratificar el proyecto inicialmente aprobado con el voto de su mayoría absoluta
+Legislacion.lean,68,constitucion-2008,15,sí,sí,1.0,138,138,sí,dentro del plazo de treinta días contados a partir de la fecha de su entrega
+Legislacion.lean,69,constitucion-2008,19,sí,sí,1.0,138,138,sí,si la asamblea no considera la objeción en el plazo señalado se entenderá que se ha allanado a ésta
+Legislacion.lean,105,constitucion-2008,14,sí,sí,1.0,133 137 138,133,sí,las que regulen la organización y funcionamiento de las instituciones creadas por la constitución
+Legislacion.lean,108,constitucion-2008,11,sí,sí,1.0,133 137 138,133,sí,las que regulen el ejercicio de los derechos y garantías constitucionales
+Legislacion.lean,111,constitucion-2008,14,sí,sí,1.0,133 137 138,133,sí,las que regulen la organización competencias facultades y funcionamiento de los gobiernos autónomos descentralizados
+Legislacion.lean,114,constitucion-2008,11,sí,sí,1.0,133 137 138,133,sí,las relativas al régimen de partidos políticos y al sistema electoral
+Legislacion.lean,116,constitucion-2008,5,sí,sí,1.0,133 137 138,133,sí,las demás serán leyes ordinarias
+Legislacion.lean,125,constitucion-2008,10,sí,sí,1.0,133,133,sí,requerirán mayoría absoluta de los miembros de la asamblea nacional
+Legislacion.lean,129,constitucion-2008,15,sí,sí,1.0,133,133,sí,las demás serán leyes ordinarias que no podrán modificar ni prevalecer sobre una ley orgánica
 Nacionalidad.lean,43,constitucion-2008,23,sí,sí,1.0,7,7,sí,las personas nacidas en el extranjero de madre o padre nacidos en el ecuador y sus descendientes hasta el tercer grado d
 Nacionalidad.lean,54,constitucion-2008,13,sí,sí,1.0,7,7,sí,son ecuatorianas y ecuatorianos por nacimiento 1 las personas nacidas en el ecuador
 Nacionalidad.lean,55,constitucion-2008,20,sí,sí,1.0,7,7,sí,3 las personas pertenecientes a comunidades pueblos o nacionalidades reconocidos por el ecuador con presencia en las zon
