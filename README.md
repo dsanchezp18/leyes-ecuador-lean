@@ -48,15 +48,15 @@ son correctos.
 LeyesEcuador/
 ├── Basico.lean                     dinero en centavos, porcentajes, repartos
 ├── Constitucion/
-│   ├── Jerarquia.lean              Arts. 419, 424, 425, 438
+│   ├── Jerarquia.lean              Arts. 418, 419, 424, 425, 438
 │   ├── DerechosPoliticos.lean      Arts. 62, 63, 64
 │   ├── Familia.lean                Art. 68
 │   ├── FuncionEjecutiva.lean       Arts. 142, 144, 146, 149, 151 a 153, 157
 │   ├── FuerzasArmadas.lean         Arts. 160, 162, 188
 │   ├── ControlSocial.lean          Arts. 205, 207 a 210
 │   ├── ServicioPublico.lean        Arts. 225, 230, 231, 232
-│   ├── Territorio.lean             Arts. 243, 244, 245, 247, 249, 251 a 256, 269
-│   ├── EmpresasPublicas.lean       Art. 316
+│   ├── Territorio.lean             Arts. 243, 244, 245, 247, 249, 251 a 257, 269
+│   ├── EmpresasPublicas.lean       Arts. 315, 316
 │   ├── Educacion.lean              Art. 356
 │   ├── Garantias.lean              Arts. 76, 86, 89
 │   ├── AdultosMayores.lean         Art. 36
@@ -66,7 +66,7 @@ LeyesEcuador/
 │   ├── Elecciones.lean             Arts. 105, 106, 107, 109, 110, 112, 113, 114, 117, 143, 218, 220, 222, 224
 │   ├── Legislacion.lean            Arts. 133 a 139
 │   ├── EstadoExcepcion.lean        Arts. 164, 165, 166
-│   ├── Organismos.lean             Arts. 271, 432, 433, 434, 436
+│   ├── Organismos.lean             Arts. 235 a 237, 271, 428, 431 a 437
 │   ├── Nacionalidad.lean           Arts. 6, 7, 8
 │   ├── FinanzasPublicas.lean       Arts. 140, 286, 290, 295, 296, 298, 301
 │   ├── FuncionJudicial.lean        Arts. 77.1, 77.9, 174, 179 a 187, 189, 192, 196, 200, 203
