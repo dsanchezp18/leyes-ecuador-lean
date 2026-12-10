@@ -69,6 +69,35 @@ def puedePostularAReemplazo (enEjercicio : Bool) : Bool := !enEjercicio
 theorem quien_ejerce_no_se_presenta_a_su_reemplazo :
     puedePostularAReemplazo true = false := rfl
 
+/-! ## Art. 205: Función de Transparencia y Control Social -/
+
+/-- Art. 205: los representantes "ejercerán sus funciones durante un periodo de cinco años,
+a excepción de los miembros del Consejo de Participación Ciudadana y Control Social cuyo
+mandato será de cuatro años". -/
+def aniosTransparencia : Nat := 5
+
+def aniosMandatoCPCCS : Nat := 4
+
+def mandatoRepresentante (esDelConsejo : Bool) : Nat :=
+  if esDelConsejo then aniosMandatoCPCCS else aniosTransparencia
+
+theorem mandato_del_consejo_mas_corto : mandatoRepresentante true < mandatoRepresentante false := by
+  decide
+
+/-- Art. 205: si se destituye a un enjuiciado, "se deberá realizar un nuevo proceso de
+designación". Para los miembros del Consejo de Participación, "en cuyo caso se
+principalizará el correspondiente suplente hasta la finalización de ese período". -/
+inductive Reemplazo where
+  | suplenteHastaElFinal
+  | nuevaDesignacion
+  deriving Repr, DecidableEq
+
+def reemplazoTrasDestitucion (esDelConsejo : Bool) : Reemplazo :=
+  if esDelConsejo then .suplenteHastaElFinal else .nuevaDesignacion
+
+theorem consejero_destituido_lo_releva_su_suplente :
+    reemplazoTrasDestitucion true = .suplenteHastaElFinal := rfl
+
 /-- Cargos que el Consejo designa (Art. 208, numerales 10 a 12). -/
 inductive CargoDesignado where
   /-- Primera autoridad de la Procuraduría General del Estado o de una superintendencia. -/

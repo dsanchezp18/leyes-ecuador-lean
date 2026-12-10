@@ -280,6 +280,62 @@ theorem juez_de_paz_no_priva_libertad : puedeDisponerPrivacionLibertad = false :
 example : puedeSerJuezDePaz true true = true := by decide
 example : puedeSerJuezDePaz false true = false := by decide
 
+/-! ## Arts. 174, 192 y 203: servidores judiciales, Defensoría Pública y rehabilitación -/
+
+/-- Art. 174: los servidores judiciales "no podrán ejercer la abogacía ni desempeñar otro
+empleo público o privado, excepto la docencia universitaria fuera de horario de trabajo". -/
+def puedeTenerOtroEmpleo (docenciaFueraDeHorario : Bool) : Bool := docenciaFueraDeHorario
+
+example : puedeTenerOtroEmpleo false = false := by decide
+example : puedeTenerOtroEmpleo true = true := by decide
+
+/-- Art. 174: "Las juezas y jueces no podrán ejercer funciones de dirección en los partidos y
+movimientos políticos, ni participar como candidatos en procesos de elección popular". -/
+def puedeSerCandidatoJuez : Bool := false
+
+theorem juez_no_es_candidato : puedeSerCandidatoJuez = false := rfl
+
+/-- Art. 192: la Defensora o el Defensor Público General reúnen título de tercer nivel en
+Derecho, "conocimientos en gestión administrativa" y diez años de ejercicio. Son los
+requisitos del Art. 196 sin el ejercicio penal. -/
+def cumpleArt192 (a : Abogado) : Bool :=
+  a.ecuatoriano && a.enGoceDerechosPoliticos && a.tituloTercerNivelDerecho
+    && a.conocimientosGestion && a.probidadNotoria && 10 ≤ a.aniosEjercicio
+
+/-- Art. 192: "desempeñará sus funciones durante seis años y no podrá ser reelegido". -/
+def aniosDefensorPublico : Nat := 6
+
+def puedeReelegirseDefensorPublico : Bool := false
+
+theorem defensor_publico_no_reelegible : puedeReelegirseDefensorPublico = false := rfl
+
+/-- Art. 203, numeral 1: "Únicamente las personas sancionadas con penas de privación de
+libertad, mediante sentencia condenatoria ejecutoriada, permanecerán internas en los
+centros de rehabilitación social". Los cuarteles no son lugares autorizados. Se modelan
+los centros de detención provisional como los de quienes no tienen condena firme (I-44). -/
+inductive LugarPrivacion where
+  | centroRehabilitacion
+  | centroDetencionProvisional
+  | cuartelOTro
+  deriving Repr, DecidableEq
+
+def puedeEstarPrivadoEn (lugar : LugarPrivacion) (condenaEjecutoriada : Bool) : Bool :=
+  match lugar with
+  | .centroRehabilitacion => condenaEjecutoriada
+  | .centroDetencionProvisional => !condenaEjecutoriada
+  | .cuartelOTro => false
+
+/-- Un condenado con sentencia firme no puede estar en un centro de detención provisional. -/
+theorem condenado_no_en_detencion_provisional :
+    puedeEstarPrivadoEn .centroDetencionProvisional true = false := rfl
+
+/-- Ningún cuartel es lugar para privar de libertad a la población civil. -/
+theorem cuartel_nunca_autorizado (c : Bool) : puedeEstarPrivadoEn .cuartelOTro c = false := rfl
+
+/-- Art. 186 y 203: el Art. 203, numeral 3, da a los jueces de garantías penitenciarias la
+protección de las personas internas. Se modela solo la regla de lugar. -/
+example : puedeEstarPrivadoEn .centroRehabilitacion true = true := by decide
+
 /-! ## Art. 216: Defensoría del Pueblo -/
 
 /-- Art. 216: para ser Defensora o Defensor del Pueblo "será necesario cumplir con los

@@ -172,7 +172,7 @@ articulo,estado,archivo,nota
 171,sin_regla,,declaración o principio
 172,sin_regla,,declaración o principio
 173,sin_regla,,declaración o principio
-174,pendiente,,prohibición de ejercer la abogacía y excepciones
+174,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
 175,sin_regla,,declaración o principio
 176,sin_regla,,declaración o principio
 177,sin_regla,,declaración o principio
@@ -190,20 +190,20 @@ articulo,estado,archivo,nota
 189,formalizado,FuncionJudicial.lean,"cortes provinciales, permanencia y jueces de paz"
 190,sin_regla,,declaración o principio
 191,sin_regla,,declaración o principio
-192,pendiente,,requisitos del Defensor Público General
+192,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
 193,sin_regla,,declaración o principio
 194,sin_regla,,declaración o principio
 195,sin_regla,,declaración o principio
 196,formalizado,FuncionJudicial.lean,
 197,sin_regla,,declaración o principio
 198,sin_regla,,declaración o principio
-199,pendiente,,número de notarías
+199,sin_regla,,el número de notarías y las tasas las fija el Consejo; el texto no da cifra ni regla computable
 200,formalizado,FuncionJudicial.lean,
 201,sin_regla,,declaración o principio
 202,sin_regla,,declaración o principio
-203,pendiente,,directrices del sistema de rehabilitación
+203,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
 204,sin_regla,,declaración o principio
-205,pendiente,,fuero y plazos de la Función de Transparencia (verificar)
+205,formalizado,ControlSocial.lean,Función de Transparencia: mandatos y reemplazos
 206,sin_regla,,declaración o principio
 207,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
 208,formalizado,ControlSocial.lean,designaciones del Consejo: terna presidencial

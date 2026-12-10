@@ -30,7 +30,10 @@ ControlSocial.lean,31,constitucion-2008,17,sí,no,1.0,207,207,sí,no podrán ser
 ControlSocial.lean,42,constitucion-2008,22,sí,sí,1.0,209 225,209,sí,por una delegada o delegado por cada función del estado e igual número de representantes por las organizaciones sociales
 ControlSocial.lean,51,constitucion-2008,16,sí,sí,1.0,209,209,sí,las comisiones serán dirigidas por uno de los representantes de la ciudadanía que tendrá voto dirimente
 ControlSocial.lean,66,constitucion-2008,8,sí,sí,1.0,210,210,sí,en ejercicio de sus funciones no podrán presentarse
-ControlSocial.lean,85,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
+ControlSocial.lean,74,constitucion-2008,28,sí,no,1.0,205,205,sí,ejercerán sus funciones durante un periodo de cinco años a excepción de los miembros del consejo de participación ciudad
+ControlSocial.lean,87,constitucion-2008,8,sí,sí,1.0,205,205,sí,se deberá realizar un nuevo proceso de designación
+ControlSocial.lean,88,constitucion-2008,14,sí,no,1.0,205,205,sí,en cuyo caso se principalizará el correspondiente suplente hasta la finalización de ese período
+ControlSocial.lean,114,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 Elecciones.lean,26,constitucion-2008,18,sí,sí,1.0,143,143,sí,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
 Elecciones.lean,32,constitucion-2008,45,sí,sí,1.0,143,143,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
@@ -128,7 +131,11 @@ FuncionJudicial.lean,257,constitucion-2008,18,sí,sí,1.0,187,187,sí,tienen der
 FuncionJudicial.lean,259,constitucion-2008,9,sí,sí,1.0,187,187,sí,aquellos que no alcancen los mínimos requeridos serán removidos
 FuncionJudicial.lean,269,constitucion-2008,16,sí,sí,1.0,189,189,sí,en ningún caso podrá disponer la privación de la libertad ni prevalecerá sobre la justicia indígena
 FuncionJudicial.lean,273,constitucion-2008,14,sí,sí,1.0,189,189,sí,para ser jueza o juez de paz no se requerirá ser profesional en derecho
-FuncionJudicial.lean,285,constitucion-2008,30,sí,sí,1.0,216,216,sí,será necesario cumplir con los mismos requisitos exigidos para las juezas y jueces de la corte nacional de justicia y ac
+FuncionJudicial.lean,285,constitucion-2008,21,sí,sí,1.0,174,174,sí,no podrán ejercer la abogacía ni desempeñar otro empleo público o privado excepto la docencia universitaria fuera de hor
+FuncionJudicial.lean,292,constitucion-2008,25,sí,sí,1.0,174,174,sí,las juezas y jueces no podrán ejercer funciones de dirección en los partidos y movimientos políticos ni participar como 
+FuncionJudicial.lean,305,constitucion-2008,11,sí,sí,1.0,192,192 196,sí,desempeñará sus funciones durante seis años y no podrá ser reelegido
+FuncionJudicial.lean,312,constitucion-2008,22,sí,no,1.0,203,203,sí,únicamente las personas sancionadas con penas de privación de libertad mediante sentencia condenatoria ejecutoriada perm
+FuncionJudicial.lean,341,constitucion-2008,30,sí,sí,1.0,216,216,sí,será necesario cumplir con los mismos requisitos exigidos para las juezas y jueces de la corte nacional de justicia y ac
 Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,419 424 425 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
 Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico

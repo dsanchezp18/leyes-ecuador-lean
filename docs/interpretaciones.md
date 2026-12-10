@@ -54,3 +54,4 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-41 | CRE 209 | El "voto dirimente" de quien dirige la comisión se aplica solo a los empates. El texto no dice cuándo se usa. | Abierta |
 | I-42 | CRE 231 | "Inconsistencia no justificada" entre declaraciones patrimoniales es un juicio que el texto no define. El modelo lo recibe como dato. | Abierta |
 | I-43 | CRE 255 | Un empate entre dos vocales para presidir la junta parroquial no lo resuelve el texto. El modelo solo define al vocal con más votos (`presideLaJunta`). | Abierta |
+| I-44 | CRE 203 | El texto no dice que los centros de detención provisional reciben solo a quienes no tienen sentencia condenatoria firme. El modelo lo toma así. | Abierta |
