@@ -61,13 +61,13 @@ articulo,estado,archivo,nota
 60,sin_regla,,declaración o principio
 61,sin_regla,,declaración o principio
 62,formalizado,DerechosPoliticos.lean,
-63,pendiente,,voto en el exterior y circunscripción (verificar)
-64,pendiente,,causales de suspensión de derechos políticos
+63,formalizado,DerechosPoliticos.lean,voto de extranjeros y suspensión de derechos políticos
+64,formalizado,DerechosPoliticos.lean,voto de extranjeros y suspensión de derechos políticos
 65,sin_regla,,declaración o principio
 66,sin_regla,,declaración o principio
 67,sin_regla,,declaración o principio
-68,pendiente,,requisitos de la unión de hecho
-69,pendiente,,obligaciones de madre y padre (verificar)
+68,formalizado,Familia.lean,adopción solo por parejas de distinto sexo
+69,sin_regla,,derechos y deberes de la familia sin cifra; el lapso y la cuantía los fija la ley
 70,sin_regla,,declaración o principio
 71,sin_regla,,declaración o principio
 72,sin_regla,,declaración o principio

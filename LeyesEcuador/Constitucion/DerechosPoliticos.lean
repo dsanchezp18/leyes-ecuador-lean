@@ -73,4 +73,30 @@ example : voto { edad := 70 } = .facultativo := by decide
 example : voto { edad := 30, resideExterior := true } = .facultativo := by decide
 example : voto { edad := 15 } = .sinDerecho := by decide
 
+/-! ## Arts. 63 y 64: voto de extranjeros y suspensión de derechos políticos -/
+
+/-- Art. 63: las personas extranjeras residentes tienen derecho al voto "siempre que hayan
+residido legalmente en el país al menos cinco años". -/
+def aniosResidenciaVotoExtranjero : Nat := 5
+
+def tieneVotoExtranjero (aniosResidenciaLegal : Nat) : Bool :=
+  aniosResidenciaVotoExtranjero ≤ aniosResidenciaLegal
+
+example : tieneVotoExtranjero 4 = false := by decide
+example : tieneVotoExtranjero 5 = true := by decide
+
+/-- Art. 64: el goce de los derechos políticos se suspende "por las razones siguientes: 1.
+Interdicción judicial, mientras ésta subsista, salvo en caso de insolvencia o quiebra que no
+haya sido declarada fraudulenta. 2. Sentencia ejecutoriada que condene a pena privativa de
+libertad, mientras ésta subsista." -/
+def suspendidoPorArt64 (interdiccionVigente interdiccionPorInsolvenciaNoFraudulenta
+    condenaPrivativaVigente : Bool) : Bool :=
+  (interdiccionVigente && !interdiccionPorInsolvenciaNoFraudulenta) || condenaPrivativaVigente
+
+/-- La insolvencia no fraudulenta no suspende los derechos políticos. -/
+theorem insolvencia_no_suspende : suspendidoPorArt64 true true false = false := rfl
+
+/-- Una condena privativa de libertad firme suspende mientras subsista. -/
+theorem condena_suspende : suspendidoPorArt64 false false true = true := rfl
+
 end LeyesEcuador.Constitucion

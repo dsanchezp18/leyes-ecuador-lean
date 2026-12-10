@@ -36,6 +36,8 @@ ControlSocial.lean,87,constitucion-2008,8,sí,sí,1.0,205,205,sí,se deberá rea
 ControlSocial.lean,88,constitucion-2008,14,sí,no,1.0,205,205,sí,en cuyo caso se principalizará el correspondiente suplente hasta la finalización de ese período
 ControlSocial.lean,114,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
+DerechosPoliticos.lean,78,constitucion-2008,12,sí,sí,1.0,63,63,sí,siempre que hayan residido legalmente en el país al menos cinco años
+DerechosPoliticos.lean,88,constitucion-2008,36,sí,sí,1.0,64,64,sí,por las razones siguientes 1 interdicción judicial mientras ésta subsista salvo en caso de insolvencia o quiebra que no 
 Educacion.lean,19,constitucion-2008,10,sí,sí,1.0,356,356,sí,la educación superior pública será gratuita hasta el tercer nivel
 Elecciones.lean,26,constitucion-2008,18,sí,sí,1.0,143,143,sí,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
 Elecciones.lean,32,constitucion-2008,45,sí,sí,1.0,143,143,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
@@ -73,6 +75,7 @@ EstadoExcepcion.lean,43,constitucion-2008,33,sí,sí,1.0,166,166,sí,el decreto 
 EstadoExcepcion.lean,55,constitucion-2008,19,sí,sí,1.0,164 165 166,166,sí,si el presidente no renueva el decreto de estado de excepción o no lo notifica éste se entenderá caducado
 EstadoExcepcion.lean,99,constitucion-2008,29,sí,sí,1.0,165,165,sí,únicamente podrá suspender o limitar el ejercicio del derecho a la inviolabilidad de domicilio inviolabilidad de corresp
 EstadoExcepcion.lean,114,constitucion-2008,15,sí,sí,1.0,165,165,sí,utilizar los fondos públicos destinados a otros fines excepto los correspondientes a salud y educación
+Familia.lean,14,constitucion-2008,9,sí,sí,1.0,68,68,sí,la adopción corresponderá sólo a parejas de distinto sexo
 FinanzasPublicas.lean,27,constitucion-2008,8,sí,sí,1.0,286,286,sí,los egresos permanentes se financiarán con ingresos permanentes
 FinanzasPublicas.lean,31,constitucion-2008,21,sí,sí,1.0,286,286,sí,los egresos permanentes para salud educación y justicia serán prioritarios y de manera excepcional podrán ser financiado
 FinanzasPublicas.lean,55,constitucion-2008,19,sí,sí,1.0,290,290,sí,se recurrirá al endeudamiento público solo cuando los ingresos fiscales y los recursos provenientes de cooperación inter
