@@ -178,7 +178,7 @@ contarlo: `python scripts/cobertura_constitucion.py`.
 
 ## Límites
 
-- Esto no es asesoría legal. Las reglas y las interpretaciones son del
+- Esto no es asesoría legal ni financiera. Las reglas y las interpretaciones son del
   proyecto y no reemplazan el criterio de un abogado ni de un juez.
 - Las citas se compararon con el Registro Oficial y con el texto vigente de
   Lexis (ver `docs/chequeos.md`). Ecuador no publica un texto consolidado
