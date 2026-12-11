@@ -90,6 +90,7 @@ LeyesEcuador/
 │   ├── Competencias.lean           Arts. 261 a 264, 267
 │   ├── Asamblea.lean               Arts. 118, 119, 121 a 124, 126 a 131, 145, 148, 150
 │   ├── Participacion.lean          Arts. 101, 103, 104, 441, 442, 444
+│   ├── Reformas.lean               Arts. 441 a 444: qué admite cada vía, plazos, referéndum 2024
 │   ├── Elecciones.lean             Arts. 105 a 110, 112 a 115, 117, 143, 218 a 222, 224
 │   ├── Legislacion.lean            Arts. 132 a 139
 │   ├── EstadoExcepcion.lean        Arts. 164 a 166

@@ -439,7 +439,7 @@ articulo,estado,archivo,nota
 438,formalizado,Jerarquia.lean,tratados que requieren aprobación de la Asamblea y dictamen de la Corte
 439,sin_regla,,declaración o principio
 440,formalizado,Organismos.lean,decisiones definitivas e inapelables
-441,formalizado,Participacion.lean,
-442,formalizado,Participacion.lean,
+441,formalizado,Participacion.lean Reformas.lean,
+442,formalizado,Participacion.lean Reformas.lean,
 443,sin_regla,,la Corte califica el procedimiento; sin condición computable
 444,formalizado,Participacion.lean,
