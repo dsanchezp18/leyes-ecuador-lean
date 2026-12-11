@@ -25,16 +25,19 @@
     } catch (error) {}
   })();
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans+SC:wght@500;700;800&family=Questrial&display=swap">
 <style>
   :root {
     color-scheme: light;
-    --bg: #f5f4f0;
+    --bg: #f6f5f1;
     --surface: #ffffff;
     --surface-2: #eeede8;
-    --ink: #1a2130;
-    --muted: #5b6474;
+    --ink: #040403;
+    --muted: #5a5d5b;
     --line: #dcdbd6;
-    --link: #2c4a7e;
+    --link: #34507f;
     --gold: #4a6491;
     --gold-ink: #24344f;
     --serie: #4a6491;
@@ -82,13 +85,13 @@
   html { scroll-behavior: smooth; scroll-padding-top: 72px; }
   body {
     margin: 0;
-    font: 16.5px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font: 16.5px/1.65 Questrial, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     color: var(--ink);
     background: var(--bg);
     transition: background 0.2s, color 0.2s;
   }
   h1, h2, h3, .serif {
-    font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-family: "Alegreya Sans SC", system-ui, sans-serif;
     line-height: 1.2;
     font-weight: 600;
   }
@@ -144,7 +147,7 @@
 
   .cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin: 44px 0 0; position: relative; z-index: 1; }
   .cifra { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; box-shadow: var(--sombra); }
-  .cifra b { display: block; font: 600 2rem/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  .cifra b { display: block; font: 600 2rem/1.1 "Alegreya Sans SC", system-ui, sans-serif; }
   .cifra span { color: var(--muted); font-size: 0.88rem; }
   .cifra.destacada { grid-column: span 2; }
   .barra-avance { height: 8px; border-radius: 99px; background: var(--celda); margin: 10px 0 6px; overflow: hidden; }
@@ -168,7 +171,7 @@
     background: var(--codigo-bg); color: var(--codigo-ink); border-radius: 10px; padding: 14px 16px;
     overflow-x: auto; font-size: 0.84rem; line-height: 1.55; margin: 12px 0 0;
   }
-  pre .k { color: #ffb86b; }
+  pre .k { color: #8fa9d6; }
 
 
   /* Cómo funciona */
@@ -187,9 +190,9 @@
   .controles label { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
   .controles input[type="range"] { flex: 1; accent-color: var(--serie); }
   .controles input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--serie); }
-  .edad { font: 600 1.6rem/1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; min-width: 3ch; text-align: right; }
+  .edad { font: 600 1.6rem/1 "Alegreya Sans SC", system-ui, sans-serif; min-width: 3ch; text-align: right; }
   .resultado { background: var(--surface-2); border-radius: 12px; padding: 16px 18px; }
-  .resultado .veredicto { font: 600 1.7rem/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  .resultado .veredicto { font: 600 1.7rem/1.2 "Alegreya Sans SC", system-ui, sans-serif; }
   .resultado p { margin: 6px 0 0; }
   .aviso { margin-top: 10px; padding: 10px 12px; border-left: 3px solid var(--gold); background: var(--surface); border-radius: 0 8px 8px 0; font-size: 0.92rem; }
   @media (max-width: 860px) {
@@ -232,7 +235,7 @@
   .panel-norma { padding-top: 22px; }
   .panel-norma .detalle-norma { color: var(--muted); margin: 0; }
   .mini { display: flex; gap: 26px; flex-wrap: wrap; margin: 16px 0 4px; }
-  .mini div b { display: block; font: 600 1.5rem/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  .mini div b { display: block; font: 600 1.5rem/1.1 "Alegreya Sans SC", system-ui, sans-serif; }
   .mini div span { color: var(--muted); font-size: 0.85rem; }
 
   .mapa { display: grid; grid-template-columns: repeat(auto-fill, minmax(18px, 1fr)); gap: 3px; margin-top: 16px; }
@@ -293,6 +296,26 @@
     .cifra.destacada { grid-column: span 1; }
     .commits li { grid-template-columns: 1fr; gap: 2px; }
   }
+  /* Estilo de los artes: franja azul, títulos en versalitas con barra corta, tarjetas planas */
+  body { border-top: 8px solid #4a6491; }
+  h1, h2, h3, .serif { font-weight: 800; letter-spacing: 0.01em; }
+  h3 { font-weight: 700; }
+  .portada h1 { letter-spacing: 0; }
+  .portada .lema { font-family: Questrial, system-ui, sans-serif; font-weight: 400; color: var(--gold-ink); }
+  section h2::after { content: ""; display: block; width: 72px; height: 5px; background: var(--gold); margin-top: 12px; }
+  .marca { font-family: "Alegreya Sans SC", system-ui, sans-serif; font-weight: 800; font-size: 1.15rem; }
+  .barra nav a, .pestanas button, details.historial summary { font-family: "Alegreya Sans SC", system-ui, sans-serif; font-weight: 700; letter-spacing: 0.03em; font-size: 1rem; }
+  .cifra, .tarjeta, .grafico, .flujo div, details.historial, .modulos details, .ficha, .tabla, .resultado { box-shadow: none; border-radius: 6px; }
+  .cifra { border-top: 4px solid var(--gold); }
+  .cifra b, .mini div b { font-weight: 800; color: var(--gold-ink); }
+  .boton { border-radius: 6px; background: var(--gold); color: var(--bg); font-family: "Alegreya Sans SC", system-ui, sans-serif; font-weight: 700; letter-spacing: 0.03em; font-size: 1.02rem; }
+  .boton.claro { background: transparent; color: var(--gold-ink); border: 1.5px solid var(--gold); }
+  .chip, .buscador, .etiqueta { border-radius: 6px; }
+  .art { font-family: "Alegreya Sans SC", system-ui, sans-serif; font-weight: 700; letter-spacing: 0.03em; font-size: 0.98rem; }
+  th { font-family: "Alegreya Sans SC", system-ui, sans-serif; font-weight: 700; letter-spacing: 0.03em; }
+  blockquote { font-style: normal; border-left-color: var(--gold); }
+  pre { border-radius: 6px; }
+  .condor-grande { filter: drop-shadow(0 12px 24px rgb(36 52 79 / 0.16)); }
 </style>
 <script data-goatcounter="https://dsanchezp18.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
