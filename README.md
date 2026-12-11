@@ -1,6 +1,11 @@
-# leyes-ecuador-lean
+<p align="center"><img src="sitio/sello.svg" alt="Sello de Montecristi.lean: una balanza apoyada en el Chimborazo, bajo el sol" width="200"></p>
+
+# Montecristi.lean
 
 Formalización de normas ecuatorianas en [Lean 4](https://lean-lang.org/).
+Página del proyecto: <https://danielstats.io/montecristi/>. La Constitución se redactó en
+Montecristi y es la base de todo el ordenamiento; por eso el proyecto empieza por ella y lleva su nombre.
+
 Esta primera versión cubre artículos de la Constitución de 2008 y del Código
 del Trabajo.
 
