@@ -3,211 +3,489 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>La Constitución del Ecuador en Lean</title>
-<meta name="description" content="Los artículos de la Constitución del Ecuador de 2008 escritos como código que Lean 4 comprueba: qué reglas tiene, qué deja abierto el texto y qué se puede demostrar.">
+<title>Racionalizando la ley ecuatoriana · Formalizando la Constitución Ecuatoriana</title>
+<meta name="description" content="La Constitución del Ecuador de 2008, y después el resto de la legislación, escrita como código que Lean 4 comprueba: reglas, teoremas, interpretaciones y el avance commit por commit.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='96' fill='%23e2b341'/%3E%3Cg transform='translate%2815 13%29 scale%280.85%29'%3E%3Cg fill='%23161b24'%3E%3Cpath d='M100 88C86 74 62 64 34 66L22 60L30 70L18 68L28 77L17 79L30 84L22 90L36 90C54 98 78 104 100 110Z'/%3E%3Cpath d='M100 88C114 74 138 64 166 66L178 60L170 70L182 68L172 77L183 79L170 84L178 90L164 90C146 98 122 104 100 110Z'/%3E%3Cellipse cx='100' cy='104' rx='11' ry='17'/%3E%3Ccircle cx='100' cy='80' r='6.5'/%3E%3C/g%3E%3Cellipse cx='100' cy='88' rx='11' ry='5.5' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E">
+<script>
+  // El tema guardado (o el del sistema) se aplica antes de pintar la página.
+  (function () {
+    try {
+      const guardado = localStorage.getItem("tema");
+      if (guardado) document.documentElement.dataset.theme = guardado;
+    } catch (error) {}
+  })();
+</script>
 <style>
   :root {
-    --tinta: #1c2430;
-    --suave: #5a6472;
-    --fondo: #fbfaf7;
-    --panel: #ffffff;
-    --linea: #e4e1da;
-    --azul: #1f4e9c;
-    --azul-claro: #e8eef8;
-    --gris: #d6d9de;
-    --amarillo: #f2c14e;
-    --codigo: #17202c;
+    color-scheme: light;
+    --bg: #f6f2e9;
+    --surface: #fffdf8;
+    --surface-2: #f1ecdf;
+    --ink: #1a2130;
+    --muted: #5b6474;
+    --line: #e3dccc;
+    --link: #1d4f9e;
+    --gold: #e2b341;
+    --gold-ink: #8a6410;
+    --serie: #2a6fd6;
+    --celda: #d9d2c1;
+    --codigo-bg: #161b24;
+    --codigo-ink: #e6edf3;
+    --sombra: 0 1px 2px rgb(26 33 48 / 0.06), 0 8px 24px rgb(26 33 48 / 0.06);
   }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) {
+      color-scheme: dark;
+      --bg: #0b1019;
+      --surface: #121925;
+      --surface-2: #182131;
+      --ink: #e9e6df;
+      --muted: #9aa3b2;
+      --line: #253046;
+      --link: #8db6ff;
+      --gold-ink: #e2b341;
+      --serie: #4f8fe8;
+      --celda: #2a3447;
+      --codigo-bg: #0a0e15;
+      --sombra: 0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px rgb(0 0 0 / 0.3);
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0b1019;
+    --surface: #121925;
+    --surface-2: #182131;
+    --ink: #e9e6df;
+    --muted: #9aa3b2;
+    --line: #253046;
+    --link: #8db6ff;
+    --gold-ink: #e2b341;
+    --serie: #4f8fe8;
+    --celda: #2a3447;
+    --codigo-bg: #0a0e15;
+    --sombra: 0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px rgb(0 0 0 / 0.3);
+  }
+
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
   body {
     margin: 0;
-    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    color: var(--tinta);
-    background: var(--fondo);
+    font: 16.5px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    transition: background 0.2s, color 0.2s;
   }
-  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.25; }
-  a { color: var(--azul); }
-  .franja { height: 6px; background: linear-gradient(90deg, var(--amarillo) 50%, var(--azul) 50% 75%, #c8102e 75%); }
-  .ancho { max-width: 980px; margin: 0 auto; padding: 0 24px; }
-  header { padding: 56px 0 32px; }
-  header h1 { font-size: 2.6rem; margin: 0 0 12px; }
-  header p.bajada { font-size: 1.2rem; color: var(--suave); max-width: 46rem; margin: 0; }
-  nav { margin-top: 20px; display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.95rem; }
-  .cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin: 32px 0 8px; }
-  .cifra { background: var(--panel); border: 1px solid var(--linea); border-radius: 10px; padding: 16px 18px; }
-  .cifra b { display: block; font: 700 2rem/1.1 Georgia, serif; color: var(--azul); }
-  .cifra span { color: var(--suave); font-size: 0.92rem; }
-  section { padding: 36px 0; border-top: 1px solid var(--linea); }
-  section h2 { font-size: 1.8rem; margin: 0 0 8px; }
-  section > .ancho > p.intro { color: var(--suave); max-width: 46rem; margin-top: 0; }
-  .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin-top: 20px; }
-  .tarjeta { background: var(--panel); border: 1px solid var(--linea); border-radius: 10px; padding: 18px 20px; }
-  .tarjeta h3 { margin: 0 0 4px; font-size: 1.15rem; }
-  .tarjeta .art { font-size: 0.85rem; color: var(--suave); text-transform: uppercase; letter-spacing: 0.04em; }
+  h1, h2, h3, .serif {
+    font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    line-height: 1.2;
+    font-weight: 600;
+  }
+  a { color: var(--link); text-underline-offset: 3px; }
+  code, pre, .mono { font-family: ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace; }
+  .ancho { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+  /* Barra superior */
+  .barra {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 85%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .barra .ancho { display: flex; align-items: center; gap: 20px; height: 60px; }
+  .marca { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 600; white-space: nowrap; }
+  .marca svg { width: 34px; height: 34px; }
+  .barra nav { display: flex; gap: 18px; margin-left: auto; font-size: 0.93rem; }
+  .barra nav a { color: var(--muted); text-decoration: none; }
+  .barra nav a:hover { color: var(--ink); }
+  .tema {
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    width: 38px; height: 38px; border-radius: 10px; cursor: pointer; display: grid; place-items: center;
+  }
+  .tema svg { width: 18px; height: 18px; }
+  .tema .sol { display: none; }
+  :root[data-theme="dark"] .tema .sol { display: block; }
+  :root[data-theme="dark"] .tema .luna { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) .tema .sol { display: block; }
+    :root:where(:not([data-theme="light"])) .tema .luna { display: none; }
+  }
+
+  /* Portada */
+  .portada { position: relative; overflow: hidden; padding: 72px 0 40px; }
+  .portada .andes { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 160px; color: var(--surface-2); z-index: 0; }
+  .portada .ancho { position: relative; z-index: 1; display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; }
+  .portada h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); margin: 10px 0 16px; letter-spacing: -0.01em; }
+  .portada .bajada { font-size: 1.18rem; color: var(--muted); max-width: 38rem; margin: 0; }
+  .botones { display: flex; gap: 12px; margin-top: 26px; flex-wrap: wrap; }
+  .boton {
+    display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 10px;
+    text-decoration: none; font-weight: 600; font-size: 0.95rem;
+    background: var(--ink); color: var(--bg);
+  }
+  .boton.claro { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+  .tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 26px; }
+  .tres h2 { font-size: 1.15rem; margin: 0 0 4px; }
+  .tres p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  .condor-grande { width: 100%; max-width: 380px; justify-self: center; filter: drop-shadow(0 18px 30px rgb(0 0 0 / 0.18)); }
+
+  .cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin: 44px 0 0; position: relative; z-index: 1; }
+  .cifra { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; box-shadow: var(--sombra); }
+  .cifra b { display: block; font: 600 2rem/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  .cifra span { color: var(--muted); font-size: 0.88rem; }
+  .cifra.destacada { grid-column: span 2; }
+  .barra-avance { height: 8px; border-radius: 99px; background: var(--celda); margin: 10px 0 6px; overflow: hidden; }
+  .barra-avance i { display: block; height: 100%; background: var(--serie); border-radius: 99px; }
+
+  /* Secciones */
+  section { padding: 64px 0; }
+  section + section { border-top: 1px solid var(--line); }
+  section h2 { font-size: 2rem; margin: 0 0 8px; }
+  .intro { color: var(--muted); max-width: 44rem; margin: 0 0 8px; }
+  .subtitulo { font-size: 1.25rem; margin: 36px 0 4px; }
+
+  .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 22px; }
+  .tarjeta, .grafico, .cifra, .modulos details, .portada .ancho > div { min-width: 0; }
+  .tarjeta { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; box-shadow: var(--sombra); }
+  .tarjeta h3 { margin: 4px 0 6px; font-size: 1.2rem; }
   .tarjeta p { margin: 8px 0 0; }
-  blockquote { margin: 10px 0 0; padding: 6px 12px; border-left: 3px solid var(--amarillo); background: #fffbef; font-size: 0.95rem; }
+  .art { font-size: 0.92rem; color: var(--gold-ink); font-weight: 600; }
+  blockquote { margin: 10px 0 0; padding: 8px 14px; border-left: 3px solid var(--gold); background: var(--surface-2); border-radius: 0 8px 8px 0; font-size: 0.95rem; font-style: italic; }
   pre {
-    background: var(--codigo); color: #e6edf3; border-radius: 8px; padding: 14px 16px;
-    overflow-x: auto; font: 0.86rem/1.5 ui-monospace, "Cascadia Code", Consolas, monospace; margin: 12px 0 0;
+    background: var(--codigo-bg); color: var(--codigo-ink); border-radius: 10px; padding: 14px 16px;
+    overflow-x: auto; font-size: 0.84rem; line-height: 1.55; margin: 12px 0 0;
   }
-  pre .c { color: #8b98a9; }
   pre .k { color: #ffb86b; }
-  .mapa { display: grid; grid-template-columns: repeat(auto-fill, minmax(17px, 1fr)); gap: 3px; margin-top: 20px; }
-  .mapa button {
-    aspect-ratio: 1; border: 0; border-radius: 3px; padding: 0; cursor: pointer; background: var(--gris);
+
+
+  /* Cómo funciona */
+  .flujo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 24px 0 8px; counter-reset: paso; }
+  .flujo div { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; position: relative; }
+  .flujo div::before { counter-increment: paso; content: counter(paso); display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--gold); color: #161b24; font-weight: 700; font-size: 0.85rem; margin-bottom: 8px; }
+  .flujo b { display: block; }
+  .flujo span { color: var(--muted); font-size: 0.9rem; }
+  .par { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
+  .par .tarjeta h3 { margin-top: 0; }
+  .par dl { margin: 10px 0 0; }
+  .par dt { font-weight: 600; margin-top: 12px; }
+  .par dd { margin: 2px 0 0; color: var(--muted); }
+  .par dd pre { color: var(--codigo-ink); }
+  .prueba { margin-top: 22px; display: grid; grid-template-columns: 1fr 1.1fr; gap: 22px; align-items: start; }
+  .controles label { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+  .controles input[type="range"] { flex: 1; accent-color: var(--serie); }
+  .controles input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--serie); }
+  .edad { font: 600 1.6rem/1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; min-width: 3ch; text-align: right; }
+  .resultado { background: var(--surface-2); border-radius: 12px; padding: 16px 18px; }
+  .resultado .veredicto { font: 600 1.7rem/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  .resultado p { margin: 6px 0 0; }
+  .aviso { margin-top: 10px; padding: 10px 12px; border-left: 3px solid var(--gold); background: var(--surface); border-radius: 0 8px 8px 0; font-size: 0.92rem; }
+  @media (max-width: 860px) {
+    .flujo, .prueba { grid-template-columns: 1fr; }
   }
-  .mapa button.formalizado { background: var(--azul); }
-  .mapa button:hover, .mapa button:focus-visible { outline: 2px solid var(--amarillo); outline-offset: 1px; }
-  .mapa button.activo { outline: 3px solid var(--amarillo); }
-  .leyenda { display: flex; gap: 18px; margin-top: 14px; font-size: 0.9rem; color: var(--suave); flex-wrap: wrap; }
-  .leyenda i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
-  #detalle { margin-top: 16px; min-height: 92px; background: var(--panel); border: 1px solid var(--linea); border-radius: 10px; padding: 14px 18px; }
-  #detalle h3 { margin: 0 0 4px; }
-  .etiqueta { display: inline-block; font-size: 0.8rem; padding: 1px 8px; border-radius: 99px; background: var(--azul-claro); color: var(--azul); }
-  .etiqueta.sin { background: #eef0f2; color: var(--suave); }
-  .buscador { width: 100%; max-width: 420px; padding: 9px 12px; font: inherit; border: 1px solid var(--linea); border-radius: 8px; margin-top: 12px; }
-  table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.93rem; background: var(--panel); }
-  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--linea); vertical-align: top; }
-  th { font-weight: 600; color: var(--suave); }
+
+  /* Gráficos */
+  .graficos { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; margin-top: 22px; }
+  .grafico { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 18px 10px; box-shadow: var(--sombra); position: relative; }
+  .grafico h3 { margin: 0; font-size: 1.05rem; }
+  .grafico .nota { color: var(--muted); font-size: 0.85rem; margin: 2px 0 8px; }
+  .grafico svg { width: 100%; height: auto; display: block; overflow: visible; }
+  .grafico .eje text { fill: var(--muted); font-size: 11px; }
+  .grafico .rejilla line { stroke: var(--line); }
+  .grafico .linea { fill: none; stroke: var(--serie); stroke-width: 2; }
+  .grafico .area { fill: var(--serie); opacity: 0.1; }
+  .grafico .cruz { stroke: var(--muted); stroke-dasharray: 3 3; }
+  .grafico .punto { fill: var(--serie); stroke: var(--surface); stroke-width: 2; }
+  .grafico .valor-final { fill: var(--ink); font-size: 12px; font-weight: 600; }
+  .globo {
+    position: absolute; pointer-events: none; background: var(--ink); color: var(--bg);
+    border-radius: 8px; padding: 8px 10px; font-size: 0.8rem; max-width: 280px; line-height: 1.4;
+    box-shadow: var(--sombra); opacity: 0; transition: opacity 0.1s;
+  }
+  .globo b { font-size: 0.95rem; }
+
+  details.historial { margin-top: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+  details.historial summary { cursor: pointer; padding: 14px 18px; font-weight: 600; }
+  .commits { list-style: none; margin: 0; padding: 0 18px 14px; max-height: 420px; overflow-y: auto; }
+  .commits li { display: grid; grid-template-columns: 140px 70px 1fr; gap: 12px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 0.9rem; }
+  .commits .fecha { color: var(--muted); }
+
+  /* Normas */
+  .pestanas { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 22px; border-bottom: 1px solid var(--line); }
+  .pestanas button {
+    font: inherit; font-weight: 600; background: none; border: 0; color: var(--muted); cursor: pointer;
+    padding: 10px 14px; border-bottom: 3px solid transparent; margin-bottom: -1px;
+  }
+  .pestanas button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--gold); }
+  .panel-norma { padding-top: 22px; }
+  .panel-norma .detalle-norma { color: var(--muted); margin: 0; }
+  .mini { display: flex; gap: 26px; flex-wrap: wrap; margin: 16px 0 4px; }
+  .mini div b { display: block; font: 600 1.5rem/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  .mini div span { color: var(--muted); font-size: 0.85rem; }
+
+  .mapa { display: grid; grid-template-columns: repeat(auto-fill, minmax(18px, 1fr)); gap: 3px; margin-top: 16px; }
+  .mapa button { aspect-ratio: 1; border: 0; border-radius: 4px; padding: 0; cursor: pointer; background: var(--celda); }
+  .mapa button.formalizado { background: var(--serie); }
+  .mapa button:hover, .mapa button:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+  .mapa button.activo { outline: 3px solid var(--gold); outline-offset: 1px; }
+  .leyenda { display: flex; gap: 18px; margin-top: 12px; font-size: 0.88rem; color: var(--muted); flex-wrap: wrap; }
+  .leyenda i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  .ficha { margin-top: 14px; min-height: 84px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+  .ficha h3 { margin: 0 0 4px; }
+  .etiqueta { display: inline-block; font-size: 0.78rem; padding: 2px 10px; border-radius: 99px; background: color-mix(in srgb, var(--serie) 16%, transparent); color: var(--link); font-weight: 600; }
+  .etiqueta.gris { background: var(--surface-2); color: var(--muted); }
+
+  .modulos { margin-top: 18px; display: grid; gap: 8px; }
+  .modulos details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+  .modulos summary { cursor: pointer; padding: 12px 16px; display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: baseline; }
+  .modulos summary .nombre { font-weight: 600; }
+  .modulos summary .archivo { color: var(--muted); font-size: 0.82rem; }
+  .modulos summary .conteo { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+  .teoremas { padding: 0 16px 14px; }
+  .teorema { border-top: 1px solid var(--line); padding: 10px 0; }
+  .teorema .mono { font-weight: 600; font-size: 0.88rem; }
+  .teorema p { margin: 4px 0 0; color: var(--muted); font-size: 0.92rem; }
+  .teorema pre { font-size: 0.8rem; padding: 10px 12px; }
+
+  /* Interpretaciones */
+  .filtros { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 16px; }
+  .chip { font: inherit; font-size: 0.88rem; padding: 6px 14px; border-radius: 99px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .buscador { flex: 1; min-width: 220px; max-width: 380px; padding: 8px 14px; font: inherit; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); color: var(--ink); }
+  .tabla { overflow-x: auto; margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  th { font-weight: 600; color: var(--muted); background: var(--surface-2); }
   td.id { white-space: nowrap; font-weight: 600; }
-  ol.pasos { padding-left: 1.2rem; max-width: 46rem; }
-  ol.pasos li { margin-bottom: 8px; }
-  footer { padding: 32px 0 56px; color: var(--suave); font-size: 0.9rem; border-top: 1px solid var(--linea); }
-  @media (max-width: 600px) {
-    header h1 { font-size: 2rem; }
-    .mapa { grid-template-columns: repeat(auto-fill, minmax(14px, 1fr)); }
+  .estado-abierta { color: var(--gold-ink); font-weight: 600; }
+
+  ol.pasos { padding-left: 1.3rem; max-width: 46rem; }
+  ol.pasos li { margin-bottom: 10px; }
+
+  footer { padding: 40px 0 60px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); }
+  footer .ancho { display: flex; gap: 16px; align-items: center; }
+  footer svg { width: 44px; height: 44px; flex: none; }
+
+  @media (max-width: 860px) {
+    .portada .ancho { grid-template-columns: 1fr; }
+    .condor-grande { max-width: 240px; order: -1; }
+    .barra nav { display: none; }
+    .tema { margin-left: auto; }
+    .graficos { grid-template-columns: 1fr; }
+    .tres, .par { grid-template-columns: 1fr; }
+    .cifra.destacada { grid-column: span 1; }
+    .commits li { grid-template-columns: 1fr; gap: 2px; }
   }
 </style>
 </head>
 <body>
-<div class="franja"></div>
 
-<header>
+<svg width="0" height="0" style="position: absolute" aria-hidden="true">
+  <defs>
+    <!-- Cóndor andino de frente, con las alas abiertas, en una medalla dorada. -->
+    <symbol id="condor" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="96" fill="#e2b341"/>
+      <circle cx="100" cy="100" r="88" fill="none" stroke="#161b24" stroke-opacity="0.18" stroke-width="2"/>
+      <g transform="translate(15 13) scale(0.85)">
+        <g fill="#161b24">
+          <path d="M100 88C86 74 62 64 34 66L22 60L30 70L18 68L28 77L17 79L30 84L22 90L36 90C54 98 78 104 100 110Z"/>
+          <path d="M100 88C114 74 138 64 166 66L178 60L170 70L182 68L172 77L183 79L170 84L178 90L164 90C146 98 122 104 100 110Z"/>
+          <ellipse cx="100" cy="104" rx="11" ry="17"/>
+          <path d="M90 116L100 138L110 116Z"/>
+          <circle cx="100" cy="80" r="6.5"/>
+          <path d="M102 82Q110 83 109 91Q105 88 100 88Z"/>
+        </g>
+        <g fill="#ffffff">
+          <path d="M97 93C80 83 60 77 40 76C58 83 80 90 97 100Z" opacity="0.9"/>
+          <path d="M103 93C120 83 140 77 160 76C142 83 120 90 103 100Z" opacity="0.9"/>
+          <ellipse cx="100" cy="88" rx="11" ry="5.5"/>
+        </g>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="barra">
   <div class="ancho">
-    <h1>La Constitución del Ecuador, escrita como código</h1>
-    <p class="bajada">Cada regla de la Constitución de 2008 que se puede calcular (una edad, un plazo, una mayoría, una prohibición con su excepción) está escrita en Lean 4. Lean comprueba que las definiciones sean coherentes y que los teoremas sobre ellas sean verdaderos.</p>
-    <nav>
+    <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#condor"/></svg>Racionalizando la ley ecuatoriana</a>
+    <nav aria-label="Secciones">
+      <a href="#como">Cómo funciona</a>
+      <a href="#avance">Avance</a>
       <a href="#hallazgos">Hallazgos</a>
-      <a href="#teoremas">Teoremas</a>
-      <a href="#mapa">Mapa de artículos</a>
+      <a href="#normas">Normas</a>
       <a href="#interpretaciones">Interpretaciones</a>
-      <a href="#metodo">Cómo se verifica</a>
-      <a href="https://github.com/dsanchezp18/leyes-ecuador-lean">Código en GitHub</a>
+      <a href="#metodo">Método</a>
     </nav>
+    <button class="tema" id="tema" type="button" aria-label="Cambiar entre modo claro y oscuro">
+      <svg class="luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</div>
+
+<header class="portada" id="inicio">
+  <svg class="andes" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="currentColor" d="M0 160V118L90 74L150 104L250 38L330 96L410 60L470 88L560 22L650 92L720 64L800 110L880 48L960 98L1040 70L1120 104L1200 80V160Z"/>
+  </svg>
+  <div class="ancho">
+    <div>
+      <h1>Formalizando la Constitución Ecuatoriana</h1>
+      <p class="bajada">Traducimos las reglas de la Constitución de 2008 a un lenguaje en el que una computadora comprueba cada paso, para ver con precisión qué dice la ley, qué garantiza y dónde deja huecos.</p>
+      <div class="tres">
+        <div><h2 class="serif">Por qué</h2><p>La ley está escrita en español, y el español deja huecos: una edad que cae en dos numerales, una mayoría que no dice sobre qué votos se cuenta, un plazo sin día de inicio. Leyendo no siempre se notan.</p></div>
+        <div><h2 class="serif">Cómo</h2><p>Cada regla que se puede calcular se escribe en Lean 4 con la frase exacta del artículo al lado. Lean comprueba cada definición y cada demostración, y un script comprueba que cada frase citada esté en el texto vigente.</p></div>
+        <div><h2 class="serif">Para qué</h2><p>Para poner las ambigüedades sobre la mesa, probar lo que la ley garantiza en todos los casos y no solo en un ejemplo, y dejar una base revisable que después cubra el resto de la legislación.</p></div>
+      </div>
+      <div class="botones">
+        <a class="boton" href="#avance">Ver el avance</a>
+        <a class="boton claro" href="https://github.com/dsanchezp18/leyes-ecuador-lean">Código en GitHub</a>
+      </div>
+    </div>
+    <svg class="condor-grande" viewBox="0 0 200 200" role="img" aria-label="Cóndor andino"><use href="#condor"/></svg>
+  </div>
+  <div class="ancho">
     <div class="cifras">
-      <div class="cifra"><b>{{articulos}}</b><span>artículos clasificados, del 1 al 444</span></div>
-      <div class="cifra"><b>{{formalizados}}</b><span>tienen al menos una regla en Lean</span></div>
-      <div class="cifra"><b>{{sin_regla}}</b><span>no tienen una regla que se pueda calcular</span></div>
-      <div class="cifra"><b>{{interpretaciones}}</b><span>decisiones de interpretación registradas</span></div>
-      <div class="cifra"><b>{{citas}}</b><span>frases del texto citadas en el código y verificadas</span></div>
+      <div class="cifra destacada">
+        <b>{{formalizados_constitucion}} de {{articulos_constitucion}}</b>
+        <div class="barra-avance"><i style="width: calc(100% * {{formalizados_constitucion}} / {{articulos_constitucion}})"></i></div>
+        <span>artículos de la Constitución tienen al menos una regla en Lean. Los otros {{sin_regla_constitucion}} no tienen una regla que se pueda calcular.</span>
+      </div>
+      <div class="cifra"><b>{{teoremas}}</b><span>teoremas demostrados</span></div>
+      <div class="cifra"><b>{{definiciones}}</b><span>definiciones</span></div>
+      <div class="cifra"><b>{{citas}}</b><span>frases de las leyes citadas y verificadas</span></div>
+      <div class="cifra"><b>{{interpretaciones}}</b><span>decisiones de interpretación</span></div>
+      <div class="cifra"><b>{{commits}}</b><span>commits desde el inicio</span></div>
     </div>
   </div>
 </header>
 
+<section id="como">
+  <div class="ancho">
+    <h2>Cómo funciona</h2>
+    <p class="intro">Lean es un asistente de demostración: un lenguaje de programación en el que se escriben afirmaciones y sus demostraciones, y la computadora revisa cada paso. Lo usan matemáticos para verificar teoremas difíciles. Aquí lo usamos con la ley.</p>
+    <div class="flujo">
+      <div><b>El texto</b><span>Se cita la frase exacta del artículo, tal como está en el texto vigente.</span></div>
+      <div><b>La definición</b><span>La regla se escribe como una función: recibe los datos de un caso y devuelve lo que dice la ley.</span></div>
+      <div><b>El teorema</b><span>Se afirma algo que la ley debería garantizar siempre, para todos los casos posibles.</span></div>
+      <div><b>La comprobación</b><span>Lean revisa la demostración. Si no cierra, el proyecto no compila y alguien tiene que mirar por qué.</span></div>
+    </div>
+
+    <div class="par">
+      <div class="tarjeta">
+        <div class="art">Un teorema de matemática</div>
+        <h3>Sumar en cualquier orden da lo mismo</h3>
+        <dl>
+          <dt>En palabras</dt>
+          <dd>Para cualquier par de números naturales a y b, a + b es igual a b + a.</dd>
+          <dt>En Lean</dt>
+          <dd><pre><span class="k">theorem</span> suma_conmuta (a b : Nat) : a + b = b + a := by
+  omega</pre></dd>
+          <dt>Qué comprueba Lean</dt>
+          <dd>Que la demostración vale para todos los números, no solo para 2 + 3 o para mil ejemplos. No hay forma de que un caso se escape.</dd>
+        </dl>
+      </div>
+      <div class="tarjeta">
+        <div class="art">Un teorema de la Constitución, Art. 62</div>
+        <h3>Si el voto es obligatorio, la persona tiene entre 18 y 64 años</h3>
+        <dl>
+          <dt>En palabras</dt>
+          <dd>Quien está obligado a votar tiene al menos 18 años cumplidos y menos de 65.</dd>
+          <dt>En Lean</dt>
+          <dd><pre id="codigo-voto"></pre></dd>
+          <dt>Qué comprueba Lean</dt>
+          <dd>Que la regla del Art. 62, tal como la escribimos, nunca obliga a votar a alguien de 17 años o de 70, con cualquier combinación de datos.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <h3 class="subtitulo">En qué se parecen y en qué no</h3>
+    <div class="tabla">
+      <table>
+        <thead><tr><th></th><th>Matemática</th><th>Ley</th></tr></thead>
+        <tbody>
+          <tr><td class="id">Punto de partida</td><td>Axiomas: qué es un número, qué es sumar.</td><td>El texto del artículo, citado palabra por palabra.</td></tr>
+          <tr><td class="id">Definición</td><td><code>a + b</code></td><td><code>voto e</code>: obligatorio, facultativo o sin derecho.</td></tr>
+          <tr><td class="id">Afirmación</td><td>a + b = b + a, para todo a y b.</td><td>Si el voto es obligatorio, la edad está entre 18 y 64.</td></tr>
+          <tr><td class="id">Quién revisa</td><td>Lean, paso por paso.</td><td>Lean, paso por paso.</td></tr>
+          <tr><td class="id">Si falla</td><td>La demostración no compila: el teorema era falso o faltaba un paso.</td><td>La demostración no compila: la regla no dice lo que creíamos, o el texto admite dos lecturas.</td></tr>
+          <tr><td class="id">Lo que se discute</td><td>Nada: los axiomas se aceptan.</td><td>La traducción del texto. Por eso cada decisión queda registrada como una interpretación, como la I-04 sobre qué es "mayor de 18".</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="subtitulo">Pruébalo: ¿cómo vota esta persona?</h3>
+    <p class="intro">La misma regla del Art. 62 que está en Lean, traducida a JavaScript para esta página. Cambia los datos y mira qué numeral se aplica.</p>
+    <div class="prueba tarjeta">
+      <div class="controles">
+        <label>Edad <input type="range" id="p-edad" min="0" max="100" value="30"><span class="edad" id="p-edad-valor">30</span></label>
+        <label><input type="checkbox" id="p-goce" checked> En goce de derechos políticos</label>
+        <label><input type="checkbox" id="p-exterior"> Vive en el exterior</label>
+        <label><input type="checkbox" id="p-fuerza"> Fuerzas Armadas o Policía Nacional</label>
+        <label><input type="checkbox" id="p-discapacidad"> Persona con discapacidad</label>
+      </div>
+      <div class="resultado" aria-live="polite">
+        <div class="veredicto" id="p-veredicto"></div>
+        <p id="p-razon"></p>
+        <pre id="p-lean"></pre>
+        <div class="aviso" id="p-aviso" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="avance">
+  <div class="ancho">
+    <h2>Avance</h2>
+    <p class="intro">Cada punto es un commit. Pasa el cursor sobre un gráfico para ver qué cambió.</p>
+    <div class="graficos">
+      <div class="grafico" id="grafico-articulos">
+        <h3>Artículos de la Constitución formalizados</h3>
+        <p class="nota">Según el ledger de cobertura; antes del ledger no hay dato.</p>
+      </div>
+      <div class="grafico" id="grafico-teoremas">
+        <h3>Teoremas en el proyecto</h3>
+        <p class="nota">Todas las normas.</p>
+      </div>
+    </div>
+    <details class="historial">
+      <summary>Historial completo ({{commits}} commits)</summary>
+      <ul class="commits" id="commits"></ul>
+    </details>
+  </div>
+</section>
+
 <section id="hallazgos">
   <div class="ancho">
-    <h2>Lo que el texto deja abierto</h2>
-    <p class="intro">Para escribir un artículo como código hay que elegir una sola lectura. Estos son casos en los que el texto admite más de una. Son lecturas literales, no opiniones jurídicas, y ninguno tiene un criterio de la Corte Constitucional registrado en el proyecto.</p>
-    <div class="tarjetas">
-      <div class="tarjeta">
-        <div class="art">Art. 62</div>
-        <h3>¿A los 18 años el voto es obligatorio o facultativo?</h3>
-        <blockquote>"El voto será obligatorio para las personas mayores de dieciocho años."</blockquote>
-        <blockquote>"El voto será facultativo para las personas entre dieciséis y dieciocho años de edad"</blockquote>
-        <p>Una persona de 18 años encaja en las dos frases. El modelo toma "mayor de 18" como "ha cumplido 18" (I-04).</p>
-      </div>
-      <div class="tarjeta">
-        <div class="art">Art. 106</div>
-        <h3>Revocar al Presidente cuesta más que revocar a un alcalde</h3>
-        <p>Para el Presidente la mayoría se cuenta sobre todos los sufragantes, con nulos y blancos; para las demás autoridades, sobre los votos válidos.</p>
-        <p>Con 510 votos por el sí, 1.000 válidos y 1.100 sufragantes, el alcalde sale y el Presidente se queda. Lean prueba que lo contrario nunca pasa.</p>
-      </div>
-      <div class="tarjeta">
-        <div class="art">Arts. 442 y 444</div>
-        <h3>¿Cuánto es "la mitad más uno"?</h3>
-        <p>Con 101 votos válidos, la mitad más uno es 51,5. ¿Bastan 51 votos, o hacen falta 52? El modelo lo lee como "más de la mitad": bastan 51 (I-17).</p>
-      </div>
-      <div class="tarjeta">
-        <div class="art">Art. 118</div>
-        <h3>Un habitante cambia un escaño</h3>
-        <p>Cada provincia elige dos asambleístas, uno más por cada 200.000 habitantes y otro por la fracción que supere 150.000.</p>
-        <p>Una provincia de 350.000 habitantes elige 3. Una de 350.001 elige 4.</p>
-      </div>
-      <div class="tarjeta">
-        <div class="art">Art. 122</div>
-        <h3>Una directiva que puede ser imposible de completar</h3>
-        <p>Los cuatro vocales del Consejo de Administración Legislativa deben venir de bancadas distintas. Con tres bancadas no hay cómo, y el texto no dice qué pasa entonces (I-25).</p>
-      </div>
-      <div class="tarjeta">
-        <div class="art">Art. 185</div>
-        <h3>¿Cuántos fallos son "tres ocasiones"?</h3>
-        <p>Las salas remiten un criterio al pleno cuando "reiteren por tres ocasiones la misma opinión". Pueden ser tres sentencias, o la primera más tres reiteraciones: cuatro (I-38).</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="teoremas">
-  <div class="ancho">
-    <h2>Lo que Lean demuestra</h2>
+    <h2>Hallazgos</h2>
+    <h3 class="subtitulo">Lo que el texto deja abierto</h3>
+    <p class="intro">Para escribir un artículo como código hay que elegir una sola lectura. Estos son casos en los que el texto admite más de una. Son lecturas literales, no opiniones jurídicas.</p>
+    <div class="tarjetas" id="abiertos"></div>
+    <h3 class="subtitulo">Lo que Lean demuestra</h3>
     <p class="intro">Un teorema vale para todos los casos posibles, no solo para los ejemplos. Si alguien cambia una definición y el teorema deja de cumplirse, el proyecto no compila.</p>
-    <div class="tarjetas">
-      <div class="tarjeta">
-        <div class="art">Art. 65</div>
-        <h3>Alternar candidaturas da paridad</h3>
-        <p>En cualquier lista que alterna mujer y hombre, la diferencia entre unas y otros es a lo sumo uno.</p>
-<pre><span class="k">theorem</span> alternancia_da_paridad (l : List Sexo)
-    (h : alternadaYSecuencial l = true) :
-    mujeres l ≤ hombres l + 1 ∧ hombres l ≤ mujeres l + 1</pre>
-      </div>
-      <div class="tarjeta">
-        <div class="art">Arts. 66, 328 y 371</div>
-        <h3>La pensión alimenticia es la única excepción</h3>
-        <p>Es la única deuda que permite prisión, y la que permite embargar tanto el sueldo como una pensión del IESS.</p>
-<pre><span class="k">theorem</span> unica_excepcion_es_alimentos (o : Obligacion) :
-    prisionPorIncumplimiento o = true ↔ o = .pensionAlimenticia</pre>
-      </div>
-      <div class="tarjeta">
-        <div class="art">Art. 407, reformado en 2018</div>
-        <h3>La minería metálica no tiene excepción</h3>
-        <p>La petición presidencial y la declaratoria de interés nacional permiten extraer recursos en un área protegida, pero no minería metálica.</p>
-<pre><span class="k">theorem</span> excepcion_no_alcanza_a_la_mineria_metalica :
-    extraccionPermitida .areaProtegida true true = true
-      ∧ mineriaMetalicaPermitida .areaProtegida true true = false</pre>
-      </div>
-      <div class="tarjeta">
-        <div class="art">Arts. 417 y 426</div>
-        <h3>Un tratado no resta derechos</h3>
-        <p>Se aplica el instrumento internacional solo si da más que la Constitución, así que la persona nunca recibe menos.</p>
-<pre><span class="k">theorem</span> tratado_no_restringe (c i : Nat) :
-    c ≤ proteccionAplicada c i</pre>
-      </div>
-    </div>
+    <div class="tarjetas" id="teoremas"></div>
   </div>
 </section>
 
-<section id="mapa">
+<section id="normas">
   <div class="ancho">
-    <h2>Los 444 artículos</h2>
-    <p class="intro">Cada cuadro es un artículo. Elige uno para ver en qué módulo está y cuántas citas suyas se verificaron. "Sin regla" no quiere decir que el artículo no importe: son declaraciones de derechos o remisiones a la ley sin una condición propia que calcular.</p>
-    <div class="leyenda">
-      <span><i style="background: var(--azul)"></i>Formalizado ({{formalizados}})</span>
-      <span><i style="background: var(--gris)"></i>Sin regla calculable ({{sin_regla}})</span>
-    </div>
-    <div class="mapa" id="cuadros" aria-label="Mapa de los artículos de la Constitución"></div>
-    <div id="detalle" aria-live="polite"><p>Elige un artículo.</p></div>
+    <h2>Normas</h2>
+    <p class="intro">Todo lo formalizado, norma por norma: sus módulos, sus definiciones y cada teorema con su enunciado.</p>
+    <div class="pestanas" role="tablist" id="pestanas"></div>
+    <div id="paneles"></div>
   </div>
 </section>
 
 <section id="interpretaciones">
   <div class="ancho">
     <h2>Interpretaciones</h2>
-    <p class="intro">Cada vez que el texto deja algo abierto, el proyecto registra la lectura que eligió. Son decisiones del proyecto, no criterios de la Corte. {{abiertas}} de {{interpretaciones}} siguen abiertas a revisión de alguien con práctica en la materia.</p>
-    <input class="buscador" id="filtro" type="search" placeholder="Buscar por artículo o palabra (por ejemplo, 118 o voto)">
-    <table>
-      <thead><tr><th>Id</th><th>Norma</th><th>Decisión</th><th>Estado</th></tr></thead>
-      <tbody id="filas"></tbody>
-    </table>
+    <p class="intro">Cada vez que el texto deja algo abierto, el proyecto registra la lectura que eligió. Son decisiones del proyecto, no criterios de ningún tribunal. {{abiertas}} de {{interpretaciones}} siguen abiertas a revisión de alguien con práctica en la materia.</p>
+    <div class="filtros" id="filtros"></div>
+    <div class="tabla">
+      <table>
+        <thead><tr><th>Id</th><th>Norma</th><th>Decisión</th><th>Estado</th></tr></thead>
+        <tbody id="filas"></tbody>
+      </table>
+    </div>
   </div>
 </section>
 
@@ -216,63 +494,299 @@
     <h2>Cómo se verifica</h2>
     <ol class="pasos">
       <li>Cada definición en Lean lleva en su comentario la frase exacta del artículo que la justifica.</li>
-      <li>Un script busca cada una de las {{citas}} citas en el texto vigente de la Constitución y comprueba que esté en el artículo que el comentario nombra. Hoy {{citas_vigentes}} de {{citas}} están en el texto vigente.</li>
-      <li>Los artículos reformados (como el 79 en 2024 y el 407 en 2018) se comparan además con el Registro Oficial que publicó la reforma.</li>
+      <li>Un script busca cada una de las {{citas}} citas en el texto vigente de su norma y comprueba que esté en el artículo que el comentario nombra. Hoy {{citas_vigentes}} de {{citas}} están en el texto vigente.</li>
+      <li>Los artículos reformados (como el 79 de la Constitución en 2024 y el 407 en 2018) se comparan además con el Registro Oficial que publicó la reforma.</li>
+      <li>Otro script revisa las referencias de cada norma: a qué artículos se remite y qué leyes nombra, si esos artículos existen y si esas leyes siguen vigentes. Los resultados están en la pestaña de cada norma.</li>
       <li>Lean compila el proyecto en cada cambio. Las demostraciones usan solo el núcleo de Lean, sin <code>sorry</code> ni axiomas nuevos.</li>
+      <li>Esta página se genera desde el mismo repositorio en cada cambio, así que sus cifras son las del código.</li>
     </ol>
   </div>
 </section>
 
 <footer>
   <div class="ancho">
-    Proyecto de Daniel Sánchez Pazmiño. Código en <a href="https://github.com/dsanchezp18/leyes-ecuador-lean">github.com/dsanchezp18/leyes-ecuador-lean</a>. Este sitio no es asesoría legal: las interpretaciones abiertas no tienen respaldo de ningún tribunal.
+    <svg aria-hidden="true"><use href="#condor"/></svg>
+    <div>Racionalizando la ley ecuatoriana, un proyecto de Daniel Sánchez Pazmiño. Código abierto en <a href="https://github.com/dsanchezp18/leyes-ecuador-lean">github.com/dsanchezp18/leyes-ecuador-lean</a>. No es asesoría legal: las interpretaciones abiertas no tienen respaldo de ningún tribunal.</div>
   </div>
 </footer>
 
 <script id="datos" type="application/json">{{DATOS}}</script>
 <script>
   const datos = JSON.parse(document.getElementById("datos").textContent);
-  const repo = "https://github.com/dsanchezp18/leyes-ecuador-lean/blob/main/LeyesEcuador/Constitucion/";
-  const cuadros = document.getElementById("cuadros");
-  const detalle = document.getElementById("detalle");
+  const $ = selector => document.querySelector(selector);
+  const escapar = texto => String(texto).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const lean = enunciado => escapar(enunciado).replace(/^theorem\b/, '<span class="k">theorem</span>');
+  const numero = n => n.toLocaleString("es-EC");
+  const fechaCorta = d => d.toLocaleString("es-EC", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 
-  function escapar(texto) {
-    return texto.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  }
-
-  function mostrar(articulo, boton) {
-    cuadros.querySelectorAll(".activo").forEach(b => b.classList.remove("activo"));
-    boton.classList.add("activo");
-    const formalizado = articulo.estado === "formalizado";
-    const etiqueta = formalizado
-      ? '<span class="etiqueta">Formalizado</span>'
-      : '<span class="etiqueta sin">Sin regla calculable</span>';
-    const modulo = formalizado && articulo.archivo
-      ? `<p>Módulo: <a href="${repo}${encodeURIComponent(articulo.archivo)}">${escapar(articulo.archivo)}</a> · ${articulo.citas} ${articulo.citas === 1 ? "cita verificada" : "citas verificadas"}</p>`
-      : "";
-    const nota = articulo.nota ? `<p>${escapar(articulo.nota)}</p>` : "";
-    detalle.innerHTML = `<h3>Art. ${articulo.n}</h3>${etiqueta}${nota}${modulo}`;
-  }
-
-  datos.articulos.forEach(articulo => {
-    const boton = document.createElement("button");
-    boton.className = articulo.estado;
-    boton.title = `Art. ${articulo.n}`;
-    boton.setAttribute("aria-label", `Artículo ${articulo.n}, ${articulo.estado.replace("_", " ")}`);
-    boton.addEventListener("click", () => mostrar(articulo, boton));
-    cuadros.appendChild(boton);
+  // Tema claro u oscuro: el botón guarda la elección.
+  $("#tema").addEventListener("click", () => {
+    const oscuro = document.documentElement.dataset.theme
+      ? document.documentElement.dataset.theme === "dark"
+      : matchMedia("(prefers-color-scheme: dark)").matches;
+    const nuevo = oscuro ? "light" : "dark";
+    document.documentElement.dataset.theme = nuevo;
+    try { localStorage.setItem("tema", nuevo); } catch (error) {}
   });
 
-  const filas = document.getElementById("filas");
-  function pintar(filtro) {
-    const texto = filtro.trim().toLowerCase();
-    filas.innerHTML = datos.interpretaciones
+
+  // Cómo funciona: el código de la regla del voto y la calculadora.
+  $("#codigo-voto").innerHTML = lean(datos.extractos.voto_obligatorio_edad.split(":= by")[0].trim());
+  function votoArt62() {
+    const edad = Number($("#p-edad").value);
+    const caso = {
+      edad,
+      goce: $("#p-goce").checked,
+      exterior: $("#p-exterior").checked,
+      fuerza: $("#p-fuerza").checked,
+      discapacidad: $("#p-discapacidad").checked,
+    };
+    $("#p-edad-valor").textContent = edad;
+    let veredicto, razon;
+    if (!caso.goce || edad < 16) {
+      veredicto = "Sin derecho al voto";
+      razon = !caso.goce ? "No está en goce de sus derechos políticos." : "Es menor de 16 años.";
+    } else if (edad < 18 || edad >= 65 || caso.exterior || caso.fuerza || caso.discapacidad) {
+      veredicto = "Voto facultativo";
+      razon = "Numeral 2: " + [
+        edad < 18 ? "tiene entre 16 y 17 años" : null,
+        edad >= 65 ? "tiene 65 años o más" : null,
+        caso.exterior ? "vive en el exterior" : null,
+        caso.fuerza ? "integra las Fuerzas Armadas o la Policía" : null,
+        caso.discapacidad ? "tiene una discapacidad" : null,
+      ].filter(Boolean).join(", ") + ".";
+    } else {
+      veredicto = "Voto obligatorio";
+      razon = "Numeral 1: tiene 18 años cumplidos o más y no cae en ningún caso del numeral 2.";
+    }
+    $("#p-veredicto").textContent = veredicto;
+    $("#p-razon").textContent = razon;
+    const campos = [`edad := ${edad}`];
+    if (!caso.goce) campos.push("enGoceDerechosPoliticos := false");
+    if (caso.exterior) campos.push("resideExterior := true");
+    if (caso.fuerza) campos.push("fuerzaPublica := true");
+    if (caso.discapacidad) campos.push("discapacidad := true");
+    const valor = { "Sin derecho al voto": ".sinDerecho", "Voto facultativo": ".facultativo", "Voto obligatorio": ".obligatorio" }[veredicto];
+    $("#p-lean").textContent = `voto { ${campos.join(", ")} } = ${valor}`;
+    const aviso = $("#p-aviso");
+    aviso.hidden = !(edad === 18 || edad === 65) || !caso.goce;
+    aviso.textContent = edad === 18
+      ? "Aquí está la ambigüedad: el numeral 1 habla de \"mayores de dieciocho\" y el 2 de quienes tienen \"entre dieciséis y dieciocho\". Una persona de 18 cabe en los dos. El modelo lee \"mayor de 18\" como \"ha cumplido 18\" (I-04)."
+      : "El texto dice \"mayores de sesenta y cinco años\". El modelo lee que el voto es facultativo desde que la persona cumple 65 (I-04).";
+  }
+  ["p-edad", "p-goce", "p-exterior", "p-fuerza", "p-discapacidad"].forEach(id => $("#" + id).addEventListener("input", votoArt62));
+  votoArt62();
+
+  // Gráficos de avance: una línea escalonada por commit, con globo al pasar el cursor.
+  function grafico(contenedor, puntos) {
+    const ancho = 560, alto = 220, m = { arriba: 12, derecha: 44, abajo: 26, izquierda: 40 };
+    const t0 = puntos[0].t, t1 = puntos[puntos.length - 1].t;
+    const vmax = Math.max(...puntos.map(p => p.v));
+    const paso = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500].find(s => vmax / s <= 5) || 1000;
+    const techo = Math.ceil(vmax / paso) * paso;
+    const x = t => m.izquierda + (t - t0) / (t1 - t0 || 1) * (ancho - m.izquierda - m.derecha);
+    const y = v => alto - m.abajo - v / techo * (alto - m.arriba - m.abajo);
+
+    let ruta = `M${x(puntos[0].t)},${y(puntos[0].v)}`;
+    puntos.slice(1).forEach(p => { ruta += `H${x(p.t)}V${y(p.v)}`; });
+    const area = `${ruta}V${y(0)}H${x(puntos[0].t)}Z`;
+
+    const rejilla = [];
+    for (let v = 0; v <= techo; v += paso) {
+      rejilla.push(`<line x1="${m.izquierda}" x2="${ancho - m.derecha}" y1="${y(v)}" y2="${y(v)}"/>`);
+      rejilla.push(`<text x="${m.izquierda - 8}" y="${y(v) + 4}" text-anchor="end">${numero(v)}</text>`);
+    }
+    const horas = [1, 3, 6, 12, 24, 72, 168, 720].find(h => (t1 - t0) / (h * 3600e3) <= 5) || 2160;
+    const marcas = [];
+    for (let t = Math.ceil(t0 / (horas * 3600e3)) * horas * 3600e3; t <= t1; t += horas * 3600e3) {
+      const d = new Date(t);
+      const etiqueta = horas >= 24
+        ? d.toLocaleDateString("es-EC", { day: "numeric", month: "short" })
+        : d.toLocaleString("es-EC", { day: "numeric", month: "short", hour: "2-digit" });
+      marcas.push(`<text x="${x(t)}" y="${alto - 6}" text-anchor="middle">${etiqueta}</text>`);
+    }
+    const ultimo = puntos[puntos.length - 1];
+    contenedor.insertAdjacentHTML("beforeend", `
+      <svg viewBox="0 0 ${ancho} ${alto}" role="img" aria-label="${escapar(contenedor.querySelector("h3").textContent)}">
+        <g class="rejilla eje">${rejilla.join("")}</g>
+        <g class="eje">${marcas.join("")}</g>
+        <path class="area" d="${area}"/>
+        <path class="linea" d="${ruta}"/>
+        <circle class="punto" cx="${x(ultimo.t)}" cy="${y(ultimo.v)}" r="4.5"/>
+        <text class="valor-final" x="${x(ultimo.t) + 8}" y="${y(ultimo.v) + 4}">${numero(ultimo.v)}</text>
+        <line class="cruz" y1="${m.arriba}" y2="${alto - m.abajo}" visibility="hidden"/>
+        <circle class="punto cursor" r="5" visibility="hidden"/>
+        <rect x="${m.izquierda}" y="0" width="${ancho - m.izquierda - m.derecha}" height="${alto}" fill="transparent"/>
+      </svg>
+      <div class="globo"></div>`);
+    const svg = contenedor.querySelector("svg"), globo = contenedor.querySelector(".globo");
+    const cruz = svg.querySelector(".cruz"), cursor = svg.querySelector(".cursor");
+    svg.addEventListener("pointermove", evento => {
+      const caja = svg.getBoundingClientRect();
+      const tx = t0 + ((evento.clientX - caja.left) / caja.width * ancho - m.izquierda) / (ancho - m.izquierda - m.derecha) * (t1 - t0);
+      const p = puntos.reduce((mejor, q) => Math.abs(q.t - tx) < Math.abs(mejor.t - tx) ? q : mejor);
+      cruz.setAttribute("x1", x(p.t)); cruz.setAttribute("x2", x(p.t)); cruz.setAttribute("visibility", "visible");
+      cursor.setAttribute("cx", x(p.t)); cursor.setAttribute("cy", y(p.v)); cursor.setAttribute("visibility", "visible");
+      globo.innerHTML = `<b>${numero(p.v)}</b> · ${fechaCorta(new Date(p.t))}<br>${escapar(p.mensaje)}`;
+      const izquierda = x(p.t) / ancho * caja.width + 18;
+      globo.style.left = Math.min(izquierda, caja.width - 290) + "px";
+      globo.style.top = (y(p.v) / alto * caja.height + 30) + "px";
+      globo.style.opacity = 1;
+    });
+    svg.addEventListener("pointerleave", () => {
+      globo.style.opacity = 0; cruz.setAttribute("visibility", "hidden"); cursor.setAttribute("visibility", "hidden");
+    });
+  }
+
+  const historial = datos.historial.map(c => ({ ...c, t: Date.parse(c.fecha) }));
+  grafico($("#grafico-articulos"), historial
+    .filter(c => c.formalizados.constitucion !== null && c.formalizados.constitucion !== undefined)
+    .map(c => ({ t: c.t, v: c.formalizados.constitucion, mensaje: c.mensaje })));
+  grafico($("#grafico-teoremas"), historial.map(c => ({ t: c.t, v: c.teoremas, mensaje: c.mensaje })));
+  $("#commits").innerHTML = historial.slice().reverse().map(c => `
+    <li><span class="fecha">${fechaCorta(new Date(c.t))}</span>
+    <a class="mono" href="${datos.repo}/commit/${c.commit}">${c.commit}</a>
+    <span>${escapar(c.mensaje)}</span></li>`).join("");
+
+  // Hallazgos: tarjetas con su cita y, si tiene, el enunciado del teorema leído del código.
+  function tarjeta(h) {
+    const citas = (h.citas || []).map(c => `<blockquote>"${escapar(c)}"</blockquote>`).join("");
+    const textos = h.texto.map(t => `<p>${escapar(t)}</p>`).join("");
+    const codigo = h.enunciado ? `<pre>${lean(h.enunciado)}</pre>` : "";
+    return `<div class="tarjeta"><div class="art">${escapar(h.articulos)}</div><h3>${escapar(h.titulo)}</h3>${citas}${textos}${codigo}</div>`;
+  }
+  $("#abiertos").innerHTML = datos.hallazgos.filter(h => h.tipo === "abierto").map(tarjeta).join("");
+  $("#teoremas").innerHTML = datos.hallazgos.filter(h => h.tipo === "teorema").map(tarjeta).join("");
+
+  // Normas: una pestaña por norma, con su mapa de artículos (si tiene ledger) y sus módulos.
+  function panelNorma(norma) {
+    const r = norma.resumen;
+    const articulos = datos.articulos[norma.clave] || [];
+    const modulos = datos.modulos.filter(mod => mod.norma === norma.clave);
+    const mini = [
+      articulos.length ? [`${numero(r.formalizados)} de ${numero(articulos.length)}`, "artículos formalizados"] : null,
+      [numero(r.modulos), r.modulos === 1 ? "módulo" : "módulos"],
+      [numero(r.teoremas), "teoremas"],
+      [numero(r.definiciones), "definiciones"],
+      [numero(r.ejemplos), "ejemplos comprobados"],
+      r.citas ? [numero(r.citas), "citas verificadas"] : null,
+      r.interpretaciones ? [numero(r.interpretaciones), "interpretaciones"] : null,
+    ].filter(Boolean).map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+    const mapa = articulos.length ? `
+      <h3 class="subtitulo">Los ${numero(articulos.length)} artículos</h3>
+      <p class="intro">Cada cuadro es un artículo. "Sin regla calculable" no quiere decir que el artículo no importe: son declaraciones de derechos o remisiones a la ley sin una condición propia que calcular.</p>
+      <div class="leyenda"><span><i style="background: var(--serie)"></i>Formalizado (${numero(r.formalizados)})</span><span><i style="background: var(--celda)"></i>Sin regla calculable (${numero(r.sin_regla)})</span>${r.pendientes ? `<span>Pendientes: ${numero(r.pendientes)}</span>` : ""}</div>
+      <div class="mapa" data-norma="${norma.clave}"></div>
+      <div class="ficha" aria-live="polite"><p>Elige un artículo para ver su módulo, su nota y cuántas citas suyas se verificaron.</p></div>` : "";
+    const listaModulos = modulos.map((mod, i) => `
+      <details data-modulo="${i}">
+        <summary><span><span class="nombre">${escapar(mod.titulo)}</span><br><span class="archivo mono">${escapar(mod.ruta)}</span></span>
+        <span class="conteo">${mod.teoremas.length} teoremas · ${mod.definiciones} definiciones · ${mod.ejemplos} ejemplos</span></summary>
+        <div class="teoremas"></div>
+      </details>`).join("");
+    return `<div class="panel-norma" role="tabpanel" id="panel-${norma.clave}" hidden>
+      <p class="detalle-norma">${escapar(norma.nombre)}. ${escapar(norma.detalle)}.</p>
+      <div class="mini">${mini}</div>
+      ${mapa}
+      <h3 class="subtitulo">Módulos</h3>
+      <div class="modulos">${listaModulos}</div>
+      ${referencias(norma.clave)}
+    </div>`;
+  }
+
+  // Referencias: cada tabla del chequeo de remisiones, tal como sale del script.
+  const etiquetas = {
+    texto: "Texto", parte: "Parte", articulo: "Artículo", tipo: "Tipo", referencia: "Referencia",
+    estado_ley: "Estado de la ley", origen: "Artículo", destino: "Remite al", contexto: "Contexto",
+    chequeo: "Chequeo", detalle: "Detalle", derogada_por: "Derogada por", en_2005: "En 2005",
+    en_2026: "En 2026", reformas_del_articulo: "Reformas del artículo",
+  };
+  function referencias(clave) {
+    const tablas = datos.referencias[clave] || [];
+    if (!tablas.length) return "";
+    return `<h3 class="subtitulo">Referencias verificadas</h3>` + tablas.map(t => {
+      const columnas = Object.keys(t.filas[0] || {});
+      const tabla = `<div class="tabla"><table><thead><tr>${columnas.map(c => `<th>${escapar(etiquetas[c] || c)}</th>`).join("")}</tr></thead>
+        <tbody>${t.filas.map(f => `<tr>${columnas.map(c => `<td>${escapar(f[c] || "")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+      const cuerpo = t.filas.length > 12
+        ? `<details class="historial"><summary>Ver las ${numero(t.filas.length)} filas</summary><div style="max-height: 420px; overflow: auto; padding: 0 12px 12px">${tabla}</div></details>`
+        : tabla;
+      return `<p><b>${escapar(t.titulo)}.</b> ${escapar(t.nota)}</p>${cuerpo}`;
+    }).join("");
+  }
+
+  $("#pestanas").innerHTML = datos.normas.map((n, i) =>
+    `<button role="tab" aria-selected="${i === 0}" aria-controls="panel-${n.clave}" data-clave="${n.clave}">${escapar(n.corto)}</button>`).join("");
+  $("#paneles").innerHTML = datos.normas.map(panelNorma).join("");
+  function abrir(clave) {
+    document.querySelectorAll("#pestanas button").forEach(b => b.setAttribute("aria-selected", b.dataset.clave === clave));
+    document.querySelectorAll(".panel-norma").forEach(p => { p.hidden = p.id !== `panel-${clave}`; });
+  }
+  $("#pestanas").addEventListener("click", e => { if (e.target.dataset.clave) abrir(e.target.dataset.clave); });
+  abrir(datos.normas[0].clave);
+
+  document.querySelectorAll(".mapa").forEach(mapa => {
+    const clave = mapa.dataset.norma;
+    const ficha = mapa.nextElementSibling;
+    const modulo = datos.repo + "/blob/main/LeyesEcuador/" + datos.normas.find(n => n.clave === clave).carpeta + "/";
+    datos.articulos[clave].forEach(a => {
+      const boton = document.createElement("button");
+      boton.className = a.estado;
+      boton.title = `Art. ${a.n}`;
+      boton.setAttribute("aria-label", `Artículo ${a.n}, ${a.estado.replace("_", " ")}`);
+      boton.addEventListener("click", () => {
+        mapa.querySelectorAll(".activo").forEach(b => b.classList.remove("activo"));
+        boton.classList.add("activo");
+        const formalizado = a.estado === "formalizado";
+        ficha.innerHTML = `<h3>Art. ${a.n}</h3>
+          ${formalizado ? '<span class="etiqueta">Formalizado</span>' : '<span class="etiqueta gris">Sin regla calculable</span>'}
+          ${a.nota ? `<p>${escapar(a.nota)}</p>` : ""}
+          ${formalizado && a.archivo ? `<p>Módulo <a href="${modulo}${encodeURIComponent(a.archivo)}">${escapar(a.archivo)}</a> · ${a.citas} ${a.citas === 1 ? "cita verificada" : "citas verificadas"}</p>` : ""}`;
+      });
+      mapa.appendChild(boton);
+    });
+  });
+
+  // Los teoremas de un módulo se pintan al abrirlo.
+  document.querySelectorAll(".panel-norma").forEach(panel => {
+    const clave = panel.id.replace("panel-", "");
+    const modulos = datos.modulos.filter(mod => mod.norma === clave);
+    panel.querySelectorAll("details[data-modulo]").forEach(det => {
+      det.addEventListener("toggle", () => {
+        const caja = det.querySelector(".teoremas");
+        if (!det.open || caja.childElementCount) return;
+        const mod = modulos[det.dataset.modulo];
+        caja.innerHTML = mod.teoremas.length
+          ? mod.teoremas.map(t => `<div class="teorema"><span class="mono">${escapar(t.nombre)}</span>${t.doc ? `<p>${escapar(t.doc)}</p>` : ""}<pre>${lean(t.enunciado)}</pre></div>`).join("")
+          : `<div class="teorema"><p>Este módulo tiene definiciones y ejemplos, pero todavía no teoremas.</p></div>`;
+        caja.insertAdjacentHTML("beforeend", `<p><a href="${datos.repo}/blob/main/${mod.ruta}">Ver el archivo completo</a></p>`);
+      });
+    });
+  });
+
+  // Interpretaciones: filtro por norma y búsqueda por texto.
+  let normaElegida = "todas";
+  const normasConInterpretaciones = datos.normas.filter(n => n.resumen.interpretaciones);
+  $("#filtros").innerHTML =
+    [`<button class="chip" aria-pressed="true" data-clave="todas">Todas</button>`]
+      .concat(normasConInterpretaciones.map(n => `<button class="chip" aria-pressed="false" data-clave="${n.clave}">${escapar(n.corto)}</button>`))
+      .join("") + `<input class="buscador" id="buscar" type="search" placeholder="Buscar: 118, voto, prisión…" aria-label="Buscar interpretaciones">`;
+  function pintar() {
+    const texto = $("#buscar").value.trim().toLowerCase();
+    $("#filas").innerHTML = datos.interpretaciones
+      .filter(i => normaElegida === "todas" || i.clave === normaElegida || i.clave === "todas")
       .filter(i => !texto || `${i.id} ${i.norma} ${i.decision}`.toLowerCase().includes(texto))
-      .map(i => `<tr><td class="id">${escapar(i.id)}</td><td>${escapar(i.norma)}</td><td>${escapar(i.decision)}</td><td>${escapar(i.estado)}</td></tr>`)
+      .map(i => `<tr><td class="id">${escapar(i.id)}</td><td>${escapar(i.norma)}</td><td>${escapar(i.decision)}</td><td class="${i.estado === "Abierta" ? "estado-abierta" : ""}">${escapar(i.estado)}</td></tr>`)
       .join("");
   }
-  document.getElementById("filtro").addEventListener("input", e => pintar(e.target.value));
-  pintar("");
+  $("#filtros").addEventListener("click", e => {
+    if (!e.target.dataset.clave) return;
+    normaElegida = e.target.dataset.clave;
+    document.querySelectorAll("#filtros .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.clave === normaElegida));
+    pintar();
+  });
+  $("#buscar").addEventListener("input", pintar);
+  pintar();
 </script>
 </body>
 </html>
