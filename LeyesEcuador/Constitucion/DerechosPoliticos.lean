@@ -103,6 +103,7 @@ theorem condena_suspende : suspendidoPorArt64 false false true = true := rfl
 
 /-- Los derechos que enumera el Art. 61. -/
 inductive DerechoDeParticipacion where
+  | votar
   | elegirYSerElegido
   | participarEnAsuntosPublicos
   | iniciativaNormativa
@@ -118,7 +119,8 @@ Para elegir, el Art. 63 fija cuándo es aplicable: cinco años de residencia leg
 demás derechos el texto no lo dice, y el modelo lo recibe como dato (`aplicable`). -/
 def gozaDelDerecho (ecuatoriano : Bool) (aniosResidenciaLegal : Nat) (aplicable : Bool) :
     DerechoDeParticipacion → Bool
-  | .elegirYSerElegido => ecuatoriano || tieneVotoExtranjero aniosResidenciaLegal
+  | .votar => ecuatoriano || tieneVotoExtranjero aniosResidenciaLegal
+  | .elegirYSerElegido => ecuatoriano
   | _ => ecuatoriano || aplicable
 
 /-- Una persona ecuatoriana goza de todos los derechos del Art. 61. -/
@@ -126,8 +128,9 @@ theorem ecuatoriano_goza_de_todos (a : Nat) (ap : Bool) (d : DerechoDeParticipac
     gozaDelDerecho true a ap d = true := by
   cases d <;> simp [gozaDelDerecho]
 
-example : gozaDelDerecho false 4 true .elegirYSerElegido = false := by decide
-example : gozaDelDerecho false 5 false .elegirYSerElegido = true := by decide
+example : gozaDelDerecho false 4 true .votar = false := by decide
+example : gozaDelDerecho false 5 false .votar = true := by decide
+example : gozaDelDerecho false 5 true .elegirYSerElegido = false := by decide
 
 /-! ## Art. 65: paridad y alternancia -/
 

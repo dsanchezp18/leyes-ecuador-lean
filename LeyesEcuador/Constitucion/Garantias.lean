@@ -275,12 +275,13 @@ def imprescriptible : DelitoInternacional → Bool
   | _ => true
 
 /-- Art. 80: "Ninguno de estos casos será susceptible de amnistía." -/
-def amnistiable (d : DelitoInternacional) : Bool := !imprescriptible d
+def noAmnistiable (d : DelitoInternacional) : Bool := imprescriptible d
 
-/-- Los delitos imprescriptibles son exactamente los que no admiten amnistía. -/
-theorem imprescriptible_sin_amnistia (d : DelitoInternacional) :
-    imprescriptible d = true ↔ amnistiable d = false := by
-  cases d <;> simp [imprescriptible, amnistiable]
+/-- Los cinco delitos del Art. 80 no admiten amnistía. El texto no dice nada sobre otros delitos,
+así que el modelo no concluye que los demás sí la admitan. -/
+theorem imprescriptible_sin_amnistia (d : DelitoInternacional) (h : imprescriptible d = true) :
+    noAmnistiable d = true := by
+  simpa [noAmnistiable] using h
 
 /-- Art. 80: "El hecho de que una de estas infracciones haya sido cometida por un subordinado no
 eximirá de responsabilidad penal al superior que la ordenó ni al subordinado que la ejecutó." -/

@@ -60,6 +60,14 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-47 | CRE 68 | El lapso de la unión de hecho lo fija la ley, sin cifra en el texto. El modelo no codifica la unión de hecho; solo la regla de adopción. | Abierta |
 | I-48 | CRE 369, 371 | El seguro cubre a toda la población "con independencia de su situación laboral", pero el Art. 371 no dice quién aporta por quien no tiene trabajo ni hace trabajo doméstico no remunerado. El modelo deja vacía su lista de aportantes. | Abierta |
 | I-49 | CRE 372 | "Ninguna institución del Estado podrá intervenir o disponer de sus fondos": el modelo exceptúa al IESS, que los administra según el Art. 370, aunque también es una institución del Estado. | Abierta |
+| I-50 | CRE 373 | Las prestaciones de salud del seguro se cuentan como enfermedad y maternidad, las dos que el Art. 369 atiende por la red pública. | Abierta |
+| I-51 | CRE 318, 411 | El caudal ecológico va después del riego en la prelación del agua (orden del Art. 318). El Art. 411 solo fija prioridad a la sustentabilidad y al consumo humano. | Abierta |
+| I-52 | CRE 398 | La mayoría de oposición en la consulta se cuenta sobre quienes participan en la consulta. | Abierta |
+| I-53 | CRE 35 | Se cuenta como doble vulnerabilidad pertenecer a dos grupos distintos o más. | Abierta |
+| I-54 | CRE 47 | La educación regular no excluye a personas con discapacidad intelectual; el numeral 8 se refiere a la educación especializada. | Abierta |
+| I-55 | CRE 101 | El voto de quien ocupa la silla vacía cuenta como uno más en la votación. | Abierta |
+| I-56 | CRE 65, 108 | Se cuenta como paritaria una directiva en que la diferencia entre mujeres y hombres es a lo sumo uno. | Abierta |
+| I-57 | CRE 327 | La tercerización de actividades complementarias queda permitida; el texto prohíbe la tercerización en las actividades propias y habituales. | Abierta |
 | I-50 | CRE 373 | Las "prestaciones de salud" del seguro campesino se modelan como las contingencias de enfermedad y maternidad. El texto no dice si incluyen la paternidad o los riesgos de trabajo. | Abierta |
 | I-51 | CRE 318, 411 | El Art. 411 hace prioritarios la sustentabilidad de los ecosistemas y el consumo humano; el Art. 318 pone el caudal ecológico después del riego. El modelo sigue el orden del Art. 318. | Abierta |
 | I-52 | CRE 398 | La "oposición mayoritaria de la comunidad" se cuenta sobre quienes participan en la consulta, no sobre toda la comunidad. | Abierta |

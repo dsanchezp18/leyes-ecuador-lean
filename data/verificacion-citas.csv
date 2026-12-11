@@ -81,8 +81,8 @@ Cultura.lean,50,constitucion-2008,15,sí,sí,1.0,379,379,sí,el estado tendrá d
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,61 62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 DerechosPoliticos.lean,78,constitucion-2008,12,sí,sí,1.0,63,63,sí,siempre que hayan residido legalmente en el país al menos cinco años
 DerechosPoliticos.lean,88,constitucion-2008,36,sí,sí,1.0,64,64,sí,por las razones siguientes 1 interdicción judicial mientras ésta subsista salvo en caso de insolvencia o quiebra que no 
-DerechosPoliticos.lean,116,constitucion-2008,13,sí,sí,1.0,61 63,61,sí,las personas extranjeras gozarán de estos derechos en lo que les sea aplicable
-DerechosPoliticos.lean,148,constitucion-2008,14,sí,sí,1.0,65,65,sí,en las candidaturas a las elecciones pluripersonales se respetará su participación alternada y secuencial
+DerechosPoliticos.lean,117,constitucion-2008,13,sí,sí,1.0,61 63,61,sí,las personas extranjeras gozarán de estos derechos en lo que les sea aplicable
+DerechosPoliticos.lean,151,constitucion-2008,14,sí,sí,1.0,65,65,sí,en las candidaturas a las elecciones pluripersonales se respetará su participación alternada y secuencial
 Educacion.lean,22,constitucion-2008,10,sí,sí,1.0,356,356,sí,la educación superior pública será gratuita hasta el tercer nivel
 Educacion.lean,42,constitucion-2008,12,sí,sí,1.0,28,28,sí,la obligatoriedad en el nivel inicial básico y bachillerato o su equivalente
 Educacion.lean,48,constitucion-2008,21,sí,sí,1.0,28,28,sí,la educación pública será universal y laica en todos sus niveles y gratuita hasta el tercer nivel de educación superior 
@@ -249,14 +249,14 @@ FuncionJudicial.lean,349,constitucion-2008,30,sí,sí,1.0,216,216,sí,será nece
 FuncionJudicial.lean,368,constitucion-2008,28,sí,sí,1.0,171,171,sí,normas y procedimientos propios para la solución de sus conflictos internos y que no sean contrarios a la constitución y
 FuncionJudicial.lean,375,constitucion-2008,26,sí,sí,1.0,171,171,sí,el estado garantizará que las decisiones de la jurisdicción indígena sean respetadas por las instituciones y autoridades
 FuncionJudicial.lean,385,constitucion-2008,26,sí,sí,1.0,172,172,sí,las juezas y jueces serán responsables por el perjuicio que se cause a las partes por retardo negligencia denegación de 
-FuncionJudicial.lean,393,constitucion-2008,40,sí,sí,1.0,176,176,sí,con excepción de las juezas y jueces de la corte nacional de justicia las servidoras y servidores judiciales deberán apr
-FuncionJudicial.lean,400,constitucion-2008,12,sí,sí,1.0,176,176,sí,deberán contemplar un concurso de oposición y méritos impugnación y control social
-FuncionJudicial.lean,413,constitucion-2008,11,sí,sí,1.0,190,190,sí,en materias en las que por su naturaleza se pueda transigir
-FuncionJudicial.lean,414,constitucion-2008,18,sí,sí,1.0,190,190 422,sí,en la contratación pública procederá el arbitraje en derecho previo pronunciamiento favorable de la procuraduría general
-FuncionJudicial.lean,432,constitucion-2008,19,sí,sí,1.0,193,193,sí,para que otras organizaciones puedan brindar dicho servicio deberán acreditarse y ser evaluadas por parte de la defensor
-FuncionJudicial.lean,440,constitucion-2008,12,sí,sí,1.0,195,195,sí,de hallar mérito acusará a los presuntos infractores ante el juez competente
-FuncionJudicial.lean,447,constitucion-2008,28,sí,sí,1.0,215,215,sí,la protección y tutela de los derechos de los habitantes del ecuador y la defensa de los derechos de las ecuatorianas y 
-FuncionJudicial.lean,469,constitucion-2008,41,sí,sí,1.0,215,215,sí,el patrocinio de oficio o a petición de parte de las acciones de protección hábeas corpus acceso a la información públic
+FuncionJudicial.lean,395,constitucion-2008,40,sí,sí,1.0,176,176,sí,con excepción de las juezas y jueces de la corte nacional de justicia las servidoras y servidores judiciales deberán apr
+FuncionJudicial.lean,402,constitucion-2008,12,sí,sí,1.0,176,176,sí,deberán contemplar un concurso de oposición y méritos impugnación y control social
+FuncionJudicial.lean,415,constitucion-2008,11,sí,sí,1.0,190,190,sí,en materias en las que por su naturaleza se pueda transigir
+FuncionJudicial.lean,416,constitucion-2008,18,sí,sí,1.0,190,190 422,sí,en la contratación pública procederá el arbitraje en derecho previo pronunciamiento favorable de la procuraduría general
+FuncionJudicial.lean,434,constitucion-2008,19,sí,sí,1.0,193,193,sí,para que otras organizaciones puedan brindar dicho servicio deberán acreditarse y ser evaluadas por parte de la defensor
+FuncionJudicial.lean,442,constitucion-2008,12,sí,sí,1.0,195,195,sí,de hallar mérito acusará a los presuntos infractores ante el juez competente
+FuncionJudicial.lean,449,constitucion-2008,28,sí,sí,1.0,215,215,sí,la protección y tutela de los derechos de los habitantes del ecuador y la defensa de los derechos de las ecuatorianas y 
+FuncionJudicial.lean,471,constitucion-2008,41,sí,sí,1.0,215,215,sí,el patrocinio de oficio o a petición de parte de las acciones de protección hábeas corpus acceso a la información públic
 Garantias.lean,21,constitucion-2008,21,sí,sí,1.0,89,89,sí,inmediatamente de interpuesta la acción la jueza o juez convocará a una audiencia que deberá realizarse en las veinticua
 Garantias.lean,25,constitucion-2008,17,sí,sí,1.0,89,89,sí,la jueza o juez resolverá dentro de las veinticuatro horas siguientes a la finalización de la audiencia
 Garantias.lean,38,constitucion-2008,11,sí,sí,1.0,89,89,sí,en caso de privación ilegítima o arbitraria se dispondrá la libertad
@@ -282,14 +282,14 @@ Garantias.lean,216,constitucion-2008,9,sí,sí,1.0,66,66,sí,no se podrá dirigi
 Garantias.lean,231,constitucion-2008,69,sí,no,1.0,79,79,sí,la extradición se concederá por los jueces establecidos en la ley a solicitud de autoridad competente por delitos tipifi
 Garantias.lean,271,constitucion-2008,26,sí,sí,1.0,80,80,sí,las acciones y penas por delitos de genocidio lesa humanidad crímenes de guerra desaparición forzada de personas o críme
 Garantias.lean,277,constitucion-2008,8,sí,sí,1.0,80,80,sí,ninguno de estos casos será susceptible de amnistía
-Garantias.lean,285,constitucion-2008,30,sí,sí,1.0,80,80,sí,el hecho de que una de estas infracciones haya sido cometida por un subordinado no eximirá de responsabilidad penal al s
-Garantias.lean,295,constitucion-2008,27,sí,sí,1.0,84,84,sí,en ningún caso la reforma de la constitución las leyes otras normas jurídicas ni los actos del poder público atentarán c
-Garantias.lean,311,constitucion-2008,66,sí,sí,1.0,88 94,88,sí,actos u omisiones de cualquier autoridad pública no judicial contra políticas públicas cuando supongan la privación del 
-Garantias.lean,337,constitucion-2008,26,sí,sí,1.0,90,90,sí,cuando se desconozca el lugar de la privación de libertad y existan indicios sobre la intervención de algún funcionario 
-Garantias.lean,339,constitucion-2008,11,sí,sí,1.0,90,90,sí,al máximo representante de la policía nacional y al ministro competente
-Garantias.lean,348,constitucion-2008,21,sí,sí,1.0,93,93,sí,cuando la norma o decisión cuyo cumplimiento se persigue contenga una obligación de hacer o no hacer clara expresa y exi
-Garantias.lean,354,constitucion-2008,21,sí,sí,1.0,94,94,sí,procederá contra sentencias o autos definitivos en los que se haya violado por acción u omisión derechos reconocidos en 
-Garantias.lean,356,constitucion-2008,40,sí,sí,1.0,94,94,sí,el recurso procederá cuando se hayan agotado los recursos ordinarios y extraordinarios dentro del término legal a menos 
+Garantias.lean,286,constitucion-2008,30,sí,sí,1.0,80,80,sí,el hecho de que una de estas infracciones haya sido cometida por un subordinado no eximirá de responsabilidad penal al s
+Garantias.lean,296,constitucion-2008,27,sí,sí,1.0,84,84,sí,en ningún caso la reforma de la constitución las leyes otras normas jurídicas ni los actos del poder público atentarán c
+Garantias.lean,312,constitucion-2008,66,sí,sí,1.0,88 94,88,sí,actos u omisiones de cualquier autoridad pública no judicial contra políticas públicas cuando supongan la privación del 
+Garantias.lean,338,constitucion-2008,26,sí,sí,1.0,90,90,sí,cuando se desconozca el lugar de la privación de libertad y existan indicios sobre la intervención de algún funcionario 
+Garantias.lean,340,constitucion-2008,11,sí,sí,1.0,90,90,sí,al máximo representante de la policía nacional y al ministro competente
+Garantias.lean,349,constitucion-2008,21,sí,sí,1.0,93,93,sí,cuando la norma o decisión cuyo cumplimiento se persigue contenga una obligación de hacer o no hacer clara expresa y exi
+Garantias.lean,355,constitucion-2008,21,sí,sí,1.0,94,94,sí,procederá contra sentencias o autos definitivos en los que se haya violado por acción u omisión derechos reconocidos en 
+Garantias.lean,357,constitucion-2008,40,sí,sí,1.0,94,94,sí,el recurso procederá cuando se hayan agotado los recursos ordinarios y extraordinarios dentro del término legal a menos 
 Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,417 419 420 422 424 425 426 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
 Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico

@@ -385,10 +385,12 @@ theorem decision_contraria_invalida (d : Bool) : decisionIndigenaValida d true =
 /-- Art. 172: "Las juezas y jueces serán responsables por el perjuicio que se cause a las partes
 por retardo, negligencia, denegación de justicia o quebrantamiento de la ley." Basta una de las
 cuatro causas. -/
-def juezRespondePorPerjuicio (retardo negligencia denegacion quebrantamiento : Bool) : Bool :=
-  retardo || negligencia || denegacion || quebrantamiento
+def juezRespondePorPerjuicio (retardo negligencia denegacion quebrantamiento perjuicioCausado : Bool) : Bool :=
+  (retardo || negligencia || denegacion || quebrantamiento) && perjuicioCausado
 
-theorem retardo_basta : juezRespondePorPerjuicio true false false false = true := rfl
+theorem retardo_basta : juezRespondePorPerjuicio true false false false true = true := rfl
+
+theorem sin_perjuicio_no_responde : juezRespondePorPerjuicio true false false false false = false := rfl
 
 /-- Art. 176: "Con excepción de las juezas y jueces de la Corte Nacional de Justicia, las
 servidoras y servidores judiciales deberán aprobar un curso de formación general y especial, y
