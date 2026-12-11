@@ -117,11 +117,16 @@ scripts/
 ├── comparar_citas.py               busca las citas de los .lean y su artículo
 ├── remisiones_constitucion.py      remisiones y leyes que nombra la Constitución
 ├── cobertura_constitucion.py       cuenta el ledger de cobertura de la Constitución
-└── verificar_remisiones.py         chequeos 1 y 2; escribe Remisiones.lean
+├── verificar_remisiones.py         chequeos 1 y 2; escribe Remisiones.lean
+├── mutar_citas.py                  prueba de mutación del comparador de citas
+├── plazos_constitucion.py          plazos y umbrales, y si tienen consecuencia
+├── explicar_texto_vigente.py       de qué fuente sale cada palabra del texto vigente
+└── reconstruir_constitucion.py     aplica las reformas al texto de 2008 y compara
 data/
 ├── ediciones.csv                   ediciones del R.O. a bajar (base y reformas)
 ├── registro-oficial.csv            lo que se bajó, con su URL
 ├── derogaciones.csv                normas derogadas y su R.O. (a mano)
+├── reformas-constitucion.csv       cada instrucción de reforma, con sus anclas
 ├── texto/                          texto extraído de cada edición
 ├── remisiones/, fallas/            resultados de los chequeos
 └── raw/                            PDF (fuera de git)
@@ -138,6 +143,8 @@ python scripts/descargar_registro_oficial.py
 python scripts/extraer_texto.py
 python scripts/comparar_citas.py
 python scripts/verificar_remisiones.py
+python scripts/explicar_texto_vigente.py
+python scripts/reconstruir_constitucion.py
 ```
 
 ## Cobertura

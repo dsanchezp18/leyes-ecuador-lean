@@ -82,6 +82,41 @@ Lo que muestra:
 La búsqueda al revés (palabras de 2008 que ya no están) también marca títulos de capítulo que
 Lexis coloca en otro lugar (Arts. 9, 34, 57, 94, 166, 219); no son cambios de texto.
 
+## Reconstrucción del texto vigente
+
+La comprobación anterior busca cada tramo en alguna fuente, pero no dice si las reformas, aplicadas
+como manda el Registro Oficial, dan el texto vigente. `scripts/reconstruir_constitucion.py` las
+aplica. Toma el texto de 2008 del PDF del Registro Oficial, leído columna por columna, y ejecuta en
+orden de fecha las 22 operaciones de `data/reformas-constitucion.csv`. Cada operación sigue una
+instrucción publicada ("el artículo 77 numeral 1 dirá", "agréguese un inciso tercero al artículo
+112", "suprímase el último inciso del artículo 180"). Lleva anclas de texto: el tramo de 2008 que
+cambia y el tramo de la edición de reforma que entra. El texto nuevo sale del Registro Oficial,
+nunca de Lexis. Después compara cada artículo con Lexis, sin tildes ni espacios. Resultado:
+`data/reconstruccion-constitucion.csv`. El texto reconstruido queda en `data/texto/`, que no se
+commitea.
+
+| Estado | Artículos |
+|--------|-----------|
+| Igual a Lexis | 440, entre ellos 16 de los 18 reformados |
+| Coincide con la nota de Lexis | 2: 86 y 158 |
+| Distinto | 2: 11 y 73, por la errata "ei" del Registro Oficial de 2008, que Lexis corrige |
+
+Lo que muestra:
+
+- Las reformas publicadas, aplicadas a la letra, explican todo el texto vigente salvo dos erratas.
+- Art. 158: el texto que la enmienda de 2024 añade "después del segundo inciso" termina con el
+  tercer inciso de 2008, sin la "y" antes de "con apego". Aplicada a la letra, el artículo queda
+  con ese inciso dos veces (I-63). La nota de Lexis tampoco lo resuelve.
+- Art. 138: en el Registro Oficial (Tercer Suplemento 568) las comillas del texto sustituto se
+  cierran después de "mayoría absoluta". Los dos últimos incisos quedan fuera de las comillas,
+  aunque antes de la disposición final. La reconstrucción los toma como parte del artículo, como
+  Lexis (I-64).
+- Art. 86: la enmienda de 2024 dice "enmiéndese el artículo 86 número 2", pero solo trae el
+  encabezado del numeral, hasta "normas de procedimiento". La reconstrucción conserva los literales
+  a) a e) de 2008 (I-65).
+- Los Arts. 44 y 277, que la primera lectura del PDF mostraba distintos, eran cortes de columna
+  mal ubicados. Con el corte en medio del espacio más ancho entre columnas coinciden.
+
 ## Plazos sin consecuencia escrita
 
 `scripts/plazos_constitucion.py` busca en los 444 artículos cada plazo en horas, días o meses y
