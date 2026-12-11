@@ -6,7 +6,7 @@
 <title>Montecristi.lean · La Constitución de 2008, verificada en Lean 4</title>
 <meta name="description" content="La Constitución del Ecuador de 2008, y después el resto de la legislación, escrita como código que Lean 4 comprueba: reglas, teoremas, interpretaciones y el avance commit por commit.">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='96' fill='%23e2b341'/%3E%3Cg transform='translate%2815 13%29 scale%280.85%29'%3E%3Cg fill='%23161b24'%3E%3Cpath d='M100 88C86 74 62 64 34 66L22 60L30 70L18 68L28 77L17 79L30 84L22 90L36 90C54 98 78 104 100 110Z'/%3E%3Cpath d='M100 88C114 74 138 64 166 66L178 60L170 70L182 68L172 77L183 79L170 84L178 90L164 90C146 98 122 104 100 110Z'/%3E%3Cellipse cx='100' cy='104' rx='11' ry='17'/%3E%3Ccircle cx='100' cy='80' r='6.5'/%3E%3C/g%3E%3Cellipse cx='100' cy='88' rx='11' ry='5.5' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='96' fill='%23e2b341'/%3E%3Ccircle cx='100' cy='100' r='88' fill='none' stroke='%23161b24' stroke-opacity='0.18' stroke-width='2'/%3E%3Cg fill='none' stroke='%23161b24' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M46 64L30 124M46 64L62 124'/%3E%3Cpath d='M154 64L138 124M154 64L170 124'/%3E%3C/g%3E%3Cg fill='%23161b24'%3E%3Cpath d='M26 124H66Q64 142 46 142Q28 142 26 124Z'/%3E%3Cpath d='M134 124H174Q172 142 154 142Q136 142 134 124Z'/%3E%3Crect x='96' y='80' width='8' height='74' rx='2'/%3E%3Cpath d='M70 168H130L122 156H78Z'/%3E%3C/g%3E%3Cg transform='translate%2815 -12%29 scale%280.85%29'%3E%3Cg fill='%23161b24'%3E%3Cpath d='M100 88C86 74 62 64 34 66L22 60L30 70L18 68L28 77L17 79L30 84L22 90L36 90C54 98 78 104 100 110Z'/%3E%3Cpath d='M100 88C114 74 138 64 166 66L178 60L170 70L182 68L172 77L183 79L170 84L178 90L164 90C146 98 122 104 100 110Z'/%3E%3Cellipse cx='100' cy='104' rx='11' ry='17'/%3E%3Ccircle cx='100' cy='77' r='10'/%3E%3Cpath d='M104 82Q114 83 113 93Q107 89 100 89Z'/%3E%3C/g%3E%3Cg fill='%23ffffff'%3E%3Cpath d='M97 93C80 83 60 77 40 76C58 83 80 90 97 100Z' opacity='0.9'/%3E%3Cpath d='M103 93C120 83 140 77 160 76C142 83 120 90 103 100Z' opacity='0.9'/%3E%3Cellipse cx='100' cy='89' rx='11' ry='5.5'/%3E%3Crect x='88.5' y='71.5' width='23' height='6.5' rx='2'/%3E%3Cpath d='M90 73L78 68L80 76Z'/%3E%3Cpath d='M90 77L79 83L84 75Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
 <script>
   // El tema guardado (o el del sistema) se aplica antes de pintar la página.
   (function () {
@@ -292,19 +292,31 @@
     <symbol id="condor" viewBox="0 0 200 200">
       <circle cx="100" cy="100" r="96" fill="#e2b341"/>
       <circle cx="100" cy="100" r="88" fill="none" stroke="#161b24" stroke-opacity="0.18" stroke-width="2"/>
-      <g transform="translate(15 13) scale(0.85)">
+      <g fill="none" stroke="#161b24" stroke-width="2.2" stroke-linecap="round">
+        <path d="M46 64L30 124M46 64L62 124"/>
+        <path d="M154 64L138 124M154 64L170 124"/>
+      </g>
+      <g fill="#161b24">
+        <path d="M26 124H66Q64 142 46 142Q28 142 26 124Z"/>
+        <path d="M134 124H174Q172 142 154 142Q136 142 134 124Z"/>
+        <rect x="96" y="80" width="8" height="74" rx="2"/>
+        <path d="M70 168H130L122 156H78Z"/>
+      </g>
+      <g transform="translate(15 -12) scale(0.85)">
         <g fill="#161b24">
           <path d="M100 88C86 74 62 64 34 66L22 60L30 70L18 68L28 77L17 79L30 84L22 90L36 90C54 98 78 104 100 110Z"/>
           <path d="M100 88C114 74 138 64 166 66L178 60L170 70L182 68L172 77L183 79L170 84L178 90L164 90C146 98 122 104 100 110Z"/>
           <ellipse cx="100" cy="104" rx="11" ry="17"/>
-          <path d="M90 116L100 138L110 116Z"/>
-          <circle cx="100" cy="80" r="6.5"/>
-          <path d="M102 82Q110 83 109 91Q105 88 100 88Z"/>
+          <circle cx="100" cy="77" r="10"/>
+          <path d="M104 82Q114 83 113 93Q107 89 100 89Z"/>
         </g>
         <g fill="#ffffff">
           <path d="M97 93C80 83 60 77 40 76C58 83 80 90 97 100Z" opacity="0.9"/>
           <path d="M103 93C120 83 140 77 160 76C142 83 120 90 103 100Z" opacity="0.9"/>
-          <ellipse cx="100" cy="88" rx="11" ry="5.5"/>
+          <ellipse cx="100" cy="89" rx="11" ry="5.5"/>
+          <rect x="88.5" y="71.5" width="23" height="6.5" rx="2"/>
+          <path d="M90 73L78 68L80 76Z"/>
+          <path d="M90 77L79 83L84 75Z"/>
         </g>
       </g>
     </symbol>
@@ -348,7 +360,7 @@
         <a class="boton claro" href="https://github.com/dsanchezp18/leyes-ecuador-lean">Código en GitHub</a>
       </div>
     </div>
-    <svg class="condor-grande" viewBox="0 0 200 200" role="img" aria-label="Cóndor andino"><use href="#condor"/></svg>
+    <svg class="condor-grande" viewBox="0 0 200 200" role="img" aria-label="Cóndor con los ojos vendados que sostiene una balanza"><use href="#condor"/></svg>
   </div>
   <div class="ancho">
     <div class="cifras">
