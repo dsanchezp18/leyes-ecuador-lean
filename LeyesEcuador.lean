@@ -33,9 +33,16 @@ import LeyesEcuador.Acuerdos.SalarioBasico
 import LeyesEcuador.CodigoTrabajo.Principios
 import LeyesEcuador.CodigoTrabajo.Contratos
 import LeyesEcuador.CodigoTrabajo.Jornada
+import LeyesEcuador.CodigoTrabajo.Descansos
+import LeyesEcuador.CodigoTrabajo.JornadaEspecial
 import LeyesEcuador.CodigoTrabajo.Menores
 import LeyesEcuador.CodigoTrabajo.Vacaciones
+import LeyesEcuador.CodigoTrabajo.VacacionesPago
+import LeyesEcuador.CodigoTrabajo.Salarios
+import LeyesEcuador.CodigoTrabajo.PoliticaSalarial
 import LeyesEcuador.CodigoTrabajo.Remuneraciones
+import LeyesEcuador.CodigoTrabajo.Utilidades
+import LeyesEcuador.CodigoTrabajo.Decimos
 import LeyesEcuador.CodigoTrabajo.Terminacion
 import LeyesEcuador.CodigoTrabajo.Remisiones
 import LeyesEcuador.CodigoTrabajo.ClasesContrato

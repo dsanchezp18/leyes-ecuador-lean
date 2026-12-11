@@ -25,22 +25,22 @@ def retencionPorMultasValida (remuneracion retenido : Centavos) : Bool :=
   retenido * 100 ≤ 10 * remuneracion
 
 /-- Lo máximo que se puede retener por multas. -/
-def retencionMaxima (remuneracion : Centavos) : Centavos := porcentaje 10 remuneracion
+def retencionMaximaPorMultas (remuneracion : Centavos) : Centavos := porcentaje 10 remuneracion
 
 /-- La retención válida es exactamente la que no pasa del tope redondeado hacia
 abajo. -/
 theorem retencion_valida_iff (r x : Centavos) :
-    retencionPorMultasValida r x = true ↔ x ≤ retencionMaxima r := by
-  simp only [retencionPorMultasValida, retencionMaxima, porcentaje, decide_eq_true_eq]
+    retencionPorMultasValida r x = true ↔ x ≤ retencionMaximaPorMultas r := by
+  simp only [retencionPorMultasValida, retencionMaximaPorMultas, porcentaje, decide_eq_true_eq]
   unfold Centavos at *
   omega
 
 /-- Retener un centavo más del tope es retener más del diez por ciento. -/
 theorem sobre_el_tope_no_vale (r : Centavos) :
-    retencionPorMultasValida r (retencionMaxima r + 1) = false := by
-  have : ¬ (retencionMaxima r + 1 ≤ retencionMaxima r) := Nat.not_succ_le_self _
-  have h := retencion_valida_iff r (retencionMaxima r + 1)
-  cases e : retencionPorMultasValida r (retencionMaxima r + 1)
+    retencionPorMultasValida r (retencionMaximaPorMultas r + 1) = false := by
+  have : ¬ (retencionMaximaPorMultas r + 1 ≤ retencionMaximaPorMultas r) := Nat.not_succ_le_self _
+  have h := retencion_valida_iff r (retencionMaximaPorMultas r + 1)
+  cases e : retencionPorMultasValida r (retencionMaximaPorMultas r + 1)
   · rfl
   · exact absurd (h.mp e) this
 

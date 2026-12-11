@@ -513,12 +513,76 @@ ContratoGrupo.lean,106,codigo-trabajo,18,sí,sí,1.0,34,34,sí,si el empleador p
 Contratos.lean,11,codigo-trabajo,70,sí,no,1.0,3 15,15,sí,en todo contrato de plazo indefinido cuando se celebre por primera vez podrá señalarse un tiempo de prueba de duración m
 Contratos.lean,11,codigo-trabajo,62,sí,no,1.0,3 15,15,sí,el empleador no podrá mantener simultáneamente trabajadores con período a prueba por un número que exceda al quince por 
 Contratos.lean,62,codigo-trabajo,22,sí,no,1.0,15,15,sí,el excedente de trabajadores del porcentaje antes indicado pasen a ser trabajadores permanentes en orden de antigüedad e
+Decimos.lean,31,codigo-trabajo,26,sí,no,1.0,111,111,sí,a pedido escrito de la trabajadora o el trabajador este valor podrá recibirse de forma acumulada hasta el veinte y cuatr
+Decimos.lean,37,codigo-trabajo,23,sí,sí,1.0,95 111,111,sí,la remuneración a que se refiere el inciso anterior se calculará de acuerdo a lo dispuesto en el artículo 95 de este cód
+Decimos.lean,59,codigo-trabajo,62,sí,no,1.0,112,112,sí,el goce de la decimotercera remuneración no se considerará como parte de la remuneración anual para el efecto del pago d
+Decimos.lean,84,codigo-trabajo,43,sí,no,1.0,113,113,sí,a pedido escrito de la trabajadora o el trabajador este valor podrá recibirse de forma acumulada hasta el 15 de marzo en
+Decimos.lean,106,codigo-trabajo,33,sí,sí,1.0,113,113,sí,la bonificación a la que se refiere el inciso anterior se pagará también a los jubilados por sus empleadores a los jubil
+Decimos.lean,111,codigo-trabajo,33,sí,no,1.0,113,113,sí,si un trabajador por cualquier causa saliere o fuese separado de su trabajo antes de las fechas mencionadas recibirá la 
+Decimos.lean,137,codigo-trabajo,20,sí,sí,1.0,114,114,sí,la remuneración establecida en el artículo precedente gozará de las mismas garantías señaladas en el artículo 112 de est
+Decimos.lean,147,codigo-trabajo,18,sí,sí,1.0,115,115,sí,quedan excluidos de las gratificaciones a las que se refiere este parágrafo los operarios y aprendices de artesanos
+Descansos.lean,33,codigo-trabajo,19,sí,sí,1.0,50,50,sí,las jornadas de trabajo obligatorio no pueden exceder de cinco en la semana o sea de cuarenta horas hebdomadarias
+Descansos.lean,38,codigo-trabajo,9,sí,sí,1.0,50,50,sí,los días sábados y domingos serán de descanso forzoso
+Descansos.lean,45,codigo-trabajo,31,sí,sí,1.0,50,50 268,sí,si en razón de las circunstancias no pudiere interrumpirse el trabajo en tales días se designará otro tiempo igual de la
+Descansos.lean,82,codigo-trabajo,9,sí,sí,1.0,51,51,sí,comprenderá un mínimo de cuarenta y ocho horas consecutivas
+Descansos.lean,92,codigo-trabajo,24,sí,sí,1.0,52,52,sí,las circunstancias por las que accidental o permanentemente se autorice el trabajo en los días sábados y domingos no pod
+Descansos.lean,96,codigo-trabajo,30,sí,sí,1.0,52,52,sí,necesidad de evitar un grave daño al establecimiento o explotación amenazado por la inminencia de un accidente y en gene
+Descansos.lean,100,codigo-trabajo,35,sí,sí,1.0,52,52,sí,la condición manifiesta de que la industria explotación o labor no pueda interrumpirse por la naturaleza de las necesida
+Descansos.lean,112,codigo-trabajo,30,sí,sí,1.0,52,52,sí,cuando esto ocurra no es necesario que preceda autorización del inspector del trabajo pero el empleador quedará obligado
+Descansos.lean,119,codigo-trabajo,14,sí,sí,1.0,52,52,sí,el trabajo deberá limitarse al tiempo estrictamente necesario para atender al daño o peligro
+Descansos.lean,136,codigo-trabajo,29,sí,sí,1.0,53,53,sí,el descanso semanal forzoso será pagado con la cantidad equivalente a la remuneración íntegra o sea de dos días de acuer
+Descansos.lean,142,codigo-trabajo,33,sí,sí,1.0,53,53,sí,en caso de trabajadores a destajo dicho pago se hará tomando como base el promedio de la remuneración devengada de lunes
+Descansos.lean,177,codigo-trabajo,8,sí,sí,1.0,54,54,sí,faltare injustificadamente a media jornada continua de trabajo
+Descansos.lean,179,codigo-trabajo,8,sí,sí,1.0,54,54,sí,faltare injustificadamente a una jornada completa de trabajo
+Descansos.lean,184,codigo-trabajo,8,sí,sí,1.0,54,54,sí,tendrá derecho a la remuneración de seis días
+Descansos.lean,185,codigo-trabajo,9,sí,sí,1.0,54,54,sí,sólo tendrá derecho a la remuneración de cinco jornadas
+Descansos.lean,191,codigo-trabajo,36,sí,sí,1.0,54,54,sí,no perderá la remuneración si la falta estuvo autorizada por el empleador o por la ley o si se debiere a enfermedad cala
+Descansos.lean,198,codigo-trabajo,13,sí,sí,1.0,54,54,sí,la jornada completa de falta puede integrarse con medias jornadas en días distintos
+Descansos.lean,216,codigo-trabajo,36,sí,sí,1.0,62,62,sí,en los días y horas de descanso obligatorio el empleador no podrá exigir al trabajador labor alguna ni aun por concepto 
+Descansos.lean,225,codigo-trabajo,45,sí,no,1.0,65,65,sí,además de los sábados y domingos son días de descanso obligatorio los siguientes 1 de enero viernes santo 1 y 24 de mayo
+Descansos.lean,251,codigo-trabajo,17,sí,no,1.0,65,65,sí,se exceptúan de esta disposición los días 1 de enero 25 de diciembre y martes de carnaval
+Descansos.lean,260,codigo-trabajo,44,sí,no,1.0,65,65,sí,cuando los días feriados de descanso obligatorio establecidos en este código correspondan al día martes el descanso se t
+Descansos.lean,264,codigo-trabajo,37,sí,no,1.0,65,65,sí,cuando los días feriados de descanso obligatorio a nivel nacional o local establecidos en este código correspondan a los
+Descansos.lean,295,codigo-trabajo,32,sí,sí,1.0,66,66,sí,en las fechas expresadas en el artículo anterior la jornada se considerará como realizada para los efectos del pago de l
+Descansos.lean,304,codigo-trabajo,32,sí,sí,1.0,65 67,67,sí,estará obligado a pagarles la remuneración de ese día como si el trabajo se hubiere realizado a menos que entre empleado
+Descansos.lean,312,codigo-trabajo,55,sí,sí,1.0,68,68,sí,en los días de descanso obligatorio queda prohibido el trabajo que se haga por cuenta propia y públicamente en fábricas 
+Descansos.lean,323,codigo-trabajo,22,sí,sí,1.0,93,93,sí,en los días de descanso obligatorio señalados en el artículo 65 de este código los trabajadores tendrán derecho a su rem
+Descansos.lean,329,codigo-trabajo,35,sí,sí,1.0,93,93,sí,cuando el pago de la remuneración se haga por unidades de obra se promediará la correspondiente a los cinco días anterio
 Jornada.lean,13,codigo-trabajo,26,sí,sí,1.0,47,47,sí,la jornada máxima de trabajo será de ocho horas diarias de manera que no exceda de cuarenta horas semanales salvo dispos
-Jornada.lean,20,codigo-trabajo,17,sí,sí,1.0,55,55,sí,las horas suplementarias no podrán exceder de cuatro en un día ni de doce en la semana
-Jornada.lean,37,codigo-trabajo,7,sí,sí,1.0,47 55,55,sí,durante el día o hasta las 24h00
-Jornada.lean,39,codigo-trabajo,6,sí,sí,1.0,47 55,55,sí,entre las 24h00 y las 06h00
-Jornada.lean,49,codigo-trabajo,20,sí,sí,1.0,55,55,sí,el trabajo que se ejecutare el sábado o el domingo deberá ser pagado con el ciento por ciento de recargo
-Jornada.lean,54,codigo-trabajo,10,sí,sí,1.0,47 55,55,sí,la remuneración que corresponda a la hora de trabajo diurno
+Jornada.lean,19,codigo-trabajo,38,sí,sí,1.0,47,47,sí,el tiempo máximo de trabajo efectivo en el subsuelo será de seis horas diarias y solamente por concepto de horas supleme
+Jornada.lean,43,codigo-trabajo,17,sí,sí,1.0,55,55,sí,las horas suplementarias no podrán exceder de cuatro en un día ni de doce en la semana
+Jornada.lean,60,codigo-trabajo,7,sí,sí,1.0,47 55,55,sí,durante el día o hasta las 24h00
+Jornada.lean,62,codigo-trabajo,6,sí,sí,1.0,47 55,55,sí,entre las 24h00 y las 06h00
+Jornada.lean,72,codigo-trabajo,20,sí,sí,1.0,55,55,sí,el trabajo que se ejecutare el sábado o el domingo deberá ser pagado con el ciento por ciento de recargo
+Jornada.lean,77,codigo-trabajo,10,sí,sí,1.0,47 55,55,sí,la remuneración que corresponda a la hora de trabajo diurno
+Jornada.lean,98,codigo-trabajo,28,sí,sí,1.0,55,55,sí,en el trabajo a destajo se tomarán en cuenta para el recargo de la remuneración las unidades de obra ejecutadas durante 
+Jornada.lean,100,codigo-trabajo,26,sí,sí,1.0,55,55,sí,se aumentará la remuneración correspondiente a cada unidad en un cincuenta por ciento o en un ciento por ciento respecti
+Jornada.lean,103,codigo-trabajo,17,sí,sí,1.0,55,55,sí,se tomará como base el valor de la unidad de la obra realizada durante el trabajo diurno
+JornadaEspecial.lean,29,codigo-trabajo,8,sí,no,1.0,47 48 49 56,47,sí,previo acuerdo entre empleador y trabajador o trabajadores
+JornadaEspecial.lean,31,codigo-trabajo,7,sí,no,1.0,47 48 49 56,47,sí,previa autorización del ministerio rector del trabajo
+JornadaEspecial.lean,35,codigo-trabajo,57,sí,no,1.0,47,47,sí,en casos excepcionales previo acuerdo entre empleador y trabajador o trabajadores y por un período no mayor a seis meses
+JornadaEspecial.lean,58,codigo-trabajo,39,sí,no,1.0,47,47,sí,respecto de los ejercicios económicos en que acordó la modificación de la jornada de trabajo el empleador sólo podrá rep
+JornadaEspecial.lean,78,codigo-trabajo,23,sí,no,1.0,47,47,sí,de producirse despidos las indemnizaciones y bonificaciones se calcularán sobre la última remuneración recibida por el t
+JornadaEspecial.lean,89,codigo-trabajo,23,sí,no,1.0,47,47,sí,mientras dure la reducción las aportaciones a la seguridad social que le corresponden al empleador serán pagadas sobre o
+JornadaEspecial.lean,114,codigo-trabajo,71,sí,no,1.0,47,47,sí,se podrán pactar por escrito de manera excepcional en razón de la naturaleza del trabajo y de acuerdo a la normativa que
+JornadaEspecial.lean,125,codigo-trabajo,30,sí,no,1.0,47,47,sí,las horas que excedan el límite de las cuarenta horas semanales o diez al día se las pagará de acuerdo a lo establecido 
+JornadaEspecial.lean,178,codigo-trabajo,24,sí,sí,1.0,48,48,sí,la jornada de trabajo para los adolescentes no podrá exceder de seis horas diarias durante un período máximo de cinco dí
+JornadaEspecial.lean,216,codigo-trabajo,19,sí,sí,1.0,49,49,sí,la jornada nocturna entendiéndose por tal la que se realiza entre las 19h00 y las 06h00 del día siguiente
+JornadaEspecial.lean,221,codigo-trabajo,20,sí,sí,1.0,49,49,sí,podrá tener la misma duración y dará derecho a igual remuneración que la diurna aumentada en un veinticinco por ciento
+JornadaEspecial.lean,247,codigo-trabajo,19,sí,sí,1.0,56,56,sí,ni aún por contrato podrá estipularse mayor duración de trabajo diario que la establecida en el artículo que antecede
+JornadaEspecial.lean,256,codigo-trabajo,52,sí,sí,1.0,52 56,56,sí,cuando ocurriere alguno de los casos previstos en el numeral primero del artículo 52 de este código se podrá aumentar la
+JornadaEspecial.lean,275,codigo-trabajo,38,sí,no,1.0,57,57,sí,la jornada ordinaria de trabajo podrá ser dividida en dos partes previo acuerdo entre los contratantes con un reposo mín
+JornadaEspecial.lean,302,codigo-trabajo,14,sí,sí,1.0,58,58,sí,el trabajo de quienes en cualquier forma representen al empleador o hagan sus veces
+JornadaEspecial.lean,305,codigo-trabajo,19,sí,sí,1.0,58,58,sí,los agentes viajeros de seguros de comercio como vendedores y compradores siempre que no estén sujetos a horario fijo
+JornadaEspecial.lean,308,codigo-trabajo,14,sí,sí,1.0,58,58,sí,los guardianes o porteros residentes siempre que exista contrato escrito ante la autoridad competente
+JornadaEspecial.lean,315,codigo-trabajo,31,sí,sí,1.0,58,58,sí,para los efectos de la remuneración no se considerará como trabajo suplementario el realizado en horas que excedan de la
+JornadaEspecial.lean,342,codigo-trabajo,32,sí,no,1.0,58,58,sí,la autoridad judicial establecerá la legalidad de las funciones de confianza aún si estas no fueran impugnadas por la pa
+JornadaEspecial.lean,356,codigo-trabajo,23,sí,sí,1.0,59,59,sí,si el trabajador sin justa causa dejare de laborar las ocho horas de la jornada ordinaria perderá la parte proporcional 
+JornadaEspecial.lean,386,codigo-trabajo,27,sí,sí,1.0,60,60,sí,el empleador tendrá derecho a recuperar el tiempo perdido aumentando hasta por tres horas las jornadas de los días subsi
+JornadaEspecial.lean,388,codigo-trabajo,26,sí,sí,1.0,60,60,sí,dicho aumento durará hasta que las horas de exceso sean equivalentes por el número y el monto de la remuneración a las d
+JornadaEspecial.lean,397,codigo-trabajo,29,sí,sí,1.0,60,60,sí,hasta que se renueven las labores perderá el derecho a la recuperación del tiempo perdido a menos que pague el recargo s
+JornadaEspecial.lean,403,codigo-trabajo,25,sí,sí,1.0,60,60,sí,el trabajador que no quisiere sujetarse al trabajo suplementario devolverá al empleador lo que hubiere recibido por la r
+JornadaEspecial.lean,410,codigo-trabajo,17,sí,sí,1.0,60,60,sí,la recuperación del tiempo perdido sólo podrá exigirse a los trabajadores previa autorización del inspector del trabajo
 Menores.lean,17,codigo-trabajo,35,sí,no,1.0,134,134,sí,prohíbese toda clase de trabajo por cuenta ajena a los niños niñas y adolescentes menores de quince años el empleador qu
 Menores.lean,40,codigo-trabajo,22,sí,no,1.0,136,136,sí,el trabajo de los adolescentes que han cumplido quince años no podrá exceder de seis horas diarias y de treinta horas se
 ObligacionesEmpleador.lean,41,codigo-trabajo,36,sí,sí,1.0,42,42,sí,establecer comedores para los trabajadores cuando éstos laboren en número de cincuenta o más en la fábrica o empresa y l
@@ -552,6 +616,22 @@ ObligacionesEmpleador.lean,333,codigo-trabajo,12,sí,sí,1.0,43,43,sí,durante e
 ObligacionesEmpleador.lean,334,codigo-trabajo,12,sí,sí,1.0,43,43,sí,durante el segundo mes de ausencia al trabajo el cincuenta por ciento
 ObligacionesEmpleador.lean,335,codigo-trabajo,12,sí,sí,1.0,43,43,sí,durante el tercer mes de ausencia al trabajo el veinticinco por ciento
 ObligacionesEmpleador.lean,347,codigo-trabajo,33,sí,sí,1.0,43,43,sí,a recibir al trabajador en el mismo cargo u ocupación que tenía al momento de ser llamado al servicio siempre que se pre
+PoliticaSalarial.lean,26,codigo-trabajo,30,sí,sí,1.0,81,81,sí,los sueldos y salarios se estipularán libremente pero en ningún caso podrán ser inferiores a los mínimos legales de conf
+PoliticaSalarial.lean,64,codigo-trabajo,87,sí,no,1.0,81,81,sí,se entiende por salario básico la retribución económica mínima que debe recibir una persona por su trabajo de parte de s
+PoliticaSalarial.lean,105,codigo-trabajo,85,sí,no,1.0,118,118,sí,respecto de la fijación de remuneraciones si el consejo nacional del trabajo y salarios no adoptare una resolución por c
+PoliticaSalarial.lean,159,codigo-trabajo,38,sí,sí,1.0,122,122,sí,estarán integradas de la siguiente manera a un vocal nombrado por el ministro de trabajo y empleo quien las presidirá b 
+PoliticaSalarial.lean,181,codigo-trabajo,24,sí,sí,1.0,123,123,sí,las comisiones realizarán su trabajo orientado a revisar los sueldos y salarios básicos y remuneración básica mínima uni
+PoliticaSalarial.lean,183,codigo-trabajo,11,sí,sí,1.0,123,123,sí,durante los tres meses posteriores a la convocatoria efectuada por el
+PoliticaSalarial.lean,187,codigo-trabajo,19,sí,sí,1.0,123,123,sí,concluido el estudio y las investigaciones o vencido el plazo antes anotado remitirá su informe técnico para conocimient
+PoliticaSalarial.lean,201,codigo-trabajo,27,sí,sí,1.0,127,127,sí,si las resoluciones de la comisión no fueren tomadas por unanimidad los miembros no conformes podrán apelar de ellas en 
+PoliticaSalarial.lean,214,codigo-trabajo,81,sí,sí,1.0,133,133,sí,mantiénese exclusivamente para fines referenciales el salario mínimo vital general de cuatro dólares de los estados unid
+PoliticaSalarial.lean,234,codigo-trabajo,24,sí,sí,1.0,128,128,sí,será sancionada con multa del veinticinco al ciento por ciento del salario mínimo vital a juicio del subsecretario de tr
+PoliticaSalarial.lean,257,codigo-trabajo,37,sí,sí,1.0,130 133,130,sí,prohíbese establecer el sueldo o remuneración básica mínima unificada o el salario sectorial unificado como referentes p
+PoliticaSalarial.lean,275,codigo-trabajo,47,sí,no,1.0,132,132,sí,congelase los valores correspondientes a la compensación por el incremento del costo de vida y a la bonificación complem
+PoliticaSalarial.lean,283,codigo-trabajo,32,sí,no,1.0,132,132,sí,prohíbese expresamente la revisión e incremento de la bonificación complementaria y de la compensación por el incremento
+PoliticaSalarial.lean,289,codigo-trabajo,18,sí,sí,1.0,131 132,131,sí,cuya suma a la fecha es de cuarenta dólares de los estados unidos de américa us 40 mensuales
+PoliticaSalarial.lean,297,codigo-trabajo,41,sí,no,1.0,133,133,sí,el ministerio rector del trabajo para establecer la remuneración máxima de los gerentes generales o altos directivos tom
+PoliticaSalarial.lean,304,codigo-trabajo,47,sí,no,1.0,133,133,sí,el exceso del límite de remuneraciones que establezca el ministerio rector del trabajo no será deducible para efectos de
 Principios.lean,33,codigo-trabajo,15,sí,sí,1.0,4,4,sí,irrenunciabilidad de derechos los derechos del trabajador son irrenunciables será nula toda estipulación en contrario
 Principios.lean,46,codigo-trabajo,36,sí,sí,1.0,7 326,7,sí,aplicación favorable al trabajador en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contra
 Prohibiciones.lean,22,codigo-trabajo,14,sí,sí,1.0,44,44,sí,retener más del diez por ciento 10 de la remuneración por concepto de multas
@@ -569,6 +649,38 @@ Remuneraciones.lean,85,constitucion-2008,16,sí,sí,1.0,328,328,sí,en las empre
 Remuneraciones.lean,93,codigo-trabajo,27,sí,no,1.0,111,111,sí,los trabajadores tienen derecho a que sus empleadores les paguen mensualmente la parte proporcional a la doceava parte d
 Remuneraciones.lean,99,codigo-trabajo,26,sí,no,1.0,111,111,sí,a pedido escrito de la trabajadora o el trabajador este valor podrá recibirse de forma acumulada hasta el veinte y cuatr
 Remuneraciones.lean,114,codigo-trabajo,19,sí,no,1.0,113,113,sí,una bonificación mensual equivalente a la doceava parte de la remuneración básica mínima unificada para los trabajadores
+Salarios.lean,23,codigo-trabajo,9,sí,no,1.0,79 82 95,79,sí,la naturaleza de las funciones o tareas efectivamente encomendadas
+Salarios.lean,25,codigo-trabajo,10,sí,no,1.0,79 82 95,79,sí,las condiciones profesionales o de formación exigidas para su ejercicio
+Salarios.lean,28,codigo-trabajo,7,sí,no,1.0,79 82 95,79,sí,los factores estrictamente relacionados con su desempeño
+Salarios.lean,30,codigo-trabajo,12,sí,no,1.0,79 82 95,79,sí,las condiciones laborales en las que dichas actividades se llevan a cabo
+Salarios.lean,35,codigo-trabajo,51,sí,no,1.0,79,79,sí,un trabajo se considerará de igual valor a otro cuando la naturaleza de las funciones o tareas efectivamente encomendada
+Salarios.lean,44,codigo-trabajo,8,sí,no,1.0,79,79,sí,a trabajo de igual valor corresponde igual remuneración
+Salarios.lean,66,codigo-trabajo,45,sí,sí,1.0,82,82,sí,en todo contrato de trabajo se estipulará el pago de la remuneración por horas o días si las labores del trabajador no f
+Salarios.lean,84,codigo-trabajo,50,sí,sí,1.0,82,82,sí,si en el contrato de trabajo se hubiere estipulado la prestación de servicios personales por jornadas parciales permanen
+Salarios.lean,108,codigo-trabajo,25,sí,sí,1.0,82,82,sí,de igual manera se pagarán los restantes beneficios de ley a excepción de aquellos que por su naturaleza no pueden divid
+Salarios.lean,124,codigo-trabajo,24,sí,sí,1.0,83,83,sí,el plazo para el pago de salarios no podrá ser mayor de una semana y el pago de sueldos no mayor de un mes
+Salarios.lean,132,codigo-trabajo,36,sí,sí,1.0,84,84,sí,si el trabajo fuere por tarea o la obra de las que pueden entregarse por partes tendrá derecho el trabajador a que cada 
+Salarios.lean,144,codigo-trabajo,34,sí,sí,1.0,85,85,sí,cuando se contrate una obra que no puede entregarse sino completa se dará en anticipo por lo menos la tercera parte del 
+Salarios.lean,164,codigo-trabajo,29,sí,sí,1.0,89,89,sí,de rechazarse la demanda por colusión se impondrá al actor la multa del veinte por ciento de los dineros que hubieren si
+Salarios.lean,170,codigo-trabajo,30,sí,sí,1.0,89,89,sí,si no se propusiere la acción por colusión dentro del plazo de treinta días de decretada la retención el juez podrá orde
+Salarios.lean,172,codigo-trabajo,32,sí,sí,1.0,89,89,sí,mientras se tramite el juicio por colusión no se entregarán al trabajador los dineros depositados por el remate salvo qu
+Salarios.lean,194,codigo-trabajo,35,sí,sí,1.0,90,90,sí,el empleador podrá retener el salario o sueldo por cuenta de anticipos o por compra de artículos producidos por la empre
+Salarios.lean,205,codigo-trabajo,23,sí,sí,1.0,90,90,sí,en ningún caso por deudas contraídas por asociados familiares o dependientes del trabajador a menos que se hubiere const
+Salarios.lean,219,codigo-trabajo,13,sí,sí,1.0,91,91,sí,la remuneración del trabajo será inembargable salvo para el pago de pensiones alimenticias
+Salarios.lean,231,codigo-trabajo,27,sí,sí,1.0,92,92,sí,no cabe retención ni embargo de la remuneración que perciban las mujeres durante el período de dos semanas anteriores al
+Salarios.lean,255,codigo-trabajo,25,sí,sí,1.0,94,94,sí,será además condenado al pago del triple del equivalente al monto total de las remuneraciones no pagadas del último trim
+Salarios.lean,265,codigo-trabajo,16,sí,sí,1.0,94,94,sí,el empleador moroso será sancionado con el ciento por ciento de recargo de la obligación determinada
+Salarios.lean,308,codigo-trabajo,14,sí,sí,1.0,79 82 95,95,sí,el aporte individual al instituto ecuatoriano de seguridad social cuando lo asume el empleador
+Salarios.lean,311,codigo-trabajo,12,sí,sí,1.0,79 82 95,95,sí,cualquier otra retribución que tenga carácter normal en la industria o servicio
+Salarios.lean,314,codigo-trabajo,5,sí,sí,1.0,79 82 95,81 95,sí,el porcentaje legal de utilidades
+Salarios.lean,316,codigo-trabajo,7,sí,no,1.0,79 82 95,95,sí,el pago mensual del fondo de reserva
+Salarios.lean,318,codigo-trabajo,5,sí,sí,1.0,79 82 95,81 95,sí,los viáticos o subsidios ocasionales
+Salarios.lean,320,codigo-trabajo,5,sí,no,1.0,79 82 95,95 97 111 113 224,sí,la decimotercera y decimocuarta remuneraciones
+Salarios.lean,323,codigo-trabajo,7,sí,no,1.0,79 82 95,95,sí,la compensación económica para el salario digno
+Salarios.lean,325,codigo-trabajo,9,sí,sí,1.0,79 82 95,95 131,sí,componentes salariales en proceso de incorporación a las remuneraciones
+Salarios.lean,328,codigo-trabajo,9,sí,sí,1.0,79 82 95,95,sí,el beneficio que representan los servicios de orden social
+Salarios.lean,332,codigo-trabajo,70,sí,sí,1.0,95,95,sí,para el pago de indemnizaciones a que tiene derecho el trabajador se entiende como remuneración todo lo que el trabajado
+Salarios.lean,356,codigo-trabajo,50,sí,no,1.0,95,95,sí,se exceptúan el porcentaje legal de utilidades el pago mensual del fondo de reserva los viáticos o subsidios ocasionales
 Terminacion.lean,17,codigo-trabajo,10,sí,sí,1.0,188,188,sí,la fracción de un año se considerará como año completo
 Terminacion.lean,23,codigo-trabajo,49,sí,sí,1.0,188,188,sí,hasta tres años de servicio con el valor correspondiente a tres meses de remuneración y de más de tres años con el valor
 Terminacion.lean,31,codigo-trabajo,22,sí,sí,1.0,188,188,sí,el cálculo de estas indemnizaciones se hará en base de la remuneración que hubiere estado percibiendo el trabajador al m
@@ -583,5 +695,37 @@ TrabajoJuvenil.lean,86,codigo-trabajo,18,sí,no,1.0,34,34,sí,será cubierto por
 TrabajoJuvenil.lean,88,codigo-trabajo,25,sí,no,1.0,34,34,sí,la obligación del estado central para el pago del aporte del empleador será cubierta siempre y cuando el trabajador teng
 TrabajoJuvenil.lean,103,codigo-trabajo,23,sí,no,1.0,34,34,sí,si el salario es superior a dos salarios básicos unificados del trabajador en general la diferencia de la aportación la 
 TrabajoJuvenil.lean,137,codigo-trabajo,35,sí,no,1.0,34,34,sí,solo el valor pagado al trabajador por concepto de remuneración se considerará gasto deducible para efectos del impuesto
+Utilidades.lean,25,codigo-trabajo,30,sí,sí,1.0,98,98,sí,los trabajadores que percibieren sobresueldos o gratificaciones cuyo monto fuere igual o excediere al porcentaje que se 
+Utilidades.lean,28,codigo-trabajo,8,sí,sí,1.0,98,98,sí,si fueren menores tendrán derecho a la diferencia
+Utilidades.lean,60,codigo-trabajo,14,sí,sí,1.0,99,99,sí,se aplicarán luego de deducido el quince por ciento correspondiente a participación de utilidades
+Utilidades.lean,84,codigo-trabajo,41,sí,no,1.0,100,100,sí,las personas trabajadoras de estas empresas de acuerdo con su tiempo anual de servicios continuos o discontinuos partici
+Utilidades.lean,89,codigo-trabajo,32,sí,no,1.0,100,100,sí,serán entregadas en su totalidad a esta última a fin de que sean repartidas entre todos sus trabajadores y de acuerdo a 
+Utilidades.lean,98,codigo-trabajo,30,sí,no,1.0,100,100,sí,no se aplicará lo prescrito en los incisos precedentes cuando se trate de personas trabajadoras de empresas que prestan 
+Utilidades.lean,101,codigo-trabajo,27,sí,no,1.0,100,100,sí,de comprobarse vinculación con una empresa prestadora de servicios técnicos especializados y la usuaria de estos servici
+Utilidades.lean,124,codigo-trabajo,18,sí,sí,1.0,101,101,sí,quedan exonerados del pago de la participación en las utilidades los artesanos respecto de sus operarios y aprendices
+Utilidades.lean,131,codigo-trabajo,44,sí,sí,1.0,102,102,sí,la participación en las utilidades líquidas de las empresas que perciban los trabajadores no se considerarán como parte 
+Utilidades.lean,154,codigo-trabajo,53,sí,no,1.0,103,103,sí,para efectos de responsabilidades laborales se considerarán empresas vinculadas a las personas naturales jurídicas patri
+Utilidades.lean,158,codigo-trabajo,14,sí,no,1.0,103,103,sí,el porcentaje anteriormente señalado admitirá prueba en contrario por parte de las correspondientes empresas
+Utilidades.lean,165,codigo-trabajo,31,sí,no,1.0,103,103,sí,los obligados subsidiarios responderán de forma proporcional a su participación en el capital de la empresa en relación 
+Utilidades.lean,192,codigo-trabajo,46,sí,no,1.0,104,104,sí,la parte empleadora o quien se encuentre obligado a cumplir con dicho pago respecto de las personas trabajadoras y de la
+Utilidades.lean,215,codigo-trabajo,39,sí,sí,1.0,105,105,sí,la parte que corresponde individualmente a los trabajadores por utilidades se pagará dentro del plazo de quince días con
+Utilidades.lean,243,codigo-trabajo,74,sí,no,1.0,105,105,sí,previo acuerdo del trabajador y del patrono todo o parte de las utilidades que le corresponde al trabajador podrán ser c
+Utilidades.lean,260,codigo-trabajo,46,sí,no,1.0,106,106,sí,si hubiere utilidades no cobradas por las personas trabajadoras o ex trabajadoras la parte empleadora las depositará a b
+Utilidades.lean,267,codigo-trabajo,46,sí,no,1.0,106,106,sí,si transcurrido un año del depósito la persona trabajadora o ex trabajadora no hubiere efectuado el cobro la parte emple
+Utilidades.lean,278,codigo-trabajo,37,sí,no,1.0,106,106,sí,la parte empleadora será sancionada por el retardo en los depósitos de estos valores con el duplo de la cantidad no depo
+Utilidades.lean,297,codigo-trabajo,65,sí,sí,1.0,107 133,107,sí,el ministro de trabajo y empleo sancionará con multa de diez a veinte salarios mínimos vitales según la capacidad económ
+Utilidades.lean,320,codigo-trabajo,26,sí,sí,1.0,107,107,sí,el producto de esas multas se acumulará al quince por ciento de utilidades en la forma que se ordena en el artículo 97 d
+Utilidades.lean,331,codigo-trabajo,18,sí,sí,1.0,108,108,sí,las empresas pueden conceder anticipos a sus trabajadores para imputarlos al quince por ciento de las utilidades líquida
+Utilidades.lean,337,codigo-trabajo,27,sí,no,1.0,108,108,sí,la participación en las utilidades a que tienen derecho los trabajadores no se considerará como renta particular y no es
+Utilidades.lean,350,codigo-trabajo,20,sí,sí,1.0,91 109 328,109,sí,la participación en las utilidades de las empresas que perciban los trabajadores tendrá las mismas garantías que tiene l
 Vacaciones.lean,8,codigo-trabajo,57,sí,sí,1.0,69,69,sí,todo trabajador tendrá derecho a gozar anualmente de un período ininterrumpido de quince días de descanso incluidos los 
 Vacaciones.lean,8,codigo-trabajo,55,sí,sí,1.0,69,69,sí,los trabajadores menores de dieciséis años tendrán derecho a veinte días de vacaciones y los mayores de dieciséis y meno
+VacacionesPago.lean,20,codigo-trabajo,73,sí,sí,1.0,71 95,71,sí,la liquidación para el pago de vacaciones se hará en forma general y única computando la veinticuatroava parte de lo per
+VacacionesPago.lean,35,codigo-trabajo,25,sí,sí,1.0,71,71,sí,si el trabajador fuere separado o saliere del trabajo sin haber gozado de vacaciones percibirá por tal concepto la parte
+VacacionesPago.lean,74,codigo-trabajo,17,sí,sí,1.0,69 71 72 74 76,72,sí,las vacaciones anuales constituyen un derecho irrenunciable que no puede ser compensado con su valor en dinero
+VacacionesPago.lean,81,codigo-trabajo,27,sí,sí,1.0,72,72,sí,ningún contrato de trabajo podrá terminar sin que el trabajador con derecho a vacaciones las haya gozado salvo lo dispue
+VacacionesPago.lean,96,codigo-trabajo,26,sí,sí,1.0,73,73,sí,no habiendo contrato escrito o tal señalamiento el empleador hará conocer al trabajador con tres meses de anticipación e
+VacacionesPago.lean,107,codigo-trabajo,37,sí,sí,1.0,74,74,sí,cuando se trate de labores técnicas o de confianza para las que sea difícil reemplazar al trabajador por corto tiempo el
+VacacionesPago.lean,114,codigo-trabajo,34,sí,sí,1.0,74,74,sí,en este caso si el trabajador no llegare a gozar de las vacaciones por salir del servicio tendrá derecho a las remunerac
+VacacionesPago.lean,129,codigo-trabajo,22,sí,sí,1.0,75,75,sí,el trabajador podrá no hacer uso de las vacaciones hasta por tres años consecutivos a fin de acumularlas en el cuarto añ
+VacacionesPago.lean,138,codigo-trabajo,41,sí,sí,1.0,76,76,sí,si el trabajador no hubiere gozado de las vacaciones tendrá derecho al equivalente de las remuneraciones que corresponda
