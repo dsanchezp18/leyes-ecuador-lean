@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Racionalizando la ley ecuatoriana · Formalizando la Constitución Ecuatoriana</title>
+<title>Montecristi.lean · La Constitución de 2008, verificada en Lean 4</title>
 <meta name="description" content="La Constitución del Ecuador de 2008, y después el resto de la legislación, escrita como código que Lean 4 comprueba: reglas, teoremas, interpretaciones y el avance commit por commit.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='96' fill='%23e2b341'/%3E%3Cg transform='translate%2815 13%29 scale%280.85%29'%3E%3Cg fill='%23161b24'%3E%3Cpath d='M100 88C86 74 62 64 34 66L22 60L30 70L18 68L28 77L17 79L30 84L22 90L36 90C54 98 78 104 100 110Z'/%3E%3Cpath d='M100 88C114 74 138 64 166 66L178 60L170 70L182 68L172 77L183 79L170 84L178 90L164 90C146 98 122 104 100 110Z'/%3E%3Cellipse cx='100' cy='104' rx='11' ry='17'/%3E%3Ccircle cx='100' cy='80' r='6.5'/%3E%3C/g%3E%3Cellipse cx='100' cy='88' rx='11' ry='5.5' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E">
@@ -117,6 +117,7 @@
   .portada .ancho { position: relative; z-index: 1; display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; }
   .portada h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); margin: 10px 0 16px; letter-spacing: -0.01em; }
   .portada .bajada { font-size: 1.18rem; color: var(--muted); max-width: 38rem; margin: 0; }
+  .portada .lema { font-size: 1.35rem; font-weight: 600; margin: -0.4rem 0 1rem; }
   .botones { display: flex; gap: 12px; margin-top: 26px; flex-wrap: wrap; }
   .boton {
     display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 10px;
@@ -312,7 +313,7 @@
 
 <div class="barra">
   <div class="ancho">
-    <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#condor"/></svg>Racionalizando la ley ecuatoriana</a>
+    <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#condor"/></svg>Montecristi.lean</a>
     <nav aria-label="Secciones">
       <a href="#como">Cómo funciona</a>
       <a href="#avance">Avance</a>
@@ -334,7 +335,8 @@
   </svg>
   <div class="ancho">
     <div>
-      <h1>Formalizando la Constitución Ecuatoriana</h1>
+      <h1>Montecristi.lean</h1>
+      <p class="lema">La Constitución de 2008, verificada en Lean 4.</p>
       <p class="bajada">Traducimos las reglas de la Constitución de 2008 a un lenguaje en el que una computadora comprueba cada paso, para ver con precisión qué dice la ley, qué garantiza y dónde deja huecos.</p>
       <div class="tres">
         <div><h2 class="serif">Por qué</h2><p>La ley está escrita en español, y el español deja huecos: una edad que cae en dos numerales, una mayoría que no dice sobre qué votos se cuenta, un plazo sin día de inicio. Leyendo no siempre se notan.</p></div>
@@ -511,7 +513,7 @@
 <footer>
   <div class="ancho">
     <svg aria-hidden="true"><use href="#condor"/></svg>
-    <div>Racionalizando la ley ecuatoriana, un proyecto de Daniel Sánchez Pazmiño. Código abierto en <a href="https://github.com/dsanchezp18/leyes-ecuador-lean">github.com/dsanchezp18/leyes-ecuador-lean</a>. No es asesoría legal: las interpretaciones del proyecto no tienen respaldo de ningún tribunal.</div>
+    <div>Montecristi.lean, un proyecto de Daniel Sánchez Pazmiño. Código abierto en <a href="https://github.com/dsanchezp18/leyes-ecuador-lean">github.com/dsanchezp18/leyes-ecuador-lean</a>. No es asesoría legal: las interpretaciones del proyecto no tienen respaldo de ningún tribunal.</div>
   </div>
 </footer>
 
