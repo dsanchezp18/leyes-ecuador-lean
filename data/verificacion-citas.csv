@@ -4,23 +4,23 @@ AdultosMayores.lean,35,constitucion-2008,14,sí,sí,1.0,37,37,sí,la atención g
 AdultosMayores.lean,51,constitucion-2008,13,sí,sí,1.0,37,37 47,sí,rebajas en los servicios públicos y en servicios privados de transporte y espectáculos
 AdultosMayores.lean,75,constitucion-2008,37,sí,sí,1.0,38,38,sí,en caso de condena a pena privativa de libertad siempre que no se apliquen otras medidas alternativas cumplirán su sente
 Ambiente.lean,32,constitucion-2008,22,sí,sí,1.0,318,318,sí,que se destinarán a consumo humano riego que garantice la soberanía alimentaria caudal ecológico y actividades productiv
-Ambiente.lean,60,constitucion-2008,18,sí,sí,1.0,318 411,411,sí,la sustentabilidad de los ecosistemas y el consumo humano serán prioritarios en el uso y aprovechamiento del agua
-Ambiente.lean,75,constitucion-2008,22,sí,sí,1.0,318,318,sí,el servicio público de saneamiento el abastecimiento de agua potable y el riego serán prestados únicamente por personas 
-Ambiente.lean,83,constitucion-2008,27,sí,sí,1.0,318,318,sí,se requerirá autorización del estado para el aprovechamiento del agua con fines productivos por parte de los sectores pú
-Ambiente.lean,92,constitucion-2008,5,sí,sí,1.0,396,396,sí,cuando exista certidumbre de daño
-Ambiente.lean,93,constitucion-2008,28,sí,sí,1.0,396,396,sí,en caso de duda sobre el impacto ambiental de alguna acción u omisión aunque no exista evidencia científica del daño el 
-Ambiente.lean,102,constitucion-2008,7,sí,sí,1.0,396,396,sí,la responsabilidad por daños ambientales es objetiva
-Ambiente.lean,108,constitucion-2008,17,sí,sí,1.0,396,396,sí,implicará también la obligación de restaurar integralmente los ecosistemas e indemnizar a las personas y comunidades afe
-Ambiente.lean,116,constitucion-2008,12,sí,sí,1.0,396,396,sí,las acciones legales para perseguir y sancionar por daños ambientales serán imprescriptibles
-Ambiente.lean,124,constitucion-2008,18,sí,sí,1.0,397,397,sí,ejercer las acciones legales y acudir a los órganos judiciales y administrativos sin perjuicio de su interés directo
-Ambiente.lean,136,constitucion-2008,23,sí,sí,1.0,397,397,sí,la carga de la prueba sobre la inexistencia de daño potencial o real recaerá sobre el gestor de la actividad o el demand
-Ambiente.lean,153,constitucion-2008,34,sí,sí,1.0,398,398,sí,si del referido proceso de consulta resulta una oposición mayoritaria de la comunidad respectiva la decisión de ejecutar
-Ambiente.lean,166,constitucion-2008,40,sí,sí,1.0,401,401,sí,se declara al ecuador libre de cultivos y semillas transgénicas excepcionalmente y sólo en caso de interés nacional debi
-Ambiente.lean,179,constitucion-2008,9,sí,sí,1.0,401,401,sí,se prohíbe la aplicación de biotecnologías riesgosas o experimentales
-Ambiente.lean,186,constitucion-2008,25,sí,sí,1.0,405,405,sí,las personas naturales o jurídicas extranjeras no podrán adquirir a ningún título tierras o concesiones en las áreas de 
-Ambiente.lean,200,constitucion-2008,50,sí,sí,1.0,407,407,sí,se prohíbe la actividad extractiva de recursos no renovables en las áreas protegidas y en zonas declaradas como intangib
-Ambiente.lean,211,constitucion-2008,20,sí,no,1.0,407,407,sí,se prohíbe todo tipo de minería metálica en cualquiera de sus fases en áreas protegidas centros urbanos y zonas intangib
-Ambiente.lean,232,constitucion-2008,26,sí,sí,1.0,408,408,sí,el estado participará en los beneficios del aprovechamiento de estos recursos en un monto que no será inferior a los de 
+Ambiente.lean,64,constitucion-2008,18,sí,sí,1.0,318 411,411,sí,la sustentabilidad de los ecosistemas y el consumo humano serán prioritarios en el uso y aprovechamiento del agua
+Ambiente.lean,79,constitucion-2008,22,sí,sí,1.0,318,318,sí,el servicio público de saneamiento el abastecimiento de agua potable y el riego serán prestados únicamente por personas 
+Ambiente.lean,87,constitucion-2008,27,sí,sí,1.0,318,318,sí,se requerirá autorización del estado para el aprovechamiento del agua con fines productivos por parte de los sectores pú
+Ambiente.lean,96,constitucion-2008,5,sí,sí,1.0,396,396,sí,cuando exista certidumbre de daño
+Ambiente.lean,97,constitucion-2008,28,sí,sí,1.0,396,396,sí,en caso de duda sobre el impacto ambiental de alguna acción u omisión aunque no exista evidencia científica del daño el 
+Ambiente.lean,106,constitucion-2008,7,sí,sí,1.0,396,396,sí,la responsabilidad por daños ambientales es objetiva
+Ambiente.lean,112,constitucion-2008,17,sí,sí,1.0,396,396,sí,implicará también la obligación de restaurar integralmente los ecosistemas e indemnizar a las personas y comunidades afe
+Ambiente.lean,120,constitucion-2008,12,sí,sí,1.0,396,396,sí,las acciones legales para perseguir y sancionar por daños ambientales serán imprescriptibles
+Ambiente.lean,128,constitucion-2008,18,sí,sí,1.0,397,397,sí,ejercer las acciones legales y acudir a los órganos judiciales y administrativos sin perjuicio de su interés directo
+Ambiente.lean,140,constitucion-2008,23,sí,sí,1.0,397,397,sí,la carga de la prueba sobre la inexistencia de daño potencial o real recaerá sobre el gestor de la actividad o el demand
+Ambiente.lean,157,constitucion-2008,34,sí,sí,1.0,398,398,sí,si del referido proceso de consulta resulta una oposición mayoritaria de la comunidad respectiva la decisión de ejecutar
+Ambiente.lean,170,constitucion-2008,40,sí,sí,1.0,401,401,sí,se declara al ecuador libre de cultivos y semillas transgénicas excepcionalmente y sólo en caso de interés nacional debi
+Ambiente.lean,183,constitucion-2008,9,sí,sí,1.0,401,401,sí,se prohíbe la aplicación de biotecnologías riesgosas o experimentales
+Ambiente.lean,190,constitucion-2008,25,sí,sí,1.0,405,405,sí,las personas naturales o jurídicas extranjeras no podrán adquirir a ningún título tierras o concesiones en las áreas de 
+Ambiente.lean,204,constitucion-2008,50,sí,sí,1.0,407,407,sí,se prohíbe la actividad extractiva de recursos no renovables en las áreas protegidas y en zonas declaradas como intangib
+Ambiente.lean,215,constitucion-2008,20,sí,no,1.0,407,407,sí,se prohíbe todo tipo de minería metálica en cualquiera de sus fases en áreas protegidas centros urbanos y zonas intangib
+Ambiente.lean,236,constitucion-2008,26,sí,sí,1.0,408,408,sí,el estado participará en los beneficios del aprovechamiento de estos recursos en un monto que no será inferior a los de 
 Asamblea.lean,46,constitucion-2008,21,sí,sí,1.0,118,118,sí,la función legislativa se ejerce por la asamblea nacional que se integrará por asambleístas elegidos para un periodo de 
 Asamblea.lean,53,constitucion-2008,6,sí,sí,1.0,118,118,sí,quince asambleístas elegidos en circunscripción nacional
 Asamblea.lean,59,constitucion-2008,31,sí,sí,1.0,118,118,sí,dos asambleístas elegidos por cada provincia y uno más por cada doscientos mil habitantes o fracción que supere los cien

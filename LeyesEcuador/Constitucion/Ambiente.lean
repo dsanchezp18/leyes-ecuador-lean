@@ -46,6 +46,10 @@ theorem consumo_humano_primero (b : UsoDelAgua) (h : b ≠ .consumoHumano) :
     prevaleceSobre .consumoHumano b = true := by
   cases b <;> simp_all [prevaleceSobre, prelacion]
 
+/-- Art. 411 pone la sustentabilidad de los ecosistemas como prioritaria; frente a los usos productivos
+el caudal ecológico prevalece. El Art. 411 no dice dónde queda frente al riego (I-51). -/
+theorem caudal_prevalece_sobre_productivo : prevaleceSobre .caudalEcologico .productivo = true := rfl
+
 /-- Las actividades productivas no prevalecen sobre ningún otro uso. -/
 theorem productivo_ultimo (b : UsoDelAgua) : prevaleceSobre .productivo b = false := by
   cases b <;> rfl
