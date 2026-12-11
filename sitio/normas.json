@@ -1,0 +1,75 @@
+[
+  {
+    "clave": "constitucion",
+    "nombre": "Constitución de la República del Ecuador",
+    "corto": "Constitución",
+    "detalle": "Registro Oficial 449, 20 de octubre de 2008, con sus reformas hasta 2024",
+    "carpeta": "Constitucion",
+    "norma_citas": "constitucion-2008",
+    "prefijos": [
+      "CRE"
+    ],
+    "total_articulos": 444,
+    "ledger": "data/cobertura-constitucion.csv",
+    "tipo": "norma",
+    "referencias": [
+      {
+        "titulo": "Referencias a artículos y a otras leyes",
+        "ruta": "data/remisiones/constitucion.csv",
+        "nota": "Los Arts. 1 a 444 no se remiten a ningún artículo por su número: todas sus remisiones son por materia (\"la ley\", \"esta Constitución\"), y las reformas no agregaron ninguna. Solo nombran una ley, el Código del Trabajo, que sigue vigente. Las leyes derogadas aparecen en el Régimen de Transición, cuyas normas eran para las elecciones de 2009."
+      }
+    ]
+  },
+  {
+    "clave": "codigo-trabajo",
+    "nombre": "Código del Trabajo",
+    "corto": "Código del Trabajo",
+    "detalle": "Codificación 2005-017, Registro Oficial Suplemento 167, 16 de diciembre de 2005",
+    "carpeta": "CodigoTrabajo",
+    "norma_citas": "codigo-trabajo",
+    "prefijos": [
+      "CT"
+    ],
+    "total_articulos": null,
+    "ledger": null,
+    "tipo": "norma",
+    "referencias": [
+      {
+        "titulo": "Observaciones de los chequeos",
+        "ruta": "data/fallas/codigo-trabajo.csv",
+        "nota": "Menciones a normas derogadas, números de artículo repetidos, artículos innumerados y remisiones a la Constitución que hay que revisar."
+      },
+      {
+        "titulo": "Remisiones a artículos (texto de 2005)",
+        "ruta": "data/remisiones/codigo-trabajo-2005.csv",
+        "nota": "Las 141 remisiones internas apuntan a artículos que existen. Lean lo prueba en Remisiones.lean (sin_remisiones_rotas)."
+      }
+    ]
+  },
+  {
+    "clave": "acuerdos",
+    "nombre": "Acuerdos ministeriales",
+    "corto": "Acuerdos",
+    "detalle": "Salario básico unificado que fija el Ministerio del Trabajo",
+    "carpeta": "Acuerdos",
+    "norma_citas": null,
+    "prefijos": [],
+    "total_articulos": null,
+    "ledger": null,
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "base",
+    "nombre": "Herramientas comunes",
+    "corto": "Base común",
+    "detalle": "Dinero en centavos, porcentajes y repartos que usan todas las normas",
+    "carpeta": ".",
+    "norma_citas": null,
+    "prefijos": [],
+    "total_articulos": null,
+    "ledger": null,
+    "tipo": "apoyo",
+    "referencias": []
+  }
+]

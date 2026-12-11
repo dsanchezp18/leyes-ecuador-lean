@@ -42,6 +42,28 @@ lake build
 Si la compilación termina sin errores, todas las pruebas y todos los ejemplos
 son correctos.
 
+## Página web
+
+`sitio/plantilla.html` es la página del proyecto: cómo funciona, el avance commit
+por commit, los hallazgos, cada norma con sus módulos, teoremas y referencias, y
+las interpretaciones. `scripts/generar_sitio.py` la llena con los ledgers, la
+verificación de citas, las tablas de `data/remisiones/` y `data/fallas/`,
+`docs/interpretaciones.md` y el historial de git, y escribe `sitio/index.html`
+(no se guarda en git). El flujo `.github/workflows/pages.yml` la genera y la
+publica en GitHub Pages en cada push a `main`.
+
+- `sitio/normas.json`: una entrada por norma (carpeta de Lean, ledger, prefijo
+  de interpretaciones, tablas de referencias). Para sumar una ley a la página
+  basta agregar su entrada.
+- `sitio/hallazgos.json`: los casos de la sección de hallazgos; el enunciado de
+  cada teorema se lee del código.
+- `sitio/extractos.json`: las declaraciones de Lean que la sección "Cómo
+  funciona" muestra completas.
+
+```powershell
+python scripts/generar_sitio.py
+```
+
 ## Estructura
 
 ```text

@@ -1,0 +1,96 @@
+[
+  {
+    "tipo": "abierto",
+    "norma": "constitucion",
+    "articulos": "Art. 62",
+    "titulo": "¿A los 18 años el voto es obligatorio o facultativo?",
+    "citas": [
+      "El voto será obligatorio para las personas mayores de dieciocho años.",
+      "El voto será facultativo para las personas entre dieciséis y dieciocho años de edad"
+    ],
+    "texto": ["Una persona de 18 años encaja en las dos frases. El modelo toma \"mayor de 18\" como \"ha cumplido 18\" (I-04)."]
+  },
+  {
+    "tipo": "abierto",
+    "norma": "constitucion",
+    "articulos": "Art. 106",
+    "titulo": "Revocar al Presidente cuesta más que revocar a un alcalde",
+    "citas": [],
+    "texto": [
+      "Para el Presidente la mayoría se cuenta sobre todos los sufragantes, con nulos y blancos; para las demás autoridades, sobre los votos válidos.",
+      "Con 510 votos por el sí, 1.000 válidos y 1.100 sufragantes, el alcalde sale y el Presidente se queda."
+    ],
+    "teorema": "revocar_presidente_mas_dificil"
+  },
+  {
+    "tipo": "abierto",
+    "norma": "constitucion",
+    "articulos": "Arts. 442 y 444",
+    "titulo": "¿Cuánto es \"la mitad más uno\"?",
+    "citas": [],
+    "texto": ["Con 101 votos válidos, la mitad más uno es 51,5. ¿Bastan 51 votos, o hacen falta 52? El modelo lo lee como \"más de la mitad\": bastan 51 (I-17)."]
+  },
+  {
+    "tipo": "abierto",
+    "norma": "constitucion",
+    "articulos": "Art. 118",
+    "titulo": "Un habitante cambia un escaño",
+    "citas": [],
+    "texto": [
+      "Cada provincia elige dos asambleístas, uno más por cada 200.000 habitantes y otro por la fracción que supere 150.000.",
+      "Una provincia de 350.000 habitantes elige 3. Una de 350.001 elige 4."
+    ]
+  },
+  {
+    "tipo": "abierto",
+    "norma": "constitucion",
+    "articulos": "Art. 122",
+    "titulo": "Una directiva que puede ser imposible de completar",
+    "citas": [],
+    "texto": ["Los cuatro vocales del Consejo de Administración Legislativa deben venir de bancadas distintas. Con tres bancadas no hay cómo, y el texto no dice qué pasa entonces (I-25)."]
+  },
+  {
+    "tipo": "abierto",
+    "norma": "constitucion",
+    "articulos": "Art. 185",
+    "titulo": "¿Cuántos fallos son \"tres ocasiones\"?",
+    "citas": [],
+    "texto": ["Las salas remiten un criterio al pleno cuando \"reiteren por tres ocasiones la misma opinión\". Pueden ser tres sentencias, o la primera más tres reiteraciones: cuatro (I-38)."]
+  },
+  {
+    "tipo": "teorema",
+    "norma": "constitucion",
+    "articulos": "Art. 65",
+    "titulo": "Alternar candidaturas da paridad",
+    "citas": [],
+    "texto": ["En cualquier lista que alterna mujer y hombre, la diferencia entre unas y otros es a lo sumo uno."],
+    "teorema": "alternancia_da_paridad"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "constitucion",
+    "articulos": "Arts. 66, 328 y 371",
+    "titulo": "La pensión alimenticia es la única excepción",
+    "citas": [],
+    "texto": ["Es la única deuda que permite prisión, y la única que permite embargar a la vez el sueldo y una pensión del IESS."],
+    "teorema": "unica_excepcion_es_alimentos"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "constitucion",
+    "articulos": "Art. 407, reformado en 2018",
+    "titulo": "La minería metálica no tiene excepción",
+    "citas": [],
+    "texto": ["La petición presidencial y la declaratoria de interés nacional permiten extraer recursos en un área protegida, pero no minería metálica."],
+    "teorema": "excepcion_no_alcanza_a_la_mineria_metalica"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "constitucion",
+    "articulos": "Arts. 417 y 426",
+    "titulo": "Un tratado no resta derechos",
+    "citas": [],
+    "texto": ["Se aplica el instrumento internacional solo si da más que la Constitución, así que la persona nunca recibe menos."],
+    "teorema": "tratado_no_restringe"
+  }
+]

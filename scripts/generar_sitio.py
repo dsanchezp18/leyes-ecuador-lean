@@ -1,0 +1,276 @@
+# ============================================================
+# Página web del proyecto
+# Author: Daniel Sanchez
+# Purpose: Llenar la plantilla de la página con todo el avance del proyecto:
+#          cada norma de sitio/normas.json con sus módulos, definiciones y
+#          teoremas; el estado de cada artículo cuando la norma tiene ledger;
+#          las citas verificadas; las interpretaciones; los hallazgos de
+#          sitio/hallazgos.json con el enunciado de su teorema leído del
+#          código; las referencias de cada norma a otras normas y artículos;
+#          el código de las declaraciones que pide sitio/extractos.json; y la
+#          evolución por commit (necesita el historial de git).
+#          Para sumar una norma basta agregarla a sitio/normas.json.
+# Inputs:  sitio/plantilla.html, sitio/normas.json, sitio/hallazgos.json,
+#          sitio/extractos.json, LeyesEcuador/<carpeta>/*.lean
+#          data/cobertura-*.csv (ledgers), data/verificacion-citas.csv
+#          data/remisiones/*.csv, data/fallas/*.csv
+#          docs/interpretaciones.md, historial de git
+# Outputs: sitio/index.html
+# ============================================================
+
+# %% 0. Setup
+import csv
+import json
+import logging
+import re
+import subprocess
+from collections import Counter
+from pathlib import Path
+
+logging.basicConfig(level=logging.INFO, format="%(message)s")
+logger = logging.getLogger("generar_sitio")
+
+project_root = Path(__file__).resolve().parent.parent
+site_dir = project_root / "sitio"
+lean_dir = project_root / "LeyesEcuador"
+citas_path = project_root / "data" / "verificacion-citas.csv"
+interpretations_path = project_root / "docs" / "interpretaciones.md"
+repo_url = "https://github.com/dsanchezp18/leyes-ecuador-lean"
+
+# Un teorema o una definición empieza al inicio de la línea; su docstring, si
+# lo tiene, es el bloque /-- ... -/ que lo precede inmediatamente.
+declaration_pattern = re.compile(
+    r"(?:/--(?P<doc>(?:(?!-/).)*?)-/\s*)?^(?P<kind>theorem|def|abbrev|example"
+    r"|structure|inductive)\b(?P<body>.*?)(?=^\S|\Z)",
+    re.DOTALL | re.MULTILINE,
+)
+
+# %% 1. Read inputs
+template = (site_dir / "plantilla.html").read_text(encoding="utf-8")
+laws = json.loads((site_dir / "normas.json").read_text(encoding="utf-8"))
+findings = json.loads((site_dir / "hallazgos.json").read_text(encoding="utf-8"))
+excerpt_names = json.loads((site_dir / "extractos.json").read_text(encoding="utf-8"))
+
+with citas_path.open(encoding="utf-8", newline="") as handle:
+    citas = list(csv.DictReader(handle))
+
+interpretation_lines = interpretations_path.read_text(encoding="utf-8").splitlines()
+
+git_log = subprocess.run(
+    ["git", "log", "--reverse", "--format=%H%x09%aI%x09%s"],
+    check=True,
+    cwd=project_root,
+    capture_output=True,
+    encoding="utf-8",
+).stdout.splitlines()
+
+# %% 2. Read the Lean modules of each law
+modules = []
+declaration_code = {}
+for law in laws:
+    for lean_file in sorted((lean_dir / law["carpeta"]).glob("*.lean")):
+        source = lean_file.read_text(encoding="utf-8")
+        title = re.search(r"^# (.+)$", source, re.MULTILINE)
+        declarations = list(declaration_pattern.finditer(source))
+
+        # El enunciado de un teorema es lo que va antes de ":=".
+        theorems = [
+            {
+                "nombre": match["body"].split()[0],
+                "enunciado": (
+                    "theorem" + match["body"].split(":=")[0].rstrip()
+                ).strip(),
+                "doc": " ".join((match["doc"] or "").split()),
+            }
+            for match in declarations
+            if match["kind"] == "theorem"
+        ]
+        kinds = Counter(match["kind"] for match in declarations)
+
+        # El código completo de cada declaración con nombre, por si la página
+        # lo muestra como ejemplo.
+        declaration_code.update(
+            {
+                match["body"].split()[0]: (match["kind"] + match["body"]).rstrip()
+                for match in declarations
+                if match["kind"] != "example" and match["body"].split()
+            }
+        )
+        modules.append(
+            {
+                "norma": law["clave"],
+                "archivo": lean_file.name,
+                "ruta": lean_file.relative_to(project_root).as_posix(),
+                "titulo": title[1] if title else lean_file.stem,
+                "definiciones": kinds["def"] + kinds["abbrev"],
+                "tipos": kinds["structure"] + kinds["inductive"],
+                "ejemplos": kinds["example"],
+                "teoremas": theorems,
+            }
+        )
+
+# %% 3. Prepare articles, quotes and interpretations
+
+# Una cita cuenta para cada artículo en el que se encontró.
+quotes_by_law = Counter(row["norma"] for row in citas)
+quotes_by_article = Counter(
+    (row["norma"], int(number))
+    for row in citas
+    for number in row["articulo_encontrado"].split()
+)
+
+articles = {}
+for law in laws:
+    ledger_rows = []
+    if law["ledger"]:
+        with (project_root / law["ledger"]).open(encoding="utf-8") as handle:
+            ledger_rows = list(csv.DictReader(handle))
+    articles[law["clave"]] = [
+        {
+            "n": int(row["articulo"]),
+            "estado": row["estado"],
+            "archivo": row["archivo"],
+            "nota": row["nota"],
+            "citas": quotes_by_article[(law["norma_citas"], int(row["articulo"]))],
+        }
+        for row in ledger_rows
+    ]
+
+# Cada norma puede tener tablas de referencias (a artículos y a otras leyes)
+# y de chequeos con observaciones; se pasan a la página tal como están.
+references = {}
+for law in laws:
+    references[law["clave"]] = []
+    for table in law["referencias"]:
+        with (project_root / table["ruta"]).open(encoding="utf-8") as handle:
+            rows = list(csv.DictReader(handle))
+        references[law["clave"]].append({**table, "filas": rows})
+
+# Las filas de la tabla de interpretaciones empiezan con "| I-". El prefijo
+# de la columna Norma (CRE, CT) dice a qué norma pertenece.
+law_by_prefix = {prefix: law["clave"] for law in laws for prefix in law["prefijos"]}
+interpretations = [
+    {
+        "id": cells[0],
+        "norma": cells[1],
+        "clave": law_by_prefix.get(cells[1].split()[0], "todas"),
+        "decision": cells[2],
+        "estado": cells[3],
+    }
+    for line in interpretation_lines
+    if line.startswith("| I-")
+    for cells in [[cell.strip() for cell in line.strip().strip("|").split("|")]]
+]
+
+# %% 4. Attach theorem statements to the findings
+statements = {
+    theorem["nombre"]: theorem["enunciado"]
+    for module in modules
+    for theorem in module["teoremas"]
+}
+for finding in findings:
+    finding["enunciado"] = statements.get(finding.get("teorema", ""), "")
+excerpts = {name: declaration_code[name] for name in excerpt_names}
+
+# %% 5. Count progress commit by commit
+
+# En cada commit se cuentan los teoremas y, para cada norma con ledger, los
+# artículos formalizados. Un commit anterior al ledger no tiene ese dato.
+history = []
+for line in git_log:
+    commit, date, subject = line.split("\t", 2)
+    grep_counts = subprocess.run(
+        ["git", "grep", "-c", "^theorem", commit, "--", "LeyesEcuador"],
+        check=True,
+        cwd=project_root,
+        capture_output=True,
+        encoding="utf-8",
+    ).stdout.splitlines()
+    formalized = {}
+    for law in [law for law in laws if law["ledger"]]:
+        ledger_text = subprocess.run(
+            ["git", "show", f"{commit}:{law['ledger']}"],
+            check=False,
+            cwd=project_root,
+            capture_output=True,
+            encoding="utf-8",
+        ).stdout
+        formalized[law["clave"]] = (
+            sum(
+                row["estado"] == "formalizado"
+                for row in csv.DictReader(ledger_text.splitlines())
+            )
+            if ledger_text
+            else None
+        )
+    history.append(
+        {
+            "commit": commit[:7],
+            "fecha": date,
+            "mensaje": subject,
+            "teoremas": sum(int(count.rsplit(":", 1)[1]) for count in grep_counts),
+            "formalizados": formalized,
+        }
+    )
+
+# %% 6. Summarize each law and the whole project
+for law in laws:
+    law_modules = [module for module in modules if module["norma"] == law["clave"]]
+    law_articles = articles[law["clave"]]
+    law["resumen"] = {
+        "modulos": len(law_modules),
+        "teoremas": sum(len(module["teoremas"]) for module in law_modules),
+        "definiciones": sum(module["definiciones"] for module in law_modules),
+        "ejemplos": sum(module["ejemplos"] for module in law_modules),
+        "citas": quotes_by_law[law["norma_citas"]],
+        "formalizados": sum(a["estado"] == "formalizado" for a in law_articles),
+        "sin_regla": sum(a["estado"] == "sin_regla" for a in law_articles),
+        "pendientes": sum(a["estado"] == "pendiente" for a in law_articles),
+        "interpretaciones": sum(i["clave"] == law["clave"] for i in interpretations),
+    }
+
+summary = {
+    "normas": sum(law["tipo"] == "norma" for law in laws),
+    "modulos": len(modules),
+    "teoremas": sum(len(module["teoremas"]) for module in modules),
+    "definiciones": sum(module["definiciones"] for module in modules),
+    "ejemplos": sum(module["ejemplos"] for module in modules),
+    "citas": len(citas),
+    "citas_vigentes": sum(row["en_vigente"] == "sí" for row in citas),
+    "interpretaciones": len(interpretations),
+    "abiertas": sum(i["estado"] == "Abierta" for i in interpretations),
+    "commits": len(history),
+    "formalizados_constitucion": laws[0]["resumen"]["formalizados"],
+    "sin_regla_constitucion": laws[0]["resumen"]["sin_regla"],
+    "articulos_constitucion": laws[0]["total_articulos"],
+}
+
+# %% 7. Fill the template
+data_json = json.dumps(
+    {
+        "repo": repo_url,
+        "resumen": summary,
+        "normas": laws,
+        "modulos": modules,
+        "articulos": articles,
+        "interpretaciones": interpretations,
+        "referencias": references,
+        "extractos": excerpts,
+        "hallazgos": findings,
+        "historial": history,
+    },
+    ensure_ascii=False,
+)
+page = template.replace("{{DATOS}}", data_json.replace("</", "<\\/"))
+for key, value in summary.items():
+    page = page.replace("{{" + key + "}}", f"{value:,}".replace(",", "."))
+
+# %% 8. Write outputs
+(site_dir / "index.html").write_text(page, encoding="utf-8")
+logger.info(
+    "sitio/index.html: %d normas, %d módulos, %d teoremas, %d commits",
+    summary["normas"],
+    summary["modulos"],
+    summary["teoremas"],
+    summary["commits"],
+)
