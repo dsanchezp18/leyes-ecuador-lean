@@ -14,7 +14,7 @@ el Art. 115.
 
 Una fecha se escribe como mes y día. El Art. 113 mide el décimo cuarto con la
 remuneración básica unificada, referente que el Art. 130 prohíbe para
-reajustar ingresos: ver I-76.
+reajustar ingresos: ver I-94.
 -/
 
 namespace LeyesEcuador.CodigoTrabajo

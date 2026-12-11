@@ -74,7 +74,7 @@ example : pagoDeVacaciones (12 * usd 482) = usd 241 := by decide
 /-- Art. 72: "Las vacaciones anuales constituyen un derecho irrenunciable que
 no puede ser compensado con su valor en dinero." El Código permite el dinero
 en dos casos: los días adicionales por antigüedad (Art. 69) y las vacaciones
-no gozadas cuando termina la relación (Arts. 71, 74 y 76). Ver I-72. -/
+no gozadas cuando termina la relación (Arts. 71, 74 y 76). Ver I-90. -/
 def compensableEnDinero (terminaLaRelacion esExcedentePorAntiguedad : Bool) : Bool :=
   terminaLaRelacion || esExcedentePorAntiguedad
 

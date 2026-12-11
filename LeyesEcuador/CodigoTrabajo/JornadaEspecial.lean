@@ -127,7 +127,7 @@ o diez al día, se las pagará de acuerdo a lo establecido en el artículo 55 de
 este Código."
 
 Cuando se pasan los dos límites, las horas en exceso son las que hay que quitar
-para cumplir ambos: el mayor entre el exceso diario y el semanal (I-71). -/
+para cumplir ambos: el mayor entre el exceso diario y el semanal (I-89). -/
 def horasEnExceso (semana : List Nat) : Nat :=
   max (semana.map excesoDiario).sum (semana.sum - 40)
 
@@ -215,7 +215,7 @@ example : jornadaAdolescenteArt48 [7, 6, 6, 6, 5, 0, 0] = false := by decide
 
 /-- Art. 49: "La jornada nocturna, entendiéndose por tal la que se realiza
 entre las 19H00 y las 06H00 del día siguiente". `hora` es la hora del día en
-que empieza la hora de trabajo, de 0 a 23 (I-81). -/
+que empieza la hora de trabajo, de 0 a 23 (I-99). -/
 def esHoraNocturna (hora : Nat) : Bool := 19 ≤ hora || hora < 6
 
 /-- Art. 49: la jornada nocturna "podrá tener la misma duración y dará derecho
@@ -246,7 +246,7 @@ example : pagoHoraNocturna (usd 4) = usd 5 := by decide
 
 /-- Art. 56, inciso 1: "Ni aún por contrato podrá estipularse mayor duración
 de trabajo diario que la establecida en el artículo que antecede." El artículo
-que antecede es el 55: ocho horas ordinarias y cuatro suplementarias (I-66). -/
+que antecede es el 55: ocho horas ordinarias y cuatro suplementarias (I-84). -/
 def jornadaDiariaMaximaPorContrato : Nat := 8 + 4
 
 /-- Un día contratado cumple el Art. 56 si no pasa del máximo. -/
@@ -278,7 +278,7 @@ treinta (30) minutos y hasta de dos (2) horas después de las cuatro primeras
 horas de labor."
 
 `horasPrevias` son las horas trabajadas antes del reposo; el reposo empieza
-cuando ya se cumplieron las cuatro primeras horas (I-67). -/
+cuando ya se cumplieron las cuatro primeras horas (I-85). -/
 def divisionDeJornadaValida (hayAcuerdo : Bool) (horasPrevias minutosDeReposo : Nat) :
     Bool :=
   hayAcuerdo && 4 ≤ horasPrevias && 30 ≤ minutosDeReposo && minutosDeReposo ≤ 120

@@ -112,7 +112,7 @@ precios al consumidor proyectado, establecido por la entidad pública autorizada
 para el efecto."
 
 Los incrementos se miden en centésimas de punto porcentual (255 es 2,55 %),
-para no usar decimales (I-82). -/
+para no usar decimales (I-100). -/
 def incrementoFijado (primeraReunion segundaReunion : Option Nat)
     (ipcProyectado : Nat) : Nat :=
   match primeraReunion with
@@ -258,7 +258,7 @@ inductive Referente where
 unificada o el salario sectorial unificado como referentes para cuantificar o
 reajustar toda clase de ingreso de los trabajadores públicos o privados,
 siendo nula cualquier indexación con estas referencias." Solo esos referentes
-quedan prohibidos; el salario mínimo vital del Art. 133 se mantiene (I-79). -/
+quedan prohibidos; el salario mínimo vital del Art. 133 se mantiene (I-97). -/
 def indexacionValida : Referente → Bool
   | .sueldoOBasicaMinimaUnificada => false
   | .salarioSectorialUnificado => false

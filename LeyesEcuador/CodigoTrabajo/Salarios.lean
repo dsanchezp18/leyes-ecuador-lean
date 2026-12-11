@@ -9,7 +9,7 @@ Igualdad de remuneración, jornadas parciales, plazos y anticipos, retención,
 inembargabilidad, recargos por mora y qué cuenta como remuneración para las
 indemnizaciones (Art. 95). El dinero va en centavos y los plazos en días.
 
-Todo plazo "de N días" se cuenta hasta el día N inclusive (I-77).
+Todo plazo "de N días" se cuenta hasta el día N inclusive (I-95).
 -/
 
 namespace LeyesEcuador.CodigoTrabajo
@@ -146,7 +146,7 @@ completa, se dará en anticipo por lo menos la tercera parte del precio total y
 lo necesario para la adquisición de útiles y materiales."
 
 El anticipo cubre los materiales y, además, al menos un tercio del precio
-(I-73). -/
+(I-91). -/
 def anticipoSuficiente (precioTotal materiales anticipo : Centavos) : Bool :=
   materiales ≤ anticipo && precioTotal ≤ 3 * (anticipo - materiales)
 
@@ -233,7 +233,7 @@ mujeres durante el período de dos semanas anteriores al parto y seis semanas
 posteriores al mismo."
 
 `dia` es el día respecto del parto: negativo antes, 0 el día del parto. Una
-semana son siete días (I-80). -/
+semana son siete días (I-98). -/
 def remuneracionProtegidaPorParto (dia : Int) : Bool :=
   -14 ≤ dia && dia ≤ 42
 
@@ -257,7 +257,7 @@ pago del triple del equivalente al monto total de las remuneraciones no
 pagadas del último trimestre adeudado, en beneficio del trabajador."
 
 `ultimoTrimestre` son las remuneraciones impagas de los tres últimos meses
-adeudados (I-74). La condena es adicional a lo adeudado. -/
+adeudados (I-92). La condena es adicional a lo adeudado. -/
 def condenaPorMora (seNecesitoAccionJudicial : Bool) (ultimoTrimestre : List Centavos) :
     Centavos :=
   if seNecesitoAccionJudicial then 3 * ultimoTrimestre.sum else 0

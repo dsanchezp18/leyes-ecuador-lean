@@ -12,8 +12,8 @@ reglas que lo rodean: quién no participa, la base de las reservas, las
 empresas de actividades complementarias, las empresas vinculadas, los plazos
 de pago y los depósitos, las multas, los anticipos y las garantías.
 
-Todo plazo "de N días" se cuenta hasta el día N inclusive (I-77). El Art. 97.1
-(tope de veinticuatro salarios básicos) no se formaliza: ver I-78.
+Todo plazo "de N días" se cuenta hasta el día N inclusive (I-95). El Art. 97.1
+(tope de veinticuatro salarios básicos) no se formaliza: ver I-96.
 -/
 
 namespace LeyesEcuador.CodigoTrabajo
@@ -28,7 +28,7 @@ no tendrán derecho a participar en el reparto individual de las utilidades."
 Art. 98, inciso 2: "Si fueren menores, tendrán derecho a la diferencia."
 
 El "porcentaje que se fija" es la parte individual que le tocaría del reparto
-(I-75). -/
+(I-93). -/
 def participacionConGratificaciones (parteIndividual gratificaciones : Centavos) :
     Centavos :=
   parteIndividual - gratificaciones

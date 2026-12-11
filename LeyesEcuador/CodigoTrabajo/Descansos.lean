@@ -10,7 +10,7 @@ Descanso semanal, trabajo en sábados y domingos, pérdida de remuneración por
 faltas, días feriados y su traslado. Las horas se cuentan como números
 naturales y el dinero en centavos (ver `Basico.lean`).
 
-Todo plazo "de N días" se cuenta hasta el día N inclusive (I-77).
+Todo plazo "de N días" se cuenta hasta el día N inclusive (I-95).
 -/
 
 namespace LeyesEcuador.CodigoTrabajo
@@ -145,7 +145,7 @@ y, en ningún caso, será inferior a la remuneración mínima."
 
 El promedio diario de lunes a viernes se paga por los dos días; la
 "remuneración mínima" se toma como mínimo diario para cada uno de los dos
-días (I-69). -/
+días (I-87). -/
 def pagoDescansoDestajo (lunesAViernes : List Centavos) (minimoDiario : Centavos) :
     Centavos :=
   max (2 * promedioDiario lunesAViernes) (2 * minimoDiario)
@@ -183,7 +183,7 @@ inductive FaltaInjustificada where
 /-- Art. 54, inciso 1: quien falta injustificadamente a media jornada continua
 "tendrá derecho a la remuneración de seis días", y quien falta a una jornada
 completa "sólo tendrá derecho a la remuneración de cinco jornadas". Las cifras
-son las del texto (I-68). -/
+son las del texto (I-86). -/
 def diasRemunerados : FaltaInjustificada → Nat
   | .mediaJornada => 6
   | .jornadaCompleta => 5
@@ -250,7 +250,7 @@ theorem once_feriados : feriados.length = 11 := by decide
 
 /-- Art. 65, inciso 3: "Se exceptúan de esta disposición los días 1 de enero,
 25 de diciembre y martes de carnaval." Solo del traslado de martes, miércoles
-y jueves (I-70). -/
+y jueves (I-88). -/
 def exceptuadoDelTrasladoDeSemana : Feriado → Bool
   | .anioNuevo => true
   | .navidad => true
