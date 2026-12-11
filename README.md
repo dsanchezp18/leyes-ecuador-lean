@@ -42,6 +42,19 @@ lake build
 Si la compilación termina sin errores, todas las pruebas y todos los ejemplos
 son correctos.
 
+## Página web
+
+`sitio/plantilla.html` es la página del proyecto: hallazgos, teoremas, el mapa
+de los 444 artículos y las interpretaciones. `scripts/generar_sitio.py` la llena
+con los datos del ledger, de la verificación de citas y de
+`docs/interpretaciones.md`, y escribe `sitio/index.html` (no se guarda en git).
+El flujo `.github/workflows/pages.yml` la genera y la publica en GitHub Pages
+en cada push a `main`.
+
+```powershell
+python scripts/generar_sitio.py
+```
+
 ## Estructura
 
 ```text

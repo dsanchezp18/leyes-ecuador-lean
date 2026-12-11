@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Constitución del Ecuador en Lean</title>
+<meta name="description" content="Los artículos de la Constitución del Ecuador de 2008 escritos como código que Lean 4 comprueba: qué reglas tiene, qué deja abierto el texto y qué se puede demostrar.">
+<style>
+  :root {
+    --tinta: #1c2430;
+    --suave: #5a6472;
+    --fondo: #fbfaf7;
+    --panel: #ffffff;
+    --linea: #e4e1da;
+    --azul: #1f4e9c;
+    --azul-claro: #e8eef8;
+    --gris: #d6d9de;
+    --amarillo: #f2c14e;
+    --codigo: #17202c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--tinta);
+    background: var(--fondo);
+  }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.25; }
+  a { color: var(--azul); }
+  .franja { height: 6px; background: linear-gradient(90deg, var(--amarillo) 50%, var(--azul) 50% 75%, #c8102e 75%); }
+  .ancho { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 56px 0 32px; }
+  header h1 { font-size: 2.6rem; margin: 0 0 12px; }
+  header p.bajada { font-size: 1.2rem; color: var(--suave); max-width: 46rem; margin: 0; }
+  nav { margin-top: 20px; display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.95rem; }
+  .cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin: 32px 0 8px; }
+  .cifra { background: var(--panel); border: 1px solid var(--linea); border-radius: 10px; padding: 16px 18px; }
+  .cifra b { display: block; font: 700 2rem/1.1 Georgia, serif; color: var(--azul); }
+  .cifra span { color: var(--suave); font-size: 0.92rem; }
+  section { padding: 36px 0; border-top: 1px solid var(--linea); }
+  section h2 { font-size: 1.8rem; margin: 0 0 8px; }
+  section > .ancho > p.intro { color: var(--suave); max-width: 46rem; margin-top: 0; }
+  .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin-top: 20px; }
+  .tarjeta { background: var(--panel); border: 1px solid var(--linea); border-radius: 10px; padding: 18px 20px; }
+  .tarjeta h3 { margin: 0 0 4px; font-size: 1.15rem; }
+  .tarjeta .art { font-size: 0.85rem; color: var(--suave); text-transform: uppercase; letter-spacing: 0.04em; }
+  .tarjeta p { margin: 8px 0 0; }
+  blockquote { margin: 10px 0 0; padding: 6px 12px; border-left: 3px solid var(--amarillo); background: #fffbef; font-size: 0.95rem; }
+  pre {
+    background: var(--codigo); color: #e6edf3; border-radius: 8px; padding: 14px 16px;
+    overflow-x: auto; font: 0.86rem/1.5 ui-monospace, "Cascadia Code", Consolas, monospace; margin: 12px 0 0;
+  }
+  pre .c { color: #8b98a9; }
+  pre .k { color: #ffb86b; }
+  .mapa { display: grid; grid-template-columns: repeat(auto-fill, minmax(17px, 1fr)); gap: 3px; margin-top: 20px; }
+  .mapa button {
+    aspect-ratio: 1; border: 0; border-radius: 3px; padding: 0; cursor: pointer; background: var(--gris);
+  }
+  .mapa button.formalizado { background: var(--azul); }
+  .mapa button:hover, .mapa button:focus-visible { outline: 2px solid var(--amarillo); outline-offset: 1px; }
+  .mapa button.activo { outline: 3px solid var(--amarillo); }
+  .leyenda { display: flex; gap: 18px; margin-top: 14px; font-size: 0.9rem; color: var(--suave); flex-wrap: wrap; }
+  .leyenda i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+  #detalle { margin-top: 16px; min-height: 92px; background: var(--panel); border: 1px solid var(--linea); border-radius: 10px; padding: 14px 18px; }
+  #detalle h3 { margin: 0 0 4px; }
+  .etiqueta { display: inline-block; font-size: 0.8rem; padding: 1px 8px; border-radius: 99px; background: var(--azul-claro); color: var(--azul); }
+  .etiqueta.sin { background: #eef0f2; color: var(--suave); }
+  .buscador { width: 100%; max-width: 420px; padding: 9px 12px; font: inherit; border: 1px solid var(--linea); border-radius: 8px; margin-top: 12px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.93rem; background: var(--panel); }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--linea); vertical-align: top; }
+  th { font-weight: 600; color: var(--suave); }
+  td.id { white-space: nowrap; font-weight: 600; }
+  ol.pasos { padding-left: 1.2rem; max-width: 46rem; }
+  ol.pasos li { margin-bottom: 8px; }
+  footer { padding: 32px 0 56px; color: var(--suave); font-size: 0.9rem; border-top: 1px solid var(--linea); }
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    .mapa { grid-template-columns: repeat(auto-fill, minmax(14px, 1fr)); }
+  }
+</style>
+</head>
+<body>
+<div class="franja"></div>
+
+<header>
+  <div class="ancho">
+    <h1>La Constitución del Ecuador, escrita como código</h1>
+    <p class="bajada">Cada regla de la Constitución de 2008 que se puede calcular (una edad, un plazo, una mayoría, una prohibición con su excepción) está escrita en Lean 4. Lean comprueba que las definiciones sean coherentes y que los teoremas sobre ellas sean verdaderos.</p>
+    <nav>
+      <a href="#hallazgos">Hallazgos</a>
+      <a href="#teoremas">Teoremas</a>
+      <a href="#mapa">Mapa de artículos</a>
+      <a href="#interpretaciones">Interpretaciones</a>
+      <a href="#metodo">Cómo se verifica</a>
+      <a href="https://github.com/dsanchezp18/leyes-ecuador-lean">Código en GitHub</a>
+    </nav>
+    <div class="cifras">
+      <div class="cifra"><b>{{articulos}}</b><span>artículos clasificados, del 1 al 444</span></div>
+      <div class="cifra"><b>{{formalizados}}</b><span>tienen al menos una regla en Lean</span></div>
+      <div class="cifra"><b>{{sin_regla}}</b><span>no tienen una regla que se pueda calcular</span></div>
+      <div class="cifra"><b>{{interpretaciones}}</b><span>decisiones de interpretación registradas</span></div>
+      <div class="cifra"><b>{{citas}}</b><span>frases del texto citadas en el código y verificadas</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="hallazgos">
+  <div class="ancho">
+    <h2>Lo que el texto deja abierto</h2>
+    <p class="intro">Para escribir un artículo como código hay que elegir una sola lectura. Estos son casos en los que el texto admite más de una. Son lecturas literales, no opiniones jurídicas, y ninguno tiene un criterio de la Corte Constitucional registrado en el proyecto.</p>
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <div class="art">Art. 62</div>
+        <h3>¿A los 18 años el voto es obligatorio o facultativo?</h3>
+        <blockquote>"El voto será obligatorio para las personas mayores de dieciocho años."</blockquote>
+        <blockquote>"El voto será facultativo para las personas entre dieciséis y dieciocho años de edad"</blockquote>
+        <p>Una persona de 18 años encaja en las dos frases. El modelo toma "mayor de 18" como "ha cumplido 18" (I-04).</p>
+      </div>
+      <div class="tarjeta">
+        <div class="art">Art. 106</div>
+        <h3>Revocar al Presidente cuesta más que revocar a un alcalde</h3>
+        <p>Para el Presidente la mayoría se cuenta sobre todos los sufragantes, con nulos y blancos; para las demás autoridades, sobre los votos válidos.</p>
+        <p>Con 510 votos por el sí, 1.000 válidos y 1.100 sufragantes, el alcalde sale y el Presidente se queda. Lean prueba que lo contrario nunca pasa.</p>
+      </div>
+      <div class="tarjeta">
+        <div class="art">Arts. 442 y 444</div>
+        <h3>¿Cuánto es "la mitad más uno"?</h3>
+        <p>Con 101 votos válidos, la mitad más uno es 51,5. ¿Bastan 51 votos, o hacen falta 52? El modelo lo lee como "más de la mitad": bastan 51 (I-17).</p>
+      </div>
+      <div class="tarjeta">
+        <div class="art">Art. 118</div>
+        <h3>Un habitante cambia un escaño</h3>
+        <p>Cada provincia elige dos asambleístas, uno más por cada 200.000 habitantes y otro por la fracción que supere 150.000.</p>
+        <p>Una provincia de 350.000 habitantes elige 3. Una de 350.001 elige 4.</p>
+      </div>
+      <div class="tarjeta">
+        <div class="art">Art. 122</div>
+        <h3>Una directiva que puede ser imposible de completar</h3>
+        <p>Los cuatro vocales del Consejo de Administración Legislativa deben venir de bancadas distintas. Con tres bancadas no hay cómo, y el texto no dice qué pasa entonces (I-25).</p>
+      </div>
+      <div class="tarjeta">
+        <div class="art">Art. 185</div>
+        <h3>¿Cuántos fallos son "tres ocasiones"?</h3>
+        <p>Las salas remiten un criterio al pleno cuando "reiteren por tres ocasiones la misma opinión". Pueden ser tres sentencias, o la primera más tres reiteraciones: cuatro (I-38).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="teoremas">
+  <div class="ancho">
+    <h2>Lo que Lean demuestra</h2>
+    <p class="intro">Un teorema vale para todos los casos posibles, no solo para los ejemplos. Si alguien cambia una definición y el teorema deja de cumplirse, el proyecto no compila.</p>
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <div class="art">Art. 65</div>
+        <h3>Alternar candidaturas da paridad</h3>
+        <p>En cualquier lista que alterna mujer y hombre, la diferencia entre unas y otros es a lo sumo uno.</p>
+<pre><span class="k">theorem</span> alternancia_da_paridad (l : List Sexo)
+    (h : alternadaYSecuencial l = true) :
+    mujeres l ≤ hombres l + 1 ∧ hombres l ≤ mujeres l + 1</pre>
+      </div>
+      <div class="tarjeta">
+        <div class="art">Arts. 66, 328 y 371</div>
+        <h3>La pensión alimenticia es la única excepción</h3>
+        <p>Es la única deuda que permite prisión, y la que permite embargar tanto el sueldo como una pensión del IESS.</p>
+<pre><span class="k">theorem</span> unica_excepcion_es_alimentos (o : Obligacion) :
+    prisionPorIncumplimiento o = true ↔ o = .pensionAlimenticia</pre>
+      </div>
+      <div class="tarjeta">
+        <div class="art">Art. 407, reformado en 2018</div>
+        <h3>La minería metálica no tiene excepción</h3>
+        <p>La petición presidencial y la declaratoria de interés nacional permiten extraer recursos en un área protegida, pero no minería metálica.</p>
+<pre><span class="k">theorem</span> excepcion_no_alcanza_a_la_mineria_metalica :
+    extraccionPermitida .areaProtegida true true = true
+      ∧ mineriaMetalicaPermitida .areaProtegida true true = false</pre>
+      </div>
+      <div class="tarjeta">
+        <div class="art">Arts. 417 y 426</div>
+        <h3>Un tratado no resta derechos</h3>
+        <p>Se aplica el instrumento internacional solo si da más que la Constitución, así que la persona nunca recibe menos.</p>
+<pre><span class="k">theorem</span> tratado_no_restringe (c i : Nat) :
+    c ≤ proteccionAplicada c i</pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="mapa">
+  <div class="ancho">
+    <h2>Los 444 artículos</h2>
+    <p class="intro">Cada cuadro es un artículo. Elige uno para ver en qué módulo está y cuántas citas suyas se verificaron. "Sin regla" no quiere decir que el artículo no importe: son declaraciones de derechos o remisiones a la ley sin una condición propia que calcular.</p>
+    <div class="leyenda">
+      <span><i style="background: var(--azul)"></i>Formalizado ({{formalizados}})</span>
+      <span><i style="background: var(--gris)"></i>Sin regla calculable ({{sin_regla}})</span>
+    </div>
+    <div class="mapa" id="cuadros" aria-label="Mapa de los artículos de la Constitución"></div>
+    <div id="detalle" aria-live="polite"><p>Elige un artículo.</p></div>
+  </div>
+</section>
+
+<section id="interpretaciones">
+  <div class="ancho">
+    <h2>Interpretaciones</h2>
+    <p class="intro">Cada vez que el texto deja algo abierto, el proyecto registra la lectura que eligió. Son decisiones del proyecto, no criterios de la Corte. {{abiertas}} de {{interpretaciones}} siguen abiertas a revisión de alguien con práctica en la materia.</p>
+    <input class="buscador" id="filtro" type="search" placeholder="Buscar por artículo o palabra (por ejemplo, 118 o voto)">
+    <table>
+      <thead><tr><th>Id</th><th>Norma</th><th>Decisión</th><th>Estado</th></tr></thead>
+      <tbody id="filas"></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="metodo">
+  <div class="ancho">
+    <h2>Cómo se verifica</h2>
+    <ol class="pasos">
+      <li>Cada definición en Lean lleva en su comentario la frase exacta del artículo que la justifica.</li>
+      <li>Un script busca cada una de las {{citas}} citas en el texto vigente de la Constitución y comprueba que esté en el artículo que el comentario nombra. Hoy {{citas_vigentes}} de {{citas}} están en el texto vigente.</li>
+      <li>Los artículos reformados (como el 79 en 2024 y el 407 en 2018) se comparan además con el Registro Oficial que publicó la reforma.</li>
+      <li>Lean compila el proyecto en cada cambio. Las demostraciones usan solo el núcleo de Lean, sin <code>sorry</code> ni axiomas nuevos.</li>
+    </ol>
+  </div>
+</section>
+
+<footer>
+  <div class="ancho">
+    Proyecto de Daniel Sánchez Pazmiño. Código en <a href="https://github.com/dsanchezp18/leyes-ecuador-lean">github.com/dsanchezp18/leyes-ecuador-lean</a>. Este sitio no es asesoría legal: las interpretaciones abiertas no tienen respaldo de ningún tribunal.
+  </div>
+</footer>
+
+<script id="datos" type="application/json">{{DATOS}}</script>
+<script>
+  const datos = JSON.parse(document.getElementById("datos").textContent);
+  const repo = "https://github.com/dsanchezp18/leyes-ecuador-lean/blob/main/LeyesEcuador/Constitucion/";
+  const cuadros = document.getElementById("cuadros");
+  const detalle = document.getElementById("detalle");
+
+  function escapar(texto) {
+    return texto.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  }
+
+  function mostrar(articulo, boton) {
+    cuadros.querySelectorAll(".activo").forEach(b => b.classList.remove("activo"));
+    boton.classList.add("activo");
+    const formalizado = articulo.estado === "formalizado";
+    const etiqueta = formalizado
+      ? '<span class="etiqueta">Formalizado</span>'
+      : '<span class="etiqueta sin">Sin regla calculable</span>';
+    const modulo = formalizado && articulo.archivo
+      ? `<p>Módulo: <a href="${repo}${encodeURIComponent(articulo.archivo)}">${escapar(articulo.archivo)}</a> · ${articulo.citas} ${articulo.citas === 1 ? "cita verificada" : "citas verificadas"}</p>`
+      : "";
+    const nota = articulo.nota ? `<p>${escapar(articulo.nota)}</p>` : "";
+    detalle.innerHTML = `<h3>Art. ${articulo.n}</h3>${etiqueta}${nota}${modulo}`;
+  }
+
+  datos.articulos.forEach(articulo => {
+    const boton = document.createElement("button");
+    boton.className = articulo.estado;
+    boton.title = `Art. ${articulo.n}`;
+    boton.setAttribute("aria-label", `Artículo ${articulo.n}, ${articulo.estado.replace("_", " ")}`);
+    boton.addEventListener("click", () => mostrar(articulo, boton));
+    cuadros.appendChild(boton);
+  });
+
+  const filas = document.getElementById("filas");
+  function pintar(filtro) {
+    const texto = filtro.trim().toLowerCase();
+    filas.innerHTML = datos.interpretaciones
+      .filter(i => !texto || `${i.id} ${i.norma} ${i.decision}`.toLowerCase().includes(texto))
+      .map(i => `<tr><td class="id">${escapar(i.id)}</td><td>${escapar(i.norma)}</td><td>${escapar(i.decision)}</td><td>${escapar(i.estado)}</td></tr>`)
+      .join("");
+  }
+  document.getElementById("filtro").addEventListener("input", e => pintar(e.target.value));
+  pintar("");
+</script>
+</body>
+</html>
