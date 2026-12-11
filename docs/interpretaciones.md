@@ -63,3 +63,5 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-50 | CRE 373 | Las "prestaciones de salud" del seguro campesino se modelan como las contingencias de enfermedad y maternidad. El texto no dice si incluyen la paternidad o los riesgos de trabajo. | Abierta |
 | I-51 | CRE 318, 411 | El Art. 411 hace prioritarios la sustentabilidad de los ecosistemas y el consumo humano; el Art. 318 pone el caudal ecológico después del riego. El modelo sigue el orden del Art. 318. | Abierta |
 | I-52 | CRE 398 | La "oposición mayoritaria de la comunidad" se cuenta sobre quienes participan en la consulta, no sobre toda la comunidad. | Abierta |
+| I-53 | CRE 35 | "Doble vulnerabilidad" se cuenta como pertenecer a dos o más grupos de atención prioritaria distintos. El texto no la define. | Abierta |
+| I-54 | CRE 47 | El numeral 7 garantiza la educación regular y el numeral 8 la especializada para la discapacidad intelectual. El modelo no excluye a nadie del plantel regular; el texto no dice si la educación especializada puede sustituirla. | Abierta |

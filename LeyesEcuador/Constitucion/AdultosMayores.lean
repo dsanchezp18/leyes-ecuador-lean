@@ -1,11 +1,12 @@
 import LeyesEcuador.Basico
 
 /-!
-# Personas adultas mayores (Constitución, Art. 36)
+# Personas adultas mayores (Constitución, Arts. 36 a 38)
 
 Autor: Daniel Sánchez
 
-Desde qué edad una persona es adulta mayor para la atención prioritaria.
+Desde qué edad una persona es adulta mayor para la atención prioritaria, qué servicios
+tienen rebaja, y dónde cumple una medida privativa de libertad.
 -/
 
 namespace LeyesEcuador.Constitucion
@@ -28,5 +29,61 @@ theorem la_condicion_no_se_pierde (e f : Nat) (h : e ≤ f) (hm : esAdultoMayor 
   unfold esAdultoMayor at hm ⊢
   simp only [decide_eq_true_eq] at hm ⊢
   omega
+
+/-! ## Art. 37: derechos de las personas adultas mayores -/
+
+/-- Art. 37, numeral 1: "La atención gratuita y especializada de salud, así como el acceso
+gratuito a medicinas." Lo que paga una persona adulta mayor por la salud y las medicinas que
+garantiza el Estado. -/
+def costoDeSaludParaAdultoMayor (edad precio : Nat) : Nat :=
+  if esAdultoMayor edad then 0 else precio
+
+theorem salud_gratuita_desde_65 (precio : Nat) : costoDeSaludParaAdultoMayor 65 precio = 0 := rfl
+
+/-- Qué clase de servicio se paga. -/
+inductive Servicio where
+  | publico
+  | transportePrivado
+  | espectaculoPrivado
+  | otroPrivado
+  deriving Repr, DecidableEq
+
+/-- Art. 37, numeral 4: "Rebajas en los servicios públicos y en servicios privados de
+transporte y espectáculos." El texto no fija el porcentaje: lo fija la ley. -/
+def tieneRebaja : Servicio → Bool
+  | .otroPrivado => false
+  | _ => true
+
+theorem otro_servicio_privado_sin_rebaja : tieneRebaja .otroPrivado = false := rfl
+
+/-! ## Art. 38, numeral 7: medidas privativas de libertad -/
+
+/-- La medida que ordena un juez. -/
+inductive MedidaPrivativa where
+  | prisionPreventiva
+  | condena
+  deriving Repr, DecidableEq
+
+/-- Dónde se cumple la medida. -/
+inductive LugarDeCumplimiento where
+  | carcelOrdinaria
+  | centroAdecuado
+  | arrestoDomiciliario
+  deriving Repr, DecidableEq
+
+/-- Art. 38, numeral 7: "En caso de condena a pena privativa de libertad, siempre que no se
+apliquen otras medidas alternativas, cumplirán su sentencia en centros adecuados para el efecto,
+y en caso de prisión preventiva se someterán a arresto domiciliario." -/
+def lugarDeCumplimiento (edad : Nat) : MedidaPrivativa → LugarDeCumplimiento
+  | .prisionPreventiva => if esAdultoMayor edad then .arrestoDomiciliario else .carcelOrdinaria
+  | .condena => if esAdultoMayor edad then .centroAdecuado else .carcelOrdinaria
+
+/-- Ninguna persona adulta mayor cumple una medida en una cárcel ordinaria. -/
+theorem adulto_mayor_fuera_de_la_carcel (edad : Nat) (m : MedidaPrivativa)
+    (h : esAdultoMayor edad = true) : lugarDeCumplimiento edad m ≠ .carcelOrdinaria := by
+  cases m <;> simp [lugarDeCumplimiento, h]
+
+example : lugarDeCumplimiento 65 .prisionPreventiva = .arrestoDomiciliario := by decide
+example : lugarDeCumplimiento 64 .prisionPreventiva = .carcelOrdinaria := by decide
 
 end LeyesEcuador.Constitucion

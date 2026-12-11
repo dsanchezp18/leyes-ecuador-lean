@@ -33,10 +33,10 @@ articulo,estado,archivo,nota
 32,sin_regla,,declaración o principio
 33,sin_regla,,principio del trabajo; ver Trabajo.lean
 34,sin_regla,,declaración o principio
-35,pendiente,,computable: cláusula operativa; formalizar en lote
+35,formalizado,AtencionPrioritaria.lean,grupos prioritarios y doble vulnerabilidad
 36,formalizado,AdultosMayores.lean,edad de adulto mayor: 65 años
-37,pendiente,,computable: cláusula operativa; formalizar en lote
-38,pendiente,,computable: cláusula operativa; formalizar en lote
+37,formalizado,AdultosMayores.lean,salud gratuita y rebajas
+38,formalizado,AdultosMayores.lean,arresto domiciliario y centros adecuados
 39,sin_regla,,derechos de jóvenes sin edad definida en el texto ni condición computable
 40,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 41,sin_regla,,declaración o principio
@@ -45,7 +45,7 @@ articulo,estado,archivo,nota
 44,sin_regla,,declaración o principio
 45,sin_regla,,declaración o principio
 46,formalizado,Trabajo.lean,derechos de menores de quince años (Trabajo.lean)
-47,pendiente,,computable: cláusula operativa; formalizar en lote
+47,formalizado,AtencionPrioritaria.lean,"medicamentos, rebajas, acogida y educación regular"
 48,sin_regla,,declaración o principio
 49,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 50,sin_regla,,declaración o principio
@@ -328,7 +328,7 @@ articulo,estado,archivo,nota
 327,pendiente,,computable: cláusula operativa; formalizar en lote
 328,formalizado,Trabajo.lean,
 329,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-330,pendiente,,computable: cláusula operativa; formalizar en lote
+330,formalizado,AtencionPrioritaria.lean,remuneración no disminuible por discapacidad
 331,sin_regla,,declaración o principio
 332,sin_regla,,declaración o principio
 333,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar

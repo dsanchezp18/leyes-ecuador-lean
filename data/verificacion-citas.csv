@@ -1,5 +1,8 @@
 archivo,linea,norma,palabras,en_vigente,en_original,coincidencia_vigente,articulos_citados,articulo_encontrado,en_articulo_citado,cita
-AdultosMayores.lean,13,constitucion-2008,17,sí,sí,1.0,36,36,sí,se considerarán personas adultas mayores aquellas personas que hayan cumplido los sesenta y cinco años de edad
+AdultosMayores.lean,14,constitucion-2008,17,sí,sí,1.0,36,36,sí,se considerarán personas adultas mayores aquellas personas que hayan cumplido los sesenta y cinco años de edad
+AdultosMayores.lean,35,constitucion-2008,14,sí,sí,1.0,37,37,sí,la atención gratuita y especializada de salud así como el acceso gratuito a medicinas
+AdultosMayores.lean,51,constitucion-2008,13,sí,sí,1.0,37,37 47,sí,rebajas en los servicios públicos y en servicios privados de transporte y espectáculos
+AdultosMayores.lean,74,constitucion-2008,37,sí,sí,1.0,38,38,sí,en caso de condena a pena privativa de libertad siempre que no se apliquen otras medidas alternativas cumplirán su sente
 Ambiente.lean,32,constitucion-2008,22,sí,sí,1.0,318,318,sí,que se destinarán a consumo humano riego que garantice la soberanía alimentaria caudal ecológico y actividades productiv
 Ambiente.lean,60,constitucion-2008,18,sí,sí,1.0,318 411,411,sí,la sustentabilidad de los ecosistemas y el consumo humano serán prioritarios en el uso y aprovechamiento del agua
 Ambiente.lean,75,constitucion-2008,22,sí,sí,1.0,318,318,sí,el servicio público de saneamiento el abastecimiento de agua potable y el riego serán prestados únicamente por personas 
@@ -43,6 +46,13 @@ Asamblea.lean,366,constitucion-2008,11,sí,sí,1.0,130 145,145,sí,con los votos
 Asamblea.lean,389,constitucion-2008,36,sí,sí,1.0,150,150,sí,en caso de falta definitiva de la vicepresidenta o vicepresidente de la república la asamblea nacional con el voto confo
 Asamblea.lean,394,constitucion-2008,26,sí,sí,1.0,150,150,sí,si la asamblea nacional omite pronunciarse en el plazo de treinta días de notificada la petición se entenderá elegida la
 Asamblea.lean,422,constitucion-2008,11,sí,sí,1.0,127,127,sí,quien incumpla alguna de estas prohibiciones perderá la calidad de asambleísta
+AtencionPrioritaria.lean,31,constitucion-2008,11,sí,sí,1.0,35,35 36,sí,recibirán atención prioritaria y especializada en los ámbitos público y privado
+AtencionPrioritaria.lean,36,constitucion-2008,13,sí,sí,1.0,35,35,sí,el estado prestará especial protección a las personas en condición de doble vulnerabilidad
+AtencionPrioritaria.lean,62,constitucion-2008,19,sí,sí,1.0,47,47,sí,incluirá la provisión de medicamentos de forma gratuita en particular para aquellas personas que requieran tratamiento d
+AtencionPrioritaria.lean,69,constitucion-2008,13,sí,sí,1.0,47,37 47,sí,rebajas en los servicios públicos y en servicios privados de transporte y espectáculos
+AtencionPrioritaria.lean,78,constitucion-2008,32,sí,sí,1.0,47,47,sí,las personas con discapacidad que no puedan ser atendidas por sus familiares durante el día o que no tengan donde residi
+AtencionPrioritaria.lean,92,constitucion-2008,9,sí,sí,1.0,47,47,sí,se garantizará su educación dentro de la educación regular
+AtencionPrioritaria.lean,103,constitucion-2008,16,sí,sí,1.0,330,330,sí,se prohíbe disminuir la remuneración del trabajador con discapacidad por cualquier circunstancia relativa a su condición
 Competencias.lean,24,constitucion-2008,8,sí,sí,1.0,261,261,sí,la defensa nacional protección interna y orden público
 Competencias.lean,32,constitucion-2008,8,sí,sí,1.0,261,261,sí,políticas económica tributaria aduanera arancelaria fiscal y monetaria
 Competencias.lean,38,constitucion-2008,10,sí,sí,1.0,262,262 263 264 267,sí,gestionar la cooperación internacional para el cumplimiento de sus competencias
