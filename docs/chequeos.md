@@ -48,6 +48,28 @@ miembros" por "cuarta parte de sus miembros" en una cita del Art. 129; ese texto
 Constitución (Art. 131). El chequeo de artículo la detecta, porque no está en el Art. 129.
 Resultado por mutación: `data/mutacion-citas.csv`.
 
+## Plazos sin consecuencia escrita
+
+`scripts/plazos_constitucion.py` busca en los 444 artículos cada plazo en horas, días o meses y
+marca si el mismo artículo dice qué pasa al vencer ("se entenderá", "transcurrido", "en dicho
+plazo"). También lista los umbrales de votación y de firmas (`data/umbrales-constitucion.csv`). Es
+una búsqueda por patrones; el resultado se revisó a mano.
+
+Encuentra 44 plazos en 27 artículos; 20 plazos, en 13 artículos, no tienen consecuencia escrita en
+su artículo. Revisados uno por uno:
+
+| Clase | Artículos | Comentario |
+|-------|-----------|------------|
+| Plazo de un órgano, sin consecuencia | 89, 106, 129, 130, 139, 148, 442 | 11 plazos. Ej.: el CNE convoca a referéndum en 15 días (Art. 106); la Corte dictamina en 30 (Art. 139, I-32); el CNE publica la reforma en 7 (Art. 442). |
+| Calendario electoral | 143, 144 | Segunda vuelta en 45 días; posesión en 10 o 45. |
+| No son plazos para actuar | 113, 123, 418, 441, 442 | Requisito de renuncia previa, duración de los recesos, espera mínima antes de ratificar un tratado, ventana entre debates. |
+
+Donde el texto sí fija la consecuencia, es casi siempre a favor de quien no está obligado: si el
+Presidente no objeta en 30 días, la ley se promulga (Art. 137); si la Asamblea no trata la
+objeción parcial, se allana (Art. 138); si no trata un proyecto urgente, el Presidente lo promulga
+como decreto-ley (Art. 140); si la Corte Nacional no se pronuncia, el criterio queda como
+jurisprudencia (Art. 185).
+
 ## Remisiones de la Constitución
 
 `scripts/remisiones_constitucion.py` busca en la Constitución las remisiones
