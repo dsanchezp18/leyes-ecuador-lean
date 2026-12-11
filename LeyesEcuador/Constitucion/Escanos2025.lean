@@ -14,7 +14,9 @@ Población: INEC, Censo 2022, Reporte Técnico (febrero de 2024), tabla 4,
 "Población por provincia". Distrito Metropolitano de Quito: 2.679.722
 habitantes, también del INEC.
 
-Para 2025 el Consejo Nacional Electoral asignó 130 asambleístas provinciales.
+Para 2025 el Consejo Nacional Electoral asignó 130 asambleístas provinciales
+(Resolución PLE-CNE-1-11-9-2024, Registro Oficial, Suplemento 642, de 12 de
+septiembre de 2024).
 La fórmula aplicada a las 24 provincias da 128. La diferencia está toda en
 Pichincha: el numeral 3 deja a la ley "la elección de asambleístas de regiones,
 de distritos metropolitanos", y el Código de la Democracia (Art. 150) cuenta al
@@ -72,6 +74,27 @@ theorem escanos2025_con_quito :
     (escanos2022.map (·.2)).sum - asambleistasProvinciales 3089473
       + asambleistasProvinciales quito2022
       + asambleistasProvinciales (3089473 - quito2022) = 130 := by decide
+
+/-- Asambleístas provinciales que publicó el Consejo Nacional Electoral para
+2025, en el mismo orden que `censo2022`. Pichincha incluye al Distrito
+Metropolitano de Quito: tres circunscripciones de cinco en Quito y una de
+cuatro en el resto de la provincia. -/
+def cne2025 : List (String × Nat) :=
+  [("Guayas", 24), ("Pichincha", 19), ("Manabí", 10), ("Los Ríos", 6),
+   ("Azuay", 6), ("El Oro", 5), ("Tungurahua", 5), ("Esmeraldas", 5),
+   ("Santo Domingo de los Tsáchilas", 4), ("Loja", 4), ("Chimborazo", 4),
+   ("Cotopaxi", 4), ("Imbabura", 4), ("Santa Elena", 4), ("Cañar", 3),
+   ("Bolívar", 3), ("Sucumbíos", 3), ("Morona Santiago", 3), ("Orellana", 3),
+   ("Carchi", 3), ("Napo", 2), ("Pastaza", 2), ("Zamora Chinchipe", 2),
+   ("Galápagos", 2)]
+
+theorem cne2025_total : (cne2025.map (·.2)).sum = 130 := by decide
+
+/-- La fórmula del Art. 118 y la asignación del Consejo Nacional Electoral
+coinciden en todas las provincias menos Pichincha. -/
+theorem formula_coincide_salvo_pichincha :
+    (List.zip escanos2022 cne2025).filter (fun p => p.1.2 != p.2.2)
+      = [(("Pichincha", 17), ("Pichincha", 19))] := by decide
 
 /-- Partir una circunscripción en dos nunca le quita escaños: cada parte tiene
 sus dos fijos, y como mucho se pierde un grupo de doscientos mil y una fracción.

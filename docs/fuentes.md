@@ -162,4 +162,7 @@ Constitucional 79. El portal de la Corte fecha el Suplemento 377 el 26-I-2021; l
 
 `Escanos2025.lean` usa la población por provincia del Censo 2022 (INEC, Reporte Técnico de
 febrero de 2024, tabla 4) y la del Distrito Metropolitano de Quito (2.679.722, INEC). El reparto de
-2025 por provincia viene de la prensa (El Oriente, Primicias); el portal del CNE no respondió.
+2025 por provincia es el de la Resolución PLE-CNE-1-11-9-2024 (convocatoria a las Elecciones
+Generales 2025), R.O.-S. 642, 12-IX-2024. Esa resolución cita el Art. 150 del Código de la
+Democracia: en una provincia con distrito metropolitano, los asambleístas de la provincia "se
+determinará sin contar la población del distrito metropolitano".
