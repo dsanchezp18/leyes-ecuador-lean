@@ -42,4 +42,6 @@ import LeyesEcuador.CodigoTrabajo.ClasesContrato
 import LeyesEcuador.CodigoTrabajo.ContratoGrupo
 import LeyesEcuador.CodigoTrabajo.TrabajoJuvenil
 import LeyesEcuador.CodigoTrabajo.Capacidad
+import LeyesEcuador.CodigoTrabajo.ObligacionesEmpleador
+import LeyesEcuador.CodigoTrabajo.Prohibiciones
 
