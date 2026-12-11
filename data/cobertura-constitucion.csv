@@ -116,7 +116,7 @@ articulo,estado,archivo,nota
 115,formalizado,Elecciones.lean,"publicidad, recursos estatales y promoción igualitaria"
 116,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 117,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
-118,formalizado,Asamblea.lean,
+118,formalizado,Asamblea.lean Escanos2025.lean,
 119,formalizado,Asamblea.lean,
 120,formalizado,FinanzasPublicas.lean,
 121,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
