@@ -37,5 +37,12 @@ import LeyesEcuador.CodigoTrabajo.Menores
 import LeyesEcuador.CodigoTrabajo.Vacaciones
 import LeyesEcuador.CodigoTrabajo.Remuneraciones
 import LeyesEcuador.CodigoTrabajo.Terminacion
+import LeyesEcuador.CodigoTrabajo.ProteccionMenores
+import LeyesEcuador.CodigoTrabajo.Maternidad
+import LeyesEcuador.CodigoTrabajo.Aprendices
+import LeyesEcuador.CodigoTrabajo.DespidoIneficaz
+import LeyesEcuador.CodigoTrabajo.CausasTerminacion
+import LeyesEcuador.CodigoTrabajo.Indemnizaciones
+import LeyesEcuador.CodigoTrabajo.FondoReserva
 import LeyesEcuador.CodigoTrabajo.Remisiones
 

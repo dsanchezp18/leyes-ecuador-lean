@@ -151,86 +151,86 @@ innumerado-tras-16-1,pendiente,,
 133,pendiente,,
 133.1,pendiente,,
 134,formalizado,LeyesEcuador/CodigoTrabajo/Menores.lean,
-135,pendiente,,
+135,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,horas libres para la escuela
 136,formalizado,LeyesEcuador/CodigoTrabajo/Menores.lean,
-137,pendiente,,
-138,pendiente,,
-139,pendiente,,
-140,pendiente,,
-141,pendiente,,
-142,pendiente,,
-143,pendiente,,
-144,pendiente,,
-145,pendiente,,
+137,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,trabajo nocturno de menores
+138,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,lista de trabajos prohibidos a menores de dieciocho años
+139,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,límites de carga; la tabla se superpone (varones de 15 y 16 años) y deja sin fila a mujeres de 19 y 20 años; I-113
+140,sin_regla,,"definición del trabajo subterráneo; la usa el Art. 138, letra f"
+141,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,examen médico a quienes tienen de 18 a 20 años en trabajo subterráneo
+142,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,"periodicidad anual, salvo plazo menor del reglamento"
+143,sin_regla,,dice quién examina (IESS) y que no cuesta; sin cifra ni condición
+144,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,registro del personal subterráneo de 18 a 20 años
+145,sin_regla,,derecho de los trabajadores a consultar el registro
 146,derogado,,
-147,pendiente,,
-148,pendiente,,
-149,pendiente,,
-150,pendiente,,
-151,pendiente,,
-152,pendiente,,
-152.1,pendiente,,
-152.2,pendiente,,
-152.3,pendiente,,
-152.4,pendiente,,
-innumerado-tras-152.4-1,pendiente,,
-153,pendiente,,
-154,pendiente,,
-innumerado-tras-154-1,pendiente,,
-155,pendiente,,
-156,pendiente,,
-innumerado-tras-156-1,pendiente,,
-innumerado-tras-156-2,pendiente,,
-innumerado-tras-156-3,pendiente,,
-innumerado-tras-156-4,pendiente,,
-innumerado-tras-156-5,pendiente,,
-157,pendiente,,
-158,pendiente,,
-159,pendiente,,
-160,pendiente,,
-161,pendiente,,
-162,pendiente,,
-163,pendiente,,
-164,pendiente,,
-165,pendiente,,
-166,pendiente,,
-167,pendiente,,
-168,pendiente,,
-169,pendiente,,
-170,pendiente,,
-171,pendiente,,
-172,pendiente,,
-173,pendiente,,
-174,pendiente,,
-175,pendiente,,
-176,pendiente,,
-177,pendiente,,
-178,pendiente,,
-179,pendiente,,
-180,pendiente,,
+147,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,registro especial de adolescentes de 15 a 17 años
+148,sin_regla,,remite a multas del Art. 628 y del Código de la Niñez y Adolescencia
+149,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,culpa presumida del empleador e indemnización mínima del doble
+150,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,"sin trabajo en sábado, domingo ni descanso obligatorio; cabe en las 30 horas del Art. 136"
+151,sin_regla,,inspecciones y sanciones a las autoridades
+152,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,"licencias de maternidad y paternidad; I-104, I-105"
+152.1,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,"licencia sin remuneración hasta 15 meses, antigüedad, cesantía; I-106"
+152.2,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,licencia por adopción de 30 días
+152.3,sin_regla,,licencia sin remuneración por el tiempo que acuerden las partes
+152.4,sin_regla,,"certificaciones de buenas prácticas, sin efecto calculable"
+innumerado-tras-152.4-1,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,licencia de 25 días por hijo hospitalizado; I-107
+153,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,"reemplazo y remuneración en la licencia; el despido ineficaz está en DespidoIneficaz.lean; I-108, I-109"
+154,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,enfermedad por embarazo o parto: un año y doce semanas pagadas
+innumerado-tras-154-1,derogado,,"licencia por lactancia, agregada en enero de 2023 y derogada en mayo de 2023; solo quedan las notas"
+155,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,guardería desde 50 trabajadores y jornada de 6 horas de la madre lactante; I-110
+156,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,multa que se dobla en la reincidencia
+innumerado-tras-156-1,sin_regla,,define cuáles son empresas industriales para el examen médico
+innumerado-tras-156-2,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,examen médico anual y gratuito hasta los 21 años; I-103
+innumerado-tras-156-3,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,examen de preempleo para adolescentes de 15 a 17 años
+innumerado-tras-156-4,sin_regla,,certificado médico y su archivo; procedimiento
+innumerado-tras-156-5,sin_regla,,derecho a conocer los resultados y a su confidencialidad
+157,formalizado,LeyesEcuador/CodigoTrabajo/Aprendices.lean,duración y remuneración mínima del aprendiz; I-111
+158,sin_regla,,contenido del contrato de aprendizaje; lista de menciones
+159,formalizado,LeyesEcuador/CodigoTrabajo/Aprendices.lean,jornada del aprendiz según sea adolescente o no
+160,sin_regla,,obligaciones del aprendiz
+161,sin_regla,,obligaciones del empleador con el aprendiz
+162,sin_regla,,remite a los Arts. 42 y 45
+163,sin_regla,,causales de despido del aprendiz; juicios sobre faltas graves
+164,formalizado,LeyesEcuador/CodigoTrabajo/Aprendices.lean,causas de separación del aprendiz e indemnización de un mes
+165,formalizado,LeyesEcuador/CodigoTrabajo/Aprendices.lean,cupo de aprendices; contradice al Art. 168 con menos de diez trabajadores; I-112
+166,sin_regla,,el empleador designa al maestro
+167,sin_regla,,promoción del aprendiz por examen ante el juez
+168,formalizado,LeyesEcuador/CodigoTrabajo/Aprendices.lean,"duración, cupo del 10 %, 80 % de remuneración y conversión a indefinido; I-111, I-112"
+169,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,las nueve causas y cuáles dan la bonificación por desahucio
+170,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,terminación sin desahucio
+171,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,cesión de la empresa
+172,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,causas del empleador; abandono por más de tres días; I-114
+173,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,causas del trabajador e indemnización; I-116
+174,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,lo que el empleador no puede alegar; remite al Art. 153 en lugar del 152
+175,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,"despido durante la enfermedad no profesional, hasta un año"
+176,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,regreso en 30 días tras recuperarse
+177,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,aviso de la enfermedad en tres días
+178,sin_regla,,comprobación de la enfermedad; procedimiento
+179,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,indemnización de seis meses por no recibir al trabajador
+180,sin_regla,,"remite a los Arts. 172, 173 y al artículo siguiente, que es el 181, derogado"
 181,derogado,,
-182,pendiente,,
-183,pendiente,,
-184,pendiente,,
-185,formalizado,LeyesEcuador/CodigoTrabajo/Terminacion.lean,
+182,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,"pasaje de regreso, salvo injurias graves al empleador"
+183,sin_regla,,calificación del visto bueno por el inspector; procedimiento
+184,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,"aviso de quince días, reducible con aceptación del empleador"
+185,formalizado,LeyesEcuador/CodigoTrabajo/Terminacion.lean,inciso primero en Terminacion.lean; acuerdo de partes en CausasTerminacion.lean; plazo de 15 días para liquidar en Indemnizaciones.lean
 186,derogado,,
-187,pendiente,,
-188,formalizado,LeyesEcuador/CodigoTrabajo/Terminacion.lean,
+187,formalizado,LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean,garantía de dirigentes sindicales: duración y notificación
+188,formalizado,LeyesEcuador/CodigoTrabajo/Terminacion.lean,"incisos 1 a 4 en Terminacion.lean; destajo, 20 a 25 años, mejora por acuerdo y depósito en 48 horas en Indemnizaciones.lean"
 189,derogado,,
-190,pendiente,,
-191,pendiente,,
-192,pendiente,,
-193,pendiente,,
-194,pendiente,,
-195,pendiente,,
-195.1,pendiente,,
-195.2,pendiente,,
-195.3,pendiente,,
-196,pendiente,,
-197,pendiente,,
-198,pendiente,,
-199,pendiente,,
-200,pendiente,,
+190,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,quince días de remuneración por falta de desahucio
+191,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,"liquidación de quien se separa por causa del Art. 173; remite al Art. 187, que ya no fija indemnizaciones; I-117"
+192,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,"cambio de ocupación como despido, reclamado en 60 días"
+193,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,"aviso de un mes, pago de bonificación e indemnización y readmisión en un año"
+194,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,pago de la parte ejecutada más un porcentaje discrecional; I-120
+195,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,"rebaja del uno por ciento por día de retardo, sin tope; I-121"
+195.1,formalizado,LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean,"despido ineficaz de embarazadas, lactantes y dirigentes; conforme al Art. 332 de la Constitución"
+195.2,formalizado,LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean,acción dentro de 30 días
+195.3,formalizado,LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean,recargo del 10 % y un año de remuneración más la indemnización general
+196,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,un mes por cada año completo posterior al primero; I-122
+197,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,tiempo de servicio al separarse y volver
+198,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,el cambio de empleador no interrumpe el tiempo
+199,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,el pago indebido es nulo y no se devuelve
+200,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,inembargable; retención y compensación; I-123
 201,pendiente,,
 202,pendiente,,
 203,pendiente,,

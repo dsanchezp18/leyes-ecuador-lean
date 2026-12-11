@@ -448,27 +448,151 @@ Territorio.lean,208,constitucion-2008,17,sí,sí,1.0,240,240,sí,todos los gobie
 Territorio.lean,219,constitucion-2008,22,sí,sí,1.0,246,246,sí,las reformas al estatuto se realizarán con sujeción al proceso en él establecido y requerirán de dictamen favorable de l
 Territorio.lean,228,constitucion-2008,23,sí,sí,1.0,389,389,sí,asegurar que todas las instituciones públicas y privadas incorporen obligatoriamente y en forma transversal la gestión d
 Territorio.lean,235,constitucion-2008,40,sí,sí,1.0,390,390,sí,cuando sus capacidades para la gestión del riesgo sean insuficientes las instancias de mayor ámbito territorial y mayor 
-Trabajo.lean,9,constitucion-2008,9,sí,sí,1.0,33 46 326 327 328,33,sí,el trabajo es un derecho y un deber social
+Trabajo.lean,9,constitucion-2008,9,sí,sí,1.0,33 46 326 327 328 332,33,sí,el trabajo es un derecho y un deber social
 Trabajo.lean,18,constitucion-2008,19,sí,sí,1.0,46,46,sí,se prohíbe el trabajo de menores de quince años y se implementarán políticas de erradicación progresiva del trabajo infa
 Trabajo.lean,25,constitucion-2008,13,sí,sí,1.0,326,326,sí,los derechos laborales son irrenunciables e intangibles será nula toda estipulación en contrario
 Trabajo.lean,46,constitucion-2008,29,sí,sí,1.0,326,326,sí,en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contractuales en materia laboral estas se
 Trabajo.lean,90,constitucion-2008,10,sí,sí,1.0,328,328,sí,será inembargable salvo para el pago de pensiones por alimentos
 Trabajo.lean,96,constitucion-2008,22,sí,sí,1.0,328,328,sí,las personas trabajadoras del sector privado tienen derecho a participar de las utilidades líquidas de las empresas de a
 Trabajo.lean,96,constitucion-2008,16,sí,sí,1.0,328,328,sí,en las empresas en las cuales el estado tenga participación mayoritaria no habrá pago de utilidades
-Trabajo.lean,114,constitucion-2008,12,sí,sí,1.0,327,327,sí,la relación laboral entre personas trabajadoras y empleadoras será bilateral y directa
-Trabajo.lean,115,constitucion-2008,41,sí,sí,1.0,327,327,sí,se prohíbe toda forma de precarización como la intermediación laboral y la tercerización en las actividades propias y ha
+Trabajo.lean,105,constitucion-2008,25,sí,sí,1.0,332,332,sí,se prohíbe el despido de la mujer trabajadora asociado a su condición de gestación y maternidad así como la discriminaci
+Trabajo.lean,124,constitucion-2008,12,sí,sí,1.0,327,327,sí,la relación laboral entre personas trabajadoras y empleadoras será bilateral y directa
+Trabajo.lean,125,constitucion-2008,41,sí,sí,1.0,327,327,sí,se prohíbe toda forma de precarización como la intermediación laboral y la tercerización en las actividades propias y ha
+Aprendices.lean,29,codigo-trabajo,11,sí,sí,1.0,157 168,157,sí,por tiempo determinado el que no podrá exceder de un año
+Aprendices.lean,31,codigo-trabajo,31,sí,sí,1.0,157 168,157,sí,el contrato de aprendizaje de los adolescentes no durará más de dos años en el caso del trabajo artesanal y seis meses e
+Aprendices.lean,35,codigo-trabajo,25,sí,no,1.0,157 168,168,sí,tendrán una duración máxima de dos años en caso de trabajo artesanal y de seis meses en el trabajo industrial u otro tip
+Aprendices.lean,61,codigo-trabajo,19,sí,no,1.0,157 168,168,sí,no será inferior al ochenta por ciento de la que corresponda para el tipo de trabajo arte u oficio
+Aprendices.lean,75,codigo-trabajo,26,sí,no,1.0,168,168,sí,si al vencimiento del plazo de seis meses o dos años según el caso se mantuviere la relación laboral se convertirá en co
+Aprendices.lean,87,codigo-trabajo,21,sí,sí,1.0,47 136 159,159,sí,la jornada del aprendiz se sujetará a las disposiciones relativas al trabajo en general y al de menores en su caso
+Aprendices.lean,102,codigo-trabajo,32,sí,sí,1.0,161 164,164,sí,el aprendiz puede justificadamente separarse del trabajo 1 por incumplimiento por parte del empleador de las obligacione
+Aprendices.lean,116,codigo-trabajo,18,sí,sí,1.0,164,164,sí,en ambos casos el aprendiz tendrá derecho a que se le abone un mes de salario como indemnización
+Aprendices.lean,123,codigo-trabajo,46,sí,sí,1.0,165,165,sí,en toda empresa industrial manufacturera fabril o textil deberá admitirse por lo menos el cinco por ciento de aprendices
+Aprendices.lean,133,codigo-trabajo,14,sí,no,1.0,168,168,sí,no podrán exceder del diez por ciento del número de trabajadores de la empresa
+CausasTerminacion.lean,25,codigo-trabajo,9,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,174,sí,que con motivo del parto señala el artículo 153
+CausasTerminacion.lean,34,codigo-trabajo,6,sí,sí,1.0,169,169,sí,el contrato individual de trabajo termina
+CausasTerminacion.lean,37,codigo-trabajo,8,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,169,sí,por las causas legalmente previstas en el contrato
+CausasTerminacion.lean,39,codigo-trabajo,5,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,169,sí,por acuerdo de las partes
+CausasTerminacion.lean,41,codigo-trabajo,14,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,169,sí,por la conclusión de la obra período de labor o servicios objeto del contrato
+CausasTerminacion.lean,44,codigo-trabajo,26,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,169,sí,por muerte o incapacidad del empleador o extinción de la persona jurídica contratante si no hubiere representante legal 
+CausasTerminacion.lean,48,codigo-trabajo,12,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,169,sí,por muerte del trabajador o incapacidad permanente y total para el trabajo
+CausasTerminacion.lean,51,codigo-trabajo,10,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,169,sí,por caso fortuito o fuerza mayor que imposibiliten el trabajo
+CausasTerminacion.lean,54,codigo-trabajo,13,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,169,sí,por voluntad del empleador en los casos del artículo 172 de este código
+CausasTerminacion.lean,57,codigo-trabajo,11,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,169,sí,por voluntad del trabajador según el artículo 173 de este código
+CausasTerminacion.lean,60,codigo-trabajo,6,sí,no,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,169,sí,por desahucio presentado por el trabajador
+CausasTerminacion.lean,65,codigo-trabajo,14,sí,no,1.0,184 185,185,sí,en los casos en que la relación laboral termine por acuerdo entre las partes
+CausasTerminacion.lean,96,codigo-trabajo,54,sí,sí,1.0,170,170,sí,la terminación de la relación laboral operará sin necesidad de desahucio ni otra formalidad bastará que se produzca la c
+CausasTerminacion.lean,110,codigo-trabajo,21,sí,sí,1.0,171,171,sí,en el caso de que el trabajador opte por continuar con la relación laboral no habrá lugar al pago de indemnizaciones
+CausasTerminacion.lean,123,codigo-trabajo,13,sí,sí,1.0,172,172,sí,el empleador podrá dar por terminado el contrato de trabajo previo visto bueno
+CausasTerminacion.lean,128,codigo-trabajo,11,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,172,sí,por indisciplina o desobediencia graves a los reglamentos internos legalmente aprobados
+CausasTerminacion.lean,131,codigo-trabajo,10,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,172,sí,por falta de probidad o por conducta inmoral del trabajador
+CausasTerminacion.lean,134,codigo-trabajo,6,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,172,sí,por injurias graves irrogadas al empleador
+CausasTerminacion.lean,136,codigo-trabajo,5,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,172,sí,por ineptitud manifiesta del trabajador
+CausasTerminacion.lean,138,codigo-trabajo,14,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,172,sí,por denuncia injustificada contra el empleador respecto de sus obligaciones en el seguro social
+CausasTerminacion.lean,143,codigo-trabajo,8,sí,no,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,172,sí,por el cometimiento de violencia y acoso laboral
+CausasTerminacion.lean,147,codigo-trabajo,43,sí,sí,1.0,172,172,sí,por faltas repetidas e injustificadas de puntualidad o de asistencia al trabajo o por abandono de éste por un tiempo may
+CausasTerminacion.lean,161,codigo-trabajo,17,sí,sí,1.0,172,172,sí,si fuere justificada la denuncia quedará asegurada la estabilidad del trabajador por dos años en trabajos permanentes
+CausasTerminacion.lean,175,codigo-trabajo,14,sí,sí,1.0,173,173,sí,el trabajador podrá dar por terminado el contrato de trabajo y previo visto bueno
+CausasTerminacion.lean,178,codigo-trabajo,13,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,173,sí,por injurias graves inferidas por el empleador sus familiares o representantes al trabajador
+CausasTerminacion.lean,181,codigo-trabajo,17,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,173,sí,por disminución o por falta de pago o de puntualidad en el abono de la remuneración pactada
+CausasTerminacion.lean,184,codigo-trabajo,14,sí,sí,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,173,sí,por exigir el empleador que el trabajador ejecute una labor distinta de la convenida
+CausasTerminacion.lean,187,codigo-trabajo,9,sí,no,1.0,152 153 169 171 172 173 174 178 179 180 181 182 183 191,173,sí,en casos de sufrir de violencia y acoso laboral
+CausasTerminacion.lean,191,codigo-trabajo,26,sí,no,1.0,173 188 195,173,sí,en caso de que las injurias sean discriminatorias la indemnización será igual a la establecida en el segundo inciso del 
+CausasTerminacion.lean,193,codigo-trabajo,16,sí,no,1.0,173 188 195,173,sí,la indemnización será la establecida en el segundo inciso del artículo 195 3 de este código
+CausasTerminacion.lean,195,codigo-trabajo,9,sí,no,1.0,173 188 195,195,sí,además de la general que corresponda por despido intempestivo
+CausasTerminacion.lean,210,codigo-trabajo,43,sí,sí,1.0,185 187 188 191 195,191,sí,tendrá derecho a las indemnizaciones fijadas en los artículos 187 y 188 de este código y a las bonificaciones establecid
+CausasTerminacion.lean,264,codigo-trabajo,19,sí,sí,1.0,174,174,sí,por incapacidad temporal para el trabajo proveniente de enfermedad no profesional del trabajador mientras no exceda de u
+CausasTerminacion.lean,265,codigo-trabajo,38,sí,sí,1.0,174,174,sí,no comprende a las excepciones puntualizadas en el artículo 14 de este código ni al accidente que sufriera el trabajador
+CausasTerminacion.lean,274,codigo-trabajo,31,sí,no,1.0,174 175,175,sí,el empleador no podrá despedir intempestivamente al trabajador durante el tiempo que éste padeciere de enfermedad no pro
+CausasTerminacion.lean,287,codigo-trabajo,43,sí,sí,1.0,174,174,sí,si la ausencia se prolongare por un mes o más contado desde la fecha en que se haya obtenido su licencia militar o cesad
+CausasTerminacion.lean,296,codigo-trabajo,21,sí,sí,1.0,152 174,174,sí,por ausencia de la trabajadora fundada en el descanso que con motivo del parto señala el artículo 153 de este código
+CausasTerminacion.lean,314,codigo-trabajo,34,sí,sí,1.0,176 179,176,sí,el trabajador está obligado a regresar al trabajo dentro de los treinta días siguientes a la fecha en que recuperó su sa
+CausasTerminacion.lean,317,codigo-trabajo,17,sí,no,1.0,176 179,176,sí,ha estado prestando servicios no ocasionales a otro empleador durante el tiempo considerado de enfermedad no profesional
+CausasTerminacion.lean,324,codigo-trabajo,19,sí,sí,1.0,176 179,179,sí,estará obligado a pagarle la indemnización de seis meses de remuneración aparte de los demás derechos que le corresponda
+CausasTerminacion.lean,347,codigo-trabajo,44,sí,sí,1.0,177,177,sí,el trabajador que adoleciere de enfermedad no profesional deberá comunicar este particular por escrito al empleador y a 
+CausasTerminacion.lean,358,codigo-trabajo,54,sí,sí,1.0,172 182,182,sí,terminado un contrato de trabajo por cualquier causa el trabajador que hubiere tenido que trasladarse desde el lugar de 
 Contratos.lean,11,codigo-trabajo,70,sí,no,1.0,3 15,15,sí,en todo contrato de plazo indefinido cuando se celebre por primera vez podrá señalarse un tiempo de prueba de duración m
 Contratos.lean,11,codigo-trabajo,62,sí,no,1.0,3 15,15,sí,el empleador no podrá mantener simultáneamente trabajadores con período a prueba por un número que exceda al quince por 
+DespidoIneficaz.lean,15,codigo-trabajo,11,sí,no,1.0,187 195 332,195,sí,de conformidad a lo estipulado en la ley orgánica de discapacidades
+DespidoIneficaz.lean,40,codigo-trabajo,31,sí,no,1.0,152 153 187 195,195,sí,se considerará ineficaz el despido intempestivo de personas trabajadoras en estado de embarazo o asociado a su condición
+DespidoIneficaz.lean,44,codigo-trabajo,21,sí,no,1.0,152 153 187 195,187,sí,el despido intempestivo de la trabajadora o el trabajador miembro de la directiva de la organización de trabajadores ser
+DespidoIneficaz.lean,48,codigo-trabajo,23,sí,no,1.0,152 153 187 195,153,sí,la o el juzgador dispondrá el reintegro inmediato al trabajo de la mujer despedida en estado de embarazo o en periodo de
+DespidoIneficaz.lean,51,codigo-trabajo,28,sí,no,1.0,152 153 187 195,152,sí,si luego del uso de la licencia sin remuneración a la que se acoja el padre o la madre fuesen despedidos por este hecho 
+DespidoIneficaz.lean,82,codigo-trabajo,72,sí,sí,1.0,187,187,sí,esta garantía se extenderá durante el tiempo en que el dirigente ejerza sus funciones y un año más y protegerá por igual
+DespidoIneficaz.lean,108,codigo-trabajo,38,sí,no,1.0,195,195,sí,una vez producido el despido la persona trabajadora afectada deberá deducir su acción ante la jueza o el juez del trabaj
+DespidoIneficaz.lean,122,codigo-trabajo,37,sí,no,1.0,195,195,sí,declarada la ineficacia se entenderá que la relación laboral no se ha interrumpido por el hecho que la ha motivado y se 
+DespidoIneficaz.lean,128,codigo-trabajo,45,sí,no,1.0,188 195,195,sí,cuando la persona trabajadora despedida decida a pesar de la declaratoria de ineficacia del despido no continuar la rela
+DespidoIneficaz.lean,164,codigo-trabajo,57,sí,no,1.0,195,195,sí,en cualquier caso de despido por discriminación sea por afectar al trabajador debido a su condición de adulto mayor u or
+FondoReserva.lean,12,codigo-trabajo,9,sí,sí,1.0,196 201,196,sí,de acuerdo con lo dispuesto en el artículo 95
+FondoReserva.lean,26,codigo-trabajo,38,sí,sí,1.0,196,196,sí,todo trabajador que preste servicios por más de un año tiene derecho a que el empleador le abone una suma equivalente a 
+FondoReserva.lean,59,codigo-trabajo,50,sí,sí,1.0,197 198,197,sí,si el trabajador se separa o es separado antes de completar el primer año de servicio no tendrá derecho a este fondo de 
+FondoReserva.lean,64,codigo-trabajo,20,sí,sí,1.0,197 198,198,sí,el cambio de persona del empleador no interrumpe el tiempo para el cómputo de los años de servicio del trabajador
+FondoReserva.lean,93,codigo-trabajo,30,sí,sí,1.0,198,198,sí,el sucesor será solidariamente responsable con su antecesor por el pago del fondo de reserva a que éste estuvo obligado 
+FondoReserva.lean,103,codigo-trabajo,45,sí,sí,1.0,199,199,sí,el trabajador no podrá disponer del fondo de reserva sino en los casos expresamente determinados en este código toda tra
+FondoReserva.lean,131,codigo-trabajo,27,sí,sí,1.0,200,200,sí,el fondo de reserva no podrá ser embargado cedido o renunciado en todo o en parte ni se admitirá compensación ni limitac
+FondoReserva.lean,150,codigo-trabajo,31,sí,sí,1.0,200,200,sí,el empleador tendrá derecho a retener la suma equivalente a las indemnizaciones que le deba el trabajador por abandono d
+FondoReserva.lean,157,codigo-trabajo,27,sí,sí,1.0,200,200,sí,el fondo de reserva será compensable en la cuantía que fije el reglamento respectivo con los préstamos concedidos de con
+Indemnizaciones.lean,31,codigo-trabajo,29,sí,no,1.0,184,184,sí,dicha notificación se realizará con al menos quince días del cese definitivo de las labores dicho plazo puede reducirse 
+Indemnizaciones.lean,47,codigo-trabajo,33,sí,no,1.0,185,185,sí,el empleador en el plazo de quince días posteriores al aviso del desahucio procederá a liquidar el valor que representan
+Indemnizaciones.lean,65,codigo-trabajo,38,sí,sí,1.0,188,188,sí,si el trabajo fuere a destajo se fijará la remuneración mensual a base del promedio percibido por el trabajador en el añ
+Indemnizaciones.lean,86,codigo-trabajo,39,sí,sí,1.0,188 216,188,sí,en el caso del trabajador que hubiere cumplido veinte años y menos de veinticinco años de trabajo continuada o interrump
+Indemnizaciones.lean,101,codigo-trabajo,26,sí,sí,1.0,188 326,188,sí,las indemnizaciones por despido previstas en este artículo podrán ser mejoradas por mutuo acuerdo entre las partes mas n
+Indemnizaciones.lean,126,codigo-trabajo,23,sí,sí,1.0,188,188,sí,en las siguientes cuarenta y ocho horas deberá depositar el valor total que le corresponda percibir al trabajador desped
+Indemnizaciones.lean,142,codigo-trabajo,59,sí,sí,1.0,188,188,sí,si el empleador en la indicada comparecencia no se ratifica en el despido constante en el escrito pertinente alegando pa
+Indemnizaciones.lean,153,codigo-trabajo,35,sí,sí,1.0,190,190,sí,el trabajador que sin causa justificada y sin dejar reemplazo aceptado por el empleador abandonare intempestivamente el 
+Indemnizaciones.lean,179,codigo-trabajo,50,sí,sí,1.0,192,192,sí,si por orden del empleador un trabajador fuere cambiado de ocupación actual sin su consentimiento se tendrá esta orden c
+Indemnizaciones.lean,200,codigo-trabajo,29,sí,sí,1.0,193,193,sí,los empleadores que fueren a liquidar definitivamente sus negocios darán aviso a los trabajadores con anticipación de un
+Indemnizaciones.lean,207,codigo-trabajo,21,sí,sí,1.0,193,193,sí,deberá pagar a los trabajadores cesantes la bonificación e indemnización previstas en los artículos 185 y 188 de este có
+Indemnizaciones.lean,215,codigo-trabajo,41,sí,sí,1.0,193,193,sí,si el empleador reabriere la misma empresa o negocio dentro del plazo de un año sea directamente o por interpuesta perso
+Indemnizaciones.lean,224,codigo-trabajo,34,sí,sí,1.0,194,194,sí,si el empleador no cumpliere el contrato o lo interrumpiere pagará al trabajador el valor de la parte ejecutada con más 
+Indemnizaciones.lean,239,codigo-trabajo,40,sí,sí,1.0,195,195,sí,podrá ser compelido por la respectiva autoridad del trabajo a llevarla a cabo o a indemnizar al empleador mediante la re
 Jornada.lean,13,codigo-trabajo,26,sí,sí,1.0,47,47,sí,la jornada máxima de trabajo será de ocho horas diarias de manera que no exceda de cuarenta horas semanales salvo dispos
 Jornada.lean,20,codigo-trabajo,17,sí,sí,1.0,55,55,sí,las horas suplementarias no podrán exceder de cuatro en un día ni de doce en la semana
 Jornada.lean,37,codigo-trabajo,7,sí,sí,1.0,47 55,55,sí,durante el día o hasta las 24h00
 Jornada.lean,39,codigo-trabajo,6,sí,sí,1.0,47 55,55,sí,entre las 24h00 y las 06h00
 Jornada.lean,49,codigo-trabajo,20,sí,sí,1.0,55,55,sí,el trabajo que se ejecutare el sábado o el domingo deberá ser pagado con el ciento por ciento de recargo
 Jornada.lean,54,codigo-trabajo,10,sí,sí,1.0,47 55,55,sí,la remuneración que corresponda a la hora de trabajo diurno
+Maternidad.lean,14,codigo-trabajo,8,sí,no,1.0,152 153 154,152,sí,por el tiempo que acuerde con su empleador
+Maternidad.lean,26,codigo-trabajo,35,sí,no,1.0,152,152,sí,toda mujer trabajadora tiene derecho a una licencia con remuneración de doce 12 semanas por el nacimiento de su hija o h
+Maternidad.lean,46,codigo-trabajo,41,sí,no,1.0,152,152,sí,el padre tiene derecho a licencia con remuneración por quince días por el nacimiento de su hija o hijo cuando el nacimie
+Maternidad.lean,51,codigo-trabajo,30,sí,no,1.0,152,152,sí,en los casos de que la hija o hijo haya nacido prematuro o en condiciones de cuidado especial se prolongará la licencia 
+Maternidad.lean,55,codigo-trabajo,34,sí,no,1.0,152,152,sí,cuando la hija o hijo haya nacido con una enfermedad degenerativa terminal o irreversible o con un grado de discapacidad
+Maternidad.lean,85,codigo-trabajo,50,sí,no,1.0,152,152,sí,en caso de fallecimiento de la madre durante el parto o mientras goza de la licencia por maternidad el padre podrá hacer
+Maternidad.lean,118,codigo-trabajo,32,sí,no,1.0,152,152,sí,tendrá derecho a una licencia opcional y voluntaria sin remuneración hasta por quince 15 meses adicionales después del g
+Maternidad.lean,125,codigo-trabajo,27,sí,no,1.0,152,152,sí,el período en que los trabajadores hagan uso de la licencia o permiso conforme a lo establecido en el presente artículo 
+Maternidad.lean,137,codigo-trabajo,33,sí,no,1.0,152,152,sí,el padre o la madre podrán solicitar dentro de los tres 3 días posteriores a la terminación de la licencia o permiso de 
+Maternidad.lean,143,codigo-trabajo,17,sí,no,1.0,152,152,sí,serán entregados el día sesenta y uno 61 contados a partir de la presentación de la solicitud
+Maternidad.lean,158,codigo-trabajo,36,sí,no,1.0,152,152,sí,los padres adoptivos tendrán derecho a una licencia por adopción por treinta 30 días a partir del egresamiento de la ent
+Maternidad.lean,166,codigo-trabajo,39,sí,no,1.0,152,152,sí,la trabajadora y el trabajador tendrán derecho a veinte y cinco días de licencia con remuneración para atender los casos
+Maternidad.lean,184,codigo-trabajo,17,sí,sí,1.0,152 153,153,sí,el empleador no podrá reemplazarla definitivamente dentro del período de doce semanas que fija el artículo anterior
+Maternidad.lean,193,codigo-trabajo,38,sí,sí,1.0,153,153,sí,durante este lapso la mujer tendrá derecho a percibir la remuneración completa salvo el caso de lo dispuesto en la ley d
+Maternidad.lean,227,codigo-trabajo,50,sí,sí,1.0,154,154,sí,en caso de que una mujer permanezca ausente de su trabajo hasta por un año a consecuencia de enfermedad que según el cer
+Maternidad.lean,235,codigo-trabajo,33,sí,sí,1.0,154,154,sí,no se pagará la remuneración por el tiempo que exceda de las doce semanas fijadas en el artículo precedente sin perjuici
+Maternidad.lean,263,codigo-trabajo,39,sí,sí,1.0,155,155,sí,en las empresas permanentes de trabajo que cuenten con cincuenta o más trabajadores el empleador establecerá anexo o pró
+Maternidad.lean,277,codigo-trabajo,33,sí,no,1.0,155,155,sí,durante los quince 15 meses a partir de que haya concluido su licencia por maternidad la jornada de la madre lactante du
 Menores.lean,17,codigo-trabajo,35,sí,no,1.0,134,134,sí,prohíbese toda clase de trabajo por cuenta ajena a los niños niñas y adolescentes menores de quince años el empleador qu
 Menores.lean,40,codigo-trabajo,22,sí,no,1.0,136,136,sí,el trabajo de los adolescentes que han cumplido quince años no podrá exceder de seis horas diarias y de treinta horas se
 Principios.lean,33,codigo-trabajo,15,sí,sí,1.0,4,4,sí,irrenunciabilidad de derechos los derechos del trabajador son irrenunciables será nula toda estipulación en contrario
 Principios.lean,46,codigo-trabajo,36,sí,sí,1.0,7 326,7,sí,aplicación favorable al trabajador en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contra
+ProteccionMenores.lean,26,codigo-trabajo,30,sí,no,1.0,134,134,sí,será sancionado con el máximo de la multa prevista en el artículo 95 del código de la niñez y adolescencia y con la clau
+ProteccionMenores.lean,41,codigo-trabajo,41,sí,no,1.0,135 136,135,sí,mayores de quince años y menores de dieciocho años de edad que no hubieren terminado su instrucción básica están en la o
+ProteccionMenores.lean,65,codigo-trabajo,11,sí,sí,1.0,49 137,137,sí,prohíbese el trabajo nocturno de menores de dieciocho años de edad
+ProteccionMenores.lean,91,codigo-trabajo,18,sí,no,1.0,138,138,sí,industrias o tareas que sean consideradas como peligrosas e insalubres las que serán puntualizadas en un reglamento espe
+ProteccionMenores.lean,136,codigo-trabajo,22,sí,no,1.0,138,138,sí,se prohíbe ocupar a mujeres y varones menores de dieciocho años en industrias o tareas que sean consideradas como peligr
+ProteccionMenores.lean,169,codigo-trabajo,31,sí,no,1.0,139,139,sí,varones hasta 16 años 35 mujeres hasta 18 años 20 varones de 15 a 18 años 25 mujeres de 15 a 18 años 20 mujeres de 21 añ
+ProteccionMenores.lean,166,codigo-trabajo,19,sí,sí,1.0,139,139,sí,en el transporte manual de carga en que se empleen mujeres y menores se observarán los límites máximos siguientes
+ProteccionMenores.lean,218,codigo-trabajo,47,sí,no,1.0,138 141,141,sí,todas las empresas que empleen trabajadores mayores de dieciocho años y menores de veintiún años en trabajos subterráneo
+ProteccionMenores.lean,243,codigo-trabajo,31,sí,sí,1.0,142,142,sí,la periodicidad de los reconocimientos a que se refiere el artículo anterior será anual salvo en los casos en que reglam
+ProteccionMenores.lean,272,codigo-trabajo,38,sí,no,1.0,141 144,144,sí,los empleadores tendrán a disposición de la inspección del trabajo un registro de las personas mayores de dieciocho años
+ProteccionMenores.lean,281,codigo-trabajo,21,sí,no,1.0,147,147,sí,todo establecimiento que ocupe a adolescentes que han cumplido quince años y menores de dieciocho años deberá llevar un 
+ProteccionMenores.lean,289,codigo-trabajo,60,sí,no,1.0,147,147,sí,el nombre del empleador y del trabajador adolescente la edad que deberá justificarse con la partida de nacimiento o cédu
+ProteccionMenores.lean,321,codigo-trabajo,15,sí,sí,1.0,149,149,sí,se presumirá de derecho que el accidente o enfermedad se debe a culpa del empleador
+ProteccionMenores.lean,323,codigo-trabajo,11,sí,sí,1.0,149,149,sí,han sido ocasionados por un trabajo de los prohibidos para ellos
+ProteccionMenores.lean,324,codigo-trabajo,14,sí,sí,1.0,149,149,sí,se han producido en condiciones que signifiquen infracción de las disposiciones de este capítulo
+ProteccionMenores.lean,329,codigo-trabajo,24,sí,sí,1.0,149,149,sí,la indemnización por riesgos del trabajo con relación a tales personas no podrá ser menor del doble de la que correspond
+ProteccionMenores.lean,365,codigo-trabajo,17,sí,sí,1.0,136 150,150,sí,prohíbese a los adolescentes el trabajo en los días sábados domingos y en los de descanso obligatorio
+ProteccionMenores.lean,399,codigo-trabajo,8,sí,no,1.0,156,156,sí,pena que se doblará en caso de reincidencia
+ProteccionMenores.lean,411,codigo-trabajo,34,sí,no,1.0,156,156,sí,tales exámenes médicos se practicarán al menos una vez al año o cuando el menor o sus padres lo solicitaren serán gratui
+ProteccionMenores.lean,425,codigo-trabajo,28,sí,no,1.0,156,156,sí,previo a la incorporación de adolescentes mayores de quince años a las actividades permitidas por la legislación ecuator
 Remuneraciones.lean,19,codigo-trabajo,19,sí,sí,1.0,97,97,sí,el empleador o empresa reconocerá en beneficio de sus trabajadores el quince por ciento 15 de las utilidades líquidas
 Remuneraciones.lean,24,codigo-trabajo,19,sí,sí,1.0,97 111 113,97,sí,se dividirá para los trabajadores de la empresa sin consideración a las remuneraciones recibidas por cada uno de ellos
 Remuneraciones.lean,29,codigo-trabajo,6,sí,sí,1.0,97 111 113,97,sí,en proporción a sus cargas familiares

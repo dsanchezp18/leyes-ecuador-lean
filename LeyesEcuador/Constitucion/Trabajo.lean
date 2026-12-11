@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Trabajo en la Constitución (Arts. 33, 46.2, 326, 327 y 328)
+# Trabajo en la Constitución (Arts. 33, 46.2, 326, 327, 328 y 332)
 
 Autor: Daniel Sánchez
 
@@ -99,6 +99,16 @@ acuerdo con la ley. [...] En las empresas en las cuales el Estado tenga
 participación mayoritaria, no habrá pago de utilidades." -/
 def derechoUtilidades (sectorPrivado estadoMayoritario : Bool) : Bool :=
   sectorPrivado && !estadoMayoritario
+
+/-! ## Art. 332: despido por gestación o maternidad -/
+
+/-- Art. 332, inciso segundo: "Se prohíbe el despido de la mujer trabajadora
+asociado a su condición de gestación y maternidad, así como la discriminación
+vinculada con los roles reproductivos." El modelo lee "gestación y
+maternidad" como cualquiera de las dos: el despido asociado a la gestación o
+a la maternidad queda prohibido (I-115). -/
+def despidoPorGestacionOMaternidadProhibido (asociadoALaGestacionOMaternidad : Bool) : Bool :=
+  asociadoALaGestacionOMaternidad
 
 /-! ## Art. 327: relación laboral directa -/
 
