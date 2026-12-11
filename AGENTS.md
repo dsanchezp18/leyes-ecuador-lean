@@ -4,10 +4,17 @@ Guía para agentes que trabajan en este repositorio (Lean 4, sin Mathlib).
 
 ## Alcance
 
-- Solo la Constitución de 2008 (`LeyesEcuador/Constitucion/`). No ampliar Código del Trabajo,
-  COIP, COGEP ni COOTAD.
-- Cada artículo del 1 al 444 tiene una fila en `data/cobertura-constitucion.csv` con estado
-  `formalizado`, `sin_regla` o `pendiente`. Es la fuente de verdad del avance.
+- Montecristi.lean empieza por la Constitución y sigue con el resto de leyes. Hoy se trabaja en dos
+  normas: la Constitución de 2008 (`LeyesEcuador/Constitucion/`) y el Código del Trabajo
+  (`LeyesEcuador/CodigoTrabajo/`). No ampliar COIP, COGEP ni COOTAD sin que el titular lo pida.
+- Cada artículo tiene una fila en su ledger, que es la fuente de verdad del avance:
+  - Constitución: `data/cobertura-constitucion.csv`, artículos 1 a 444, estado `formalizado`,
+    `sin_regla` o `pendiente`.
+  - Código del Trabajo: `data/cobertura-codigo-trabajo.csv`, un artículo por fila según el texto
+    vigente de Lexis (incluye los numerados con punto, como 47.1, y los innumerados como
+    `innumerado-tras-X-n`), estado `formalizado`, `sin_regla`, `derogado` o `pendiente`.
+- Un artículo del Código del Trabajo que repite una regla de la Constitución se prueba igual a ella
+  (ver Art. 4 contra Art. 326.2 en `Principios.lean`), no se redefine.
 
 ## Antes de escribir código
 
@@ -16,13 +23,15 @@ existentes (`Asamblea.lean`, `FuncionJudicial.lean`). Copiar su patrón.
 
 ## Flujo por lote
 
-1. Leer el texto vigente de Lexis (`data/raw/comparacion/constitucion-lexis-2024.pdf`, con
-   `pdftotext -enc UTF-8`) y quitar el pie de página. Las notas de Lexis ("Nota:",
+1. Leer el texto vigente de Lexis (`data/raw/comparacion/constitucion-lexis-2024.pdf` o
+   `codigo-trabajo-lexis-2026.pdf`, con `pdftotext -enc UTF-8`), quitar el pie de página y los saltos
+   de página (`\f`). Las notas de Lexis ("Nota:",
    "CONCORDANCIAS:", "JURISPRUDENCIA:") no son ley. El texto original está en
-   `data/texto/constitucion-2008.txt`.
+   `data/texto/constitucion-2008.txt` y `data/texto/codigo-trabajo.txt` (codificación de 2005).
 2. Si Lexis marca una reforma, agregar la edición a `data/ediciones.csv`, correr
    `python scripts/descargar_registro_oficial.py` y confirmar la cita en esa edición.
-3. Escribir o extender un módulo en `LeyesEcuador/Constitucion/` y registrarlo en `LeyesEcuador.lean`.
+3. Escribir o extender un módulo en `LeyesEcuador/Constitucion/` o `LeyesEcuador/CodigoTrabajo/` y
+   registrarlo en `LeyesEcuador.lean`.
 4. Verificar:
    - `lake build` (debe pasar)
    - `python scripts/comparar_citas.py` (todas las citas en el texto vigente, 0 fuera de su artículo)
