@@ -28,7 +28,7 @@ Cada artículo formalizado se escribe en tres partes:
 
 Formalizar obliga a resolver lo que el texto deja abierto. Cada decisión de
 ese tipo está numerada en `docs/interpretaciones.md` y citada en el código.
-Varias quedan marcadas como abiertas para revisión jurídica.
+Cada una dice su fundamento; no son criterios de ningún tribunal.
 
 ## Compilar
 

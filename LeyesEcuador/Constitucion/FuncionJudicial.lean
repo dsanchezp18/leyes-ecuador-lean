@@ -210,9 +210,9 @@ example : mayoriaSimple 2 2 = false := by decide
 
 /-- Art. 184, numeral 2: el precedente se funda "en los fallos de triple
 reiteración". Art. 185: las salas remiten al pleno cuando "reiteren por tres
-ocasiones la misma opinión sobre un mismo punto". Con dos reiteraciones no hay
-remisión (I-38). -/
-def remitePleno (reiteraciones : Nat) : Bool := 3 ≤ reiteraciones
+ocasiones la misma opinión sobre un mismo punto". Se cuentan las sentencias:
+con la tercera que repite la opinión se remite al pleno (I-38). -/
+def remitePleno (sentenciasIguales : Nat) : Bool := 3 ≤ sentenciasIguales
 
 example : remitePleno 2 = false := by decide
 example : remitePleno 3 = true := by decide

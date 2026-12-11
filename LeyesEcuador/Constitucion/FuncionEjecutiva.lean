@@ -102,16 +102,15 @@ example : sucesorVacanteDoble 366 = .eleccion := by decide
 /-- Art. 149: quien ejerza la Vicepresidencia "cumplirá los mismos requisitos,
 estará sujeto a las mismas inhabilidades y prohibiciones establecidas para la
 Presidenta o Presidente de la República, y desempeñará sus funciones por igual
-período". -/
-def cumpleArt149 (c : Candidatura) : Bool := cumpleArt142 c
+período". Las prohibiciones incluyen el límite de reelección del Art. 144
+(I-30); aquí `vecesElecto` cuenta las veces que la persona fue elegida para la
+Vicepresidencia. -/
+def cumpleArt149 (c : Candidatura) : Bool := admisible c
 
-/-- Art. 149 no repite el límite de reelección del Art. 144 (I-30): una persona
-que ya fue elegida dos veces cumple los requisitos de la Vicepresidencia, pero
-no puede ser candidata a la Presidencia. -/
-theorem vicepresidencia_sin_limite_de_reeleccion (c : Candidatura)
-    (h : 2 ≤ c.vecesElecto) (hc : cumpleArt142 c = true) :
-    cumpleArt149 c = true ∧ admisible c = false :=
-  ⟨by simp [cumpleArt149, hc], sin_tercer_periodo c h⟩
+/-- Nadie puede ser elegido una tercera vez para la Vicepresidencia. -/
+theorem vicepresidencia_sin_tercer_periodo (c : Candidatura) (h : 2 ≤ c.vecesElecto) :
+    cumpleArt149 c = false :=
+  sin_tercer_periodo c h
 
 /-! ## Arts. 151 a 153: ministras y ministros de Estado -/
 

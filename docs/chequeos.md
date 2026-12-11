@@ -218,6 +218,11 @@ atribuciones con el mismo criterio que las competencias (261–264 y 267).
 Al vaciar la lista de pendientes se agregaron I-48 a I-57 (Arts. 369, 371,
 372, 373, 318, 411, 398, 35, 47, 101, 108 y 327), también abiertas.
 
+El 10 de diciembre de 2026 se decidieron las I-03 a I-60 a pedido del titular.
+Tres decisiones cambiaron el modelo: el límite de reelección alcanza a la
+Vicepresidencia (I-30), la vía disciplinaria no desplaza a la penal (I-36) y
+la remisión al pleno se cuenta por sentencias (I-38).
+
 **Corrección del divisor de artículos.** `comparar_citas.py` partía el texto
 vigente de la Constitución aceptando cualquier "Art. N.-" dentro de un salto de
 cinco. Las notas de jurisprudencia de Lexis ("Art. 148", "Art. 315") adelantaban

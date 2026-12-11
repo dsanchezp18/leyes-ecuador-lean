@@ -23,20 +23,27 @@ inductive Jurisdiccion where
 juzgados por los órganos de la Función Judicial; en el caso de delitos cometidos
 dentro de su misión específica, serán juzgados por salas especializadas en
 materia militar y policial". Las infracciones disciplinarias las juzgan "los
-órganos competentes establecidos en la ley". Si un hecho es a la vez
-infracción disciplinaria y delito, el modelo da prioridad a la disciplinaria
-(I-36). -/
-def jurisdiccionPara (infraccionDisciplinaria delitoEnMision : Bool) : Jurisdiccion :=
-  if infraccionDisciplinaria then .disciplinaria
-  else if delitoEnMision then .militarPolicial
-  else .ordinaria
+órganos competentes establecidos en la ley". -/
+def jurisdiccionPenal (delitoEnMision : Bool) : Jurisdiccion :=
+  if delitoEnMision then .militarPolicial else .ordinaria
+
+/-- Un mismo hecho puede ser a la vez infracción disciplinaria y delito: cada
+vía sigue ante su órgano y ninguna desplaza a la otra (I-36). -/
+def jurisdiccionesPara (infraccionDisciplinaria delito delitoEnMision : Bool) :
+    List Jurisdiccion :=
+  (if infraccionDisciplinaria then [.disciplinaria] else [])
+    ++ (if delito then [jurisdiccionPenal delitoEnMision] else [])
 
 /-- Un delito cometido en la misión específica no va a la justicia ordinaria. -/
-theorem delito_en_mision_no_es_ordinario (disciplinaria : Bool) (h : disciplinaria = false) :
-    jurisdiccionPara disciplinaria true = .militarPolicial := by
-  simp [jurisdiccionPara, h]
+theorem delito_en_mision_no_es_ordinario : jurisdiccionPenal true = .militarPolicial := rfl
 
-example : jurisdiccionPara false false = .ordinaria := by decide
+/-- La falta disciplinaria no le quita el delito a la justicia penal. -/
+theorem disciplina_no_desplaza_al_juez (d m : Bool) :
+    jurisdiccionPenal m ∈ jurisdiccionesPara d true m := by
+  cases d <;> simp [jurisdiccionesPara]
+
+example : jurisdiccionesPara true true true = [.disciplinaria, .militarPolicial] := by decide
+example : jurisdiccionesPara false true false = [.ordinaria] := by decide
 
 /-- Art. 162: "Las Fuerzas Armadas sólo podrán participar en actividades
 económicas relacionadas con la defensa nacional". -/

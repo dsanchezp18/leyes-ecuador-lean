@@ -240,6 +240,10 @@
   .modulos summary .nombre { font-weight: 600; }
   .modulos summary .archivo { color: var(--muted); font-size: 0.82rem; }
   .modulos summary .conteo { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+  @media (max-width: 700px) {
+    .modulos summary { grid-template-columns: 1fr; gap: 2px; }
+    .modulos summary .conteo { white-space: normal; }
+  }
   .teoremas { padding: 0 16px 14px; }
   .teorema { border-top: 1px solid var(--line); padding: 10px 0; }
   .teorema .mono { font-weight: 600; font-size: 0.88rem; }
@@ -277,6 +281,7 @@
     .commits li { grid-template-columns: 1fr; gap: 2px; }
   }
 </style>
+<script data-goatcounter="https://dsanchezp18.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 
@@ -478,7 +483,7 @@
 <section id="interpretaciones">
   <div class="ancho">
     <h2>Interpretaciones</h2>
-    <p class="intro">Cada vez que el texto deja algo abierto, el proyecto registra la lectura que eligió. Son decisiones del proyecto, no criterios de ningún tribunal. {{abiertas}} de {{interpretaciones}} siguen abiertas a revisión de alguien con práctica en la materia.</p>
+    <p class="intro">Cada vez que el texto deja algo abierto, el proyecto registra la lectura que eligió. Son decisiones del proyecto, no criterios de ningún tribunal, y cada una dice su fundamento. Las marcadas "Fuera del modelo" dependen de una ley o del juicio de una autoridad.</p>
     <div class="filtros" id="filtros"></div>
     <div class="tabla">
       <table>
@@ -506,7 +511,7 @@
 <footer>
   <div class="ancho">
     <svg aria-hidden="true"><use href="#condor"/></svg>
-    <div>Racionalizando la ley ecuatoriana, un proyecto de Daniel Sánchez Pazmiño. Código abierto en <a href="https://github.com/dsanchezp18/leyes-ecuador-lean">github.com/dsanchezp18/leyes-ecuador-lean</a>. No es asesoría legal: las interpretaciones abiertas no tienen respaldo de ningún tribunal.</div>
+    <div>Racionalizando la ley ecuatoriana, un proyecto de Daniel Sánchez Pazmiño. Código abierto en <a href="https://github.com/dsanchezp18/leyes-ecuador-lean">github.com/dsanchezp18/leyes-ecuador-lean</a>. No es asesoría legal: las interpretaciones del proyecto no tienen respaldo de ningún tribunal.</div>
   </div>
 </footer>
 
