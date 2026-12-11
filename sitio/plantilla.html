@@ -6,7 +6,7 @@
 <title>Montecristi.lean · La Constitución de 2008, verificada en Lean 4</title>
 <meta name="description" content="La Constitución del Ecuador de 2008, y después el resto de la legislación, escrita como código que Lean 4 comprueba: reglas, teoremas, interpretaciones y el avance commit por commit.">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='96' fill='%23e2b341'/%3E%3Ccircle cx='100' cy='100' r='88' fill='none' stroke='%23161b24' stroke-opacity='0.18' stroke-width='2'/%3E%3Cg fill='none' stroke='%23161b24' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M46 64L30 124M46 64L62 124'/%3E%3Cpath d='M154 64L138 124M154 64L170 124'/%3E%3C/g%3E%3Cg fill='%23161b24'%3E%3Cpath d='M26 124H66Q64 142 46 142Q28 142 26 124Z'/%3E%3Cpath d='M134 124H174Q172 142 154 142Q136 142 134 124Z'/%3E%3Crect x='96' y='80' width='8' height='74' rx='2'/%3E%3Cpath d='M70 168H130L122 156H78Z'/%3E%3C/g%3E%3Cg transform='translate%2815 -12%29 scale%280.85%29'%3E%3Cg fill='%23161b24'%3E%3Cpath d='M100 88C86 74 62 64 34 66L22 60L30 70L18 68L28 77L17 79L30 84L22 90L36 90C54 98 78 104 100 110Z'/%3E%3Cpath d='M100 88C114 74 138 64 166 66L178 60L170 70L182 68L172 77L183 79L170 84L178 90L164 90C146 98 122 104 100 110Z'/%3E%3Cellipse cx='100' cy='104' rx='11' ry='17'/%3E%3Ccircle cx='100' cy='77' r='10'/%3E%3Cpath d='M104 82Q114 83 113 93Q107 89 100 89Z'/%3E%3C/g%3E%3Cg fill='%23ffffff'%3E%3Cpath d='M97 93C80 83 60 77 40 76C58 83 80 90 97 100Z' opacity='0.9'/%3E%3Cpath d='M103 93C120 83 140 77 160 76C142 83 120 90 103 100Z' opacity='0.9'/%3E%3Cellipse cx='100' cy='89' rx='11' ry='5.5'/%3E%3Crect x='88.5' y='71.5' width='23' height='6.5' rx='2'/%3E%3Cpath d='M90 73L78 68L80 76Z'/%3E%3Cpath d='M90 77L79 83L84 75Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='96' fill='%23e2b341'/%3E%3Ccircle cx='100' cy='100' r='88' fill='none' stroke='%23161b24' stroke-opacity='0.18' stroke-width='2'/%3E%3Cg fill='%23161b24'%3E%3Cpath d='M100 70C84 56 66 38 40 34L50 44L34 42L46 52L32 54L48 60L38 66C60 70 80 80 96 94Z'/%3E%3Cpath d='M100 70C116 56 134 38 160 34L150 44L166 42L154 52L168 54L152 60L162 66C140 70 120 80 104 94Z'/%3E%3Cellipse cx='100' cy='86' rx='13' ry='20'/%3E%3Cpath d='M90 102L100 116L110 102Z'/%3E%3Crect x='56' y='118' width='88' height='6' rx='3'/%3E%3Crect x='97' y='108' width='6' height='12'/%3E%3C/g%3E%3Cg stroke='%23161b24' stroke-width='2' fill='none'%3E%3Cpath d='M62 122L50 152M62 122L74 152M138 122L126 152M138 122L150 152'/%3E%3C/g%3E%3Cg fill='%23161b24'%3E%3Cpath d='M46 152H78Q76 166 62 166Q48 166 46 152Z'/%3E%3Cpath d='M122 152H154Q152 166 138 166Q124 166 122 152Z'/%3E%3C/g%3E%3Cpath d='M58 50C72 56 86 66 96 78C84 70 70 62 58 50Z M142 50C128 56 114 66 104 78C116 70 130 62 142 50Z' fill='%23ffffff' opacity='.85'/%3E%3Cellipse cx='100' cy='63' rx='13' ry='5' fill='%23ffffff'/%3E%3Cg transform='translate%2899 50%29 scale%281.02%29'%3E%3Cpath d='M-9 10C-11 -1 -7 -11 2 -12C10 -12 14 -6 14 0L21 4Q23 9 18 12L13 9C11 11 5 12 -9 10Z' fill='%23161b24'/%3E%3Crect x='-10.5' y='-6.5' width='23' height='6' rx='2' fill='%23ffffff'/%3E%3Cpath d='M-9.5 -5.5L-19 -10L-17 -2.5Z M-9.5 -1.5L-18 3.5L-14 -3Z' fill='%23ffffff'/%3E%3C/g%3E%3C/svg%3E">
 <script>
   // El tema guardado (o el del sistema) se aplica antes de pintar la página.
   (function () {
@@ -117,6 +117,7 @@
   .portada .ancho { position: relative; z-index: 1; display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; }
   .portada h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); margin: 10px 0 16px; letter-spacing: -0.01em; }
   .portada .bajada { font-size: 1.18rem; color: var(--muted); max-width: 38rem; margin: 0; }
+  .portada .nombre { margin-bottom: 1rem; }
   .portada .lema { font-size: 1.35rem; font-weight: 600; margin: -0.4rem 0 1rem; }
   .botones { display: flex; gap: 12px; margin-top: 26px; flex-wrap: wrap; }
   .boton {
@@ -292,32 +293,27 @@
     <symbol id="condor" viewBox="0 0 200 200">
       <circle cx="100" cy="100" r="96" fill="#e2b341"/>
       <circle cx="100" cy="100" r="88" fill="none" stroke="#161b24" stroke-opacity="0.18" stroke-width="2"/>
-      <g fill="none" stroke="#161b24" stroke-width="2.2" stroke-linecap="round">
-        <path d="M46 64L30 124M46 64L62 124"/>
-        <path d="M154 64L138 124M154 64L170 124"/>
+      <g fill="#161b24">
+      <path d="M100 70C84 56 66 38 40 34L50 44L34 42L46 52L32 54L48 60L38 66C60 70 80 80 96 94Z"/>
+      <path d="M100 70C116 56 134 38 160 34L150 44L166 42L154 52L168 54L152 60L162 66C140 70 120 80 104 94Z"/>
+      <ellipse cx="100" cy="86" rx="13" ry="20"/>
+      <path d="M90 102L100 116L110 102Z"/>
+      <rect x="56" y="118" width="88" height="6" rx="3"/>
+      <rect x="97" y="108" width="6" height="12"/>
+      </g>
+      <g stroke="#161b24" stroke-width="2" fill="none">
+      <path d="M62 122L50 152M62 122L74 152M138 122L126 152M138 122L150 152"/>
       </g>
       <g fill="#161b24">
-        <path d="M26 124H66Q64 142 46 142Q28 142 26 124Z"/>
-        <path d="M134 124H174Q172 142 154 142Q136 142 134 124Z"/>
-        <rect x="96" y="80" width="8" height="74" rx="2"/>
-        <path d="M70 168H130L122 156H78Z"/>
+      <path d="M46 152H78Q76 166 62 166Q48 166 46 152Z"/>
+      <path d="M122 152H154Q152 166 138 166Q124 166 122 152Z"/>
       </g>
-      <g transform="translate(15 -12) scale(0.85)">
-        <g fill="#161b24">
-          <path d="M100 88C86 74 62 64 34 66L22 60L30 70L18 68L28 77L17 79L30 84L22 90L36 90C54 98 78 104 100 110Z"/>
-          <path d="M100 88C114 74 138 64 166 66L178 60L170 70L182 68L172 77L183 79L170 84L178 90L164 90C146 98 122 104 100 110Z"/>
-          <ellipse cx="100" cy="104" rx="11" ry="17"/>
-          <circle cx="100" cy="77" r="10"/>
-          <path d="M104 82Q114 83 113 93Q107 89 100 89Z"/>
-        </g>
-        <g fill="#ffffff">
-          <path d="M97 93C80 83 60 77 40 76C58 83 80 90 97 100Z" opacity="0.9"/>
-          <path d="M103 93C120 83 140 77 160 76C142 83 120 90 103 100Z" opacity="0.9"/>
-          <ellipse cx="100" cy="89" rx="11" ry="5.5"/>
-          <rect x="88.5" y="71.5" width="23" height="6.5" rx="2"/>
-          <path d="M90 73L78 68L80 76Z"/>
-          <path d="M90 77L79 83L84 75Z"/>
-        </g>
+      <path d="M58 50C72 56 86 66 96 78C84 70 70 62 58 50Z M142 50C128 56 114 66 104 78C116 70 130 62 142 50Z" fill="#ffffff" opacity=".85"/>
+      <ellipse cx="100" cy="63" rx="13" ry="5" fill="#ffffff"/>
+      <g transform="translate(99 50) scale(1.02)">
+      <path d="M-9 10C-11 -1 -7 -11 2 -12C10 -12 14 -6 14 0L21 4Q23 9 18 12L13 9C11 11 5 12 -9 10Z" fill="#161b24"/>
+      <rect x="-10.5" y="-6.5" width="23" height="6" rx="2" fill="#ffffff"/>
+      <path d="M-9.5 -5.5L-19 -10L-17 -2.5Z M-9.5 -1.5L-18 3.5L-14 -3Z" fill="#ffffff"/>
       </g>
     </symbol>
   </defs>
@@ -349,6 +345,7 @@
     <div>
       <h1>Montecristi.lean</h1>
       <p class="lema">La Constitución de 2008, verificada en Lean 4.</p>
+      <p class="bajada nombre">La Constitución se redactó en Montecristi y es la base de todo el ordenamiento: cada ley se mide contra ella. Por eso el proyecto empieza aquí y lleva su nombre. Después vienen las demás leyes del Ecuador.</p>
       <p class="bajada">Traducimos las reglas de la Constitución de 2008 a un lenguaje en el que una computadora comprueba cada paso, para ver con precisión qué dice la ley, qué garantiza y dónde deja huecos.</p>
       <div class="tres">
         <div><h2 class="serif">Por qué</h2><p>La ley está escrita en español, y el español deja huecos: una edad que cae en dos numerales, una mayoría que no dice sobre qué votos se cuenta, un plazo sin día de inicio. Leyendo no siempre se notan.</p></div>
@@ -360,7 +357,7 @@
         <a class="boton claro" href="https://github.com/dsanchezp18/leyes-ecuador-lean">Código en GitHub</a>
       </div>
     </div>
-    <svg class="condor-grande" viewBox="0 0 200 200" role="img" aria-label="Cóndor con los ojos vendados que sostiene una balanza"><use href="#condor"/></svg>
+    <svg class="condor-grande" viewBox="0 0 200 200" role="img" aria-label="Cóndor con las alas abiertas y los ojos vendados que sostiene una balanza"><use href="#condor"/></svg>
   </div>
   <div class="ancho">
     <div class="cifras">
