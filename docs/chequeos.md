@@ -36,6 +36,18 @@ de la reforma:
   el Anexo 1 de la convocatoria (R.O.-S. 508, 29-II-2024) y el resultado en
   el R.O.-S. 554, 9-V-2024.
 
+## Prueba de mutación del verificador
+
+`scripts/mutar_citas.py` comprueba que `comparar_citas.py` detecta una cita alterada. Toma las 458
+citas de la Constitución que están en el texto vigente y a cada una le aplica cinco cambios: quitar
+una palabra, invertir dos, insertar "no", cambiar un número escrito en letras y atribuirla al
+artículo siguiente. Luego busca cada versión alterada con las mismas reglas del verificador.
+
+De 1.947 mutaciones, el verificador detecta 1.946. La que sobrevive cambia "tercera parte de sus
+miembros" por "cuarta parte de sus miembros" en una cita del Art. 129; ese texto también está en la
+Constitución (Art. 131). El chequeo de artículo la detecta, porque no está en el Art. 129.
+Resultado por mutación: `data/mutacion-citas.csv`.
+
 ## Remisiones de la Constitución
 
 `scripts/remisiones_constitucion.py` busca en la Constitución las remisiones
