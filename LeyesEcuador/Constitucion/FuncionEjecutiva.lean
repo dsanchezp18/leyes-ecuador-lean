@@ -164,20 +164,21 @@ y "una vez hayan cesado en su cargo y durante los siguientes dos años" no puede
 formar parte del directorio de empresas con contratos con el Estado. -/
 def aniosRestriccionTrasCese : Nat := 2
 
-def restringidoTrasCese (ejercioMinisterio : Bool) (aniosDesdeCese : Nat) : Bool :=
-  ejercioMinisterio && decide (aniosDesdeCese < aniosRestriccionTrasCese)
+def restringidoTrasCese (ejercioMinisterio empresaConContratoEstado : Bool) (aniosDesdeCese : Nat) : Bool :=
+  ejercioMinisterio && empresaConContratoEstado && decide (aniosDesdeCese < aniosRestriccionTrasCese)
 
 /-- Pasados dos años desde el cese, la restricción termina. -/
 theorem restriccion_termina_a_los_dos_anios (aniosDesdeCese : Nat) (h : 2 ≤ aniosDesdeCese) :
-    restringidoTrasCese true aniosDesdeCese = false := by
+    restringidoTrasCese true true aniosDesdeCese = false := by
   unfold restringidoTrasCese aniosRestriccionTrasCese
   simp only [Bool.true_and, decide_eq_false_iff_not]
   omega
 
-/-- Quien dejó el ministerio hace un año sigue restringido; quien nunca fue
-ministro no lo está (I-35). -/
-example : restringidoTrasCese true 1 = true := by decide
-example : restringidoTrasCese false 1 = false := by decide
+/-- Quien dejó el ministerio hace un año sigue restringido si la empresa tiene contrato con el
+Estado; quien nunca fue ministro no lo está (I-35). -/
+example : restringidoTrasCese true true 1 = true := by decide
+example : restringidoTrasCese false true 1 = false := by decide
+example : restringidoTrasCese true false 1 = false := by decide
 
 /-! ## Art. 157: consejos nacionales para la igualdad -/
 

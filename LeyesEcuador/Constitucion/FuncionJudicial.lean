@@ -244,8 +244,8 @@ familia, niñez y adolescencia y una jueza o juez especializado en adolescentes
 infractores". "En las localidades donde exista un centro de rehabilitación social
 existirá, al menos, un juzgado de garantías penitenciarias." Son mínimos, no
 topes. -/
-def juzgadosEspecializadosMinimos (cantones centrosDeRehabilitacion : Nat) : Nat :=
-  2 * cantones + centrosDeRehabilitacion
+def juzgadosEspecializadosMinimos (cantones localidadesConCentroDeRehabilitacion : Nat) : Nat :=
+  2 * cantones + localidadesConCentroDeRehabilitacion
 
 theorem mas_cantones_mas_juzgados (a b : Nat) (h : a ≤ b) (c : Nat) :
     juzgadosEspecializadosMinimos a c ≤ juzgadosEspecializadosMinimos b c := by

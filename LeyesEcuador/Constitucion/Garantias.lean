@@ -336,13 +336,15 @@ theorem particular_sin_condicion (p : Bool) :
 /-! ## Art. 90: privación de libertad en lugar desconocido -/
 
 /-- Art. 90: "Cuando se desconozca el lugar de la privación de libertad y existan indicios sobre
-la intervención de algún funcionario público o cualquier otro agente del Estado", el juez
-convocará "al máximo representante de la Policía Nacional y al ministro competente". -/
-def convocaAPoliciaYMinistro (lugarDesconocido indiciosDeAgenteEstatal : Bool) : Bool :=
-  lugarDesconocido && indiciosDeAgenteEstatal
+la intervención de algún funcionario público o cualquier otro agente del Estado, o de personas que
+actúen con su autorización, apoyo o aquiescencia", el juez convocará "al máximo representante de la
+Policía Nacional y al ministro competente". -/
+def convocaAPoliciaYMinistro (lugarDesconocido indiciosDeAgenteEstatal indiciosDePersonasAutorizadas : Bool) : Bool :=
+  lugarDesconocido && (indiciosDeAgenteEstatal || indiciosDePersonasAutorizadas)
 
-theorem lugar_conocido_sin_convocatoria (i : Bool) : convocaAPoliciaYMinistro false i = false := by
-  cases i <;> rfl
+theorem lugar_conocido_sin_convocatoria (i j : Bool) :
+    convocaAPoliciaYMinistro false i j = false := by
+  cases i <;> cases j <;> rfl
 
 /-! ## Arts. 93 y 94: acciones ante la Corte Constitucional -/
 

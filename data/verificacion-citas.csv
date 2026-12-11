@@ -204,14 +204,14 @@ FuncionEjecutiva.lean,130,constitucion-2008,23,sí,sí,1.0,152,152,sí,los parie
 FuncionEjecutiva.lean,141,constitucion-2008,12,sí,sí,1.0,151 152,151,sí,ninguno de los casos de inhabilidad o incompatibilidad previstos en la constitución
 FuncionEjecutiva.lean,162,constitucion-2008,9,sí,sí,1.0,153,153,sí,hayan ejercido la titularidad de los ministerios de estado
 FuncionEjecutiva.lean,163,constitucion-2008,13,sí,sí,1.0,153,153,sí,una vez hayan cesado en su cargo y durante los siguientes dos años
-FuncionEjecutiva.lean,184,constitucion-2008,14,sí,sí,1.0,157,157,sí,se integrarán de forma paritaria por representantes de la sociedad civil y del estado
-FuncionEjecutiva.lean,202,constitucion-2008,16,sí,sí,1.0,147,147,sí,presentar anualmente a la asamblea nacional el informe sobre el cumplimiento del plan nacional de desarrollo
-FuncionEjecutiva.lean,205,constitucion-2008,12,sí,sí,1.0,147,147,sí,enviar la proforma del presupuesto general del estado a la asamblea nacional
-FuncionEjecutiva.lean,207,constitucion-2008,10,sí,sí,1.0,147,147,sí,convocar a la asamblea nacional a períodos extraordinarios de sesiones
-FuncionEjecutiva.lean,209,constitucion-2008,10,sí,sí,1.0,147,147,sí,sancionar los proyectos de ley aprobados por la asamblea nacional
-FuncionEjecutiva.lean,211,constitucion-2008,11,sí,sí,1.0,147,147,sí,indultar rebajar o conmutar las penas de acuerdo con la ley
-FuncionEjecutiva.lean,227,constitucion-2008,23,sí,sí,1.0,154,154,sí,ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas 
-FuncionEjecutiva.lean,229,constitucion-2008,9,sí,sí,1.0,154,154,sí,comparecer cuando sean convocados o sometidos a enjuiciamiento político
+FuncionEjecutiva.lean,185,constitucion-2008,14,sí,sí,1.0,157,157,sí,se integrarán de forma paritaria por representantes de la sociedad civil y del estado
+FuncionEjecutiva.lean,203,constitucion-2008,16,sí,sí,1.0,147,147,sí,presentar anualmente a la asamblea nacional el informe sobre el cumplimiento del plan nacional de desarrollo
+FuncionEjecutiva.lean,206,constitucion-2008,12,sí,sí,1.0,147,147,sí,enviar la proforma del presupuesto general del estado a la asamblea nacional
+FuncionEjecutiva.lean,208,constitucion-2008,10,sí,sí,1.0,147,147,sí,convocar a la asamblea nacional a períodos extraordinarios de sesiones
+FuncionEjecutiva.lean,210,constitucion-2008,10,sí,sí,1.0,147,147,sí,sancionar los proyectos de ley aprobados por la asamblea nacional
+FuncionEjecutiva.lean,212,constitucion-2008,11,sí,sí,1.0,147,147,sí,indultar rebajar o conmutar las penas de acuerdo con la ley
+FuncionEjecutiva.lean,228,constitucion-2008,23,sí,sí,1.0,154,154,sí,ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas 
+FuncionEjecutiva.lean,230,constitucion-2008,9,sí,sí,1.0,154,154,sí,comparecer cuando sean convocados o sometidos a enjuiciamiento político
 FuncionJudicial.lean,24,constitucion-2008,16,sí,no,1.0,77,77,sí,no podrá mantenerse a la persona detenida sin formula de juicio por más de veinticuatro horas
 FuncionJudicial.lean,42,constitucion-2008,29,sí,sí,1.0,77,77,sí,la prisión preventiva no podrá exceder de seis meses en las causas por delitos sancionados con prisión ni de un año en l
 FuncionJudicial.lean,50,constitucion-2008,13,sí,sí,1.0,77,77,sí,si se exceden estos plazos la orden de prisión preventiva quedará sin efecto
@@ -285,11 +285,11 @@ Garantias.lean,277,constitucion-2008,8,sí,sí,1.0,80,80,sí,ninguno de estos ca
 Garantias.lean,286,constitucion-2008,30,sí,sí,1.0,80,80,sí,el hecho de que una de estas infracciones haya sido cometida por un subordinado no eximirá de responsabilidad penal al s
 Garantias.lean,296,constitucion-2008,27,sí,sí,1.0,84,84,sí,en ningún caso la reforma de la constitución las leyes otras normas jurídicas ni los actos del poder público atentarán c
 Garantias.lean,312,constitucion-2008,66,sí,sí,1.0,88 94,88,sí,actos u omisiones de cualquier autoridad pública no judicial contra políticas públicas cuando supongan la privación del 
-Garantias.lean,338,constitucion-2008,26,sí,sí,1.0,90,90,sí,cuando se desconozca el lugar de la privación de libertad y existan indicios sobre la intervención de algún funcionario 
+Garantias.lean,338,constitucion-2008,37,sí,sí,1.0,90,90,sí,cuando se desconozca el lugar de la privación de libertad y existan indicios sobre la intervención de algún funcionario 
 Garantias.lean,340,constitucion-2008,11,sí,sí,1.0,90,90,sí,al máximo representante de la policía nacional y al ministro competente
-Garantias.lean,349,constitucion-2008,21,sí,sí,1.0,93,93,sí,cuando la norma o decisión cuyo cumplimiento se persigue contenga una obligación de hacer o no hacer clara expresa y exi
-Garantias.lean,355,constitucion-2008,21,sí,sí,1.0,94,94,sí,procederá contra sentencias o autos definitivos en los que se haya violado por acción u omisión derechos reconocidos en 
-Garantias.lean,357,constitucion-2008,40,sí,sí,1.0,94,94,sí,el recurso procederá cuando se hayan agotado los recursos ordinarios y extraordinarios dentro del término legal a menos 
+Garantias.lean,351,constitucion-2008,21,sí,sí,1.0,93,93,sí,cuando la norma o decisión cuyo cumplimiento se persigue contenga una obligación de hacer o no hacer clara expresa y exi
+Garantias.lean,357,constitucion-2008,21,sí,sí,1.0,94,94,sí,procederá contra sentencias o autos definitivos en los que se haya violado por acción u omisión derechos reconocidos en 
+Garantias.lean,359,constitucion-2008,40,sí,sí,1.0,94,94,sí,el recurso procederá cuando se hayan agotado los recursos ordinarios y extraordinarios dentro del término legal a menos 
 Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,417 419 420 422 424 425 426 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
 Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico
