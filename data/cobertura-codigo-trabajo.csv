@@ -6,150 +6,150 @@ articulo,estado,archivo,nota
 5,pendiente,,
 6,pendiente,,
 7,formalizado,LeyesEcuador/CodigoTrabajo/Principios.lean,
-8,pendiente,,
-9,pendiente,,
-10,pendiente,,
-11,pendiente,,
-12,pendiente,,
-13,pendiente,,
-14,pendiente,,
-15,formalizado,LeyesEcuador/CodigoTrabajo/Contratos.lean,
-16,pendiente,,
-innumerado-tras-16-1,pendiente,,
-16.1,pendiente,,
-17,pendiente,,
-18,pendiente,,
-19,pendiente,,
-20,pendiente,,
-21,pendiente,,
-22,pendiente,,
-23,pendiente,,
-23.1,pendiente,,
-24,derogado,,
-25,derogado,,
-26,derogado,,
-27,derogado,,
-28,derogado,,
-29,derogado,,
-30,derogado,,
-31,pendiente,,
-32,pendiente,,
-33,pendiente,,
-34,pendiente,,
-34.1,pendiente,,
-34.2,pendiente,,
-34.3,pendiente,,
-34.4,pendiente,,
-35,pendiente,,
-36,pendiente,,
-37,pendiente,,
-38,pendiente,,
-39,pendiente,,
-40,pendiente,,
-41,pendiente,,
-42,pendiente,,
-42.1,pendiente,,
-42.2,pendiente,,
-42.3,pendiente,,
-42.4,pendiente,,
-43,pendiente,,
-44,pendiente,,
-45,pendiente,,
-46,pendiente,,
-46.1,pendiente,,
-47,formalizado,LeyesEcuador/CodigoTrabajo/Jornada.lean,
-47.1,pendiente,,
-47.2,pendiente,,
-48,pendiente,,
-49,pendiente,,
-50,pendiente,,
-51,pendiente,,
-52,pendiente,,
-53,pendiente,,
-54,pendiente,,
-55,formalizado,LeyesEcuador/CodigoTrabajo/Jornada.lean,
-56,pendiente,,
-57,pendiente,,
-58,pendiente,,
-59,pendiente,,
-60,pendiente,,
-61,pendiente,,
-62,pendiente,,
-63,pendiente,,
-64,pendiente,,
-65,pendiente,,
-66,pendiente,,
-67,pendiente,,
-68,pendiente,,
+8,sin_regla,,Definición del contrato individual
+9,sin_regla,,Definición de trabajador
+10,sin_regla,,Definición de empleador y de los empleadores públicos
+11,sin_regla,,Lista de clases de contrato; ClasesContrato.lean la codifica como tipo
+12,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,Contrato expreso o tácito
+13,sin_regla,,Definición de las formas de remuneración
+14,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Contratos exceptuados de la estabilidad (I-66, I-69)"
+15,formalizado,LeyesEcuador/CodigoTrabajo/Contratos.lean,"Período de prueba, cupo del 15 % y excedente"
+16,sin_regla,,"Definición de obra cierta, tarea y destajo"
+innumerado-tras-16-1,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Teletrabajo: formas, desconexión de doce horas, comunicaciones en descanso (I-71)"
+16.1,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Recontratación, despido por no llamar y bonificación (Art. 185)"
+17,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Eventuales, ocasionales y temporada: 180 y 30 días, conversión, 35 % (I-67)"
+18,sin_regla,,Forma del contrato escrito: instrumento público o privado y libro especial
+19,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Cuándo el contrato debe ser escrito (I-68, I-70)"
+20,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,Prueba y presunción de relación laboral del adolescente; cruce de información sin regla
+21,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,Las seis cláusulas necesarias del contrato escrito
+22,sin_regla,,"Remite a leyes, pactos y costumbre; el contrato tácito rige como el expreso"
+23,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Contrato individual no inferior al colectivo (I-73)
+23.1,sin_regla,,Delegación al Ministerio para relaciones especiales
+24,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+25,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+26,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+27,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+28,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+29,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+30,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+31,formalizado,LeyesEcuador/CodigoTrabajo/ContratoGrupo.lean,Reparto de la remuneración única del grupo y parte por salida (I-72)
+32,formalizado,LeyesEcuador/CodigoTrabajo/ContratoGrupo.lean,Despido de un integrante es despido de todo el equipo
+33,sin_regla,,Representación del equipo por su jefe
+34,formalizado,LeyesEcuador/CodigoTrabajo/ContratoGrupo.lean,Sustitución con aceptación del empleador; auxiliares no cuentan
+34.1,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoJuvenil.lean,Edad de 18 a 29 años (I-74)
+34.2,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoJuvenil.lean,La modalidad aumenta la nómina estable
+34.3,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoJuvenil.lean,"Aporte a cargo del Estado: hasta dos salarios básicos, un año, tope del 20 % (I-75)"
+34.4,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoJuvenil.lean,Contrato escrito y estabilidad de doce meses; la tasa del aporte llega como dato
+35,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Capacidad desde los quince años; igual al Art. 134
+36,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,"Solidaridad de representantes, salvo sector público"
+37,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,El Código prima sobre lo pactado; igual al Art. 326.2 de la Constitución
+38,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Riesgos del trabajo a cargo del empleador salvo prestación del IESS
+39,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Último mes y luego la costumbre
+40,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,Contrato que debía ser escrito: solo el trabajador puede exigir
+41,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Solidaridad de empleadores en la misma empresa
+42,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,"Numerales 4, 5, 6, 9, 19, 24, 25, 27, 30, 31 y 33; los demás sin cifra (I-76, I-77, I-80)"
+42.1,sin_regla,,"Remisión rota al artículo 19 (I-81); exige competencias, sin medida"
+42.2,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,Capacitación de diez horas como mínimo
+42.3,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,"Mayores de cuarenta años: 1 % y 4 % (I-78, I-79)"
+42.4,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,Multa de diez a veinte dólares diarios
+43,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,"Servicio militar: 100, 50 y 25 % del sueldo y reintegro en treinta días"
+44,formalizado,LeyesEcuador/CodigoTrabajo/Prohibiciones.lean,"Tope de 10 % de multas, límites de edad y reincidencia (I-82)"
+45,sin_regla,,Obligaciones del trabajador sin cifra
+46,sin_regla,,Prohibiciones al trabajador sin cifra
+46.1,formalizado,LeyesEcuador/CodigoTrabajo/Prohibiciones.lean,Cambio de ocupación sin autorización escrita; personas protegidas (I-83)
+47,formalizado,LeyesEcuador/CodigoTrabajo/Jornada.lean,incisos 1 y 2
+47.1,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+47.2,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+48,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,inciso 2; el inciso 1 solo asigna la tarea a las comisiones
+49,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+50,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+51,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+52,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+53,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+54,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+55,formalizado,LeyesEcuador/CodigoTrabajo/Jornada.lean,numerales 1 a 4
+56,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+57,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+58,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+59,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+60,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+61,sin_regla,,define el trabajo efectivo; no hay cifra
+62,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+63,sin_regla,,exhibición de horarios; procedimiento
+64,sin_regla,,aprobación del reglamento interno; procedimiento
+65,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+66,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+67,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+68,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
 69,formalizado,LeyesEcuador/CodigoTrabajo/Vacaciones.lean,
-70,pendiente,,
-71,pendiente,,
-72,pendiente,,
-73,pendiente,,
-74,pendiente,,
-75,pendiente,,
-76,pendiente,,
-77,pendiente,,
-78,pendiente,,
-79,pendiente,,
-80,pendiente,,
-81,pendiente,,
-82,pendiente,,
-83,pendiente,,
-84,pendiente,,
-85,pendiente,,
-86,pendiente,,
-87,pendiente,,
-88,pendiente,,
-89,pendiente,,
-90,pendiente,,
-91,pendiente,,
-92,pendiente,,
-93,pendiente,,
-94,pendiente,,
-95,pendiente,,
-96,pendiente,,
+70,sin_regla,,el empleador elige entre días adicionales y dinero; sin cálculo
+71,formalizado,LeyesEcuador/CodigoTrabajo/VacacionesPago.lean,
+72,formalizado,LeyesEcuador/CodigoTrabajo/VacacionesPago.lean,
+73,formalizado,LeyesEcuador/CodigoTrabajo/VacacionesPago.lean,
+74,formalizado,LeyesEcuador/CodigoTrabajo/VacacionesPago.lean,
+75,formalizado,LeyesEcuador/CodigoTrabajo/VacacionesPago.lean,
+76,formalizado,LeyesEcuador/CodigoTrabajo/VacacionesPago.lean,
+77,sin_regla,,reemplazo de quien maneja fondos; responsabilidad civil sin cifra
+78,sin_regla,,remite a leyes especiales para profesores
+79,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+80,sin_regla,,define salario y sueldo
+81,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+82,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+83,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+84,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+85,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+86,sin_regla,,persona y lugar del pago; procedimiento
+87,sin_regla,,pago en moneda de curso legal; sin cifra
+88,sin_regla,,crédito privilegiado de primera clase; declaración
+89,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+90,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+91,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+92,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+93,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+94,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+95,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+96,sin_regla,,día y lugar del pago; sin cifra
 97,formalizado,LeyesEcuador/CodigoTrabajo/Remuneraciones.lean,
-97.1,pendiente,,
-98,pendiente,,
-99,pendiente,,
-100,pendiente,,
-101,pendiente,,
-102,pendiente,,
-103,pendiente,,
-103.1,pendiente,,
-104,pendiente,,
-105,pendiente,,
-105.1,pendiente,,
-106,pendiente,,
-107,pendiente,,
-108,pendiente,,
-109,pendiente,,
-110,pendiente,,
-111,formalizado,LeyesEcuador/CodigoTrabajo/Remuneraciones.lean,
-112,pendiente,,
-113,formalizado,LeyesEcuador/CodigoTrabajo/Remuneraciones.lean,
-114,pendiente,,
-115,pendiente,,
-116,pendiente,,
-117,pendiente,,
-118,pendiente,,
-119,pendiente,,
-120,pendiente,,
-121,pendiente,,
-122,pendiente,,
-123,pendiente,,
-124,pendiente,,
-125,pendiente,,
-126,pendiente,,
-127,pendiente,,
-128,pendiente,,
-129,pendiente,,
-130,pendiente,,
-131,pendiente,,
-132,pendiente,,
-133,pendiente,,
-133.1,pendiente,,
+97.1,sin_regla,,"Corte Constitucional: no vigente (Res. 2, R.O.-S. 40, 6-IV-2018); ver I-96"
+98,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+99,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+100,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+101,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+102,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+103,sin_regla,,unificación de empresas por la autoridad de trabajo; sin cálculo
+103.1,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+104,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,solo el término de treinta días; el resto es procedimiento
+105,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+105.1,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+106,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+107,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+108,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+109,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+110,sin_regla,,facultad del Ministro de resolver dudas
+111,formalizado,LeyesEcuador/CodigoTrabajo/Remuneraciones.lean,inciso 1; incisos 2 y 3 en Decimos.lean
+112,formalizado,LeyesEcuador/CodigoTrabajo/Decimos.lean,
+113,formalizado,LeyesEcuador/CodigoTrabajo/Remuneraciones.lean,inciso 1; incisos 2 a 4 en Decimos.lean
+114,formalizado,LeyesEcuador/CodigoTrabajo/Decimos.lean,
+115,formalizado,LeyesEcuador/CodigoTrabajo/Decimos.lean,
+116,sin_regla,,precedentes legales de épocas anteriores
+117,sin_regla,,el básico se fija cada año por acuerdo ministerial; dato en Acuerdos/SalarioBasico.lean
+118,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,inciso 2
+119,sin_regla,,atribuciones del Consejo Nacional del Trabajo y Salarios
+120,sin_regla,,reglamento del Consejo
+121,sin_regla,,deber de dar información al Consejo
+122,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+123,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+124,sin_regla,,aprobación por acuerdo ministerial
+125,sin_regla,,suplentes de los representantes
+126,sin_regla,,criterios de fijación sin cifra
+127,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+128,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,"literal a), multa"
+129,sin_regla,,comisiones de trabajo; remite a otras normas
+130,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+131,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,la suma de US$ 40
+132,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+133,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+133.1,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
 134,formalizado,LeyesEcuador/CodigoTrabajo/Menores.lean,
 135,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,horas libres para la escuela
 136,formalizado,LeyesEcuador/CodigoTrabajo/Menores.lean,

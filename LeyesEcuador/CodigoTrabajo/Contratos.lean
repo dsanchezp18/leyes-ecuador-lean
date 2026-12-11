@@ -59,6 +59,21 @@ theorem sin_prueba_bajo_siete (n : Nat) (h : n < 7) :
   simp [cupoPruebaRespetado]
   omega
 
+/-- Art. 15: "el excedente de trabajadores del porcentaje antes indicado, pasen a
+ser trabajadores permanentes, en orden de antigüedad en el ingreso a labores."
+Cuántos pasan a permanentes: los que están a prueba por encima del 15 % del
+total, redondeado hacia abajo (I-01). -/
+def excedenteEnPrueba (totalTrabajadores enPrueba : Nat) : Nat :=
+  enPrueba - totalTrabajadores * 15 / 100
+
+/-- No hay excedente exactamente cuando se respeta el cupo. -/
+theorem sin_excedente_iff_cupo (total enPrueba : Nat) :
+    excedenteEnPrueba total enPrueba = 0 ↔ cupoPruebaRespetado total enPrueba = true := by
+  simp only [excedenteEnPrueba, cupoPruebaRespetado, Bool.false_or, decide_eq_true_eq]
+  omega
+
+example : excedenteEnPrueba 20 5 = 2 := by decide
+
 example : pruebaValida { dias := 90 } = true := by decide
 example : pruebaValida { dias := 91 } = false := by decide
 example : pruebaValida { dias := 30, trabajoDelHogar := true } = false := by decide

@@ -397,13 +397,13 @@ theorem semana_valida_es_jornada_adolescente (s : SemanaDeAdolescente)
 
 /-- Art. 156: las violaciones sobre el trabajo de niños, niñas y adolescentes
 serán sancionadas "pena que se doblará en caso de reincidencia." -/
-def multaConReincidencia (multa : Centavos) (reincidente : Bool) : Centavos :=
+def multaMenoresConReincidencia (multa : Centavos) (reincidente : Bool) : Centavos :=
   if reincidente then 2 * multa else multa
 
 /-- La reincidencia nunca baja la multa. -/
 theorem reincidencia_no_baja_multa (multa : Centavos) (r : Bool) :
-    multa ≤ multaConReincidencia multa r := by
-  simp only [multaConReincidencia, Centavos]
+    multa ≤ multaMenoresConReincidencia multa r := by
+  simp only [multaMenoresConReincidencia, Centavos]
   split <;> omega
 
 /-! ## Artículos innumerados después del Art. 156: exámenes médicos -/
