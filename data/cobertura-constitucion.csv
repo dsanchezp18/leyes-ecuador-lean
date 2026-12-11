@@ -367,12 +367,12 @@ articulo,estado,archivo,nota
 366,pendiente,,computable: cláusula operativa; formalizar en lote
 367,sin_regla,,declaración o principio
 368,sin_regla,,declaración o principio
-369,pendiente,,computable: cláusula operativa; formalizar en lote
-370,pendiente,,computable: cláusula operativa; formalizar en lote
-371,pendiente,,computable: cláusula operativa; formalizar en lote
-372,pendiente,,computable: cláusula operativa; formalizar en lote
-373,pendiente,,computable: cláusula operativa; formalizar en lote
-374,pendiente,,computable: cláusula operativa; formalizar en lote
+369,formalizado,SeguridadSocial.lean,"contingencias, afiliación obligatoria y nuevas prestaciones"
+370,formalizado,SeguridadSocial.lean,régimen especial de Policía y Fuerzas Armadas
+371,formalizado,SeguridadSocial.lean,"aportantes, presupuesto, inembargabilidad y exención de impuestos"
+372,formalizado,SeguridadSocial.lean,fondos propios y canal de inversión del IESS
+373,formalizado,SeguridadSocial.lean,seguro social campesino
+374,formalizado,SeguridadSocial.lean,afiliación voluntaria desde el exterior
 375,sin_regla,,declaración o principio
 376,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 377,sin_regla,,declaración o principio

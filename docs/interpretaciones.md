@@ -58,3 +58,6 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-45 | CRE 296 | "Cada semestre" se cuenta como seis meses. El texto no dice desde qué día. | Abierta |
 | I-46 | CRE 356 | "Tercer nivel" se lee como carreras de grado; el cuarto nivel (posgrado) queda fuera de la gratuidad. | Abierta |
 | I-47 | CRE 68 | El lapso de la unión de hecho lo fija la ley, sin cifra en el texto. El modelo no codifica la unión de hecho; solo la regla de adopción. | Abierta |
+| I-48 | CRE 369, 371 | El seguro cubre a toda la población "con independencia de su situación laboral", pero el Art. 371 no dice quién aporta por quien no tiene trabajo ni hace trabajo doméstico no remunerado. El modelo deja vacía su lista de aportantes. | Abierta |
+| I-49 | CRE 372 | "Ninguna institución del Estado podrá intervenir o disponer de sus fondos": el modelo exceptúa al IESS, que los administra según el Art. 370, aunque también es una institución del Estado. | Abierta |
+| I-50 | CRE 373 | Las "prestaciones de salud" del seguro campesino se modelan como las contingencias de enfermedad y maternidad. El texto no dice si incluyen la paternidad o los riesgos de trabajo. | Abierta |
