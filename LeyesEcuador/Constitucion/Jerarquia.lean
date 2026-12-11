@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Supremacía, jerarquía normativa y tratados (Constitución, Arts. 419, 424, 425 y 438)
+# Supremacía, jerarquía normativa y tratados (Constitución, Arts. 417, 419, 420, 422, 424, 425, 426 y 438)
 
 Autor: Daniel Sánchez
 
@@ -213,5 +213,87 @@ def puedeRatificarTratado (diasDesdeLaNotificacion : Nat) : Bool := 10 ≤ diasD
 
 example : puedeRatificarTratado 9 = false := by decide
 example : puedeRatificarTratado 10 = true := by decide
+
+/-! ## Arts. 417, 420, 422 y 426: tratados y aplicación directa -/
+
+/-- Art. 417: en los tratados de derechos humanos "se aplicarán los principios pro ser humano,
+de no restricción de derechos, de aplicabilidad directa y de cláusula abierta". Art. 426: los
+jueces y servidores aplicarán "directamente las normas constitucionales y las previstas en los
+instrumentos internacionales de derechos humanos siempre que sean más favorables a las
+establecidas en la Constitución".
+
+Cada norma se representa por lo que da a la persona; se aplica el instrumento internacional
+solo si da más. -/
+def aplicaInstrumentoInternacional (favorConstitucion favorInstrumento : Nat) : Bool :=
+  favorConstitucion < favorInstrumento
+
+/-- Lo que recibe la persona: lo más favorable de las dos fuentes. -/
+def proteccionAplicada (favorConstitucion favorInstrumento : Nat) : Nat :=
+  if aplicaInstrumentoInternacional favorConstitucion favorInstrumento then favorInstrumento
+  else favorConstitucion
+
+/-- Un tratado nunca deja a la persona con menos de lo que da la Constitución (no restricción de
+derechos). -/
+theorem tratado_no_restringe (c i : Nat) : c ≤ proteccionAplicada c i := by
+  unfold proteccionAplicada aplicaInstrumentoInternacional
+  split <;> simp_all <;> omega
+
+/-- Art. 426: "No podrá alegarse falta de ley o desconocimiento de las normas para justificar la
+vulneración de los derechos y garantías establecidos en la Constitución". -/
+def faltaDeLeyEsExcusa : Bool := false
+
+theorem falta_de_ley_no_excusa : faltaDeLeyEsExcusa = false := rfl
+
+/-- Quién decide sobre un tratado. -/
+inductive ProcedimientoTratado where
+  | decisionPresidencial
+  | referendum
+  deriving Repr, DecidableEq
+
+/-- Art. 420: "La denuncia de un tratado aprobado corresponderá a la Presidenta o Presidente de
+la República. En caso de denuncia de un tratado aprobado por la ciudadanía en referéndum se
+requerirá el mismo procedimiento que lo aprobó." -/
+def procedimientoDeDenuncia (aprobadoEnReferendum : Bool) : ProcedimientoTratado :=
+  if aprobadoEnReferendum then .referendum else .decisionPresidencial
+
+theorem lo_aprobado_en_referendum_se_denuncia_en_referendum :
+    procedimientoDeDenuncia true = .referendum := rfl
+
+/-- Art. 420: "La ratificación de tratados se podrá solicitar por referéndum, por iniciativa
+ciudadana o por la Presidenta o Presidente de la República." -/
+inductive SolicitanteRatificacion where
+  | referendum
+  | iniciativaCiudadana
+  | presidencia
+  | asamblea
+  deriving Repr, DecidableEq
+
+def puedeSolicitarRatificacion : SolicitanteRatificacion → Bool
+  | .asamblea => false
+  | _ => true
+
+/-- Art. 422: "No se podrá celebrar tratados o instrumentos internacionales en los que el Estado
+ecuatoriano ceda jurisdicción soberana a instancias de arbitraje internacional, en controversias
+contractuales o de índole comercial, entre el Estado y personas naturales o jurídicas privadas."
+Se exceptúan los que establezcan "la solución de controversias entre Estados y ciudadanos en
+Latinoamérica por instancias arbitrales regionales o por órganos jurisdiccionales de
+designación de los países signatarios". La Corte Constitucional interpretó este artículo
+(Resolución 1, Registro Oficial Suplemento 549, 16 de marzo de 2009); el modelo sigue el
+texto. -/
+def tratadoDeArbitrajePermitido
+    (cedeJurisdiccionAArbitrajeInternacional controversiaContractualConPrivados
+      instanciaRegionalLatinoamericana : Bool) : Bool :=
+  !(cedeJurisdiccionAArbitrajeInternacional && controversiaContractualConPrivados)
+    || instanciaRegionalLatinoamericana
+
+theorem arbitraje_internacional_con_privados_prohibido :
+    tratadoDeArbitrajePermitido true true false = false := rfl
+
+theorem arbitraje_regional_permitido : tratadoDeArbitrajePermitido true true true = true := rfl
+
+/-- Art. 422: "No podrán intervenir jueces de los Estados que como tales o sus nacionales sean
+parte de la controversia." -/
+def juezPuedeIntervenir (suEstadoOSusNacionalesSonParte : Bool) : Bool :=
+  !suEstadoOSusNacionalesSonParte
 
 end LeyesEcuador.Constitucion

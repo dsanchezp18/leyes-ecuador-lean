@@ -26,6 +26,7 @@ import LeyesEcuador.Constitucion.SeguridadSocial
 import LeyesEcuador.Constitucion.Ambiente
 import LeyesEcuador.Constitucion.AtencionPrioritaria
 import LeyesEcuador.Constitucion.Salud
+import LeyesEcuador.Constitucion.Cultura
 import LeyesEcuador.Acuerdos.SalarioBasico
 import LeyesEcuador.CodigoTrabajo.Principios
 import LeyesEcuador.CodigoTrabajo.Contratos

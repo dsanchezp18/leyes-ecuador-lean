@@ -74,6 +74,10 @@ ControlSocial.lean,111,constitucion-2008,14,sí,sí,1.0,206,206,sí,elegirán de
 ControlSocial.lean,114,constitucion-2008,15,sí,sí,1.0,206,206,sí,informar anualmente a la asamblea nacional de las actividades relativas al cumplimiento de sus funciones
 ControlSocial.lean,122,constitucion-2008,21,sí,sí,1.0,212,212,sí,determinar responsabilidades administrativas y civiles culposas e indicios de responsabilidad penal relacionadas con los
 ControlSocial.lean,145,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
+Cultura.lean,15,constitucion-2008,30,sí,sí,1.0,378,378,sí,el sistema nacional de cultura estará integrado por todas las instituciones del ámbito cultural que reciban fondos públi
+Cultura.lean,21,constitucion-2008,15,sí,sí,1.0,378,378,sí,las entidades culturales que reciban fondos públicos estarán sujetas a control y rendición de cuentas
+Cultura.lean,33,constitucion-2008,11,sí,sí,1.0,379,379,sí,los bienes culturales patrimoniales del estado serán inalienables inembargables e imprescriptibles
+Cultura.lean,50,constitucion-2008,15,sí,sí,1.0,379,379,sí,el estado tendrá derecho de prelación en la adquisición de los bienes del patrimonio cultural
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,61 62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 DerechosPoliticos.lean,78,constitucion-2008,12,sí,sí,1.0,63,63,sí,siempre que hayan residido legalmente en el país al menos cinco años
 DerechosPoliticos.lean,88,constitucion-2008,36,sí,sí,1.0,64,64,sí,por las razones siguientes 1 interdicción judicial mientras ésta subsista salvo en caso de insolvencia o quiebra que no 
@@ -286,7 +290,7 @@ Garantias.lean,339,constitucion-2008,11,sí,sí,1.0,90,90,sí,al máximo represe
 Garantias.lean,348,constitucion-2008,21,sí,sí,1.0,93,93,sí,cuando la norma o decisión cuyo cumplimiento se persigue contenga una obligación de hacer o no hacer clara expresa y exi
 Garantias.lean,354,constitucion-2008,21,sí,sí,1.0,94,94,sí,procederá contra sentencias o autos definitivos en los que se haya violado por acción u omisión derechos reconocidos en 
 Garantias.lean,356,constitucion-2008,40,sí,sí,1.0,94,94,sí,el recurso procederá cuando se hayan agotado los recursos ordinarios y extraordinarios dentro del término legal a menos 
-Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,419 424 425 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
+Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,417 419 420 422 424 425 426 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
 Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico
 Jerarquia.lean,112,constitucion-2008,5,sí,sí,1.0,424 425,424,sí,sobre cualquier otra norma jurídica
@@ -297,6 +301,14 @@ Jerarquia.lean,179,constitucion-2008,10,sí,sí,1.0,419,419,sí,comprometan al p
 Jerarquia.lean,186,constitucion-2008,6,sí,sí,1.0,438,438,sí,dictamen previo y vinculante de constitucionalidad
 Jerarquia.lean,187,constitucion-2008,12,sí,sí,1.0,438,438,sí,tratados internacionales previamente a su ratificación por parte de la asamblea nacional
 Jerarquia.lean,210,constitucion-2008,25,sí,sí,1.0,418,418,sí,un tratado sólo podrá ser ratificado para su posterior canje o depósito diez días después de que la asamblea haya sido n
+Jerarquia.lean,219,constitucion-2008,19,sí,sí,1.0,417 426,417,sí,se aplicarán los principios pro ser humano de no restricción de derechos de aplicabilidad directa y de cláusula abierta
+Jerarquia.lean,221,constitucion-2008,25,sí,sí,1.0,417 426,426,sí,directamente las normas constitucionales y las previstas en los instrumentos internacionales de derechos humanos siempre
+Jerarquia.lean,241,constitucion-2008,24,sí,sí,1.0,426,426,sí,no podrá alegarse falta de ley o desconocimiento de las normas para justificar la vulneración de los derechos y garantía
+Jerarquia.lean,253,constitucion-2008,36,sí,sí,1.0,420,420,sí,la denuncia de un tratado aprobado corresponderá a la presidenta o presidente de la república en caso de denuncia de un 
+Jerarquia.lean,262,constitucion-2008,21,sí,sí,1.0,420,420,sí,la ratificación de tratados se podrá solicitar por referéndum por iniciativa ciudadana o por la presidenta o presidente 
+Jerarquia.lean,275,constitucion-2008,38,sí,sí,1.0,422,422,sí,no se podrá celebrar tratados o instrumentos internacionales en los que el estado ecuatoriano ceda jurisdicción soberana
+Jerarquia.lean,278,constitucion-2008,24,sí,sí,1.0,422,422,sí,la solución de controversias entre estados y ciudadanos en latinoamérica por instancias arbitrales regionales o por órga
+Jerarquia.lean,294,constitucion-2008,18,sí,sí,1.0,422,422,sí,no podrán intervenir jueces de los estados que como tales o sus nacionales sean parte de la controversia
 Legislacion.lean,21,constitucion-2008,34,sí,sí,1.0,137,137,sí,sancionado el proyecto de ley o de no haber objeciones dentro del plazo de treinta días posteriores a su recepción por p
 Legislacion.lean,33,constitucion-2008,57,sí,sí,1.0,138,138,sí,si la presidenta o presidente de la república objeta totalmente el proyecto de ley la asamblea podrá volver a considerar
 Legislacion.lean,51,constitucion-2008,19,sí,sí,1.0,132 133 138,138,sí,allanarse a ella y enmendar el proyecto con el voto favorable de la mayoría de asistentes a la sesión
@@ -347,6 +359,8 @@ Organismos.lean,208,constitucion-2008,17,sí,sí,1.0,428,428,sí,si transcurrido
 Organismos.lean,219,constitucion-2008,16,sí,sí,1.0,431,431,sí,su destitución será decidida por las dos terceras partes de los integrantes de la corte constitucional
 Organismos.lean,226,constitucion-2008,14,sí,sí,1.0,435,435,sí,desempeñarán sus funciones durante tres años y no podrán ser reelegidos de forma inmediata
 Organismos.lean,233,constitucion-2008,10,sí,sí,1.0,437,437,sí,el debido proceso u otros derechos reconocidos en la constitución
+Organismos.lean,242,constitucion-2008,18,sí,sí,1.0,429,429,sí,las decisiones relacionadas con las atribuciones previstas en la constitución serán adoptadas por el pleno de la corte
+Organismos.lean,246,constitucion-2008,16,sí,sí,1.0,440,440,sí,las sentencias y los autos de la corte constitucional tendrán el carácter de definitivos e inapelables
 Participacion.lean,40,constitucion-2008,24,sí,sí,1.0,103 104 441 442 444,103,sí,un número no inferior al cero punto veinte y cinco por ciento de las personas inscritas en el registro electoral de la j
 Participacion.lean,43,constitucion-2008,21,sí,sí,1.0,103 104 441 442 444,104,sí,cuando sea de carácter local el respaldo será de un número no inferior al diez por ciento del correspondiente registro e
 Participacion.lean,46,constitucion-2008,24,sí,sí,1.0,103 104 441 442 444,442,sí,a solicitud de la ciudadanía con el respaldo de al menos el uno por ciento de ciudadanas y ciudadanos inscritos en el re
@@ -419,13 +433,15 @@ Territorio.lean,208,constitucion-2008,17,sí,sí,1.0,240,240,sí,todos los gobie
 Territorio.lean,219,constitucion-2008,22,sí,sí,1.0,246,246,sí,las reformas al estatuto se realizarán con sujeción al proceso en él establecido y requerirán de dictamen favorable de l
 Territorio.lean,228,constitucion-2008,23,sí,sí,1.0,389,389,sí,asegurar que todas las instituciones públicas y privadas incorporen obligatoriamente y en forma transversal la gestión d
 Territorio.lean,235,constitucion-2008,40,sí,sí,1.0,390,390,sí,cuando sus capacidades para la gestión del riesgo sean insuficientes las instancias de mayor ámbito territorial y mayor 
-Trabajo.lean,9,constitucion-2008,9,sí,sí,1.0,33 46 326 328,33,sí,el trabajo es un derecho y un deber social
+Trabajo.lean,9,constitucion-2008,9,sí,sí,1.0,33 46 326 327 328,33,sí,el trabajo es un derecho y un deber social
 Trabajo.lean,18,constitucion-2008,19,sí,sí,1.0,46,46,sí,se prohíbe el trabajo de menores de quince años y se implementarán políticas de erradicación progresiva del trabajo infa
 Trabajo.lean,25,constitucion-2008,13,sí,sí,1.0,326,326,sí,los derechos laborales son irrenunciables e intangibles será nula toda estipulación en contrario
 Trabajo.lean,46,constitucion-2008,29,sí,sí,1.0,326,326,sí,en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contractuales en materia laboral estas se
 Trabajo.lean,90,constitucion-2008,10,sí,sí,1.0,328,328,sí,será inembargable salvo para el pago de pensiones por alimentos
 Trabajo.lean,96,constitucion-2008,22,sí,sí,1.0,328,328,sí,las personas trabajadoras del sector privado tienen derecho a participar de las utilidades líquidas de las empresas de a
 Trabajo.lean,96,constitucion-2008,16,sí,sí,1.0,328,328,sí,en las empresas en las cuales el estado tenga participación mayoritaria no habrá pago de utilidades
+Trabajo.lean,114,constitucion-2008,12,sí,sí,1.0,327,327,sí,la relación laboral entre personas trabajadoras y empleadoras será bilateral y directa
+Trabajo.lean,115,constitucion-2008,41,sí,sí,1.0,327,327,sí,se prohíbe toda forma de precarización como la intermediación laboral y la tercerización en las actividades propias y ha
 Contratos.lean,11,codigo-trabajo,70,sí,no,1.0,3 15,15,sí,en todo contrato de plazo indefinido cuando se celebre por primera vez podrá señalarse un tiempo de prueba de duración m
 Contratos.lean,11,codigo-trabajo,62,sí,no,1.0,3 15,15,sí,el empleador no podrá mantener simultáneamente trabajadores con período a prueba por un número que exceda al quince por 
 Jornada.lean,13,codigo-trabajo,26,sí,sí,1.0,47,47,sí,la jornada máxima de trabajo será de ocho horas diarias de manera que no exceda de cuarenta horas semanales salvo dispos

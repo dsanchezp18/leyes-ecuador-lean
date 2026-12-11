@@ -325,7 +325,7 @@ articulo,estado,archivo,nota
 324,sin_regla,,declaración o principio
 325,sin_regla,,declaración o principio
 326,formalizado,Trabajo.lean,
-327,pendiente,,computable: cláusula operativa; formalizar en lote
+327,formalizado,Trabajo.lean,"prohibición de intermediación, tercerización en actividades propias y contrato por horas"
 328,formalizado,Trabajo.lean,
 329,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 330,formalizado,AtencionPrioritaria.lean,remuneración no disminuible por discapacidad
@@ -376,8 +376,8 @@ articulo,estado,archivo,nota
 375,sin_regla,,declaración o principio
 376,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 377,sin_regla,,declaración o principio
-378,pendiente,,computable: cláusula operativa; formalizar en lote
-379,pendiente,,computable: cláusula operativa; formalizar en lote
+378,formalizado,Cultura.lean,sistema de cultura y rendición de cuentas
+379,formalizado,Cultura.lean,"patrimonio inalienable, inembargable, imprescriptible y prelación"
 380,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 381,sin_regla,,declaración o principio
 382,sin_regla,,declaración o principio
@@ -415,19 +415,19 @@ articulo,estado,archivo,nota
 414,sin_regla,,declaración o principio
 415,sin_regla,,declaración o principio
 416,sin_regla,,declaración o principio
-417,pendiente,,computable: cláusula operativa; formalizar en lote
+417,formalizado,Jerarquia.lean,principios pro ser humano
 418,formalizado,Jerarquia.lean,ratificación de tratados tras diez días
 419,formalizado,Jerarquia.lean,tratados que requieren aprobación de la Asamblea y dictamen de la Corte
-420,pendiente,,computable: cláusula operativa; formalizar en lote
+420,formalizado,Jerarquia.lean,ratificación y denuncia de tratados
 421,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-422,pendiente,,computable: cláusula operativa; formalizar en lote
+422,formalizado,Jerarquia.lean,arbitraje internacional
 423,sin_regla,,declaración o principio
 424,formalizado,Jerarquia.lean,
 425,formalizado,Jerarquia.lean,
-426,pendiente,,computable: cláusula operativa; formalizar en lote
+426,formalizado,Jerarquia.lean,aplicación directa y norma más favorable
 427,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 428,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
-429,pendiente,,computable: cláusula operativa; formalizar en lote
+429,formalizado,Organismos.lean,decisiones del pleno
 430,sin_regla,,declaración o principio
 431,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 432,formalizado,Organismos.lean,
@@ -438,8 +438,8 @@ articulo,estado,archivo,nota
 437,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 438,formalizado,Jerarquia.lean,tratados que requieren aprobación de la Asamblea y dictamen de la Corte
 439,sin_regla,,declaración o principio
-440,pendiente,,computable: cláusula operativa; formalizar en lote
+440,formalizado,Organismos.lean,decisiones definitivas e inapelables
 441,formalizado,Participacion.lean,
 442,formalizado,Participacion.lean,
-443,pendiente,,computable: cláusula operativa; formalizar en lote
+443,sin_regla,,la Corte califica el procedimiento; sin condición computable
 444,formalizado,Participacion.lean,

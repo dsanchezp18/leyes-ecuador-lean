@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Trabajo en la Constitución (Arts. 33, 46.2, 326 y 328)
+# Trabajo en la Constitución (Arts. 33, 46.2, 326, 327 y 328)
 
 Autor: Daniel Sánchez
 
@@ -99,5 +99,31 @@ acuerdo con la ley. [...] En las empresas en las cuales el Estado tenga
 participación mayoritaria, no habrá pago de utilidades." -/
 def derechoUtilidades (sectorPrivado estadoMayoritario : Bool) : Bool :=
   sectorPrivado && !estadoMayoritario
+
+/-! ## Art. 327: relación laboral directa -/
+
+/-- Cómo se contrata a una persona trabajadora. -/
+inductive FormaDeContratacion where
+  | directa
+  | intermediacionLaboral
+  | tercerizacionEnActividadPropiaYHabitual
+  | tercerizacionEnActividadComplementaria
+  | porHoras
+  deriving Repr, DecidableEq
+
+/-- Art. 327: "La relación laboral entre personas trabajadoras y empleadoras será bilateral y
+directa." Y: "Se prohíbe toda forma de precarización, como la intermediación laboral y la
+tercerización en las actividades propias y habituales de la empresa o persona empleadora, la
+contratación laboral por horas, o cualquiera otra que afecte los derechos de las personas
+trabajadoras". El texto prohíbe la tercerización solo en las actividades propias y habituales;
+el modelo deja permitida la de actividades complementarias (I-57). -/
+def contratacionPermitida : FormaDeContratacion → Bool
+  | .directa => true
+  | .tercerizacionEnActividadComplementaria => true
+  | _ => false
+
+theorem por_horas_prohibido : contratacionPermitida .porHoras = false := rfl
+
+theorem intermediacion_prohibida : contratacionPermitida .intermediacionLaboral = false := rfl
 
 end LeyesEcuador.Constitucion

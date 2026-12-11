@@ -2,7 +2,7 @@ import LeyesEcuador.Basico
 import LeyesEcuador.Constitucion.Asamblea
 
 /-!
-# Transferencias, Corte Constitucional y Procuraduría (Arts. 236, 237, 271, 432 a 434 y 436)
+# Transferencias, Corte Constitucional y Procuraduría (Arts. 236, 237, 271, 429, 432 a 434, 436 y 440)
 
 Autor: Daniel Sánchez
 
@@ -236,5 +236,18 @@ def admiteAccionExtraordinaria (firme violacionDeDerechos : Bool) : Bool :=
   firme && violacionDeDerechos
 
 theorem sin_firmeza_no_se_admite (v : Bool) : admiteAccionExtraordinaria false v = false := rfl
+
+/-! ## Arts. 429 y 440: pleno y firmeza de las decisiones de la Corte -/
+
+/-- Art. 429: "Las decisiones relacionadas con las atribuciones previstas en la Constitución
+serán adoptadas por el pleno de la Corte." -/
+def decideElPleno (atribucionConstitucional : Bool) : Bool := atribucionConstitucional
+
+/-- Art. 440: "Las sentencias y los autos de la Corte Constitucional tendrán el carácter de
+definitivos e inapelables." -/
+def admiteApelacion (decisionDeLaCorteConstitucional : Bool) : Bool :=
+  !decisionDeLaCorteConstitucional
+
+theorem corte_inapelable : admiteApelacion true = false := rfl
 
 end LeyesEcuador.Constitucion
