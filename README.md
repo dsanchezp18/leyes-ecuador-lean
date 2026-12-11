@@ -122,6 +122,7 @@ scripts/
 ├── comparar_citas.py               busca las citas de los .lean y su artículo
 ├── remisiones_constitucion.py      remisiones y leyes que nombra la Constitución
 ├── cobertura_constitucion.py       cuenta el ledger de cobertura de la Constitución
+├── cobertura_codigo_trabajo.py     cuenta el ledger de cobertura del Código del Trabajo
 ├── verificar_remisiones.py         chequeos 1 y 2; escribe Remisiones.lean
 ├── mutar_citas.py                  prueba de mutación del comparador de citas
 ├── plazos_constitucion.py          plazos y umbrales, y si tienen consecuencia
@@ -162,6 +163,11 @@ python scripts/reconstruir_constitucion.py
 El estado de cada artículo de la Constitución (1 a 444) está en
 `data/cobertura-constitucion.csv`: formalizado, sin_regla o pendiente. Para
 contarlo: `python scripts/cobertura_constitucion.py`.
+
+El Código del Trabajo tiene su ledger en `data/cobertura-codigo-trabajo.csv`
+(677 filas): 13 formalizados, 59 derogados, 605 pendientes y 0 sin regla. Para
+contarlo y comprobar que cada artículo formalizado cita su texto:
+`python scripts/cobertura_codigo_trabajo.py`.
 
 ## Cómo agregar un artículo
 
