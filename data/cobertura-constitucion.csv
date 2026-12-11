@@ -316,7 +316,7 @@ articulo,estado,archivo,nota
 315,formalizado,EmpresasPublicas.lean,mayoría accionaria del Estado en empresas mixtas
 316,formalizado,EmpresasPublicas.lean,empresas mixtas con mayoría accionaria y delegación privada
 317,sin_regla,,declaración o principio
-318,pendiente,,computable: cláusula operativa; formalizar en lote
+318,formalizado,Ambiente.lean,"prelación del agua, prestadores y autorización"
 319,sin_regla,,declaración o principio
 320,sin_regla,,declaración o principio
 321,sin_regla,,declaración o principio
@@ -394,23 +394,23 @@ articulo,estado,archivo,nota
 393,sin_regla,,declaración o principio
 394,sin_regla,,declaración o principio
 395,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-396,pendiente,,computable: cláusula operativa; formalizar en lote
-397,pendiente,,computable: cláusula operativa; formalizar en lote
-398,pendiente,,computable: cláusula operativa; formalizar en lote
+396,formalizado,Ambiente.lean,"precaución, responsabilidad objetiva, reparación e imprescriptibilidad"
+397,formalizado,Ambiente.lean,legitimación y carga de la prueba
+398,formalizado,Ambiente.lean,consulta ambiental y oposición mayoritaria
 399,sin_regla,,declaración o principio
 400,sin_regla,,declaración o principio
-401,pendiente,,computable: cláusula operativa; formalizar en lote
+401,formalizado,Ambiente.lean,transgénicos y biotecnologías riesgosas
 402,sin_regla,,declaración o principio
 403,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 404,sin_regla,,declaración o principio
-405,pendiente,,computable: cláusula operativa; formalizar en lote
+405,formalizado,Ambiente.lean,extranjeros en áreas protegidas
 406,sin_regla,,declaración o principio
-407,pendiente,,computable: cláusula operativa; formalizar en lote
-408,pendiente,,computable: cláusula operativa; formalizar en lote
+407,formalizado,Ambiente.lean,actividad extractiva y minería metálica
+408,formalizado,Ambiente.lean,participación del Estado en los beneficios
 409,sin_regla,,declaración o principio
 410,sin_regla,,declaración o principio
-411,pendiente,,computable: cláusula operativa; formalizar en lote
-412,pendiente,,computable: cláusula operativa; formalizar en lote
+411,formalizado,Ambiente.lean,prioridad del consumo humano
+412,sin_regla,,organización: autoridad del agua
 413,sin_regla,,declaración o principio
 414,sin_regla,,declaración o principio
 415,sin_regla,,declaración o principio

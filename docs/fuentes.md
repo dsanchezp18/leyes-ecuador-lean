@@ -39,6 +39,13 @@ Notas sobre artículos formalizados:
   Las citas de `FuncionJudicial.lean` se confirmaron en esa edición.
   El Art. 77.1 de 2008 escribía "fórmula"; el texto de 2011 escribe
   "formula".
+- **Art. 407.** El segundo inciso (minería metálica) lo agregó el
+  referéndum del 4-II-2018. La cita de `Ambiente.lean` está palabra por
+  palabra en el Anexo 5 de la convocatoria (R.O.-2S. 135, 7-XII-2017); el
+  R.O.-S. 180, 14-II-2018, publica el resultado.
+- **Arts. 370 y 372.** Las enmiendas de 2015 que los reformaban fueron
+  declaradas inconstitucionales (CC, Resolución 18, R.O.-S. 79, 30-IV-2019).
+  Rige el texto de 2008.
 
 ## Código del Trabajo
 
@@ -128,3 +135,14 @@ ediciones entre 2006 y 2026.
   de la Corte Constitucional.
 - La Ley Orgánica para la Justicia Laboral salió en el Tercer Suplemento del
   R.O. 483 (20-IV-2015), no en el primero.
+
+### Reformas de la Constitución
+
+Ediciones bajadas para confirmar las citas de artículos reformados:
+
+| Reforma | Edición con el texto | Edición con el resultado | Artículos citados |
+|---------|----------------------|--------------------------|-------------------|
+| Referéndum del 7-V-2011 | R.O.-S. 490, 13-VII-2011 | la misma | 77, 179 |
+| Referéndum del 4-II-2018 | R.O.-2S. 135, 7-XII-2017 (Anexo 5) | R.O.-S. 180, 14-II-2018 | 407 |
+| Referéndum del 21-IV-2024 | R.O.-S. 508, 29-II-2024 (Anexo 1) | R.O.-S. 554, 9-V-2024 | 79 |
+| Enmienda de 2024 | R.O.-3S. 568, 30-V-2024 | la misma | 138 |

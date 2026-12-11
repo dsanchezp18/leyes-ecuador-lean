@@ -61,3 +61,5 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-48 | CRE 369, 371 | El seguro cubre a toda la población "con independencia de su situación laboral", pero el Art. 371 no dice quién aporta por quien no tiene trabajo ni hace trabajo doméstico no remunerado. El modelo deja vacía su lista de aportantes. | Abierta |
 | I-49 | CRE 372 | "Ninguna institución del Estado podrá intervenir o disponer de sus fondos": el modelo exceptúa al IESS, que los administra según el Art. 370, aunque también es una institución del Estado. | Abierta |
 | I-50 | CRE 373 | Las "prestaciones de salud" del seguro campesino se modelan como las contingencias de enfermedad y maternidad. El texto no dice si incluyen la paternidad o los riesgos de trabajo. | Abierta |
+| I-51 | CRE 318, 411 | El Art. 411 hace prioritarios la sustentabilidad de los ecosistemas y el consumo humano; el Art. 318 pone el caudal ecológico después del riego. El modelo sigue el orden del Art. 318. | Abierta |
+| I-52 | CRE 398 | La "oposición mayoritaria de la comunidad" se cuenta sobre quienes participan en la consulta, no sobre toda la comunidad. | Abierta |
