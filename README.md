@@ -90,6 +90,8 @@ LeyesEcuador/
 │   ├── Competencias.lean           Arts. 261 a 264, 267
 │   ├── Asamblea.lean               Arts. 118, 119, 121 a 124, 126 a 131, 145, 148, 150
 │   ├── Participacion.lean          Arts. 101, 103, 104, 441, 442, 444
+│   ├── Reformas.lean               Arts. 441 a 444: qué admite cada vía, plazos, referéndum 2024
+│   ├── Escanos2025.lean            Art. 118 con el Censo 2022: 128 escaños por provincia, 130 con Quito aparte
 │   ├── Elecciones.lean             Arts. 105 a 110, 112 a 115, 117, 143, 218 a 222, 224
 │   ├── Legislacion.lean            Arts. 132 a 139
 │   ├── EstadoExcepcion.lean        Arts. 164 a 166
@@ -115,11 +117,16 @@ scripts/
 ├── comparar_citas.py               busca las citas de los .lean y su artículo
 ├── remisiones_constitucion.py      remisiones y leyes que nombra la Constitución
 ├── cobertura_constitucion.py       cuenta el ledger de cobertura de la Constitución
-└── verificar_remisiones.py         chequeos 1 y 2; escribe Remisiones.lean
+├── verificar_remisiones.py         chequeos 1 y 2; escribe Remisiones.lean
+├── mutar_citas.py                  prueba de mutación del comparador de citas
+├── plazos_constitucion.py          plazos y umbrales, y si tienen consecuencia
+├── explicar_texto_vigente.py       de qué fuente sale cada palabra del texto vigente
+└── reconstruir_constitucion.py     aplica las reformas al texto de 2008 y compara
 data/
 ├── ediciones.csv                   ediciones del R.O. a bajar (base y reformas)
 ├── registro-oficial.csv            lo que se bajó, con su URL
 ├── derogaciones.csv                normas derogadas y su R.O. (a mano)
+├── reformas-constitucion.csv       cada instrucción de reforma, con sus anclas
 ├── texto/                          texto extraído de cada edición
 ├── remisiones/, fallas/            resultados de los chequeos
 └── raw/                            PDF (fuera de git)
@@ -136,6 +143,8 @@ python scripts/descargar_registro_oficial.py
 python scripts/extraer_texto.py
 python scripts/comparar_citas.py
 python scripts/verificar_remisiones.py
+python scripts/explicar_texto_vigente.py
+python scripts/reconstruir_constitucion.py
 ```
 
 ## Cobertura

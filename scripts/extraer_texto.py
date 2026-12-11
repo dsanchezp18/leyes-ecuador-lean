@@ -5,14 +5,18 @@
 #          páginas vienen a dos columnas: se leen los bloques de la columna
 #          izquierda de arriba abajo y luego los de la derecha. Los bloques
 #          que ocupan todo el ancho (cabeceras, títulos) van antes o después
-#          de las columnas según su altura en la página.
-# Inputs:  data/raw/registro-oficial/*.pdf
+#          de las columnas según su altura en la página. Algunas ediciones
+#          (la enmienda de 2021, la del Art. 138 en 2024) traen páginas que
+#          son imágenes sin capa de texto: esas se leen con OCR (Tesseract,
+#          en español), y su encabezado dice "(OCR)".
+# Inputs:  data/raw/registro-oficial/*.pdf; tesseract con el idioma "spa"
 # Outputs: data/texto/<id>.txt, con una línea "=== página N ===" por página
 # ============================================================
 
 # %% 0. Setup
 import logging
 import re
+import subprocess
 import unicodedata
 from pathlib import Path
 
@@ -27,6 +31,12 @@ text_dir = project_root / "data" / "texto"
 
 # Margen, en puntos, para decidir si un bloque cabe en una columna.
 column_margin = 15
+
+# Una página con menos caracteres que esto y con alguna imagen se lee con
+# OCR. Las páginas de texto del Registro Oficial tienen miles; las de firma
+# o las escaneadas, solo la cabecera.
+min_text_chars = 400
+ocr_dpi = 300
 
 # %% 1. Read inputs
 text_dir.mkdir(parents=True, exist_ok=True)
@@ -57,11 +67,24 @@ for pdf_path in pdf_paths:
             ordered += bottom
             body = "\n".join(b[4].strip() for b in ordered)
 
+            # Página escaneada: se pasa la imagen a Tesseract. El modo 1
+            # separa las columnas por su cuenta.
+            label = ""
+            if len(body) < min_text_chars and page.get_images():
+                image = page.get_pixmap(dpi=ocr_dpi).tobytes("png")
+                body = subprocess.run(
+                    ["tesseract", "-", "-", "-l", "spa", "--psm", "1"],
+                    input=image,
+                    capture_output=True,
+                    check=True,
+                ).stdout.decode("utf-8")
+                label = " (OCR)"
+
             # Las ligaduras "ﬁ" y "ﬂ" vienen seguidas de un espacio que parte
             # la palabra ("codiﬁ cación"); se quita y se pasan a letras.
             body = re.sub(r"([ﬁﬂ]) (?=[a-záéíóúñ])", r"\1", body)
             body = unicodedata.normalize("NFKC", body)
-            pages.append(f"=== página {page_number} ===\n{body}")
+            pages.append(f"=== página {page_number}{label} ===\n{body}")
 
     # %% 4. Write outputs
     (text_dir / f"{pdf_path.stem}.txt").write_text(

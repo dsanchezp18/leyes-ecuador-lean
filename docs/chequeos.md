@@ -17,7 +17,7 @@ que nombra el encabezado del archivo). Para eso parte el texto vigente por
 encabezados "Art. N.-", y descarta los que no siguen la numeración, como los
 de las notas de Lexis que copian artículos de otras normas.
 
-Las 471 citas aparecen palabra por palabra en el texto vigente, cada una en
+Las 486 citas aparecen palabra por palabra en el texto vigente, cada una en
 el artículo que dice citar (`data/verificacion-citas.csv`). Ninguna quedó
 desactualizada por una reforma. Las que vienen de reformas también aparecen en la edición oficial
 de la reforma:
@@ -35,6 +35,109 @@ de la reforma:
 - 1 en el referéndum del 21-IV-2024: Art. 79, sustituido. El texto está en
   el Anexo 1 de la convocatoria (R.O.-S. 508, 29-II-2024) y el resultado en
   el R.O.-S. 554, 9-V-2024.
+
+## Prueba de mutación del verificador
+
+`scripts/mutar_citas.py` comprueba que `comparar_citas.py` detecta una cita alterada. Toma las 458
+citas de la Constitución que están en el texto vigente y a cada una le aplica cinco cambios: quitar
+una palabra, invertir dos, insertar "no", cambiar un número escrito en letras y atribuirla al
+artículo siguiente. Luego busca cada versión alterada con las mismas reglas del verificador.
+
+De 1.947 mutaciones, el verificador detecta 1.946. La que sobrevive cambia "tercera parte de sus
+miembros" por "cuarta parte de sus miembros" en una cita del Art. 129; ese texto también está en la
+Constitución (Art. 131). El chequeo de artículo la detecta, porque no está en el Art. 129.
+Resultado por mutación: `data/mutacion-citas.csv`.
+
+## Texto vigente frente al Registro Oficial
+
+`scripts/explicar_texto_vigente.py` comprueba que el texto vigente (copia de Lexis) sale del texto
+publicado: el original de 2008 más las ediciones de reforma de `data/ediciones.csv`. Parte cada
+artículo en tramos de seis palabras y busca cada tramo primero en el original y luego en las
+reformas. Una palabra queda respaldada si algún tramo que la contiene está en una fuente. Se
+ignoran tildes, espacios y números de numeral ("decreto ley" y "decretoley" cuentan igual), y se
+cortan las notas y concordancias de Lexis. Resultado por artículo:
+`data/texto-vigente-explicado.csv`.
+
+| Estado | Artículos |
+|--------|-----------|
+| Igual al original de 2008 | 419 |
+| Solo diferencias de forma (tildes, espacios) | 8: 38, 121, 140, 203, 273, 299, 322, 326 |
+| Explicado por una reforma publicada | 15: 46, 77, 79, 86, 112, 138, 158, 179, 181, 205, 207, 233, 272, 312, 407 |
+| Con una palabra sin fuente | 2: 11 y 73, donde el Registro Oficial de 2008 imprime "ei" por "el" |
+| Con texto de las enmiendas anuladas de 2015 | 0 |
+
+Lo que muestra:
+
+- Los Arts. 114 y 144 figuran como reformados en 2018, pero su texto es el de 2008: el referéndum
+  de 2018 volvió a la redacción original después de la enmienda de 2015 sobre la reelección.
+- El Art. 180 aparece igual al original, pero al revés faltan 42 palabras de 2008: es el último
+  inciso, derogado en 2011. Una derogación no deja texto nuevo que buscar.
+- Lexis no consolida las reformas de 2024 a los Arts. 79, 86 y 158: deja el texto anterior como
+  cuerpo del artículo y pone el vigente en una nota. En el Art. 158 la nota trae solo la
+  instrucción ("añadiendo, después del segundo inciso") y el texto que se añade. El script toma el
+  texto de la nota.
+- Ninguna palabra del texto vigente sale solo de las enmiendas de 2015: Lexis no conserva texto
+  anulado.
+
+La búsqueda al revés (palabras de 2008 que ya no están) también marca títulos de capítulo que
+Lexis coloca en otro lugar (Arts. 9, 34, 57, 94, 166, 219); no son cambios de texto.
+
+## Reconstrucción del texto vigente
+
+La comprobación anterior busca cada tramo en alguna fuente, pero no dice si las reformas, aplicadas
+como manda el Registro Oficial, dan el texto vigente. `scripts/reconstruir_constitucion.py` las
+aplica. Toma el texto de 2008 del PDF del Registro Oficial, leído columna por columna, y ejecuta en
+orden de fecha las 22 operaciones de `data/reformas-constitucion.csv`. Cada operación sigue una
+instrucción publicada ("el artículo 77 numeral 1 dirá", "agréguese un inciso tercero al artículo
+112", "suprímase el último inciso del artículo 180"). Lleva anclas de texto: el tramo de 2008 que
+cambia y el tramo de la edición de reforma que entra. El texto nuevo sale del Registro Oficial,
+nunca de Lexis. Después compara cada artículo con Lexis, sin tildes ni espacios. Resultado:
+`data/reconstruccion-constitucion.csv`. El texto reconstruido queda en `data/texto/`, que no se
+commitea.
+
+| Estado | Artículos |
+|--------|-----------|
+| Igual a Lexis | 440, entre ellos 16 de los 18 reformados |
+| Coincide con la nota de Lexis | 2: 86 y 158 |
+| Distinto | 2: 11 y 73, por la errata "ei" del Registro Oficial de 2008, que Lexis corrige |
+
+Lo que muestra:
+
+- Las reformas publicadas, aplicadas a la letra, explican todo el texto vigente salvo dos erratas.
+- Art. 158: el texto que la enmienda de 2024 añade "después del segundo inciso" termina con el
+  tercer inciso de 2008, sin la "y" antes de "con apego". Aplicada a la letra, el artículo queda
+  con ese inciso dos veces (I-63). La nota de Lexis tampoco lo resuelve.
+- Art. 138: en el Registro Oficial (Tercer Suplemento 568) las comillas del texto sustituto se
+  cierran después de "mayoría absoluta". Los dos últimos incisos quedan fuera de las comillas,
+  aunque antes de la disposición final. La reconstrucción los toma como parte del artículo, como
+  Lexis (I-64).
+- Art. 86: la enmienda de 2024 dice "enmiéndese el artículo 86 número 2", pero solo trae el
+  encabezado del numeral, hasta "normas de procedimiento". La reconstrucción conserva los literales
+  a) a e) de 2008 (I-65).
+- Los Arts. 44 y 277, que la primera lectura del PDF mostraba distintos, eran cortes de columna
+  mal ubicados. Con el corte en medio del espacio más ancho entre columnas coinciden.
+
+## Plazos sin consecuencia escrita
+
+`scripts/plazos_constitucion.py` busca en los 444 artículos cada plazo en horas, días o meses y
+marca si el mismo artículo dice qué pasa al vencer ("se entenderá", "transcurrido", "en dicho
+plazo"). También lista los umbrales de votación y de firmas (`data/umbrales-constitucion.csv`). Es
+una búsqueda por patrones; el resultado se revisó a mano.
+
+Encuentra 44 plazos en 27 artículos; 20 plazos, en 13 artículos, no tienen consecuencia escrita en
+su artículo. Revisados uno por uno:
+
+| Clase | Artículos | Comentario |
+|-------|-----------|------------|
+| Plazo de un órgano, sin consecuencia | 89, 106, 129, 130, 139, 148, 442 | 11 plazos. Ej.: el CNE convoca a referéndum en 15 días (Art. 106); la Corte dictamina en 30 (Art. 139, I-32); el CNE publica la reforma en 7 (Art. 442). |
+| Calendario electoral | 143, 144 | Segunda vuelta en 45 días; posesión en 10 o 45. |
+| No son plazos para actuar | 113, 123, 418, 441, 442 | Requisito de renuncia previa, duración de los recesos, espera mínima antes de ratificar un tratado, ventana entre debates. |
+
+Donde el texto sí fija la consecuencia, es casi siempre a favor de quien no está obligado: si el
+Presidente no objeta en 30 días, la ley se promulga (Art. 137); si la Asamblea no trata la
+objeción parcial, se allana (Art. 138); si no trata un proyecto urgente, el Presidente lo promulga
+como decreto-ley (Art. 140); si la Corte Nacional no se pronuncia, el criterio queda como
+jurisprudencia (Art. 185).
 
 ## Remisiones de la Constitución
 
@@ -187,7 +290,7 @@ Hay cuatro, para revisar a mano (`data/fallas/codigo-trabajo.csv`):
 
 `data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre de la lectura completa: 140 formalizados, 200 sin regla y 104 pendientes (computables claros, por formalizar). Hoy: 241 formalizados, 203 sin regla y 0 pendientes. `scripts/cobertura_constitucion.py`
 cuenta el ledger y confirma que cada formalizado aparece en el texto que cita
-su módulo. Las 471 citas de los módulos están en el texto vigente y ninguna
+su módulo. Las 486 citas de los módulos están en el texto vigente y ninguna
 queda fuera de su artículo.
 
 **Formalizados (241):** 6–8, 28, 35–38, 42, 46–47, 51, 61–66, 68, 76–77, 79–80, 84, 86, 88–91, 93–94, 101, 103–110, 112–115, 117–124, 126–140, 142–154, 157, 160, 162, 164–166, 171–172, 174, 176, 179–190, 192–193, 195–196, 200, 202–203, 205–210, 212–213, 215–216, 218–222, 224–226, 228, 230–233, 235–238, 240, 243–247, 249, 251–258, 261–264, 267, 269, 271, 273, 280, 286–301, 303, 305, 307–309, 311–313, 315–316, 318, 326–328, 330, 339, 345, 348, 352–356, 362, 366, 369–374, 378–379, 389–390, 396–398, 401, 405, 407–408, 411, 417–420, 422, 424–426, 428–429, 431–438, 440–442, 444.

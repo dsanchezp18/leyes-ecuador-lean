@@ -151,3 +151,18 @@ Ediciones bajadas para confirmar las citas de artículos reformados:
 | Referéndum del 4-II-2018 | R.O.-2S. 135, 7-XII-2017 (Anexo 5) | R.O.-S. 180, 14-II-2018 | 407 |
 | Referéndum del 21-IV-2024 | R.O.-S. 508, 29-II-2024 (Anexo 1) | R.O.-S. 554, 9-V-2024 | 79 |
 | Enmienda de 2024 | R.O.-3S. 568, 30-V-2024 | la misma | 138 |
+| Enmienda de 2021 | R.O.-S. 377, 25-I-2021 | la misma | 272 |
+| Enmiendas de 2015 (anuladas) | R.O.-S. 653, 21-XII-2015 | la misma | ninguno |
+| Anulación de las enmiendas de 2015 | Edición Constitucional 79, 30-IV-2019 | la misma | ninguno |
+
+Lexis cita la anulación como "Registro Oficial Suplemento 79"; la Corte la publicó en la Edición
+Constitucional 79. El portal de la Corte fecha el Suplemento 377 el 26-I-2021; la edición dice 25-I-2021.
+
+### Datos de población
+
+`Escanos2025.lean` usa la población por provincia del Censo 2022 (INEC, Reporte Técnico de
+febrero de 2024, tabla 4) y la del Distrito Metropolitano de Quito (2.679.722, INEC). El reparto de
+2025 por provincia es el de la Resolución PLE-CNE-1-11-9-2024 (convocatoria a las Elecciones
+Generales 2025), R.O.-S. 642, 12-IX-2024. Esa resolución cita el Art. 150 del Código de la
+Democracia: en una provincia con distrito metropolitano, los asambleístas de la provincia "se
+determinará sin contar la población del distrito metropolitano".

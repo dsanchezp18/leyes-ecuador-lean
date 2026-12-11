@@ -27,6 +27,8 @@ import LeyesEcuador.Constitucion.Ambiente
 import LeyesEcuador.Constitucion.AtencionPrioritaria
 import LeyesEcuador.Constitucion.Salud
 import LeyesEcuador.Constitucion.Cultura
+import LeyesEcuador.Constitucion.Reformas
+import LeyesEcuador.Constitucion.Escanos2025
 import LeyesEcuador.Acuerdos.SalarioBasico
 import LeyesEcuador.CodigoTrabajo.Principios
 import LeyesEcuador.CodigoTrabajo.Contratos

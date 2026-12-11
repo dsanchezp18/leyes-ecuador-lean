@@ -116,7 +116,7 @@ articulo,estado,archivo,nota
 115,formalizado,Elecciones.lean,"publicidad, recursos estatales y promoción igualitaria"
 116,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 117,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
-118,formalizado,Asamblea.lean,
+118,formalizado,Asamblea.lean Escanos2025.lean,
 119,formalizado,Asamblea.lean,
 120,formalizado,FinanzasPublicas.lean,
 121,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
@@ -439,7 +439,7 @@ articulo,estado,archivo,nota
 438,formalizado,Jerarquia.lean,tratados que requieren aprobación de la Asamblea y dictamen de la Corte
 439,sin_regla,,declaración o principio
 440,formalizado,Organismos.lean,decisiones definitivas e inapelables
-441,formalizado,Participacion.lean,
-442,formalizado,Participacion.lean,
+441,formalizado,Participacion.lean Reformas.lean,
+442,formalizado,Participacion.lean Reformas.lean,
 443,sin_regla,,la Corte califica el procedimiento; sin condición computable
 444,formalizado,Participacion.lean,
