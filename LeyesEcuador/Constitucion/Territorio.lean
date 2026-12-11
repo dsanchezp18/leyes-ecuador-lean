@@ -188,4 +188,69 @@ def delegadosEnPartesIguales (delegadosEjecutivo delegadosGAD : Nat) : Bool := d
 
 example : delegadosEnPartesIguales 3 3 = true := by decide
 
+/-! ## Arts. 240 y 246: facultades de los gobiernos autónomos y estatuto regional -/
+
+/-- Qué clase de normas puede dictar un gobierno autónomo. -/
+inductive FacultadNormativa where
+  | legislativa
+  | reglamentaria
+  | ninguna
+  deriving Repr, DecidableEq
+
+/-- Art. 240: los gobiernos autónomos "de las regiones, distritos metropolitanos, provincias y
+cantones tendrán facultades legislativas en el ámbito de sus competencias y jurisdicciones
+territoriales. Las juntas parroquiales rurales tendrán facultades reglamentarias." -/
+def facultadNormativa : EntidadTerritorial → FacultadNormativa
+  | .juntaParroquialRural => .reglamentaria
+  | .gobiernoCentral => .ninguna
+  | _ => .legislativa
+
+/-- Art. 240: "Todos los gobiernos autónomos descentralizados ejercerán facultades ejecutivas en
+el ámbito de sus competencias y jurisdicciones territoriales." -/
+def tieneFacultadEjecutiva (e : EntidadTerritorial) : Bool := esGAD e
+
+/-- Todo gobierno autónomo tiene alguna facultad normativa, y las juntas parroquiales son las
+únicas que no legislan. -/
+theorem gad_con_facultad_normativa (e : EntidadTerritorial) (h : esGAD e = true) :
+    facultadNormativa e ≠ .ninguna ∧
+      (facultadNormativa e = .reglamentaria ↔ e = .juntaParroquialRural) := by
+  cases e <;> simp_all [esGAD, facultadNormativa]
+
+/-- Art. 246: "Las reformas al estatuto se realizarán con sujeción al proceso en él establecido y
+requerirán de dictamen favorable de la Corte Constitucional." -/
+def reformaDeEstatutoValida (sigueSuProceso dictamenFavorableDeLaCorte : Bool) : Bool :=
+  sigueSuProceso && dictamenFavorableDeLaCorte
+
+theorem reforma_sin_dictamen : reformaDeEstatutoValida true false = false := rfl
+
+/-! ## Arts. 389 y 390: gestión de riesgos -/
+
+/-- Art. 389, numeral 3: el sistema debe "Asegurar que todas las instituciones públicas y
+privadas incorporen obligatoriamente, y en forma transversal, la gestión de riesgo en su
+planificación y gestión". -/
+def debeIncorporarGestionDeRiesgo (_institucionPublica : Bool) : Bool := true
+
+theorem privada_tambien_incorpora : debeIncorporarGestionDeRiesgo false = true := rfl
+
+/-- Art. 390: los riesgos se gestionan por "descentralización subsidiaria". "Cuando sus
+capacidades para la gestión del riesgo sean insuficientes, las instancias de mayor ámbito
+territorial y mayor capacidad técnica y financiera brindarán el apoyo necesario con respeto a su
+autoridad en el territorio y sin relevarlos de su responsabilidad." -/
+structure GestionDeRiesgo where
+  responsableDirectoEsLaInstitucionLocal : Bool
+  recibeApoyoDeNivelSuperior : Bool
+  deriving Repr, DecidableEq
+
+def gestionSubsidiaria (capacidadSuficiente : Bool) : GestionDeRiesgo :=
+  { responsableDirectoEsLaInstitucionLocal := true
+    recibeApoyoDeNivelSuperior := !capacidadSuficiente }
+
+/-- El apoyo del nivel superior no traslada la responsabilidad: la institución local sigue
+siendo la responsable directa, tenga o no capacidad. -/
+theorem apoyo_sin_relevar (c : Bool) :
+    (gestionSubsidiaria c).responsableDirectoEsLaInstitucionLocal = true := rfl
+
+theorem apoyo_solo_si_falta_capacidad : (gestionSubsidiaria true).recibeApoyoDeNivelSuperior = false :=
+  rfl
+
 end LeyesEcuador.Constitucion

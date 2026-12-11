@@ -343,4 +343,67 @@ def puedeControlarMedios (entidadFinanciera : Bool) : Bool := !entidadFinanciera
 
 theorem financiero_no_controla_medios : puedeControlarMedios true = false := rfl
 
+/-! ## Arts. 280, 289, 294, 297 y 339: planificación, deuda, proforma y programas -/
+
+/-- Cómo obliga el Plan Nacional de Desarrollo. -/
+inductive Observancia where
+  | obligatoria
+  | indicativa
+  deriving Repr, DecidableEq
+
+/-- Art. 280: la observancia del Plan Nacional de Desarrollo "será de carácter obligatorio para
+el sector público e indicativo para los demás sectores". -/
+def observanciaDelPlan (sectorPublico : Bool) : Observancia :=
+  if sectorPublico then .obligatoria else .indicativa
+
+theorem plan_indicativo_para_privados : observanciaDelPlan false = .indicativa := rfl
+
+/-- Art. 289: la contratación de deuda pública "se regirá por las directrices de la respectiva
+planificación y presupuesto, y será autorizada por un comité de deuda y financiamiento". Rige
+en todos los niveles del Estado. -/
+def deudaContratable (sujetaAPlanificacionYPresupuesto autorizadaPorElComite : Bool) : Bool :=
+  sujetaAPlanificacionYPresupuesto && autorizadaPorElComite
+
+theorem deuda_sin_comite : deudaContratable true false = false := rfl
+
+/-- Art. 294: "La Función Ejecutiva elaborará cada año la proforma presupuestaria anual y la
+programación presupuestaria cuatrianual." Años que cubre cada instrumento. -/
+def aniosProforma : Nat := 1
+def aniosProgramacion : Nat := 4
+
+/-- Lo que hace la Asamblea con la proforma. -/
+inductive DecisionProforma where
+  | aprueba
+  | observa
+  deriving Repr, DecidableEq
+
+/-- Art. 294: la Asamblea "controlará que la proforma anual y la programación cuatrianual se
+adecuen a la Constitución, a la ley y al Plan Nacional de Desarrollo y, en consecuencia, las
+aprobará u observará". -/
+def decisionSobreProforma (seAdecuaALaConstitucion seAdecuaALaLey seAdecuaAlPlan : Bool) :
+    DecisionProforma :=
+  if seAdecuaALaConstitucion && seAdecuaALaLey && seAdecuaAlPlan then .aprueba else .observa
+
+theorem proforma_fuera_del_plan : decisionSobreProforma true true false = .observa := rfl
+
+/-- Art. 297: "Todo programa financiado con recursos públicos tendrá objetivos, metas y un plazo
+predeterminado para ser evaluado". -/
+def programaBienFormulado (objetivos metas plazoDeEvaluacion : Bool) : Bool :=
+  objetivos && metas && plazoDeEvaluacion
+
+theorem programa_sin_plazo : programaBienFormulado true true false = false := rfl
+
+/-- Origen de una inversión. -/
+inductive OrigenInversion where
+  | nacional
+  | extranjera
+  deriving Repr, DecidableEq
+
+/-- Art. 339: el Estado promoverá las inversiones "otorgando prioridad a la inversión nacional".
+La inversión extranjera directa "será complementaria a la nacional". -/
+def tienePrioridadSobre (a b : OrigenInversion) : Bool := a == .nacional && b == .extranjera
+
+theorem nacional_antes_que_extranjera : tienePrioridadSobre .nacional .extranjera = true := rfl
+theorem extranjera_no_antes_que_nacional : tienePrioridadSobre .extranjera .nacional = false := rfl
+
 end LeyesEcuador.Constitucion

@@ -238,13 +238,13 @@ articulo,estado,archivo,nota
 237,formalizado,Organismos.lean,terna de la Procuraduría y asesoría vinculante
 238,formalizado,Territorio.lean,"gobiernos autónomos, Galápagos y transferencia de competencias"
 239,sin_regla,,declaración o principio
-240,pendiente,,computable: cláusula operativa; formalizar en lote
+240,formalizado,Territorio.lean,"facultades legislativas, reglamentarias y ejecutivas"
 241,sin_regla,,declaración o principio
 242,sin_regla,,declarativo tras validación
 243,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
 244,formalizado,Territorio.lean,"mancomunidades, regiones autónomas y voto dirimente de quien preside"
 245,formalizado,Territorio.lean,iniciativa de regiones: plazos y consulta; organismo de competencias
-246,pendiente,,computable: cláusula operativa; formalizar en lote
+246,formalizado,Territorio.lean,reforma del estatuto regional
 247,formalizado,Territorio.lean,"distritos metropolitanos, frontera, consejos y gabinete territorial"
 248,sin_regla,,declaración o principio
 249,formalizado,Territorio.lean,"distritos metropolitanos, frontera, consejos y gabinete territorial"
@@ -278,7 +278,7 @@ articulo,estado,archivo,nota
 277,sin_regla,,declaración o principio
 278,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 279,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-280,pendiente,,computable: cláusula operativa; formalizar en lote
+280,formalizado,FinanzasPublicas.lean,observancia del Plan Nacional de Desarrollo
 281,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 282,sin_regla,,declaración o principio
 283,sin_regla,,declaración o principio
@@ -287,15 +287,15 @@ articulo,estado,archivo,nota
 286,formalizado,FinanzasPublicas.lean,
 287,formalizado,FinanzasPublicas.lean,"fuente de financiamiento, tasas, endeudamiento, presupuesto y planes"
 288,formalizado,FinanzasPublicas.lean,"fuente de financiamiento, tasas, endeudamiento, presupuesto y planes"
-289,pendiente,,computable: cláusula operativa; formalizar en lote
+289,formalizado,FinanzasPublicas.lean,comité de deuda
 290,formalizado,FinanzasPublicas.lean,
 291,formalizado,FinanzasPublicas.lean,"fuente de financiamiento, tasas, endeudamiento, presupuesto y planes"
 292,formalizado,FinanzasPublicas.lean,"fuente de financiamiento, tasas, endeudamiento, presupuesto y planes"
 293,formalizado,FinanzasPublicas.lean,"fuente de financiamiento, tasas, endeudamiento, presupuesto y planes"
-294,pendiente,,computable: cláusula operativa; formalizar en lote
+294,formalizado,FinanzasPublicas.lean,proforma anual y programación cuatrianual
 295,formalizado,FinanzasPublicas.lean,
 296,formalizado,FinanzasPublicas.lean,informes semestrales de ejecución presupuestaria
-297,pendiente,,computable: cláusula operativa; formalizar en lote
+297,formalizado,FinanzasPublicas.lean,"programas con objetivos, metas y plazo"
 298,formalizado,FinanzasPublicas.lean,
 299,formalizado,FinanzasPublicas.lean,"cuenta única, tributación, política monetaria, aranceles y renuncia diplomática"
 300,formalizado,FinanzasPublicas.lean,"cuenta única, tributación, política monetaria, aranceles y renuncia diplomática"
@@ -337,7 +337,7 @@ articulo,estado,archivo,nota
 336,sin_regla,,declaración o principio
 337,sin_regla,,declaración o principio
 338,sin_regla,,declaración o principio
-339,pendiente,,computable: cláusula operativa; formalizar en lote
+339,formalizado,FinanzasPublicas.lean,prioridad de la inversión nacional
 340,sin_regla,,declaración o principio
 341,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 342,sin_regla,,declaración o principio
@@ -387,8 +387,8 @@ articulo,estado,archivo,nota
 386,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 387,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 388,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-389,pendiente,,computable: cláusula operativa; formalizar en lote
-390,pendiente,,computable: cláusula operativa; formalizar en lote
+389,formalizado,Territorio.lean,gestión de riesgo obligatoria
+390,formalizado,Territorio.lean,descentralización subsidiaria
 391,sin_regla,,declaración o principio
 392,sin_regla,,declaración o principio
 393,sin_regla,,declaración o principio
