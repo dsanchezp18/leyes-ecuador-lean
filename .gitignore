@@ -3,3 +3,4 @@
 data/raw/
 data/texto/
 sitio/index.html
+__pycache__/
