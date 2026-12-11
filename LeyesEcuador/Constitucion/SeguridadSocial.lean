@@ -145,11 +145,11 @@ def prestacionEmbargable : AcreedorDePrestacion → Bool
   | .institucionAseguradora => true
   | .otro => false
 
-/-- Lo que se puede retener de una prestación de `monto` centavos. El texto no fija un tope:
-si la prestación es embargable, el modelo retiene la prestación entera. El monto reclamado no
-limita la retención. -/
-def montoRetenible (acreedor : AcreedorDePrestacion) (monto _reclamado : Nat) : Nat :=
-  if prestacionEmbargable acreedor then monto else 0
+/-- Lo que se puede retener de una prestación de `monto` centavos cuando el acreedor
+reclama `reclamado`. El texto no fija un tope; el modelo no retiene más de lo reclamado
+ni más de la prestación (I-60). -/
+def montoRetenible (acreedor : AcreedorDePrestacion) (monto reclamado : Nat) : Nat :=
+  if prestacionEmbargable acreedor then min monto reclamado else 0
 
 theorem otro_acreedor_no_retiene (monto reclamado : Nat) :
     montoRetenible .otro monto reclamado = 0 := rfl

@@ -294,10 +294,22 @@ theorem impuesto_directo_progresivo_prioritario : prioridadImpuestoDirectoProgre
 
 /-- Art. 303: "La formulación de las políticas monetaria, crediticia, cambiaria y financiera es facultad
 exclusiva de la Función Ejecutiva". -/
-def formulaPoliticaMonetaria (esFuncionEjecutiva otraFuncionLaReclama : Bool) : Bool :=
-  esFuncionEjecutiva && !otraFuncionLaReclama
+inductive FuncionDelEstado where
+  | ejecutiva
+  | legislativa
+  | judicial
+  | transparenciaYControlSocial
+  | electoral
+  deriving Repr, DecidableEq
 
-theorem politica_monetaria_solo_ejecutiva : formulaPoliticaMonetaria true true = false := rfl
+def formulaPoliticaMonetaria : FuncionDelEstado → Bool
+  | .ejecutiva => true
+  | _ => false
+
+/-- Si una función puede formular la política monetaria, es la Función Ejecutiva. -/
+theorem politica_monetaria_solo_ejecutiva (f : FuncionDelEstado)
+    (h : formulaPoliticaMonetaria f = true) : f = .ejecutiva := by
+  cases f <;> simp_all [formulaPoliticaMonetaria]
 
 /-- Art. 305: "La creación de aranceles y la fijación de sus niveles son competencia exclusiva de la Función
 Ejecutiva". -/

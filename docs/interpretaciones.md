@@ -70,3 +70,4 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-57 | CRE 327 | La tercerización de actividades complementarias queda permitida; el texto prohíbe la tercerización en las actividades propias y habituales. | Abierta |
 | I-58 | CRE 180 | "Probidad e idoneidad notorias" se modela como un solo campo de probidad notoria; la idoneidad no se distingue. | Abierta |
 | I-59 | CRE 286 | "De manera excepcional" no se modela: el modelo no decide cuándo una situación es excepcional, así que la financiación con ingresos no permanentes no tiene condición. | Abierta |
+| I-60 | CRE 371 | El texto permite embargar o retener una prestación por alimentos o por deudas con la institución aseguradora, sin fijar un tope. El modelo retiene lo reclamado, sin pasar del monto de la prestación. | Abierta |
