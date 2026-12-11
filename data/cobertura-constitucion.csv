@@ -330,7 +330,7 @@ articulo,estado,archivo,nota
 329,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 330,formalizado,AtencionPrioritaria.lean,remuneración no disminuible por discapacidad
 331,sin_regla,,declaración o principio
-332,sin_regla,,declaración o principio
+332,formalizado,Trabajo.lean,despido asociado a gestación o maternidad (inciso 2)
 333,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 334,sin_regla,,declaración o principio
 335,sin_regla,,declaración o principio

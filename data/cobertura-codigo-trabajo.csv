@@ -1,0 +1,678 @@
+articulo,estado,archivo,nota
+1,pendiente,,
+2,pendiente,,
+3,pendiente,,
+4,formalizado,LeyesEcuador/CodigoTrabajo/Principios.lean,
+5,pendiente,,
+6,pendiente,,
+7,formalizado,LeyesEcuador/CodigoTrabajo/Principios.lean,
+8,sin_regla,,Definición del contrato individual
+9,sin_regla,,Definición de trabajador
+10,sin_regla,,Definición de empleador y de los empleadores públicos
+11,sin_regla,,Lista de clases de contrato; ClasesContrato.lean la codifica como tipo
+12,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,Contrato expreso o tácito
+13,sin_regla,,Definición de las formas de remuneración
+14,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Contratos exceptuados de la estabilidad (I-66, I-69)"
+15,formalizado,LeyesEcuador/CodigoTrabajo/Contratos.lean,"Período de prueba, cupo del 15 % y excedente"
+16,sin_regla,,"Definición de obra cierta, tarea y destajo"
+innumerado-tras-16-1,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Teletrabajo: formas, desconexión de doce horas, comunicaciones en descanso (I-71)"
+16.1,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Recontratación, despido por no llamar y bonificación (Art. 185)"
+17,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Eventuales, ocasionales y temporada: 180 y 30 días, conversión, 35 % (I-67)"
+18,sin_regla,,Forma del contrato escrito: instrumento público o privado y libro especial
+19,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Cuándo el contrato debe ser escrito (I-68, I-70)"
+20,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,Prueba y presunción de relación laboral del adolescente; cruce de información sin regla
+21,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,Las seis cláusulas necesarias del contrato escrito
+22,sin_regla,,"Remite a leyes, pactos y costumbre; el contrato tácito rige como el expreso"
+23,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Contrato individual no inferior al colectivo (I-73)
+23.1,sin_regla,,Delegación al Ministerio para relaciones especiales
+24,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+25,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+26,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+27,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+28,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+29,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+30,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+31,formalizado,LeyesEcuador/CodigoTrabajo/ContratoGrupo.lean,Reparto de la remuneración única del grupo y parte por salida (I-72)
+32,formalizado,LeyesEcuador/CodigoTrabajo/ContratoGrupo.lean,Despido de un integrante es despido de todo el equipo
+33,sin_regla,,Representación del equipo por su jefe
+34,formalizado,LeyesEcuador/CodigoTrabajo/ContratoGrupo.lean,Sustitución con aceptación del empleador; auxiliares no cuentan
+34.1,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoJuvenil.lean,Edad de 18 a 29 años (I-74)
+34.2,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoJuvenil.lean,La modalidad aumenta la nómina estable
+34.3,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoJuvenil.lean,"Aporte a cargo del Estado: hasta dos salarios básicos, un año, tope del 20 % (I-75)"
+34.4,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoJuvenil.lean,Contrato escrito y estabilidad de doce meses; la tasa del aporte llega como dato
+35,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Capacidad desde los quince años; igual al Art. 134
+36,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,"Solidaridad de representantes, salvo sector público"
+37,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,El Código prima sobre lo pactado; igual al Art. 326.2 de la Constitución
+38,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Riesgos del trabajo a cargo del empleador salvo prestación del IESS
+39,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Último mes y luego la costumbre
+40,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,Contrato que debía ser escrito: solo el trabajador puede exigir
+41,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Solidaridad de empleadores en la misma empresa
+42,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,"Numerales 4, 5, 6, 9, 19, 24, 25, 27, 30, 31 y 33; los demás sin cifra (I-76, I-77, I-80)"
+42.1,sin_regla,,"Remisión rota al artículo 19 (I-81); exige competencias, sin medida"
+42.2,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,Capacitación de diez horas como mínimo
+42.3,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,"Mayores de cuarenta años: 1 % y 4 % (I-78, I-79)"
+42.4,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,Multa de diez a veinte dólares diarios
+43,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,"Servicio militar: 100, 50 y 25 % del sueldo y reintegro en treinta días"
+44,formalizado,LeyesEcuador/CodigoTrabajo/Prohibiciones.lean,"Tope de 10 % de multas, límites de edad y reincidencia (I-82)"
+45,sin_regla,,Obligaciones del trabajador sin cifra
+46,sin_regla,,Prohibiciones al trabajador sin cifra
+46.1,formalizado,LeyesEcuador/CodigoTrabajo/Prohibiciones.lean,Cambio de ocupación sin autorización escrita; personas protegidas (I-83)
+47,formalizado,LeyesEcuador/CodigoTrabajo/Jornada.lean,incisos 1 y 2
+47.1,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+47.2,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+48,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,inciso 2; el inciso 1 solo asigna la tarea a las comisiones
+49,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+50,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+51,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+52,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+53,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+54,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+55,formalizado,LeyesEcuador/CodigoTrabajo/Jornada.lean,numerales 1 a 4
+56,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+57,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+58,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+59,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+60,formalizado,LeyesEcuador/CodigoTrabajo/JornadaEspecial.lean,
+61,sin_regla,,define el trabajo efectivo; no hay cifra
+62,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+63,sin_regla,,exhibición de horarios; procedimiento
+64,sin_regla,,aprobación del reglamento interno; procedimiento
+65,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+66,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+67,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+68,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+69,formalizado,LeyesEcuador/CodigoTrabajo/Vacaciones.lean,
+70,sin_regla,,el empleador elige entre días adicionales y dinero; sin cálculo
+71,formalizado,LeyesEcuador/CodigoTrabajo/VacacionesPago.lean,
+72,formalizado,LeyesEcuador/CodigoTrabajo/VacacionesPago.lean,
+73,formalizado,LeyesEcuador/CodigoTrabajo/VacacionesPago.lean,
+74,formalizado,LeyesEcuador/CodigoTrabajo/VacacionesPago.lean,
+75,formalizado,LeyesEcuador/CodigoTrabajo/VacacionesPago.lean,
+76,formalizado,LeyesEcuador/CodigoTrabajo/VacacionesPago.lean,
+77,sin_regla,,reemplazo de quien maneja fondos; responsabilidad civil sin cifra
+78,sin_regla,,remite a leyes especiales para profesores
+79,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+80,sin_regla,,define salario y sueldo
+81,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+82,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+83,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+84,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+85,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+86,sin_regla,,persona y lugar del pago; procedimiento
+87,sin_regla,,pago en moneda de curso legal; sin cifra
+88,sin_regla,,crédito privilegiado de primera clase; declaración
+89,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+90,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+91,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+92,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+93,formalizado,LeyesEcuador/CodigoTrabajo/Descansos.lean,
+94,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+95,formalizado,LeyesEcuador/CodigoTrabajo/Salarios.lean,
+96,sin_regla,,día y lugar del pago; sin cifra
+97,formalizado,LeyesEcuador/CodigoTrabajo/Remuneraciones.lean,
+97.1,sin_regla,,"Corte Constitucional: no vigente (Res. 2, R.O.-S. 40, 6-IV-2018); ver I-96"
+98,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+99,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+100,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+101,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+102,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+103,sin_regla,,unificación de empresas por la autoridad de trabajo; sin cálculo
+103.1,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+104,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,solo el término de treinta días; el resto es procedimiento
+105,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+105.1,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+106,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+107,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+108,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+109,formalizado,LeyesEcuador/CodigoTrabajo/Utilidades.lean,
+110,sin_regla,,facultad del Ministro de resolver dudas
+111,formalizado,LeyesEcuador/CodigoTrabajo/Remuneraciones.lean,inciso 1; incisos 2 y 3 en Decimos.lean
+112,formalizado,LeyesEcuador/CodigoTrabajo/Decimos.lean,
+113,formalizado,LeyesEcuador/CodigoTrabajo/Remuneraciones.lean,inciso 1; incisos 2 a 4 en Decimos.lean
+114,formalizado,LeyesEcuador/CodigoTrabajo/Decimos.lean,
+115,formalizado,LeyesEcuador/CodigoTrabajo/Decimos.lean,
+116,sin_regla,,precedentes legales de épocas anteriores
+117,sin_regla,,el básico se fija cada año por acuerdo ministerial; dato en Acuerdos/SalarioBasico.lean
+118,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,inciso 2
+119,sin_regla,,atribuciones del Consejo Nacional del Trabajo y Salarios
+120,sin_regla,,reglamento del Consejo
+121,sin_regla,,deber de dar información al Consejo
+122,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+123,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+124,sin_regla,,aprobación por acuerdo ministerial
+125,sin_regla,,suplentes de los representantes
+126,sin_regla,,criterios de fijación sin cifra
+127,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+128,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,"literal a), multa"
+129,sin_regla,,comisiones de trabajo; remite a otras normas
+130,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+131,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,la suma de US$ 40
+132,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+133,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+133.1,formalizado,LeyesEcuador/CodigoTrabajo/PoliticaSalarial.lean,
+134,formalizado,LeyesEcuador/CodigoTrabajo/Menores.lean,
+135,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,horas libres para la escuela
+136,formalizado,LeyesEcuador/CodigoTrabajo/Menores.lean,
+137,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,trabajo nocturno de menores
+138,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,lista de trabajos prohibidos a menores de dieciocho años
+139,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,límites de carga; la tabla se superpone (varones de 15 y 16 años) y deja sin fila a mujeres de 19 y 20 años; I-113
+140,sin_regla,,"definición del trabajo subterráneo; la usa el Art. 138, letra f"
+141,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,examen médico a quienes tienen de 18 a 20 años en trabajo subterráneo
+142,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,"periodicidad anual, salvo plazo menor del reglamento"
+143,sin_regla,,dice quién examina (IESS) y que no cuesta; sin cifra ni condición
+144,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,registro del personal subterráneo de 18 a 20 años
+145,sin_regla,,derecho de los trabajadores a consultar el registro
+146,derogado,,
+147,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,registro especial de adolescentes de 15 a 17 años
+148,sin_regla,,remite a multas del Art. 628 y del Código de la Niñez y Adolescencia
+149,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,culpa presumida del empleador e indemnización mínima del doble
+150,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,"sin trabajo en sábado, domingo ni descanso obligatorio; cabe en las 30 horas del Art. 136"
+151,sin_regla,,inspecciones y sanciones a las autoridades
+152,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,"licencias de maternidad y paternidad; I-104, I-105"
+152.1,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,"licencia sin remuneración hasta 15 meses, antigüedad, cesantía; I-106"
+152.2,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,licencia por adopción de 30 días
+152.3,sin_regla,,licencia sin remuneración por el tiempo que acuerden las partes
+152.4,sin_regla,,"certificaciones de buenas prácticas, sin efecto calculable"
+innumerado-tras-152.4-1,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,licencia de 25 días por hijo hospitalizado; I-107
+153,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,"reemplazo y remuneración en la licencia; el despido ineficaz está en DespidoIneficaz.lean; I-108, I-109"
+154,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,enfermedad por embarazo o parto: un año y doce semanas pagadas
+innumerado-tras-154-1,derogado,,"licencia por lactancia, agregada en enero de 2023 y derogada en mayo de 2023; solo quedan las notas"
+155,formalizado,LeyesEcuador/CodigoTrabajo/Maternidad.lean,guardería desde 50 trabajadores y jornada de 6 horas de la madre lactante; I-110
+156,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,multa que se dobla en la reincidencia
+innumerado-tras-156-1,sin_regla,,define cuáles son empresas industriales para el examen médico
+innumerado-tras-156-2,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,examen médico anual y gratuito hasta los 21 años; I-103
+innumerado-tras-156-3,formalizado,LeyesEcuador/CodigoTrabajo/ProteccionMenores.lean,examen de preempleo para adolescentes de 15 a 17 años
+innumerado-tras-156-4,sin_regla,,certificado médico y su archivo; procedimiento
+innumerado-tras-156-5,sin_regla,,derecho a conocer los resultados y a su confidencialidad
+157,formalizado,LeyesEcuador/CodigoTrabajo/Aprendices.lean,duración y remuneración mínima del aprendiz; I-111
+158,sin_regla,,contenido del contrato de aprendizaje; lista de menciones
+159,formalizado,LeyesEcuador/CodigoTrabajo/Aprendices.lean,jornada del aprendiz según sea adolescente o no
+160,sin_regla,,obligaciones del aprendiz
+161,sin_regla,,obligaciones del empleador con el aprendiz
+162,sin_regla,,remite a los Arts. 42 y 45
+163,sin_regla,,causales de despido del aprendiz; juicios sobre faltas graves
+164,formalizado,LeyesEcuador/CodigoTrabajo/Aprendices.lean,causas de separación del aprendiz e indemnización de un mes
+165,formalizado,LeyesEcuador/CodigoTrabajo/Aprendices.lean,cupo de aprendices; contradice al Art. 168 con menos de diez trabajadores; I-112
+166,sin_regla,,el empleador designa al maestro
+167,sin_regla,,promoción del aprendiz por examen ante el juez
+168,formalizado,LeyesEcuador/CodigoTrabajo/Aprendices.lean,"duración, cupo del 10 %, 80 % de remuneración y conversión a indefinido; I-111, I-112"
+169,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,las nueve causas y cuáles dan la bonificación por desahucio
+170,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,terminación sin desahucio
+171,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,cesión de la empresa
+172,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,causas del empleador; abandono por más de tres días; I-114
+173,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,causas del trabajador e indemnización; I-116
+174,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,lo que el empleador no puede alegar; remite al Art. 153 en lugar del 152
+175,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,"despido durante la enfermedad no profesional, hasta un año"
+176,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,regreso en 30 días tras recuperarse
+177,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,aviso de la enfermedad en tres días
+178,sin_regla,,comprobación de la enfermedad; procedimiento
+179,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,indemnización de seis meses por no recibir al trabajador
+180,sin_regla,,"remite a los Arts. 172, 173 y al artículo siguiente, que es el 181, derogado"
+181,derogado,,
+182,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,"pasaje de regreso, salvo injurias graves al empleador"
+183,sin_regla,,calificación del visto bueno por el inspector; procedimiento
+184,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,"aviso de quince días, reducible con aceptación del empleador"
+185,formalizado,LeyesEcuador/CodigoTrabajo/Terminacion.lean,inciso primero en Terminacion.lean; acuerdo de partes en CausasTerminacion.lean; plazo de 15 días para liquidar en Indemnizaciones.lean
+186,derogado,,
+187,formalizado,LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean,garantía de dirigentes sindicales: duración y notificación
+188,formalizado,LeyesEcuador/CodigoTrabajo/Terminacion.lean,"incisos 1 a 4 en Terminacion.lean; destajo, 20 a 25 años, mejora por acuerdo y depósito en 48 horas en Indemnizaciones.lean"
+189,derogado,,
+190,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,quince días de remuneración por falta de desahucio
+191,formalizado,LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean,"liquidación de quien se separa por causa del Art. 173; remite al Art. 187, que ya no fija indemnizaciones; I-117"
+192,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,"cambio de ocupación como despido, reclamado en 60 días"
+193,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,"aviso de un mes, pago de bonificación e indemnización y readmisión en un año"
+194,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,pago de la parte ejecutada más un porcentaje discrecional; I-120
+195,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,"rebaja del uno por ciento por día de retardo, sin tope; I-121"
+195.1,formalizado,LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean,"despido ineficaz de embarazadas, lactantes y dirigentes; conforme al Art. 332 de la Constitución"
+195.2,formalizado,LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean,acción dentro de 30 días
+195.3,formalizado,LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean,recargo del 10 % y un año de remuneración más la indemnización general
+196,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,un mes por cada año completo posterior al primero; I-122
+197,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,tiempo de servicio al separarse y volver
+198,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,el cambio de empleador no interrumpe el tiempo
+199,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,el pago indebido es nulo y no se devuelve
+200,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,inembargable; retención y compensación; I-123
+201,pendiente,,
+202,pendiente,,
+203,pendiente,,
+204,pendiente,,
+205,pendiente,,
+206,pendiente,,
+207,pendiente,,
+208,pendiente,,
+209,pendiente,,
+210,pendiente,,
+211,pendiente,,
+212,pendiente,,
+213,pendiente,,
+214,pendiente,,
+215,pendiente,,
+216,pendiente,,
+217,pendiente,,
+218,pendiente,,
+219,pendiente,,
+220,pendiente,,
+221,pendiente,,
+222,pendiente,,
+223,pendiente,,
+224,pendiente,,
+225,pendiente,,
+226,pendiente,,
+227,pendiente,,
+228,pendiente,,
+229,pendiente,,
+230,pendiente,,
+231,pendiente,,
+232,pendiente,,
+233,pendiente,,
+234,pendiente,,
+235,pendiente,,
+236,pendiente,,
+237,pendiente,,
+238,pendiente,,
+239,pendiente,,
+240,pendiente,,
+241,pendiente,,
+242,pendiente,,
+243,pendiente,,
+244,pendiente,,
+245,pendiente,,
+246,pendiente,,
+247,pendiente,,
+innumerado-tras-247-1,pendiente,,
+248,pendiente,,
+249,pendiente,,
+250,pendiente,,
+251,pendiente,,
+252,pendiente,,
+253,pendiente,,
+254,pendiente,,
+255,pendiente,,
+256,pendiente,,
+257,pendiente,,
+258,pendiente,,
+259,pendiente,,
+260,pendiente,,
+261,pendiente,,
+262,pendiente,,
+262.1,pendiente,,
+263,pendiente,,
+264,derogado,,
+265,pendiente,,
+266,pendiente,,
+267,pendiente,,
+268,pendiente,,
+innumerado-tras-268-1,pendiente,,
+269,derogado,,
+270,pendiente,,
+271,pendiente,,
+272,pendiente,,
+273,pendiente,,
+274,pendiente,,
+275,pendiente,,
+276,pendiente,,
+277,derogado,,
+278,pendiente,,
+279,pendiente,,
+280,pendiente,,
+281,pendiente,,
+282,pendiente,,
+283,pendiente,,
+284,pendiente,,
+285,pendiente,,
+286,pendiente,,
+287,pendiente,,
+288,pendiente,,
+289,pendiente,,
+290,pendiente,,
+291,pendiente,,
+292,pendiente,,
+293,pendiente,,
+294,pendiente,,
+295,pendiente,,
+296,pendiente,,
+297,pendiente,,
+298,pendiente,,
+299,pendiente,,
+300,pendiente,,
+301,pendiente,,
+302,pendiente,,
+303,pendiente,,
+304,pendiente,,
+innumerado-tras-304-1,pendiente,,
+305,pendiente,,
+306,pendiente,,
+307,pendiente,,
+308,pendiente,,
+309,pendiente,,
+310,pendiente,,
+311,derogado,,
+312,derogado,,
+313,pendiente,,
+314,pendiente,,
+315,pendiente,,
+316,pendiente,,
+317,pendiente,,
+318,pendiente,,
+319,pendiente,,
+320,pendiente,,
+321,pendiente,,
+322,pendiente,,
+323,pendiente,,
+324,pendiente,,
+325,pendiente,,
+326,pendiente,,
+327,pendiente,,
+328,pendiente,,
+329,pendiente,,
+330,pendiente,,
+331,pendiente,,
+332,pendiente,,
+333,pendiente,,
+334,pendiente,,
+335,pendiente,,
+336,pendiente,,
+337,pendiente,,
+338,pendiente,,
+339,pendiente,,
+340,pendiente,,
+341,pendiente,,
+342,pendiente,,
+343,pendiente,,
+344,pendiente,,
+345,pendiente,,
+346,pendiente,,
+innumerado-tras-346-1,pendiente,,
+innumerado-tras-346-2,pendiente,,
+innumerado-tras-346-3,pendiente,,
+347,pendiente,,
+348,pendiente,,
+349,pendiente,,
+350,pendiente,,
+351,pendiente,,
+352,pendiente,,
+353,pendiente,,
+354,pendiente,,
+355,pendiente,,
+356,pendiente,,
+357,pendiente,,
+358,pendiente,,
+359,pendiente,,
+360,pendiente,,
+361,pendiente,,
+362,pendiente,,
+363,pendiente,,
+364,pendiente,,
+365,pendiente,,
+366,pendiente,,
+367,pendiente,,
+368,pendiente,,
+369,pendiente,,
+370,pendiente,,
+371,pendiente,,
+372,pendiente,,
+373,pendiente,,
+374,pendiente,,
+375,pendiente,,
+376,pendiente,,
+377,pendiente,,
+378,pendiente,,
+379,pendiente,,
+380,pendiente,,
+381,pendiente,,
+382,pendiente,,
+383,pendiente,,
+384,pendiente,,
+385,pendiente,,
+386,pendiente,,
+387,pendiente,,
+388,pendiente,,
+389,pendiente,,
+390,pendiente,,
+391,pendiente,,
+392,pendiente,,
+393,pendiente,,
+394,pendiente,,
+395,pendiente,,
+396,pendiente,,
+397,pendiente,,
+398,pendiente,,
+399,pendiente,,
+400,pendiente,,
+401,pendiente,,
+402,pendiente,,
+403,pendiente,,
+404,pendiente,,
+405,pendiente,,
+406,pendiente,,
+407,pendiente,,
+408,pendiente,,
+409,pendiente,,
+410,pendiente,,
+411,pendiente,,
+412,pendiente,,
+413,pendiente,,
+414,pendiente,,
+415,pendiente,,
+416,pendiente,,
+417,pendiente,,
+418,pendiente,,
+419,pendiente,,
+420,pendiente,,
+421,pendiente,,
+422,pendiente,,
+423,pendiente,,
+424,pendiente,,
+425,pendiente,,
+426,pendiente,,
+427,pendiente,,
+428,pendiente,,
+429,pendiente,,
+430,pendiente,,
+431,pendiente,,
+432,pendiente,,
+433,pendiente,,
+434,pendiente,,
+435,pendiente,,
+436,pendiente,,
+437,pendiente,,
+438,pendiente,,
+439,pendiente,,
+440,pendiente,,
+441,pendiente,,
+442,pendiente,,
+443,pendiente,,
+444,pendiente,,
+445,pendiente,,
+446,pendiente,,
+447,pendiente,,
+448,pendiente,,
+449,pendiente,,
+450,pendiente,,
+451,pendiente,,
+452,pendiente,,
+453,pendiente,,
+454,pendiente,,
+455,pendiente,,
+456,pendiente,,
+457,pendiente,,
+458,pendiente,,
+459,pendiente,,
+460,pendiente,,
+461,pendiente,,
+462,pendiente,,
+463,pendiente,,
+464,pendiente,,
+465,pendiente,,
+466,pendiente,,
+467,pendiente,,
+468,pendiente,,
+469,pendiente,,
+470,pendiente,,
+471,pendiente,,
+472,pendiente,,
+473,pendiente,,
+474,pendiente,,
+475,pendiente,,
+476,pendiente,,
+477,pendiente,,
+478,pendiente,,
+479,pendiente,,
+480,pendiente,,
+481,pendiente,,
+482,pendiente,,
+483,pendiente,,
+484,pendiente,,
+485,pendiente,,
+486,pendiente,,
+487,pendiente,,
+488,pendiente,,
+489,pendiente,,
+490,pendiente,,
+491,pendiente,,
+492,pendiente,,
+493,pendiente,,
+494,pendiente,,
+495,pendiente,,
+496,pendiente,,
+497,pendiente,,
+498,pendiente,,
+499,pendiente,,
+500,pendiente,,
+501,pendiente,,
+502,pendiente,,
+503,pendiente,,
+504,pendiente,,
+505,pendiente,,
+506,pendiente,,
+507,pendiente,,
+508,pendiente,,
+509,pendiente,,
+510,pendiente,,
+511,pendiente,,
+512,pendiente,,
+513,pendiente,,
+514,pendiente,,
+515,pendiente,,
+516,pendiente,,
+517,pendiente,,
+518,pendiente,,
+519,pendiente,,
+520,pendiente,,
+521,pendiente,,
+522,pendiente,,
+523,pendiente,,
+524,pendiente,,
+525,pendiente,,
+526,pendiente,,
+527,pendiente,,
+528,pendiente,,
+529,pendiente,,
+530,pendiente,,
+531,pendiente,,
+532,pendiente,,
+533,pendiente,,
+534,pendiente,,
+535,pendiente,,
+536,pendiente,,
+537,pendiente,,
+538,pendiente,,
+539,pendiente,,
+540,pendiente,,
+541,pendiente,,
+542,pendiente,,
+543,pendiente,,
+544,pendiente,,
+545,pendiente,,
+546,pendiente,,
+547,pendiente,,
+548,pendiente,,
+549,pendiente,,
+550,pendiente,,
+551,pendiente,,
+552,pendiente,,
+553,pendiente,,
+554,pendiente,,
+555,pendiente,,
+556,pendiente,,
+557,pendiente,,
+innumerado-tras-557-1,derogado,,
+558,pendiente,,
+559,pendiente,,
+560,derogado,,
+561,pendiente,,
+562,derogado,,
+563,derogado,,
+564,pendiente,,
+565,pendiente,,
+566,pendiente,,
+567,pendiente,,
+568,derogado,,
+569,pendiente,,
+570,derogado,,
+571,pendiente,,
+572,pendiente,,
+573,pendiente,,
+574,derogado,,
+575,pendiente,,
+576,derogado,,
+577,pendiente,,
+578,derogado,,
+579,derogado,,
+580,derogado,,
+581,pendiente,,
+582,derogado,,
+583,derogado,,
+584,derogado,,
+585,derogado,,
+586,derogado,,
+587,derogado,,
+588,pendiente,,
+589,pendiente,,
+590,derogado,,
+591,derogado,,
+592,derogado,,
+593,derogado,,
+594,pendiente,,
+595,pendiente,,
+596,derogado,,
+597,derogado,,
+598,derogado,,
+599,derogado,,
+600,derogado,,
+601,derogado,,
+602,derogado,,
+603,derogado,,
+604,derogado,,
+605,derogado,,
+606,pendiente,,
+607,derogado,,
+608,derogado,,
+609,derogado,,
+610,derogado,,
+611,derogado,,
+612,derogado,,
+613,derogado,,
+614,derogado,,
+615,pendiente,,
+616,derogado,,
+617,pendiente,,
+618,derogado,,
+619,derogado,,
+620,derogado,,
+621,pendiente,,
+622,pendiente,,
+623,pendiente,,
+624,pendiente,,
+625,pendiente,,
+626,pendiente,,
+627,pendiente,,
+628,pendiente,,
+629,pendiente,,
+630,pendiente,,
+631,pendiente,,
+632,pendiente,,
+633,pendiente,,
+634,pendiente,,
+635,pendiente,,
+636,pendiente,,
+637,pendiente,,

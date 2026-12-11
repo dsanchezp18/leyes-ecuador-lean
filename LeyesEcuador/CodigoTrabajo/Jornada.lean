@@ -12,10 +12,33 @@ namespace LeyesEcuador.CodigoTrabajo
 
 /-- Art. 47: "La jornada máxima de trabajo será de ocho horas diarias, de
 manera que no exceda de cuarenta horas semanales, salvo disposición de la ley
-en contrario." El segundo inciso (seis horas en el subsuelo) no está
-formalizado todavía. -/
+en contrario." El segundo inciso (subsuelo) está en `subsueloValido`. -/
 def jornadaOrdinariaValida (semana : List Nat) : Bool :=
   semana.all (· ≤ 8) && semana.sum ≤ 40
+
+/-- Art. 47, segundo inciso: "El tiempo máximo de trabajo efectivo en el
+subsuelo será de seis horas diarias y solamente por concepto de horas
+suplementarias, extraordinarias o de recuperación, podrá prolongarse por una
+hora más, con la remuneración y los recargos correspondientes."
+
+Un día de trabajo en el subsuelo se describe por sus horas ordinarias y por
+las horas que se agregan por suplementarias, extraordinarias o de
+recuperación. -/
+def subsueloValido (ordinarias agregadas : Nat) : Bool :=
+  ordinarias ≤ 6 && agregadas ≤ 1
+
+/-- En el subsuelo nadie trabaja más de siete horas al día. -/
+theorem subsuelo_maximo (ordinarias agregadas : Nat)
+    (h : subsueloValido ordinarias agregadas = true) :
+    ordinarias + agregadas ≤ 7 := by
+  simp only [subsueloValido, Bool.and_eq_true, decide_eq_true_eq] at h
+  omega
+
+/-- Las horas ordinarias del subsuelo caben en la jornada del Art. 47. -/
+theorem subsuelo_ordinarias_caben (ordinarias agregadas : Nat)
+    (h : subsueloValido ordinarias agregadas = true) : ordinarias ≤ 8 := by
+  simp only [subsueloValido, Bool.and_eq_true, decide_eq_true_eq] at h
+  omega
 
 /-- Art. 55, numeral 1: "Las horas suplementarias no podrán exceder de
 cuatro en un día, ni de doce en la semana". -/
@@ -72,6 +95,38 @@ theorem suplementaria_ge (valorHora : Centavos) (f : Franja) :
   simp only [pagoHoraSuplementaria, Centavos]
   omega
 
+/-- Art. 55, numeral 3: "En el trabajo a destajo se tomarán en cuenta para el
+recargo de la remuneración las unidades de obra ejecutadas durante las horas
+excedentes de las ocho obligatorias". Y: "se aumentará la remuneración
+correspondiente a cada unidad en un cincuenta por ciento o en un ciento por
+ciento, respectivamente, de acuerdo con la regla anterior." Para calcular el
+recargo "se tomará como base el valor de la unidad de la obra realizada durante
+el trabajo diurno". -/
+def pagoDestajoExcedente (valorUnidad : Centavos) (unidades : Nat)
+    (f : Franja) : Centavos :=
+  unidades * (valorUnidad + porcentaje (recargoSuplementaria f) valorUnidad)
+
+/-- Una unidad de destajo en horas excedentes se paga como una hora
+suplementaria: con el mismo recargo. -/
+theorem destajo_una_unidad (valorUnidad : Centavos) (f : Franja) :
+    pagoDestajoExcedente valorUnidad 1 f = pagoHoraSuplementaria valorUnidad f := by
+  simp [pagoDestajoExcedente, pagoHoraSuplementaria]
+
+/-- Las unidades de madrugada valen el doble. -/
+theorem destajo_madrugada (valorUnidad : Centavos) (unidades : Nat) :
+    pagoDestajoExcedente valorUnidad unidades .madrugada =
+      unidades * (2 * valorUnidad) := by
+  simp only [pagoDestajoExcedente, recargoSuplementaria, porcentaje, Centavos]
+  have : valorUnidad * 100 / 100 = valorUnidad := Nat.mul_div_cancel _ (by decide)
+  rw [this]
+  congr 1
+  omega
+
+example : subsueloValido 6 1 = true := by decide
+example : subsueloValido 7 0 = false := by decide
+example : subsueloValido 6 2 = false := by decide
+/-- Diez unidades de US$ 1,00 en madrugada pagan US$ 20,00. -/
+example : pagoDestajoExcedente (usd 1) 10 .madrugada = usd 20 := by decide
 example : jornadaOrdinariaValida [8, 8, 8, 8, 8] = true := by decide
 example : jornadaOrdinariaValida [9, 8, 8, 8, 7] = false := by decide
 example : suplementariasValidas [4, 4, 4, 0, 0] = true := by decide
