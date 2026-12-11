@@ -26,7 +26,7 @@ articulo,estado,archivo,nota
 25,sin_regla,,declaración o principio
 26,sin_regla,,declaración o principio
 27,sin_regla,,declaración o principio
-28,pendiente,,computable: cláusula operativa; formalizar en lote
+28,formalizado,Educacion.lean,obligatoriedad y gratuidad por nivel
 29,sin_regla,,declaración o principio
 30,sin_regla,,declaración o principio
 31,sin_regla,,declaración o principio
@@ -343,28 +343,28 @@ articulo,estado,archivo,nota
 342,sin_regla,,declaración o principio
 343,sin_regla,,declaración o principio
 344,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-345,pendiente,,computable: cláusula operativa; formalizar en lote
+345,formalizado,Educacion.lean,apoyo psicológico sin costo
 346,sin_regla,,declaración o principio
 347,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-348,pendiente,,computable: cláusula operativa; formalizar en lote
+348,formalizado,Educacion.lean,apoyo a la educación no estatal y sin fines de lucro
 349,sin_regla,,declaración o principio
 350,sin_regla,,declaración o principio
 351,sin_regla,,declaración o principio
-352,pendiente,,computable: cláusula operativa; formalizar en lote
-353,pendiente,,computable: cláusula operativa; formalizar en lote
-354,pendiente,,computable: cláusula operativa; formalizar en lote
-355,pendiente,,computable: cláusula operativa; formalizar en lote
+352,formalizado,Educacion.lean,educación superior sin fines de lucro
+353,formalizado,Educacion.lean,integración del organismo de acreditación
+354,formalizado,Educacion.lean,creación de universidades e institutos
+355,formalizado,Educacion.lean,inviolabilidad de recintos y rentas
 356,formalizado,Educacion.lean,gratuidad hasta el tercer nivel
 357,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 358,sin_regla,,declaración o principio
 359,sin_regla,,declaración o principio
 360,sin_regla,,declaración o principio
 361,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-362,pendiente,,computable: cláusula operativa; formalizar en lote
+362,formalizado,Salud.lean,gratuidad de los servicios estatales
 363,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 364,sin_regla,,declaración o principio
 365,sin_regla,,declaración o principio
-366,pendiente,,computable: cláusula operativa; formalizar en lote
+366,formalizado,Salud.lean,apoyo a instituciones autónomas y privadas
 367,sin_regla,,declaración o principio
 368,sin_regla,,declaración o principio
 369,formalizado,SeguridadSocial.lean,"contingencias, afiliación obligatoria y nuevas prestaciones"

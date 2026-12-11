@@ -77,7 +77,19 @@ ControlSocial.lean,145,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 DerechosPoliticos.lean,78,constitucion-2008,12,sí,sí,1.0,63,63,sí,siempre que hayan residido legalmente en el país al menos cinco años
 DerechosPoliticos.lean,88,constitucion-2008,36,sí,sí,1.0,64,64,sí,por las razones siguientes 1 interdicción judicial mientras ésta subsista salvo en caso de insolvencia o quiebra que no 
-Educacion.lean,19,constitucion-2008,10,sí,sí,1.0,356,356,sí,la educación superior pública será gratuita hasta el tercer nivel
+Educacion.lean,22,constitucion-2008,10,sí,sí,1.0,356,356,sí,la educación superior pública será gratuita hasta el tercer nivel
+Educacion.lean,42,constitucion-2008,12,sí,sí,1.0,28,28,sí,la obligatoriedad en el nivel inicial básico y bachillerato o su equivalente
+Educacion.lean,48,constitucion-2008,21,sí,sí,1.0,28,28,sí,la educación pública será universal y laica en todos sus niveles y gratuita hasta el tercer nivel de educación superior 
+Educacion.lean,66,constitucion-2008,16,sí,sí,1.0,345,345,sí,en los establecimientos educativos se proporcionarán sin costo servicios de carácter social y de apoyo psicológico
+Educacion.lean,70,constitucion-2008,40,sí,sí,1.0,348,348,sí,podrá apoyar financieramente a la educación fiscomisional artesanal y comunitaria siempre que cumplan con los principios
+Educacion.lean,80,constitucion-2008,12,sí,sí,1.0,348 352,348,sí,las instituciones educativas que reciban financiamiento público no tendrán fines de lucro
+Educacion.lean,81,constitucion-2008,9,sí,sí,1.0,348 352,352,sí,sean públicas o particulares no tendrán fines de lucro
+Educacion.lean,93,constitucion-2008,29,sí,sí,1.0,348,348,sí,la falta de transferencia de recursos en las condiciones señaladas será sancionada con la destitución de la autoridad y 
+Educacion.lean,100,constitucion-2008,11,sí,sí,1.0,353,353,sí,no podrá conformarse por representantes de las instituciones objeto de regulación
+Educacion.lean,119,constitucion-2008,19,sí,sí,1.0,354,354,sí,se crearán por ley previo informe favorable vinculante del organismo encargado de la planificación regulación y coordina
+Educacion.lean,121,constitucion-2008,34,sí,sí,1.0,354,354,sí,se crearán por resolución del organismo encargado de la planificación regulación y coordinación del sistema previo infor
+Educacion.lean,146,constitucion-2008,21,sí,sí,1.0,66 355,355,sí,son inviolables no podrán ser allanados sino en los casos y términos en que pueda serlo el domicilio de una persona
+Educacion.lean,156,constitucion-2008,30,sí,sí,1.0,355,355,sí,la función ejecutiva no podrá privar de sus rentas o asignaciones presupuestarias o retardar las transferencias a ningun
 Elecciones.lean,26,constitucion-2008,18,sí,sí,1.0,143,143,sí,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
 Elecciones.lean,32,constitucion-2008,45,sí,sí,1.0,143,143,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
 Elecciones.lean,68,constitucion-2008,18,sí,sí,1.0,114,114 146 148,sí,las autoridades de elección popular podrán reelegirse por una sola vez consecutiva o no para el mismo cargo
@@ -321,6 +333,8 @@ Participacion.lean,127,constitucion-2008,19,sí,sí,1.0,441,441,sí,sólo se apr
 Participacion.lean,134,constitucion-2008,13,sí,sí,1.0,442,442,sí,mediante resolución aprobada por la mayoría de los integrantes de la asamblea nacional
 Participacion.lean,138,constitucion-2008,8,sí,sí,1.0,444,444,sí,las dos terceras partes de la asamblea nacional
 Participacion.lean,149,constitucion-2008,8,sí,sí,1.0,442 444,442 444,sí,la mitad más uno de los votos válidos
+Salud.lean,23,constitucion-2008,27,sí,sí,1.0,362,362,sí,los servicios públicos estatales de salud serán universales y gratuitos en todos los niveles de atención y comprenderán 
+Salud.lean,39,constitucion-2008,34,sí,sí,1.0,366,366,sí,podrá apoyar financieramente a las autónomas y privadas siempre que no tengan fines de lucro que garanticen gratuidad en
 SeguridadSocial.lean,37,constitucion-2008,26,sí,sí,1.0,369,369,sí,el seguro universal obligatorio cubrirá las contingencias de enfermedad maternidad paternidad riesgos de trabajo cesantí
 SeguridadSocial.lean,53,constitucion-2008,22,sí,sí,1.0,369,369,sí,las prestaciones de salud de las contingencias de enfermedad y maternidad se brindarán a través de la red pública integr
 SeguridadSocial.lean,69,constitucion-2008,19,sí,sí,1.0,369 374,369,sí,el seguro universal obligatorio se extenderá a toda la población urbana y rural con independencia de su situación labora
