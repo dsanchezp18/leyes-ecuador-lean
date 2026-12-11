@@ -17,7 +17,7 @@ que nombra el encabezado del archivo). Para eso parte el texto vigente por
 encabezados "Art. N.-", y descarta los que no siguen la numeración, como los
 de las notas de Lexis que copian artículos de otras normas.
 
-Las 428 citas aparecen palabra por palabra en el texto vigente, cada una en
+Las 443 citas aparecen palabra por palabra en el texto vigente, cada una en
 el artículo que dice citar (`data/verificacion-citas.csv`). Ninguna quedó
 desactualizada por una reforma. Las que vienen de reformas también aparecen en la edición oficial
 de la reforma:
@@ -185,33 +185,29 @@ Hay cuatro, para revisar a mano (`data/fallas/codigo-trabajo.csv`):
 
 ## Cobertura de la Constitución
 
-`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre de la lectura completa: 140 formalizados, 200 sin regla y 104 pendientes (computables claros, por formalizar). Hoy: 214 formalizados, 201 sin regla y 29 pendientes. `scripts/cobertura_constitucion.py`
+`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre de la lectura completa: 140 formalizados, 200 sin regla y 104 pendientes (computables claros, por formalizar). Hoy: 223 formalizados, 202 sin regla y 19 pendientes. `scripts/cobertura_constitucion.py`
 cuenta el ledger y confirma que cada formalizado aparece en el texto que cita
-su módulo. Las 428 citas de los módulos están en el texto vigente y ninguna
+su módulo. Las 443 citas de los módulos están en el texto vigente y ninguna
 queda fuera de su artículo.
 
-**Formalizados (214):** 6–8, 28, 35–38, 42, 46–47, 51, 61–66, 68, 76–77, 79–80, 84, 86, 88–91, 93–94, 101, 103–110, 112–115, 117–124, 126–140, 142–154, 157, 160, 162, 164–166, 174, 179–189, 192, 196, 200, 202–203, 205–210, 212–213, 216, 218–222, 224–225, 230–233, 235–238, 243–245, 247, 249, 251–258, 261–264, 267, 269, 271, 273, 286–288, 290–293, 295–296, 298–301, 303, 305, 307–309, 311–313, 315–316, 318, 326, 328, 330, 345, 348, 352–356, 362, 366, 369–374, 396–398, 401, 405, 407–408, 411, 418–419, 424–425, 428, 431–438, 441–442, 444.
+**Formalizados (223):** 6–8, 28, 35–38, 42, 46–47, 51, 61–66, 68, 76–77, 79–80, 84, 86, 88–91, 93–94, 101, 103–110, 112–115, 117–124, 126–140, 142–154, 157, 160, 162, 164–166, 171–172, 174, 176, 179–190, 192–193, 195–196, 200, 202–203, 205–210, 212–213, 215–216, 218–222, 224–226, 228, 230–233, 235–238, 243–245, 247, 249, 251–258, 261–264, 267, 269, 271, 273, 286–288, 290–293, 295–296, 298–301, 303, 305, 307–309, 311–313, 315–316, 318, 326, 328, 330, 345, 348, 352–356, 362, 366, 369–374, 396–398, 401, 405, 407–408, 411, 418–419, 424–425, 428, 431–438, 441–442, 444.
 
-**Sin regla (201):** principios, declaraciones de derechos sin condición
+**Sin regla (202):** principios, declaraciones de derechos sin condición
 computable, y los artículos que son solo organización o remisión a la ley.
 
-**Reclasificados de pendiente a sin regla (19):**
+**Reclasificados de pendiente a sin regla (15):**
 
-- 17, 37, 39, 43, 52, 53, 57, 69, 81, 97: derechos o deberes declarativos, sin
+- 17, 39, 43, 52, 53, 57, 69, 81, 97: derechos o deberes declarativos, sin
   cifra ni condición computable. El Art. 39 no define la edad de los jóvenes.
 - 125: delega en la ley el número y la composición de las comisiones.
-- 147, 154: listas de atribuciones del Presidente y de los ministros. Sus reglas
-  con cifra están en otros módulos (sesiones y proforma en Asamblea.lean y
-  FinanzasPublicas.lean; enjuiciamiento de ministros en el Art. 131).
-- 212, 219: listas de funciones de la Contraloría y del CNE. La regla del CNE
-  (elección y renovación) está en el Art. 218.
 - 199: el número de notarías y las tasas las fija el Consejo; sin cifra.
 - 242, 272: organización territorial y criterios de distribución que fija la ley.
 - 412: atribuciones de la autoridad del agua, sin condición computable.
 
-Los Arts. 147, 154, 212, 219, 242 y 272 se reclasificaron por la misma razón
-que las listas de competencias que sí se formalizaron (261–264 y 267). Conviene
-que el titular confirme el criterio para listas de atribuciones.
+Los Arts. 37, 147, 154, 212 y 219 estuvieron en esta lista y luego se
+formalizaron: el 37 por la gratuidad de la salud y las rebajas, y las listas de
+atribuciones con el mismo criterio que las competencias (261–264 y 267).
+
 
 **Interpretaciones abiertas nuevas:** I-25 a I-47, todas en estado "Abierta"
 (`docs/interpretaciones.md`). Cubren los Arts. 122, 133, 222, 224, 145, 146,

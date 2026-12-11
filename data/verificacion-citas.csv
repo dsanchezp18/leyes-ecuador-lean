@@ -235,6 +235,17 @@ FuncionJudicial.lean,305,constitucion-2008,11,sí,sí,1.0,192,192 196,sí,desemp
 FuncionJudicial.lean,312,constitucion-2008,22,sí,no,1.0,203,203,sí,únicamente las personas sancionadas con penas de privación de libertad mediante sentencia condenatoria ejecutoriada perm
 FuncionJudicial.lean,341,constitucion-2008,19,sí,sí,1.0,202,202,sí,la presidenta o presidente de la república designará a la ministra o ministro de estado que presidirá el organismo
 FuncionJudicial.lean,349,constitucion-2008,30,sí,sí,1.0,216,216,sí,será necesario cumplir con los mismos requisitos exigidos para las juezas y jueces de la corte nacional de justicia y ac
+FuncionJudicial.lean,368,constitucion-2008,28,sí,sí,1.0,171,171,sí,normas y procedimientos propios para la solución de sus conflictos internos y que no sean contrarios a la constitución y
+FuncionJudicial.lean,375,constitucion-2008,26,sí,sí,1.0,171,171,sí,el estado garantizará que las decisiones de la jurisdicción indígena sean respetadas por las instituciones y autoridades
+FuncionJudicial.lean,385,constitucion-2008,26,sí,sí,1.0,172,172,sí,las juezas y jueces serán responsables por el perjuicio que se cause a las partes por retardo negligencia denegación de 
+FuncionJudicial.lean,393,constitucion-2008,40,sí,sí,1.0,176,176,sí,con excepción de las juezas y jueces de la corte nacional de justicia las servidoras y servidores judiciales deberán apr
+FuncionJudicial.lean,400,constitucion-2008,12,sí,sí,1.0,176,176,sí,deberán contemplar un concurso de oposición y méritos impugnación y control social
+FuncionJudicial.lean,413,constitucion-2008,11,sí,sí,1.0,190,190,sí,en materias en las que por su naturaleza se pueda transigir
+FuncionJudicial.lean,414,constitucion-2008,18,sí,sí,1.0,190,190 422,sí,en la contratación pública procederá el arbitraje en derecho previo pronunciamiento favorable de la procuraduría general
+FuncionJudicial.lean,432,constitucion-2008,19,sí,sí,1.0,193,193,sí,para que otras organizaciones puedan brindar dicho servicio deberán acreditarse y ser evaluadas por parte de la defensor
+FuncionJudicial.lean,440,constitucion-2008,12,sí,sí,1.0,195,195,sí,de hallar mérito acusará a los presuntos infractores ante el juez competente
+FuncionJudicial.lean,447,constitucion-2008,28,sí,sí,1.0,215,215,sí,la protección y tutela de los derechos de los habitantes del ecuador y la defensa de los derechos de las ecuatorianas y 
+FuncionJudicial.lean,469,constitucion-2008,41,sí,sí,1.0,215,215,sí,el patrocinio de oficio o a petición de parte de las acciones de protección hábeas corpus acceso a la información públic
 Garantias.lean,21,constitucion-2008,21,sí,sí,1.0,89,89,sí,inmediatamente de interpuesta la acción la jueza o juez convocará a una audiencia que deberá realizarse en las veinticua
 Garantias.lean,25,constitucion-2008,17,sí,sí,1.0,89,89,sí,la jueza o juez resolverá dentro de las veinticuatro horas siguientes a la finalización de la audiencia
 Garantias.lean,38,constitucion-2008,11,sí,sí,1.0,89,89,sí,en caso de privación ilegítima o arbitraria se dispondrá la libertad
@@ -371,6 +382,10 @@ ServicioPublico.lean,63,constitucion-2008,11,sí,sí,1.0,225,225,sí,los organis
 ServicioPublico.lean,63,constitucion-2008,12,sí,sí,1.0,225,225,sí,las personas jurídicas creadas por acto normativo de los gobiernos autónomos descentralizados
 ServicioPublico.lean,79,constitucion-2008,21,sí,no,1.0,233,233,sí,estarán impedidos para ser candidatos a cargos de elección popular para contratar con el estado para desempeñar empleos 
 ServicioPublico.lean,86,constitucion-2008,10,sí,sí,1.0,233,233,sí,la acción para perseguirlos y las penas correspondientes serán imprescriptibles
+ServicioPublico.lean,93,constitucion-2008,16,sí,sí,1.0,226,226,sí,ejercerán solamente las competencias y facultades que les sean atribuidas en la constitución y la ley
+ServicioPublico.lean,109,constitucion-2008,22,sí,sí,1.0,228,228,sí,el ingreso al servicio público el ascenso y la promoción en la carrera administrativa se realizarán mediante concurso de
+ServicioPublico.lean,110,constitucion-2008,17,sí,sí,1.0,228,228,sí,con excepción de las servidoras y servidores públicos de elección popular o de libre nombramiento y remoción
+ServicioPublico.lean,116,constitucion-2008,9,sí,sí,1.0,228,228,sí,su inobservancia provocará la destitución de la autoridad nominadora
 Territorio.lean,15,constitucion-2008,14,sí,sí,1.0,243,243,sí,dos o más regiones provincias cantones o parroquias contiguas podrán agruparse y formar mancomunidades
 Territorio.lean,22,constitucion-2008,41,sí,sí,1.0,244,244,sí,dos o más provincias con continuidad territorial superficie regional mayor a veinte mil kilómetros cuadrados y un número
 Territorio.lean,40,constitucion-2008,6,sí,sí,1.0,251,251,sí,por un período de cuatro años

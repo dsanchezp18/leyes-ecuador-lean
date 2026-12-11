@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Servicio público (Constitución, Arts. 225 y 230 a 232)
+# Servicio público (Constitución, Arts. 225, 226, 228 y 230 a 232)
 
 Autor: Daniel Sánchez
 
@@ -87,5 +87,40 @@ theorem sin_condena_ejecutoriada_no_inhabilita : inhabilitadoPorCorrupcion false
 def accionImprescriptible (delitoDeCorrupcion : Bool) : Bool := delitoDeCorrupcion
 
 theorem corrupcion_imprescriptible : accionImprescriptible true = true := rfl
+
+/-! ## Art. 226: principio de legalidad -/
+
+/-- Art. 226: las instituciones y servidores públicos "ejercerán solamente las competencias y
+facultades que les sean atribuidas en la Constitución y la ley". -/
+def puedeEjercerLaFacultad (atribuidaPorLaConstitucionOLaLey : Bool) : Bool :=
+  atribuidaPorLaConstitucionOLaLey
+
+theorem sin_atribucion_no_hay_facultad : puedeEjercerLaFacultad false = false := rfl
+
+/-! ## Art. 228: ingreso por concurso -/
+
+/-- Cómo llega una persona a su cargo público. -/
+inductive TipoDeCargo where
+  | carrera
+  | eleccionPopular
+  | libreNombramientoYRemocion
+  deriving Repr, DecidableEq
+
+/-- Art. 228: "El ingreso al servicio público, el ascenso y la promoción en la carrera
+administrativa se realizarán mediante concurso de méritos y oposición", "con excepción de las
+servidoras y servidores públicos de elección popular o de libre nombramiento y remoción". -/
+def requiereConcurso : TipoDeCargo → Bool
+  | .carrera => true
+  | _ => false
+
+/-- Art. 228: "Su inobservancia provocará la destitución de la autoridad nominadora." -/
+def destituirALaNominadora (cargo : TipoDeCargo) (huboConcurso : Bool) : Bool :=
+  requiereConcurso cargo && !huboConcurso
+
+theorem nombramiento_sin_concurso : destituirALaNominadora .carrera false = true := rfl
+
+/-- Nombrar sin concurso a alguien de libre nombramiento no acarrea sanción. -/
+theorem libre_nombramiento_sin_sancion (c : Bool) :
+    destituirALaNominadora .libreNombramientoYRemocion c = false := rfl
 
 end LeyesEcuador.Constitucion

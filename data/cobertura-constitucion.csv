@@ -169,12 +169,12 @@ articulo,estado,archivo,nota
 168,sin_regla,,declaración o principio
 169,sin_regla,,declaración o principio
 170,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-171,pendiente,,computable: cláusula operativa; formalizar en lote
-172,pendiente,,computable: cláusula operativa; formalizar en lote
+171,formalizado,FuncionJudicial.lean,validez de las decisiones indígenas y control de constitucionalidad
+172,formalizado,FuncionJudicial.lean,responsabilidad de los jueces
 173,sin_regla,,declaración o principio
 174,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
 175,sin_regla,,declarativo tras validación
-176,pendiente,,computable: cláusula operativa; formalizar en lote
+176,formalizado,FuncionJudicial.lean,concurso y curso de formación
 177,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 178,sin_regla,,declarativo tras validación
 179,formalizado,FuncionJudicial.lean,
@@ -188,16 +188,16 @@ articulo,estado,archivo,nota
 187,formalizado,FuncionJudicial.lean,"cortes provinciales, permanencia y jueces de paz"
 188,formalizado,FuerzasArmadas.lean,juzgamiento de militares y policías (justicia ordinaria)
 189,formalizado,FuncionJudicial.lean,"cortes provinciales, permanencia y jueces de paz"
-190,pendiente,,computable: cláusula operativa; formalizar en lote
+190,formalizado,FuncionJudicial.lean,arbitraje en materias transigibles y contratación pública
 191,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 192,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
-193,pendiente,,computable: cláusula operativa; formalizar en lote
+193,formalizado,FuncionJudicial.lean,defensa gratuita acreditada
 194,sin_regla,,declarativo tras validación
-195,pendiente,,computable: cláusula operativa; formalizar en lote
+195,formalizado,FuncionJudicial.lean,acusación fiscal
 196,formalizado,FuncionJudicial.lean,
 197,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 198,sin_regla,,declaración o principio
-199,pendiente,,computable: cláusula operativa; formalizar en lote
+199,sin_regla,,notarías: número y tasas los fija el Consejo de la Judicatura
 200,formalizado,FuncionJudicial.lean,
 201,sin_regla,,declaración o principio
 202,formalizado,FuncionJudicial.lean,organismo de rehabilitación presidido por ministro
@@ -213,7 +213,7 @@ articulo,estado,archivo,nota
 212,formalizado,ControlSocial.lean,funciones de la Contraloría
 213,formalizado,ControlSocial.lean,designación de superintendentes por terna
 214,sin_regla,,declarativo tras validación
-215,pendiente,,computable: cláusula operativa; formalizar en lote
+215,formalizado,FuncionJudicial.lean,competencia y patrocinio de la Defensoría del Pueblo
 216,formalizado,FuncionJudicial.lean,Defensoría del Pueblo: requisitos de juez nacional y trayectoria
 217,sin_regla,,declarativo tras validación
 218,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
@@ -224,9 +224,9 @@ articulo,estado,archivo,nota
 223,sin_regla,,declaración o principio
 224,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 225,formalizado,ServicioPublico.lean,sector público: cuatro categorías
-226,pendiente,,computable: cláusula operativa; formalizar en lote
+226,formalizado,ServicioPublico.lean,principio de legalidad
 227,sin_regla,,declaración o principio
-228,pendiente,,computable: cláusula operativa; formalizar en lote
+228,formalizado,ServicioPublico.lean,concurso y destitución de la nominadora
 229,sin_regla,,declaración o principio
 230,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
 231,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"

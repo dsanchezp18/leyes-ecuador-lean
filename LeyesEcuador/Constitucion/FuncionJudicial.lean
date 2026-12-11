@@ -1,7 +1,7 @@
 import LeyesEcuador.Constitucion.Organismos
 
 /-!
-# Función Judicial (Constitución, Arts. 77, 179 a 187, 189, 196, 200 y 216)
+# Función Judicial (Constitución, Arts. 77, 171, 172, 176, 179 a 187, 189, 190, 193, 195, 196, 200, 215 y 216)
 
 Autor: Daniel Sánchez
 
@@ -362,5 +362,119 @@ theorem sin_trayectoria_no_basta (a : Abogado) : cumpleArt216 a false = false :=
 theorem defensor_cumple_requisitos_de_juez (a : Abogado) (h : cumpleArt216 a true = true) :
     cumpleArt183 a = true := by
   simpa [cumpleArt216] using h
+
+/-! ## Art. 171: justicia indígena -/
+
+/-- Art. 171: las autoridades indígenas aplicarán "normas y procedimientos propios para la
+solución de sus conflictos internos, y que no sean contrarios a la Constitución y a los derechos
+humanos reconocidos en instrumentos internacionales". Una decisión que los contraría no vale. -/
+def decisionIndigenaValida (dentroDeSuAmbitoTerritorial contrariaALaConstitucionODerechosHumanos :
+    Bool) : Bool :=
+  dentroDeSuAmbitoTerritorial && !contrariaALaConstitucionODerechosHumanos
+
+/-- Art. 171: "El Estado garantizará que las decisiones de la jurisdicción indígena sean
+respetadas por las instituciones y autoridades públicas. Dichas decisiones estarán sujetas al
+control de constitucionalidad." -/
+def sujetaAControlDeConstitucionalidad : Bool := true
+
+theorem decision_contraria_invalida (d : Bool) : decisionIndigenaValida d true = false := by
+  cases d <;> rfl
+
+/-! ## Arts. 172 y 176: responsabilidad e ingreso de los jueces -/
+
+/-- Art. 172: "Las juezas y jueces serán responsables por el perjuicio que se cause a las partes
+por retardo, negligencia, denegación de justicia o quebrantamiento de la ley." Basta una de las
+cuatro causas. -/
+def juezRespondePorPerjuicio (retardo negligencia denegacion quebrantamiento : Bool) : Bool :=
+  retardo || negligencia || denegacion || quebrantamiento
+
+theorem retardo_basta : juezRespondePorPerjuicio true false false false = true := rfl
+
+/-- Art. 176: "Con excepción de las juezas y jueces de la Corte Nacional de Justicia, las
+servidoras y servidores judiciales deberán aprobar un curso de formación general y especial, y
+pasar pruebas teóricas, prácticas y psicológicas para su ingreso al servicio judicial." -/
+def debeAprobarCursoYPruebas (juezDeLaCorteNacional : Bool) : Bool := !juezDeLaCorteNacional
+
+theorem corte_nacional_sin_curso : debeAprobarCursoYPruebas true = false := rfl
+
+/-- Art. 176: los procedimientos de designación "deberán contemplar un concurso de oposición y
+méritos, impugnación y control social". Los tres a la vez. -/
+def designacionJudicialValida (concurso impugnacion controlSocial : Bool) : Bool :=
+  concurso && impugnacion && controlSocial
+
+/-! ## Art. 190: arbitraje y mediación -/
+
+/-- Clase de arbitraje. -/
+inductive ClaseDeArbitraje where
+  | enDerecho
+  | enEquidad
+  deriving Repr, DecidableEq
+
+/-- Art. 190: los procedimientos alternativos se aplicarán "en materias en las que por su
+naturaleza se pueda transigir". Y: "En la contratación pública procederá el arbitraje en
+derecho, previo pronunciamiento favorable de la Procuraduría General del Estado". -/
+def arbitrajeProcede (materiaTransigible contratacionPublica : Bool) (clase : ClaseDeArbitraje)
+    (pronunciamientoFavorableDeLaProcuraduria : Bool) : Bool :=
+  materiaTransigible &&
+    (!contratacionPublica || (clase == .enDerecho && pronunciamientoFavorableDeLaProcuraduria))
+
+/-- En la contratación pública no cabe el arbitraje en equidad. -/
+theorem contratacion_publica_sin_equidad (p : Bool) :
+    arbitrajeProcede true true .enEquidad p = false := by
+  cases p <;> rfl
+
+/-- Lo que no se puede transigir no va a arbitraje. -/
+theorem materia_no_transigible (c : Bool) (k : ClaseDeArbitraje) (p : Bool) :
+    arbitrajeProcede false c k p = false := rfl
+
+/-! ## Arts. 193 y 195: defensa gratuita y Fiscalía -/
+
+/-- Art. 193: las facultades de Derecho mantendrán servicios de defensa gratuita, y "Para que
+otras organizaciones puedan brindar dicho servicio deberán acreditarse y ser evaluadas por parte
+de la Defensoría Pública." -/
+def puedeBrindarDefensaGratuita (facultadDeDerecho acreditadaYEvaluada : Bool) : Bool :=
+  facultadDeDerecho || acreditadaYEvaluada
+
+theorem otra_organizacion_sin_acreditar : puedeBrindarDefensaGratuita false false = false := rfl
+
+/-- Art. 195: "De hallar mérito acusará a los presuntos infractores ante el juez competente". -/
+def fiscaliaAcusa (hallaMerito : Bool) : Bool := hallaMerito
+
+theorem sin_merito_no_acusa : fiscaliaAcusa false = false := rfl
+
+/-! ## Art. 215: Defensoría del Pueblo -/
+
+/-- Art. 215: la Defensoría tiene como funciones "la protección y tutela de los derechos de los
+habitantes del Ecuador y la defensa de los derechos de las ecuatorianas y ecuatorianos que estén
+fuera del país". -/
+def competenciaDeLaDefensoria (habitaElEcuador ecuatoriano : Bool) : Bool :=
+  habitaElEcuador || ecuatoriano
+
+/-- Una persona extranjera que vive en el Ecuador está protegida; una que vive fuera, no. -/
+theorem extranjero_residente_protegido : competenciaDeLaDefensoria true false = true := rfl
+theorem extranjero_fuera_no_protegido : competenciaDeLaDefensoria false false = false := rfl
+
+/-- Las acciones que la Defensoría puede patrocinar según el Art. 215, numeral 1. -/
+inductive AccionPatrocinable where
+  | proteccion
+  | habeasCorpus
+  | accesoALaInformacion
+  | habeasData
+  | incumplimiento
+  | accionCiudadana
+  | reclamoPorServicios
+  | otra
+  deriving Repr, DecidableEq
+
+/-- Art. 215, numeral 1: "El patrocinio, de oficio o a petición de parte, de las acciones de
+protección, hábeas corpus, acceso a la información pública, hábeas data, incumplimiento, acción
+ciudadana y los reclamos por mala calidad o indebida prestación de los servicios públicos o
+privados." -/
+def puedePatrocinar : AccionPatrocinable → Bool
+  | .otra => false
+  | _ => true
+
+/-- La acción extraordinaria de protección (Art. 94) no está en la lista. -/
+theorem extraordinaria_no_listada : puedePatrocinar .otra = false := rfl
 
 end LeyesEcuador.Constitucion
