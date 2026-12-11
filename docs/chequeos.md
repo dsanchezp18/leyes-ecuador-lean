@@ -48,6 +48,40 @@ miembros" por "cuarta parte de sus miembros" en una cita del Art. 129; ese texto
 Constitución (Art. 131). El chequeo de artículo la detecta, porque no está en el Art. 129.
 Resultado por mutación: `data/mutacion-citas.csv`.
 
+## Texto vigente frente al Registro Oficial
+
+`scripts/explicar_texto_vigente.py` comprueba que el texto vigente (copia de Lexis) sale del texto
+publicado: el original de 2008 más las ediciones de reforma de `data/ediciones.csv`. Parte cada
+artículo en tramos de seis palabras y busca cada tramo primero en el original y luego en las
+reformas. Una palabra queda respaldada si algún tramo que la contiene está en una fuente. Se
+ignoran tildes, espacios y números de numeral ("decreto ley" y "decretoley" cuentan igual), y se
+cortan las notas y concordancias de Lexis. Resultado por artículo:
+`data/texto-vigente-explicado.csv`.
+
+| Estado | Artículos |
+|--------|-----------|
+| Igual al original de 2008 | 419 |
+| Solo diferencias de forma (tildes, espacios) | 8: 38, 121, 140, 203, 273, 299, 322, 326 |
+| Explicado por una reforma publicada | 15: 46, 77, 79, 86, 112, 138, 158, 179, 181, 205, 207, 233, 272, 312, 407 |
+| Con una palabra sin fuente | 2: 11 y 73, donde el Registro Oficial de 2008 imprime "ei" por "el" |
+| Con texto de las enmiendas anuladas de 2015 | 0 |
+
+Lo que muestra:
+
+- Los Arts. 114 y 144 figuran como reformados en 2018, pero su texto es el de 2008: el referéndum
+  de 2018 volvió a la redacción original después de la enmienda de 2015 sobre la reelección.
+- El Art. 180 aparece igual al original, pero al revés faltan 42 palabras de 2008: es el último
+  inciso, derogado en 2011. Una derogación no deja texto nuevo que buscar.
+- Lexis no consolida las reformas de 2024 a los Arts. 79, 86 y 158: deja el texto anterior como
+  cuerpo del artículo y pone el vigente en una nota. En el Art. 158 la nota trae solo la
+  instrucción ("añadiendo, después del segundo inciso") y el texto que se añade. El script toma el
+  texto de la nota.
+- Ninguna palabra del texto vigente sale solo de las enmiendas de 2015: Lexis no conserva texto
+  anulado.
+
+La búsqueda al revés (palabras de 2008 que ya no están) también marca títulos de capítulo que
+Lexis coloca en otro lugar (Arts. 9, 34, 57, 94, 166, 219); no son cambios de texto.
+
 ## Plazos sin consecuencia escrita
 
 `scripts/plazos_constitucion.py` busca en los 444 artículos cada plazo en horas, días o meses y

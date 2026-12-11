@@ -62,11 +62,10 @@ articles = {
     if n <= last_article
 }
 
-# Lexis agrega notas, concordancias y jurisprudencia al final de cada
+# Lexis agrega notas y concordancias (con la jurisprudencia) al final de cada
 # artículo. No son texto de la Constitución y se cortan.
 articles = {
-    n: re.split(r" (?:nota|concordancias|jurisprudencia) ", text)[0]
-    for n, text in articles.items()
+    n: re.split(r" (?:nota|concordancias) ", text)[0] for n, text in articles.items()
 }
 
 # %% 2. Find deadlines and thresholds
