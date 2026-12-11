@@ -38,4 +38,8 @@ import LeyesEcuador.CodigoTrabajo.Vacaciones
 import LeyesEcuador.CodigoTrabajo.Remuneraciones
 import LeyesEcuador.CodigoTrabajo.Terminacion
 import LeyesEcuador.CodigoTrabajo.Remisiones
+import LeyesEcuador.CodigoTrabajo.ClasesContrato
+import LeyesEcuador.CodigoTrabajo.ContratoGrupo
+import LeyesEcuador.CodigoTrabajo.TrabajoJuvenil
+import LeyesEcuador.CodigoTrabajo.Capacidad
 
