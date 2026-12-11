@@ -2,7 +2,7 @@ import LeyesEcuador.Basico
 import LeyesEcuador.Constitucion.Asamblea
 
 /-!
-# Iniciativa ciudadana y reforma de la Constitución (Arts. 103, 104, 441, 442 y 444)
+# Iniciativa ciudadana, silla vacía y reforma de la Constitución (Arts. 101, 103, 104, 441, 442 y 444)
 
 Autor: Daniel Sánchez
 
@@ -153,5 +153,19 @@ def apruebaReferendum (si validos : Nat) : Bool := validos < si * 2
 example : apruebaReferendum 51 100 = true := by decide
 example : apruebaReferendum 50 100 = false := by decide
 example : apruebaReferendum 51 101 = true := by decide
+
+/-! ## Art. 101: silla vacía -/
+
+/-- Art. 101: en las sesiones de los gobiernos autónomos descentralizados "existirá la silla
+vacía que ocupará una representante o un representante ciudadano en función de los temas a
+tratarse, con el propósito de participar en su debate y en la toma de decisiones". El modelo
+cuenta el voto de quien ocupa la silla vacía como uno más en la votación (I-55). -/
+def votantesConSillaVacia (integrantes : Nat) (sillaOcupada : Bool) : Nat :=
+  integrantes + if sillaOcupada then 1 else 0
+
+/-- En un concejo de 11 integrantes, 6 votos son mayoría absoluta. Con la silla vacía ocupada
+votan 12, y 6 votos ya no alcanzan. -/
+example : mayoriaAbsoluta 6 (votantesConSillaVacia 11 false) = true := by decide
+example : mayoriaAbsoluta 6 (votantesConSillaVacia 11 true) = false := by decide
 
 end LeyesEcuador.Constitucion

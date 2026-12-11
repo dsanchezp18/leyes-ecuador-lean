@@ -1,3 +1,4 @@
+import LeyesEcuador.Constitucion.DerechosPoliticos
 import LeyesEcuador.Constitucion.FuncionEjecutiva
 import LeyesEcuador.Constitucion.Participacion
 
@@ -393,5 +394,53 @@ example : esFuncionDelCNE .registroOrganizaciones = true := by decide
 
 example : puedeSerMiembroTCE ⟨true, true, true, true, 9⟩ = false := by decide
 example : puedeSerMiembroTCE ⟨true, true, true, true, 10⟩ = true := by decide
+
+/-! ## Arts. 108 y 115: organizaciones políticas y campaña -/
+
+/-- Cómo una organización política escoge a sus directivas y candidaturas. -/
+inductive MetodoDeSeleccion where
+  | eleccionInterna
+  | primarias
+  | designacionDeLaDirectiva
+  deriving Repr, DecidableEq
+
+/-- Art. 108: las organizaciones políticas "Seleccionarán a sus directivas y candidaturas
+mediante procesos electorales internos o elecciones primarias." -/
+def seleccionValida : MetodoDeSeleccion → Bool
+  | .designacionDeLaDirectiva => false
+  | _ => true
+
+theorem designacion_a_dedo_invalida : seleccionValida .designacionDeLaDirectiva = false := rfl
+
+/-- Art. 108: las organizaciones garantizarán la "conformación paritaria entre mujeres y hombres
+en sus directivas". Se cuenta como paritaria una directiva donde la diferencia entre mujeres y
+hombres es a lo sumo uno (I-56), la misma que produce la alternancia del Art. 65. -/
+def directivaParitaria (d : List Sexo) : Bool :=
+  mujeres d ≤ hombres d + 1 && hombres d ≤ mujeres d + 1
+
+/-- Una directiva elegida en lista alternada es paritaria. -/
+theorem alternada_es_paritaria (d : List Sexo) (h : alternadaYSecuencial d = true) :
+    directivaParitaria d = true := by
+  have := alternancia_da_paridad d h
+  simp [directivaParitaria, this.1, this.2]
+
+/-- Art. 115: "Los sujetos políticos no podrán contratar publicidad en los medios de
+comunicación y vallas publicitarias." -/
+def puedeContratarPublicidad (sujetoPolitico : Bool) : Bool := !sujetoPolitico
+
+theorem candidatura_no_contrata_publicidad : puedeContratarPublicidad true = false := rfl
+
+/-- Art. 115: "Se prohíbe el uso de los recursos y la infraestructura estatales, así como la
+publicidad gubernamental, en todos los niveles de gobierno, para la campaña electoral." -/
+def usoEstatalEnCampaniaPermitido : Bool := false
+
+/-- Art. 115: el Estado garantiza "de forma equitativa e igualitaria la promoción electoral". El
+reparto de espacios entre candidaturas es igualitario si todas reciben lo mismo. -/
+def promocionIgualitaria : List Nat → Bool
+  | [] => true
+  | e :: r => r.all (· == e)
+
+example : promocionIgualitaria [30, 30, 30] = true := by decide
+example : promocionIgualitaria [30, 30, 29] = false := by decide
 
 end LeyesEcuador.Constitucion

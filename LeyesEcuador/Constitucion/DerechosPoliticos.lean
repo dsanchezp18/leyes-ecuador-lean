@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# El voto (Constitución, Art. 62)
+# Derechos políticos (Constitución, Arts. 61 a 65)
 
 Autor: Daniel Sánchez
 
@@ -98,5 +98,84 @@ theorem insolvencia_no_suspende : suspendidoPorArt64 true true false = false := 
 
 /-- Una condena privativa de libertad firme suspende mientras subsista. -/
 theorem condena_suspende : suspendidoPorArt64 false false true = true := rfl
+
+/-! ## Art. 61: derechos de participación -/
+
+/-- Los derechos que enumera el Art. 61. -/
+inductive DerechoDeParticipacion where
+  | elegirYSerElegido
+  | participarEnAsuntosPublicos
+  | iniciativaNormativa
+  | serConsultado
+  | fiscalizar
+  | revocarElMandato
+  | empleoPublico
+  | partidosYMovimientos
+  deriving Repr, DecidableEq
+
+/-- Art. 61: "Las personas extranjeras gozarán de estos derechos en lo que les sea aplicable."
+Para elegir, el Art. 63 fija cuándo es aplicable: cinco años de residencia legal. Para los
+demás derechos el texto no lo dice, y el modelo lo recibe como dato (`aplicable`). -/
+def gozaDelDerecho (ecuatoriano : Bool) (aniosResidenciaLegal : Nat) (aplicable : Bool) :
+    DerechoDeParticipacion → Bool
+  | .elegirYSerElegido => ecuatoriano || tieneVotoExtranjero aniosResidenciaLegal
+  | _ => ecuatoriano || aplicable
+
+/-- Una persona ecuatoriana goza de todos los derechos del Art. 61. -/
+theorem ecuatoriano_goza_de_todos (a : Nat) (ap : Bool) (d : DerechoDeParticipacion) :
+    gozaDelDerecho true a ap d = true := by
+  cases d <;> simp [gozaDelDerecho]
+
+example : gozaDelDerecho false 4 true .elegirYSerElegido = false := by decide
+example : gozaDelDerecho false 5 false .elegirYSerElegido = true := by decide
+
+/-! ## Art. 65: paridad y alternancia -/
+
+/-- Sexo de quien integra una lista o una directiva. -/
+inductive Sexo where
+  | mujer
+  | hombre
+  deriving Repr, DecidableEq
+
+def mujeres : List Sexo → Nat
+  | [] => 0
+  | s :: r => (if s = .mujer then 1 else 0) + mujeres r
+
+def hombres : List Sexo → Nat
+  | [] => 0
+  | s :: r => (if s = .hombre then 1 else 0) + hombres r
+
+/-- Art. 65: "En las candidaturas a las elecciones pluripersonales se respetará su
+participación alternada y secuencial." Cada candidatura de la lista es de distinto sexo que la
+anterior. -/
+def alternadaYSecuencial : List Sexo → Bool
+  | [] => true
+  | [_] => true
+  | a :: b :: r => a != b && alternadaYSecuencial (b :: r)
+
+/-- Una lista que empieza con `x` y alterna tiene tantas personas del sexo de `x` como del otro,
+o una más. -/
+theorem alternada_cuenta (x : Sexo) (r : List Sexo) (h : alternadaYSecuencial (x :: r) = true) :
+    (x = .mujer → hombres (x :: r) ≤ mujeres (x :: r) ∧ mujeres (x :: r) ≤ hombres (x :: r) + 1)
+    ∧ (x = .hombre → mujeres (x :: r) ≤ hombres (x :: r) ∧ hombres (x :: r) ≤ mujeres (x :: r) + 1) := by
+  induction r generalizing x with
+  | nil => cases x <;> simp [mujeres, hombres]
+  | cons y r ih =>
+    simp only [alternadaYSecuencial, Bool.and_eq_true, bne_iff_ne] at h
+    have := ih y h.2
+    cases x <;> cases y <;> simp_all [mujeres, hombres] <;> omega
+
+/-- La alternancia produce paridad: en cualquier lista alternada, la diferencia entre mujeres y
+hombres es a lo sumo uno. -/
+theorem alternancia_da_paridad (l : List Sexo) (h : alternadaYSecuencial l = true) :
+    mujeres l ≤ hombres l + 1 ∧ hombres l ≤ mujeres l + 1 := by
+  cases l with
+  | nil => simp [mujeres, hombres]
+  | cons x r =>
+    have := alternada_cuenta x r h
+    cases x <;> simp_all <;> omega
+
+example : alternadaYSecuencial [.mujer, .hombre, .mujer] = true := by decide
+example : alternadaYSecuencial [.mujer, .mujer, .hombre] = false := by decide
 
 end LeyesEcuador.Constitucion

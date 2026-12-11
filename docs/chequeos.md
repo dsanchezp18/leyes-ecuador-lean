@@ -17,7 +17,7 @@ que nombra el encabezado del archivo). Para eso parte el texto vigente por
 encabezados "Art. N.-", y descarta los que no siguen la numeración, como los
 de las notas de Lexis que copian artículos de otras normas.
 
-Las 418 citas aparecen palabra por palabra en el texto vigente, cada una en
+Las 428 citas aparecen palabra por palabra en el texto vigente, cada una en
 el artículo que dice citar (`data/verificacion-citas.csv`). Ninguna quedó
 desactualizada por una reforma. Las que vienen de reformas también aparecen en la edición oficial
 de la reforma:
@@ -185,12 +185,12 @@ Hay cuatro, para revisar a mano (`data/fallas/codigo-trabajo.csv`):
 
 ## Cobertura de la Constitución
 
-`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre de la lectura completa: 140 formalizados, 200 sin regla y 104 pendientes (computables claros, por formalizar). Hoy: 208 formalizados, 201 sin regla y 35 pendientes. `scripts/cobertura_constitucion.py`
+`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre de la lectura completa: 140 formalizados, 200 sin regla y 104 pendientes (computables claros, por formalizar). Hoy: 214 formalizados, 201 sin regla y 29 pendientes. `scripts/cobertura_constitucion.py`
 cuenta el ledger y confirma que cada formalizado aparece en el texto que cita
-su módulo. Las 418 citas de los módulos están en el texto vigente y ninguna
+su módulo. Las 428 citas de los módulos están en el texto vigente y ninguna
 queda fuera de su artículo.
 
-**Formalizados (208):** 6–8, 28, 35–38, 42, 46–47, 51, 62–64, 66, 68, 76–77, 79–80, 84, 86, 88–91, 93–94, 103–107, 109–110, 112–114, 117–124, 126–131, 133–140, 142–154, 157, 160, 162, 164–166, 174, 179–189, 192, 196, 200, 202–203, 205–210, 212–213, 216, 218–222, 224–225, 230–233, 235–238, 243–245, 247, 249, 251–258, 261–264, 267, 269, 271, 273, 286–288, 290–293, 295–296, 298–301, 303, 305, 307–309, 311–313, 315–316, 318, 326, 328, 330, 345, 348, 352–356, 362, 366, 369–374, 396–398, 401, 405, 407–408, 411, 418–419, 424–425, 428, 431–438, 441–442, 444.
+**Formalizados (214):** 6–8, 28, 35–38, 42, 46–47, 51, 61–66, 68, 76–77, 79–80, 84, 86, 88–91, 93–94, 101, 103–110, 112–115, 117–124, 126–140, 142–154, 157, 160, 162, 164–166, 174, 179–189, 192, 196, 200, 202–203, 205–210, 212–213, 216, 218–222, 224–225, 230–233, 235–238, 243–245, 247, 249, 251–258, 261–264, 267, 269, 271, 273, 286–288, 290–293, 295–296, 298–301, 303, 305, 307–309, 311–313, 315–316, 318, 326, 328, 330, 345, 348, 352–356, 362, 366, 369–374, 396–398, 401, 405, 407–408, 411, 418–419, 424–425, 428, 431–438, 441–442, 444.
 
 **Sin regla (201):** principios, declaraciones de derechos sin condición
 computable, y los artículos que son solo organización o remisión a la ley.

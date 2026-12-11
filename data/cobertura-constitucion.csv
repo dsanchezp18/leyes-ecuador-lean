@@ -59,11 +59,11 @@ articulo,estado,archivo,nota
 58,sin_regla,,declaración o principio
 59,sin_regla,,declaración o principio
 60,sin_regla,,declaración o principio
-61,pendiente,,computable: cláusula operativa; formalizar en lote
+61,formalizado,DerechosPoliticos.lean,derechos de participación de ecuatorianos y extranjeros
 62,formalizado,DerechosPoliticos.lean,
 63,formalizado,DerechosPoliticos.lean,voto de extranjeros y suspensión de derechos políticos
 64,formalizado,DerechosPoliticos.lean,voto de extranjeros y suspensión de derechos políticos
-65,pendiente,,computable: cláusula operativa; formalizar en lote
+65,formalizado,DerechosPoliticos.lean,listas alternadas y paridad
 66,formalizado,Garantias.lean,"pena de muerte, prisión por deudas, salida del país, expulsión, datos, correspondencia, domicilio, peticiones"
 67,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 68,formalizado,Familia.lean,adopción solo por parejas de distinto sexo
@@ -99,21 +99,21 @@ articulo,estado,archivo,nota
 98,sin_regla,,declaración o principio
 99,sin_regla,,declaración o principio
 100,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-101,pendiente,,computable: cláusula operativa; formalizar en lote
+101,formalizado,Participacion.lean,silla vacía
 102,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 103,formalizado,Participacion.lean,
 104,formalizado,Participacion.lean,
 105,formalizado,Elecciones.lean,
 106,formalizado,Elecciones.lean,
 107,formalizado,Elecciones.lean,presupuesto de los procesos electorales según quién convoca
-108,pendiente,,computable: cláusula operativa; formalizar en lote
+108,formalizado,Elecciones.lean,selección interna y directivas paritarias
 109,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 110,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 111,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 112,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 113,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 114,formalizado,Elecciones.lean,
-115,pendiente,,computable: cláusula operativa; formalizar en lote
+115,formalizado,Elecciones.lean,"publicidad, recursos estatales y promoción igualitaria"
 116,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 117,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 118,formalizado,Asamblea.lean,
@@ -130,7 +130,7 @@ articulo,estado,archivo,nota
 129,formalizado,Asamblea.lean,
 130,formalizado,Asamblea.lean,
 131,formalizado,Asamblea.lean,"reglamento, fuero y juicio político de otras autoridades"
-132,pendiente,,computable: cláusula operativa; formalizar en lote
+132,formalizado,Legislacion.lean,materias que requieren ley
 133,formalizado,Legislacion.lean,leyes orgánicas y ordinarias
 134,formalizado,Legislacion.lean,"iniciativa, requisitos de los proyectos y dictamen de la Corte"
 135,formalizado,Legislacion.lean,"iniciativa, requisitos de los proyectos y dictamen de la Corte"

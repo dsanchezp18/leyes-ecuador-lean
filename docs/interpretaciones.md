@@ -65,3 +65,5 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-52 | CRE 398 | La "oposición mayoritaria de la comunidad" se cuenta sobre quienes participan en la consulta, no sobre toda la comunidad. | Abierta |
 | I-53 | CRE 35 | "Doble vulnerabilidad" se cuenta como pertenecer a dos o más grupos de atención prioritaria distintos. El texto no la define. | Abierta |
 | I-54 | CRE 47 | El numeral 7 garantiza la educación regular y el numeral 8 la especializada para la discapacidad intelectual. El modelo no excluye a nadie del plantel regular; el texto no dice si la educación especializada puede sustituirla. | Abierta |
+| I-55 | CRE 101 | Quien ocupa la silla vacía vota y su voto cuenta en la mayoría. El texto dice que participa "en la toma de decisiones", sin decir cómo se cuenta. | Abierta |
+| I-56 | CRE 108 | Una directiva es "paritaria" si la diferencia entre mujeres y hombres es a lo sumo uno, la misma proporción que produce la lista alternada del Art. 65. | Abierta |

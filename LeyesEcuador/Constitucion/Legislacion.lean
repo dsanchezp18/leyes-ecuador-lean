@@ -1,7 +1,7 @@
 import LeyesEcuador.Constitucion.Asamblea
 
 /-!
-# Leyes: clases, iniciativa, sanción y objeción (Constitución, Arts. 133 a 139)
+# Leyes: clases, iniciativa, sanción y objeción (Constitución, Arts. 132, 133 a 139)
 
 Autor: Daniel Sánchez
 
@@ -259,5 +259,41 @@ def dictamenATiempo (dias : Nat) : Bool := dias ≤ plazoDictamenCC
 
 example : dictamenATiempo 30 = true := by decide
 example : dictamenATiempo 31 = false := by decide
+
+/-! ## Art. 132: qué requiere ley -/
+
+/-- Lo que la Asamblea quiere hacer. -/
+inductive ActoDeLaAsamblea where
+  | regularDerechos
+  | tipificarInfracciones
+  | crearModificarOSuprimirTributos
+  | atribuirCompetenciasAGad
+  | modificarDivisionTerritorial (soloParroquias : Bool)
+  | facultadNormativaAOrganismosDeControl
+  | otraAtribucion
+  deriving Repr, DecidableEq
+
+/-- Art. 132: "Las atribuciones de la Asamblea Nacional que no requieran de la expedición de una
+ley se ejercerán a través de acuerdos o resoluciones." Requieren ley los seis casos del
+artículo; en la división político-administrativa, "excepto en lo relativo a las parroquias". -/
+def requiereLey : ActoDeLaAsamblea → Bool
+  | .modificarDivisionTerritorial soloParroquias => !soloParroquias
+  | .otraAtribucion => false
+  | _ => true
+
+theorem tributo_requiere_ley : requiereLey .crearModificarOSuprimirTributos = true := rfl
+
+theorem parroquias_sin_ley : requiereLey (.modificarDivisionTerritorial true) = false := rfl
+
+/-- Lo que no requiere ley se hace por acuerdo o resolución. -/
+inductive FormaDelActo where
+  | ley
+  | acuerdoOResolucion
+  deriving Repr, DecidableEq
+
+def formaDelActo (a : ActoDeLaAsamblea) : FormaDelActo :=
+  if requiereLey a then .ley else .acuerdoOResolucion
+
+theorem infracciones_por_ley : formaDelActo .tipificarInfracciones = .ley := rfl
 
 end LeyesEcuador.Constitucion
