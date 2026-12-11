@@ -372,9 +372,10 @@ example : presupuestoDe .gobiernoAutonomo = .nivelDeGobierno := by decide
 
 /-- Art. 221: "Sus fallos y resoluciones constituirán jurisprudencia electoral, y serán de última
 instancia e inmediato cumplimiento". -/
-def esUltimaInstancia (fallaElTribunalContenciosoElectoral : Bool) : Bool := fallaElTribunalContenciosoElectoral
+def puedeRecurrirFallo (esFalloDelTribunal existeInstanciaSuperior : Bool) : Bool :=
+  !esFalloDelTribunal && existeInstanciaSuperior
 
-theorem fallo_del_tribunal_es_ultima_instancia : esUltimaInstancia true = true := rfl
+theorem fallo_del_tribunal_no_se_recurre : puedeRecurrirFallo true true = false := rfl
 
 /-! ## Art. 219: funciones del Consejo Nacional Electoral -/
 

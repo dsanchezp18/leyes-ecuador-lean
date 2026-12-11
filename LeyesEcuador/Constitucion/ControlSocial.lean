@@ -115,7 +115,13 @@ def aniosPresidenciaFuncion : Nat := 1
 cumplimiento de sus funciones". -/
 def informaAnualmente : Bool := true
 
-theorem presidencia_de_la_funcion_es_anual : aniosPresidenciaFuncion = 1 := rfl
+/-- La presidencia elegida en un año deja de estar vigente al año siguiente. -/
+def presidenciaVigente (anioDeEleccion anioActual : Nat) : Bool :=
+  decide (anioActual < anioDeEleccion + aniosPresidenciaFuncion)
+
+theorem presidencia_expira_al_anio (e : Nat) : presidenciaVigente e (e + 1) = false := by
+  unfold presidenciaVigente aniosPresidenciaFuncion
+  simp
 
 /-! ## Art. 212: funciones de la Contraloría General del Estado -/
 

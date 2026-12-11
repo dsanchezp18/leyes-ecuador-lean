@@ -2,7 +2,7 @@ archivo,linea,norma,palabras,en_vigente,en_original,coincidencia_vigente,articul
 AdultosMayores.lean,14,constitucion-2008,17,sí,sí,1.0,36,36,sí,se considerarán personas adultas mayores aquellas personas que hayan cumplido los sesenta y cinco años de edad
 AdultosMayores.lean,35,constitucion-2008,14,sí,sí,1.0,37,37,sí,la atención gratuita y especializada de salud así como el acceso gratuito a medicinas
 AdultosMayores.lean,51,constitucion-2008,13,sí,sí,1.0,37,37 47,sí,rebajas en los servicios públicos y en servicios privados de transporte y espectáculos
-AdultosMayores.lean,74,constitucion-2008,37,sí,sí,1.0,38,38,sí,en caso de condena a pena privativa de libertad siempre que no se apliquen otras medidas alternativas cumplirán su sente
+AdultosMayores.lean,75,constitucion-2008,37,sí,sí,1.0,38,38,sí,en caso de condena a pena privativa de libertad siempre que no se apliquen otras medidas alternativas cumplirán su sente
 Ambiente.lean,32,constitucion-2008,22,sí,sí,1.0,318,318,sí,que se destinarán a consumo humano riego que garantice la soberanía alimentaria caudal ecológico y actividades productiv
 Ambiente.lean,60,constitucion-2008,18,sí,sí,1.0,318 411,411,sí,la sustentabilidad de los ecosistemas y el consumo humano serán prioritarios en el uso y aprovechamiento del agua
 Ambiente.lean,75,constitucion-2008,22,sí,sí,1.0,318,318,sí,el servicio público de saneamiento el abastecimiento de agua potable y el riego serán prestados únicamente por personas 
@@ -72,8 +72,8 @@ ControlSocial.lean,88,constitucion-2008,14,sí,no,1.0,205,205,sí,en cuyo caso s
 ControlSocial.lean,101,constitucion-2008,28,sí,sí,1.0,213,213,sí,las superintendentas o los superintendentes serán nombrados por el consejo de participación ciudadana y control social d
 ControlSocial.lean,111,constitucion-2008,14,sí,sí,1.0,206,206,sí,elegirán de entre ellos cada año a la presidenta o presidente de la función
 ControlSocial.lean,114,constitucion-2008,15,sí,sí,1.0,206,206,sí,informar anualmente a la asamblea nacional de las actividades relativas al cumplimiento de sus funciones
-ControlSocial.lean,122,constitucion-2008,21,sí,sí,1.0,212,212,sí,determinar responsabilidades administrativas y civiles culposas e indicios de responsabilidad penal relacionadas con los
-ControlSocial.lean,145,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
+ControlSocial.lean,128,constitucion-2008,21,sí,sí,1.0,212,212,sí,determinar responsabilidades administrativas y civiles culposas e indicios de responsabilidad penal relacionadas con los
+ControlSocial.lean,151,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
 Cultura.lean,15,constitucion-2008,30,sí,sí,1.0,378,378,sí,el sistema nacional de cultura estará integrado por todas las instituciones del ámbito cultural que reciban fondos públi
 Cultura.lean,21,constitucion-2008,15,sí,sí,1.0,378,378,sí,las entidades culturales que reciban fondos públicos estarán sujetas a control y rendición de cuentas
 Cultura.lean,33,constitucion-2008,11,sí,sí,1.0,379,379,sí,los bienes culturales patrimoniales del estado serán inalienables inembargables e imprescriptibles
@@ -118,22 +118,22 @@ Elecciones.lean,247,constitucion-2008,33,sí,sí,1.0,109,109,sí,los partidos de
 Elecciones.lean,266,constitucion-2008,18,sí,sí,1.0,110,110,sí,en dos elecciones pluripersonales sucesivas obtenga al menos el cinco por ciento de votos válidos a nivel nacional
 Elecciones.lean,274,constitucion-2008,28,sí,sí,1.0,112,112,sí,los movimientos políticos requerirán el respaldo de personas inscritas en el registro electoral de la correspondiente ju
 Elecciones.lean,280,constitucion-2008,25,sí,no,1.0,112,112,sí,los partidos y movimientos políticos o sus alianzas no podrán postular candidatas o candidatos a las elecciones al conse
-Elecciones.lean,302,constitucion-2008,5,sí,sí,1.0,113,113 152,sí,tengan contrato con el estado
-Elecciones.lean,303,constitucion-2008,15,sí,sí,1.0,113,113,sí,sentencia condenatoria ejecutoriada por delitos sancionados con reclusión o por cohecho enriquecimiento ilícito o pecula
-Elecciones.lean,305,constitucion-2008,8,sí,sí,1.0,113,113,sí,hayan ejercido autoridad ejecutiva en gobiernos de facto
-Elecciones.lean,306,constitucion-2008,13,sí,sí,1.0,113,113 152,sí,miembros de las fuerzas armadas y de la policía nacional en servicio activo
-Elecciones.lean,331,constitucion-2008,17,sí,sí,1.0,117,117,sí,se prohíbe realizar reformas legales en materia electoral durante el año anterior a la celebración de elecciones
-Elecciones.lean,354,constitucion-2008,56,sí,sí,1.0,107,107,sí,los gastos que demande la realización de los procesos electorales que se convoquen por disposición de los gobiernos autó
-Elecciones.lean,371,constitucion-2008,15,sí,sí,1.0,221,221,sí,sus fallos y resoluciones constituirán jurisprudencia electoral y serán de última instancia e inmediato cumplimiento
-Elecciones.lean,379,constitucion-2008,8,sí,sí,1.0,219,219,sí,designar los integrantes de los organismos electorales desconcentrados
-Elecciones.lean,380,constitucion-2008,7,sí,sí,1.0,219,219,sí,controlar la propaganda y el gasto electoral
-Elecciones.lean,380,constitucion-2008,8,sí,sí,1.0,219,219,sí,mantener el registro permanente de las organizaciones políticas
-Elecciones.lean,381,constitucion-2008,8,sí,sí,1.0,219,219,sí,controlar el financiamiento estatal de las campañas electorales
-Elecciones.lean,407,constitucion-2008,13,sí,sí,1.0,108,108,sí,seleccionarán a sus directivas y candidaturas mediante procesos electorales internos o elecciones primarias
-Elecciones.lean,415,constitucion-2008,9,sí,sí,1.0,65 108,108,sí,conformación paritaria entre mujeres y hombres en sus directivas
-Elecciones.lean,427,constitucion-2008,15,sí,sí,1.0,115,115,sí,los sujetos políticos no podrán contratar publicidad en los medios de comunicación y vallas publicitarias
-Elecciones.lean,433,constitucion-2008,26,sí,sí,1.0,115,115,sí,se prohíbe el uso de los recursos y la infraestructura estatales así como la publicidad gubernamental en todos los nivel
-Elecciones.lean,437,constitucion-2008,8,sí,sí,1.0,115,115,sí,de forma equitativa e igualitaria la promoción electoral
+Elecciones.lean,304,constitucion-2008,5,sí,sí,1.0,113,113 152,sí,tengan contrato con el estado
+Elecciones.lean,305,constitucion-2008,15,sí,sí,1.0,113,113,sí,sentencia condenatoria ejecutoriada por delitos sancionados con reclusión o por cohecho enriquecimiento ilícito o pecula
+Elecciones.lean,307,constitucion-2008,8,sí,sí,1.0,113,113,sí,hayan ejercido autoridad ejecutiva en gobiernos de facto
+Elecciones.lean,308,constitucion-2008,13,sí,sí,1.0,113,113 152,sí,miembros de las fuerzas armadas y de la policía nacional en servicio activo
+Elecciones.lean,333,constitucion-2008,17,sí,sí,1.0,117,117,sí,se prohíbe realizar reformas legales en materia electoral durante el año anterior a la celebración de elecciones
+Elecciones.lean,356,constitucion-2008,56,sí,sí,1.0,107,107,sí,los gastos que demande la realización de los procesos electorales que se convoquen por disposición de los gobiernos autó
+Elecciones.lean,373,constitucion-2008,15,sí,sí,1.0,221,221,sí,sus fallos y resoluciones constituirán jurisprudencia electoral y serán de última instancia e inmediato cumplimiento
+Elecciones.lean,382,constitucion-2008,8,sí,sí,1.0,219,219,sí,designar los integrantes de los organismos electorales desconcentrados
+Elecciones.lean,383,constitucion-2008,7,sí,sí,1.0,219,219,sí,controlar la propaganda y el gasto electoral
+Elecciones.lean,383,constitucion-2008,8,sí,sí,1.0,219,219,sí,mantener el registro permanente de las organizaciones políticas
+Elecciones.lean,384,constitucion-2008,8,sí,sí,1.0,219,219,sí,controlar el financiamiento estatal de las campañas electorales
+Elecciones.lean,410,constitucion-2008,13,sí,sí,1.0,108,108,sí,seleccionarán a sus directivas y candidaturas mediante procesos electorales internos o elecciones primarias
+Elecciones.lean,418,constitucion-2008,9,sí,sí,1.0,65 108,108,sí,conformación paritaria entre mujeres y hombres en sus directivas
+Elecciones.lean,430,constitucion-2008,15,sí,sí,1.0,115,115,sí,los sujetos políticos no podrán contratar publicidad en los medios de comunicación y vallas publicitarias
+Elecciones.lean,436,constitucion-2008,26,sí,sí,1.0,115,115,sí,se prohíbe el uso de los recursos y la infraestructura estatales así como la publicidad gubernamental en todos los nivel
+Elecciones.lean,440,constitucion-2008,8,sí,sí,1.0,115,115,sí,de forma equitativa e igualitaria la promoción electoral
 EmpresasPublicas.lean,14,constitucion-2008,20,sí,sí,1.0,316,313 316,sí,podrá delegar la participación en los sectores estratégicos y servicios públicos a empresas mixtas en las cuales tenga m
 EmpresasPublicas.lean,23,constitucion-2008,15,sí,sí,1.0,316,313 316,sí,de forma excepcional delegar a la iniciativa privada y a la economía popular y solidaria
 EmpresasPublicas.lean,24,constitucion-2008,7,sí,sí,1.0,316,313 316,sí,en los casos que establezca la ley
@@ -174,20 +174,20 @@ FinanzasPublicas.lean,277,constitucion-2008,10,sí,sí,1.0,293,293,sí,se ajusta
 FinanzasPublicas.lean,284,constitucion-2008,17,sí,sí,1.0,299,299,sí,se prohíbe a las entidades del sector público invertir sus recursos en el exterior sin autorización legal
 FinanzasPublicas.lean,290,constitucion-2008,7,sí,sí,1.0,300,300,sí,se priorizarán los impuestos directos y progresivos
 FinanzasPublicas.lean,295,constitucion-2008,17,sí,sí,1.0,303,303,sí,la formulación de las políticas monetaria crediticia cambiaria y financiera es facultad exclusiva de la función ejecutiv
-FinanzasPublicas.lean,301,constitucion-2008,17,sí,sí,1.0,305,305,sí,la creación de aranceles y la fijación de sus niveles son competencia exclusiva de la función ejecutiva
-FinanzasPublicas.lean,307,constitucion-2008,17,sí,sí,1.0,307,307,sí,llevarán implícita la renuncia de éstas a toda reclamación diplomática salvo contrataciones que correspondan al servicio
-FinanzasPublicas.lean,316,constitucion-2008,10,sí,sí,1.0,308,308,sí,se prohíben las prácticas colusorias el anatocismo y la usura
-FinanzasPublicas.lean,321,constitucion-2008,23,sí,sí,1.0,308,308,sí,la regulación y el control del sector financiero privado no trasladarán la responsabilidad de la solvencia bancaria ni s
-FinanzasPublicas.lean,327,constitucion-2008,16,sí,sí,1.0,309,309,sí,los directivos de las entidades de control serán responsables administrativa civil y penalmente por sus decisiones
-FinanzasPublicas.lean,333,constitucion-2008,7,sí,sí,1.0,311,311,sí,un tratamiento diferenciado y preferencial del estado
-FinanzasPublicas.lean,339,constitucion-2008,34,sí,sí,1.0,312,312,sí,se prohíbe la participación en el control del capital la inversión o el patrimonio de los medios de comunicación social 
-FinanzasPublicas.lean,354,constitucion-2008,14,sí,sí,1.0,280,280,sí,será de carácter obligatorio para el sector público e indicativo para los demás sectores
-FinanzasPublicas.lean,361,constitucion-2008,21,sí,sí,1.0,289,289,sí,se regirá por las directrices de la respectiva planificación y presupuesto y será autorizada por un comité de deuda y fi
-FinanzasPublicas.lean,369,constitucion-2008,15,sí,sí,1.0,294,294,sí,la función ejecutiva elaborará cada año la proforma presupuestaria anual y la programación presupuestaria cuatrianual
-FinanzasPublicas.lean,380,constitucion-2008,30,sí,sí,1.0,294,294,sí,controlará que la proforma anual y la programación cuatrianual se adecuen a la constitución a la ley y al plan nacional 
-FinanzasPublicas.lean,389,constitucion-2008,16,sí,sí,1.0,297,297,sí,todo programa financiado con recursos públicos tendrá objetivos metas y un plazo predeterminado para ser evaluado
-FinanzasPublicas.lean,402,constitucion-2008,6,sí,sí,1.0,339,339,sí,otorgando prioridad a la inversión nacional
-FinanzasPublicas.lean,403,constitucion-2008,5,sí,sí,1.0,339,339,sí,será complementaria a la nacional
+FinanzasPublicas.lean,302,constitucion-2008,17,sí,sí,1.0,305,305,sí,la creación de aranceles y la fijación de sus niveles son competencia exclusiva de la función ejecutiva
+FinanzasPublicas.lean,308,constitucion-2008,17,sí,sí,1.0,307,307,sí,llevarán implícita la renuncia de éstas a toda reclamación diplomática salvo contrataciones que correspondan al servicio
+FinanzasPublicas.lean,317,constitucion-2008,10,sí,sí,1.0,308,308,sí,se prohíben las prácticas colusorias el anatocismo y la usura
+FinanzasPublicas.lean,322,constitucion-2008,23,sí,sí,1.0,308,308,sí,la regulación y el control del sector financiero privado no trasladarán la responsabilidad de la solvencia bancaria ni s
+FinanzasPublicas.lean,328,constitucion-2008,16,sí,sí,1.0,309,309,sí,los directivos de las entidades de control serán responsables administrativa civil y penalmente por sus decisiones
+FinanzasPublicas.lean,334,constitucion-2008,7,sí,sí,1.0,311,311,sí,un tratamiento diferenciado y preferencial del estado
+FinanzasPublicas.lean,340,constitucion-2008,34,sí,sí,1.0,312,312,sí,se prohíbe la participación en el control del capital la inversión o el patrimonio de los medios de comunicación social 
+FinanzasPublicas.lean,355,constitucion-2008,14,sí,sí,1.0,280,280,sí,será de carácter obligatorio para el sector público e indicativo para los demás sectores
+FinanzasPublicas.lean,362,constitucion-2008,21,sí,sí,1.0,289,289,sí,se regirá por las directrices de la respectiva planificación y presupuesto y será autorizada por un comité de deuda y fi
+FinanzasPublicas.lean,370,constitucion-2008,15,sí,sí,1.0,294,294,sí,la función ejecutiva elaborará cada año la proforma presupuestaria anual y la programación presupuestaria cuatrianual
+FinanzasPublicas.lean,381,constitucion-2008,30,sí,sí,1.0,294,294,sí,controlará que la proforma anual y la programación cuatrianual se adecuen a la constitución a la ley y al plan nacional 
+FinanzasPublicas.lean,390,constitucion-2008,16,sí,sí,1.0,297,297,sí,todo programa financiado con recursos públicos tendrá objetivos metas y un plazo predeterminado para ser evaluado
+FinanzasPublicas.lean,403,constitucion-2008,6,sí,sí,1.0,339,339,sí,otorgando prioridad a la inversión nacional
+FinanzasPublicas.lean,404,constitucion-2008,5,sí,sí,1.0,339,339,sí,será complementaria a la nacional
 FuerzasArmadas.lean,22,constitucion-2008,41,sí,sí,1.0,160,160,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función judicial en el
 FuerzasArmadas.lean,25,constitucion-2008,7,sí,sí,1.0,160,160,sí,los órganos competentes establecidos en la ley
 FuerzasArmadas.lean,41,constitucion-2008,14,sí,sí,1.0,162,162,sí,las fuerzas armadas sólo podrán participar en actividades económicas relacionadas con la defensa nacional
@@ -200,18 +200,18 @@ FuncionEjecutiva.lean,63,constitucion-2008,33,sí,sí,1.0,146,146 148,sí,se con
 FuncionEjecutiva.lean,84,constitucion-2008,29,sí,sí,1.0,146,146 148,sí,en el caso de que faltare un año o menos la presidenta o presidente de la asamblea nacional asumirá la presidencia de la
 FuncionEjecutiva.lean,86,constitucion-2008,8,sí,sí,1.0,146,146 148,sí,en el término de cuarenta y ocho horas
 FuncionEjecutiva.lean,102,constitucion-2008,28,sí,sí,1.0,149,149,sí,cumplirá los mismos requisitos estará sujeto a las mismas inhabilidades y prohibiciones establecidas para la presidenta 
-FuncionEjecutiva.lean,130,constitucion-2008,23,sí,sí,1.0,152,152,sí,los parientes hasta el cuarto grado de consanguinidad y segundo de afinidad de quienes ejerzan la presidencia o la vicep
-FuncionEjecutiva.lean,141,constitucion-2008,12,sí,sí,1.0,151 152,151,sí,ninguno de los casos de inhabilidad o incompatibilidad previstos en la constitución
-FuncionEjecutiva.lean,162,constitucion-2008,9,sí,sí,1.0,153,153,sí,hayan ejercido la titularidad de los ministerios de estado
-FuncionEjecutiva.lean,163,constitucion-2008,13,sí,sí,1.0,153,153,sí,una vez hayan cesado en su cargo y durante los siguientes dos años
-FuncionEjecutiva.lean,185,constitucion-2008,14,sí,sí,1.0,157,157,sí,se integrarán de forma paritaria por representantes de la sociedad civil y del estado
-FuncionEjecutiva.lean,203,constitucion-2008,16,sí,sí,1.0,147,147,sí,presentar anualmente a la asamblea nacional el informe sobre el cumplimiento del plan nacional de desarrollo
-FuncionEjecutiva.lean,206,constitucion-2008,12,sí,sí,1.0,147,147,sí,enviar la proforma del presupuesto general del estado a la asamblea nacional
-FuncionEjecutiva.lean,208,constitucion-2008,10,sí,sí,1.0,147,147,sí,convocar a la asamblea nacional a períodos extraordinarios de sesiones
-FuncionEjecutiva.lean,210,constitucion-2008,10,sí,sí,1.0,147,147,sí,sancionar los proyectos de ley aprobados por la asamblea nacional
-FuncionEjecutiva.lean,212,constitucion-2008,11,sí,sí,1.0,147,147,sí,indultar rebajar o conmutar las penas de acuerdo con la ley
-FuncionEjecutiva.lean,228,constitucion-2008,23,sí,sí,1.0,154,154,sí,ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas 
-FuncionEjecutiva.lean,230,constitucion-2008,9,sí,sí,1.0,154,154,sí,comparecer cuando sean convocados o sometidos a enjuiciamiento político
+FuncionEjecutiva.lean,132,constitucion-2008,23,sí,sí,1.0,152,152,sí,los parientes hasta el cuarto grado de consanguinidad y segundo de afinidad de quienes ejerzan la presidencia o la vicep
+FuncionEjecutiva.lean,143,constitucion-2008,12,sí,sí,1.0,151 152,151,sí,ninguno de los casos de inhabilidad o incompatibilidad previstos en la constitución
+FuncionEjecutiva.lean,164,constitucion-2008,9,sí,sí,1.0,153,153,sí,hayan ejercido la titularidad de los ministerios de estado
+FuncionEjecutiva.lean,165,constitucion-2008,13,sí,sí,1.0,153,153,sí,una vez hayan cesado en su cargo y durante los siguientes dos años
+FuncionEjecutiva.lean,187,constitucion-2008,14,sí,sí,1.0,157,157,sí,se integrarán de forma paritaria por representantes de la sociedad civil y del estado
+FuncionEjecutiva.lean,205,constitucion-2008,16,sí,sí,1.0,147,147,sí,presentar anualmente a la asamblea nacional el informe sobre el cumplimiento del plan nacional de desarrollo
+FuncionEjecutiva.lean,208,constitucion-2008,12,sí,sí,1.0,147,147,sí,enviar la proforma del presupuesto general del estado a la asamblea nacional
+FuncionEjecutiva.lean,210,constitucion-2008,10,sí,sí,1.0,147,147,sí,convocar a la asamblea nacional a períodos extraordinarios de sesiones
+FuncionEjecutiva.lean,212,constitucion-2008,10,sí,sí,1.0,147,147,sí,sancionar los proyectos de ley aprobados por la asamblea nacional
+FuncionEjecutiva.lean,214,constitucion-2008,11,sí,sí,1.0,147,147,sí,indultar rebajar o conmutar las penas de acuerdo con la ley
+FuncionEjecutiva.lean,230,constitucion-2008,23,sí,sí,1.0,154,154,sí,ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas 
+FuncionEjecutiva.lean,232,constitucion-2008,9,sí,sí,1.0,154,154,sí,comparecer cuando sean convocados o sometidos a enjuiciamiento político
 FuncionJudicial.lean,24,constitucion-2008,16,sí,no,1.0,77,77,sí,no podrá mantenerse a la persona detenida sin formula de juicio por más de veinticuatro horas
 FuncionJudicial.lean,42,constitucion-2008,29,sí,sí,1.0,77,77,sí,la prisión preventiva no podrá exceder de seis meses en las causas por delitos sancionados con prisión ni de un año en l
 FuncionJudicial.lean,50,constitucion-2008,13,sí,sí,1.0,77,77,sí,si se exceden estos plazos la orden de prisión preventiva quedará sin efecto
@@ -229,34 +229,34 @@ FuncionJudicial.lean,192,constitucion-2008,12,sí,sí,1.0,180 183,180 192 196,s�
 FuncionJudicial.lean,193,constitucion-2008,6,sí,sí,1.0,180 183,180 183 192 196 200 220 433,sí,título de tercer nivel en derecho
 FuncionJudicial.lean,194,constitucion-2008,5,sí,sí,1.0,180 183,180,sí,con probidad e idoneidad notorias
 FuncionJudicial.lean,194,constitucion-2008,6,sí,sí,1.0,180 183,180 183 192 196 220 433,sí,un lapso mínimo de diez años
-FuncionJudicial.lean,202,constitucion-2008,12,sí,no,1.0,181,181,sí,las decisiones del consejo de la judicatura se tomarán por mayoría simple
-FuncionJudicial.lean,210,constitucion-2008,6,sí,sí,1.0,184 185,184,sí,en los fallos de triple reiteración
-FuncionJudicial.lean,211,constitucion-2008,11,sí,sí,1.0,184 185,185,sí,reiteren por tres ocasiones la misma opinión sobre un mismo punto
-FuncionJudicial.lean,219,constitucion-2008,17,sí,sí,1.0,185,185,sí,si en dicho plazo no se pronuncia o sí ratifica el criterio esta opinión constituirá jurisprudencia obligatoria
-FuncionJudicial.lean,230,constitucion-2008,11,sí,sí,1.0,185,185,sí,su fallo deberá ser aprobado de forma unánime por la sala
-FuncionJudicial.lean,242,constitucion-2008,25,sí,sí,1.0,186,186,sí,en cada cantón existirá al menos una jueza o juez especializado en familia niñez y adolescencia y una jueza o juez espec
-FuncionJudicial.lean,244,constitucion-2008,18,sí,sí,1.0,186,186,sí,en las localidades donde exista un centro de rehabilitación social existirá al menos un juzgado de garantías penitenciar
-FuncionJudicial.lean,257,constitucion-2008,18,sí,sí,1.0,187,187,sí,tienen derecho a permanecer en el desempeño de sus cargos mientras no exista una causa legal para separarlos
-FuncionJudicial.lean,259,constitucion-2008,9,sí,sí,1.0,187,187,sí,aquellos que no alcancen los mínimos requeridos serán removidos
-FuncionJudicial.lean,269,constitucion-2008,16,sí,sí,1.0,189,189,sí,en ningún caso podrá disponer la privación de la libertad ni prevalecerá sobre la justicia indígena
-FuncionJudicial.lean,273,constitucion-2008,14,sí,sí,1.0,189,189,sí,para ser jueza o juez de paz no se requerirá ser profesional en derecho
-FuncionJudicial.lean,285,constitucion-2008,21,sí,sí,1.0,174,174,sí,no podrán ejercer la abogacía ni desempeñar otro empleo público o privado excepto la docencia universitaria fuera de hor
-FuncionJudicial.lean,292,constitucion-2008,25,sí,sí,1.0,174,174,sí,las juezas y jueces no podrán ejercer funciones de dirección en los partidos y movimientos políticos ni participar como 
-FuncionJudicial.lean,305,constitucion-2008,11,sí,sí,1.0,192,192 196,sí,desempeñará sus funciones durante seis años y no podrá ser reelegido
-FuncionJudicial.lean,312,constitucion-2008,22,sí,no,1.0,203,203,sí,únicamente las personas sancionadas con penas de privación de libertad mediante sentencia condenatoria ejecutoriada perm
-FuncionJudicial.lean,341,constitucion-2008,19,sí,sí,1.0,202,202,sí,la presidenta o presidente de la república designará a la ministra o ministro de estado que presidirá el organismo
-FuncionJudicial.lean,349,constitucion-2008,30,sí,sí,1.0,216,216,sí,será necesario cumplir con los mismos requisitos exigidos para las juezas y jueces de la corte nacional de justicia y ac
-FuncionJudicial.lean,368,constitucion-2008,28,sí,sí,1.0,171,171,sí,normas y procedimientos propios para la solución de sus conflictos internos y que no sean contrarios a la constitución y
-FuncionJudicial.lean,375,constitucion-2008,26,sí,sí,1.0,171,171,sí,el estado garantizará que las decisiones de la jurisdicción indígena sean respetadas por las instituciones y autoridades
-FuncionJudicial.lean,385,constitucion-2008,26,sí,sí,1.0,172,172,sí,las juezas y jueces serán responsables por el perjuicio que se cause a las partes por retardo negligencia denegación de 
-FuncionJudicial.lean,395,constitucion-2008,40,sí,sí,1.0,176,176,sí,con excepción de las juezas y jueces de la corte nacional de justicia las servidoras y servidores judiciales deberán apr
-FuncionJudicial.lean,402,constitucion-2008,12,sí,sí,1.0,176,176,sí,deberán contemplar un concurso de oposición y méritos impugnación y control social
-FuncionJudicial.lean,415,constitucion-2008,11,sí,sí,1.0,190,190,sí,en materias en las que por su naturaleza se pueda transigir
-FuncionJudicial.lean,416,constitucion-2008,18,sí,sí,1.0,190,190 422,sí,en la contratación pública procederá el arbitraje en derecho previo pronunciamiento favorable de la procuraduría general
-FuncionJudicial.lean,434,constitucion-2008,19,sí,sí,1.0,193,193,sí,para que otras organizaciones puedan brindar dicho servicio deberán acreditarse y ser evaluadas por parte de la defensor
-FuncionJudicial.lean,442,constitucion-2008,12,sí,sí,1.0,195,195,sí,de hallar mérito acusará a los presuntos infractores ante el juez competente
-FuncionJudicial.lean,449,constitucion-2008,28,sí,sí,1.0,215,215,sí,la protección y tutela de los derechos de los habitantes del ecuador y la defensa de los derechos de las ecuatorianas y 
-FuncionJudicial.lean,471,constitucion-2008,41,sí,sí,1.0,215,215,sí,el patrocinio de oficio o a petición de parte de las acciones de protección hábeas corpus acceso a la información públic
+FuncionJudicial.lean,203,constitucion-2008,12,sí,no,1.0,181,181,sí,las decisiones del consejo de la judicatura se tomarán por mayoría simple
+FuncionJudicial.lean,211,constitucion-2008,6,sí,sí,1.0,184 185,184,sí,en los fallos de triple reiteración
+FuncionJudicial.lean,212,constitucion-2008,11,sí,sí,1.0,184 185,185,sí,reiteren por tres ocasiones la misma opinión sobre un mismo punto
+FuncionJudicial.lean,220,constitucion-2008,17,sí,sí,1.0,185,185,sí,si en dicho plazo no se pronuncia o sí ratifica el criterio esta opinión constituirá jurisprudencia obligatoria
+FuncionJudicial.lean,231,constitucion-2008,11,sí,sí,1.0,185,185,sí,su fallo deberá ser aprobado de forma unánime por la sala
+FuncionJudicial.lean,243,constitucion-2008,25,sí,sí,1.0,186,186,sí,en cada cantón existirá al menos una jueza o juez especializado en familia niñez y adolescencia y una jueza o juez espec
+FuncionJudicial.lean,245,constitucion-2008,18,sí,sí,1.0,186,186,sí,en las localidades donde exista un centro de rehabilitación social existirá al menos un juzgado de garantías penitenciar
+FuncionJudicial.lean,258,constitucion-2008,18,sí,sí,1.0,187,187,sí,tienen derecho a permanecer en el desempeño de sus cargos mientras no exista una causa legal para separarlos
+FuncionJudicial.lean,260,constitucion-2008,9,sí,sí,1.0,187,187,sí,aquellos que no alcancen los mínimos requeridos serán removidos
+FuncionJudicial.lean,270,constitucion-2008,16,sí,sí,1.0,189,189,sí,en ningún caso podrá disponer la privación de la libertad ni prevalecerá sobre la justicia indígena
+FuncionJudicial.lean,274,constitucion-2008,14,sí,sí,1.0,189,189,sí,para ser jueza o juez de paz no se requerirá ser profesional en derecho
+FuncionJudicial.lean,286,constitucion-2008,21,sí,sí,1.0,174,174,sí,no podrán ejercer la abogacía ni desempeñar otro empleo público o privado excepto la docencia universitaria fuera de hor
+FuncionJudicial.lean,293,constitucion-2008,25,sí,sí,1.0,174,174,sí,las juezas y jueces no podrán ejercer funciones de dirección en los partidos y movimientos políticos ni participar como 
+FuncionJudicial.lean,306,constitucion-2008,11,sí,sí,1.0,192,192 196,sí,desempeñará sus funciones durante seis años y no podrá ser reelegido
+FuncionJudicial.lean,313,constitucion-2008,22,sí,no,1.0,203,203,sí,únicamente las personas sancionadas con penas de privación de libertad mediante sentencia condenatoria ejecutoriada perm
+FuncionJudicial.lean,342,constitucion-2008,19,sí,sí,1.0,202,202,sí,la presidenta o presidente de la república designará a la ministra o ministro de estado que presidirá el organismo
+FuncionJudicial.lean,350,constitucion-2008,30,sí,sí,1.0,216,216,sí,será necesario cumplir con los mismos requisitos exigidos para las juezas y jueces de la corte nacional de justicia y ac
+FuncionJudicial.lean,369,constitucion-2008,28,sí,sí,1.0,171,171,sí,normas y procedimientos propios para la solución de sus conflictos internos y que no sean contrarios a la constitución y
+FuncionJudicial.lean,376,constitucion-2008,26,sí,sí,1.0,171,171,sí,el estado garantizará que las decisiones de la jurisdicción indígena sean respetadas por las instituciones y autoridades
+FuncionJudicial.lean,386,constitucion-2008,26,sí,sí,1.0,172,172,sí,las juezas y jueces serán responsables por el perjuicio que se cause a las partes por retardo negligencia denegación de 
+FuncionJudicial.lean,396,constitucion-2008,40,sí,sí,1.0,176,176,sí,con excepción de las juezas y jueces de la corte nacional de justicia las servidoras y servidores judiciales deberán apr
+FuncionJudicial.lean,403,constitucion-2008,12,sí,sí,1.0,176,176,sí,deberán contemplar un concurso de oposición y méritos impugnación y control social
+FuncionJudicial.lean,416,constitucion-2008,11,sí,sí,1.0,190,190,sí,en materias en las que por su naturaleza se pueda transigir
+FuncionJudicial.lean,417,constitucion-2008,18,sí,sí,1.0,190,190 422,sí,en la contratación pública procederá el arbitraje en derecho previo pronunciamiento favorable de la procuraduría general
+FuncionJudicial.lean,435,constitucion-2008,19,sí,sí,1.0,193,193,sí,para que otras organizaciones puedan brindar dicho servicio deberán acreditarse y ser evaluadas por parte de la defensor
+FuncionJudicial.lean,443,constitucion-2008,12,sí,sí,1.0,195,195,sí,de hallar mérito acusará a los presuntos infractores ante el juez competente
+FuncionJudicial.lean,452,constitucion-2008,28,sí,sí,1.0,215,215,sí,la protección y tutela de los derechos de los habitantes del ecuador y la defensa de los derechos de las ecuatorianas y 
+FuncionJudicial.lean,474,constitucion-2008,41,sí,sí,1.0,215,215,sí,el patrocinio de oficio o a petición de parte de las acciones de protección hábeas corpus acceso a la información públic
 Garantias.lean,21,constitucion-2008,21,sí,sí,1.0,89,89,sí,inmediatamente de interpuesta la acción la jueza o juez convocará a una audiencia que deberá realizarse en las veinticua
 Garantias.lean,25,constitucion-2008,17,sí,sí,1.0,89,89,sí,la jueza o juez resolverá dentro de las veinticuatro horas siguientes a la finalización de la audiencia
 Garantias.lean,38,constitucion-2008,11,sí,sí,1.0,89,89,sí,en caso de privación ilegítima o arbitraria se dispondrá la libertad

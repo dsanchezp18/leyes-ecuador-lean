@@ -138,9 +138,9 @@ recaerá sobre el gestor de la actividad o el demandado". -/
 def cargaDeLaPrueba : ParteAmbiental := .gestorODemandado
 
 /-- Si nadie prueba nada, hay daño: quien debía probar que no lo hay es el gestor. -/
-def hayDanioProbado (gestorProboLaInexistencia : Bool) : Bool := !gestorProboLaInexistencia
+def pierdeCargaDeLaPrueba (gestorProboLaInexistencia : Bool) : Bool := !gestorProboLaInexistencia
 
-theorem sin_prueba_del_gestor_hay_danio : hayDanioProbado false = true := rfl
+theorem sin_prueba_del_gestor_pierde_la_carga : pierdeCargaDeLaPrueba false = true := rfl
 
 /-! ## Art. 398: consulta ambiental -/
 

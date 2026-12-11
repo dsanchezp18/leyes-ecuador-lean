@@ -441,9 +441,11 @@ def puedeBrindarDefensaGratuita (facultadDeDerecho acreditadaYEvaluada : Bool) :
 theorem otra_organizacion_sin_acreditar : puedeBrindarDefensaGratuita false false = false := rfl
 
 /-- Art. 195: "De hallar mérito acusará a los presuntos infractores ante el juez competente". -/
-def fiscaliaAcusa (hallaMerito : Bool) : Bool := hallaMerito
+def fiscaliaAcusa (hallaMerito juezCompetente : Bool) : Bool := hallaMerito && juezCompetente
 
-theorem sin_merito_no_acusa : fiscaliaAcusa false = false := rfl
+theorem sin_merito_no_acusa : fiscaliaAcusa false true = false := rfl
+
+theorem sin_juez_competente_no_acusa : fiscaliaAcusa true false = false := rfl
 
 /-! ## Art. 215: Defensoría del Pueblo -/
 

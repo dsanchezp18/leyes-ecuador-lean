@@ -69,21 +69,26 @@ inductive LugarDeCumplimiento where
   | carcelOrdinaria
   | centroAdecuado
   | arrestoDomiciliario
+  | medidaAlternativa
   deriving Repr, DecidableEq
 
 /-- Art. 38, numeral 7: "En caso de condena a pena privativa de libertad, siempre que no se
 apliquen otras medidas alternativas, cumplirán su sentencia en centros adecuados para el efecto,
 y en caso de prisión preventiva se someterán a arresto domiciliario." -/
-def lugarDeCumplimiento (edad : Nat) : MedidaPrivativa → LugarDeCumplimiento
+def lugarDeCumplimiento (edad : Nat) (otrasMedidasAlternativas : Bool) :
+    MedidaPrivativa → LugarDeCumplimiento
   | .prisionPreventiva => if esAdultoMayor edad then .arrestoDomiciliario else .carcelOrdinaria
-  | .condena => if esAdultoMayor edad then .centroAdecuado else .carcelOrdinaria
+  | .condena =>
+    if otrasMedidasAlternativas then .medidaAlternativa
+    else if esAdultoMayor edad then .centroAdecuado else .carcelOrdinaria
 
 /-- Ninguna persona adulta mayor cumple una medida en una cárcel ordinaria. -/
-theorem adulto_mayor_fuera_de_la_carcel (edad : Nat) (m : MedidaPrivativa)
-    (h : esAdultoMayor edad = true) : lugarDeCumplimiento edad m ≠ .carcelOrdinaria := by
-  cases m <;> simp [lugarDeCumplimiento, h]
+theorem adulto_mayor_fuera_de_la_carcel (edad : Nat) (m : MedidaPrivativa) (otras : Bool)
+    (h : esAdultoMayor edad = true) : lugarDeCumplimiento edad otras m ≠ .carcelOrdinaria := by
+  cases m <;> cases otras <;> simp [lugarDeCumplimiento, h]
 
-example : lugarDeCumplimiento 65 .prisionPreventiva = .arrestoDomiciliario := by decide
-example : lugarDeCumplimiento 64 .prisionPreventiva = .carcelOrdinaria := by decide
+example : lugarDeCumplimiento 65 false .prisionPreventiva = .arrestoDomiciliario := by decide
+example : lugarDeCumplimiento 64 false .prisionPreventiva = .carcelOrdinaria := by decide
+example : lugarDeCumplimiento 65 true .condena = .medidaAlternativa := by decide
 
 end LeyesEcuador.Constitucion
