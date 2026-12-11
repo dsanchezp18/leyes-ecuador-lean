@@ -457,8 +457,62 @@ Trabajo.lean,96,constitucion-2008,22,sí,sí,1.0,328,328,sí,las personas trabaj
 Trabajo.lean,96,constitucion-2008,16,sí,sí,1.0,328,328,sí,en las empresas en las cuales el estado tenga participación mayoritaria no habrá pago de utilidades
 Trabajo.lean,114,constitucion-2008,12,sí,sí,1.0,327,327,sí,la relación laboral entre personas trabajadoras y empleadoras será bilateral y directa
 Trabajo.lean,115,constitucion-2008,41,sí,sí,1.0,327,327,sí,se prohíbe toda forma de precarización como la intermediación laboral y la tercerización en las actividades propias y ha
+Capacidad.lean,22,codigo-trabajo,18,sí,sí,1.0,23,23,sí,de existir contratos colectivos los individuales no podrán realizarse sino en la forma y condiciones fijadas en aquellos
+Capacidad.lean,49,codigo-trabajo,42,sí,no,1.0,35,35,sí,son hábiles para celebrar contratos de trabajo todos los que la ley reconoce con capacidad civil para obligarse sin emba
+Capacidad.lean,82,codigo-trabajo,14,sí,sí,1.0,36,36,sí,el empleador y sus representantes serán solidariamente responsables en sus relaciones con el trabajador
+Capacidad.lean,83,codigo-trabajo,22,sí,no,1.0,36,36,sí,exceptúase de la solidaridad señalada en el inciso anterior a las entidades que conforman el sector público y a las empr
+Capacidad.lean,89,codigo-trabajo,31,sí,sí,1.0,41,41,sí,cuando el trabajo se realice para dos o más empleadores interesados en la misma empresa como condueños socios o copartíc
+Capacidad.lean,105,codigo-trabajo,28,sí,sí,1.0,4 37,37,sí,los contratos de trabajo están regulados por las disposiciones de este código aún a falta de referencia expresa y a pesa
+Capacidad.lean,128,codigo-trabajo,50,sí,sí,1.0,38,38,sí,los riesgos provenientes del trabajo son de cargo del empleador y cuando a consecuencia de ellos el trabajador sufre dañ
+Capacidad.lean,144,codigo-trabajo,40,sí,sí,1.0,39,39,sí,en caso de divergencias entre empleador y trabajador sobre la remuneración acordada o clase de trabajo que el segundo de
+Capacidad.lean,147,codigo-trabajo,23,sí,sí,1.0,39,39,sí,si esta regla no bastare para determinar tales particulares se estará a la costumbre establecida en la localidad para ig
+ClasesContrato.lean,24,codigo-trabajo,8,sí,sí,1.0,11 14 19,11,sí,por tiempo indefinido de temporada eventual y ocasional
+ClasesContrato.lean,25,codigo-trabajo,19,sí,no,1.0,11 14 19,11,sí,por obra cierta por obra o servicio determinado dentro del giro del negocio por tarea y a destajo y
+ClasesContrato.lean,49,codigo-trabajo,20,sí,sí,1.0,12,12,sí,el contrato es expreso cuando el empleador y el trabajador acuerden las condiciones sea de palabra o reduciéndolas a esc
+ClasesContrato.lean,50,codigo-trabajo,16,sí,sí,1.0,12,12,sí,a falta de estipulación expresa se considera tácito toda relación de trabajo entre empleador y trabajador
+ClasesContrato.lean,70,codigo-trabajo,34,sí,no,1.0,14,14,sí,el contrato individual de trabajo a tiempo indefinido es la modalidad típica de la contratación laboral estable o perman
+ClasesContrato.lean,73,codigo-trabajo,17,sí,sí,1.0,14,14,sí,los contratos por obra cierta que no sean habituales en la actividad de la empresa o empleador
+ClasesContrato.lean,74,codigo-trabajo,7,sí,sí,1.0,14,14,sí,los contratos eventuales ocasionales y de temporada
+ClasesContrato.lean,94,codigo-trabajo,52,sí,no,1.0,16,16,sí,para la ejecución de nuevas obras o servicios el empleador tendrá la obligación de contratar nuevamente a los trabajador
+ClasesContrato.lean,107,codigo-trabajo,51,sí,no,1.0,16,16,sí,si conforme lo establecido en el inciso anterior el trabajador no es llamado para prestar sus servicios a pesar de que o
+ClasesContrato.lean,111,codigo-trabajo,27,sí,no,1.0,16,16,sí,en los casos que el trabajador no acuda al llamado efectuado por el empleador la obligación de contratarlo para la ejecu
+ClasesContrato.lean,125,codigo-trabajo,16,sí,no,1.0,16 185,16,sí,siendo procedente el pago de la bonificación por desahucio conforme lo establecido en el artículo 185
+ClasesContrato.lean,133,codigo-trabajo,23,sí,no,1.0,17,17,sí,no podrá tener una duración mayor de ciento ochenta días continuos o discontinuos dentro de un lapso de trescientos sese
+ClasesContrato.lean,138,codigo-trabajo,26,sí,sí,1.0,17,17,sí,si la circunstancia o requerimiento de los servicios del trabajador se repite por más de dos períodos anuales el contrat
+ClasesContrato.lean,143,codigo-trabajo,10,sí,sí,1.0,17,17,sí,cuya duración no excederá de treinta días en un año
+ClasesContrato.lean,147,codigo-trabajo,29,sí,no,1.0,17,17,sí,el sueldo o salario que se pague en los contratos eventuales tendrá un incremento del 35 del valor hora del salario bási
+ClasesContrato.lean,164,codigo-trabajo,22,sí,sí,1.0,11 12 14 16 17 19 20 21 40,17,sí,las exigencias circunstanciales que motivan la contratación el nombre o nombres de los reemplazados y el plazo de duraci
+ClasesContrato.lean,187,codigo-trabajo,13,sí,sí,1.0,11 12 14 16 17 19 20 21 40,19,sí,que requieran conocimientos técnicos o de un arte o de una profesión determinada
+ClasesContrato.lean,194,codigo-trabajo,6,sí,sí,1.0,11 12 14 16 17 19 20 21 40,19,sí,los por grupo o por equipo
+ClasesContrato.lean,198,codigo-trabajo,8,sí,sí,1.0,11 12 14 16 17 19 20 21 40,19,sí,los demás que se determine en la ley
+ClasesContrato.lean,206,codigo-trabajo,7,sí,sí,1.0,19,19,sí,se celebrarán por escrito los siguientes contratos
+ClasesContrato.lean,207,codigo-trabajo,9,sí,no,1.0,19,19,sí,de cinco salarios básicos unificados de trabajador en general
+ClasesContrato.lean,208,codigo-trabajo,8,sí,sí,1.0,19,19,sí,que tengan más de un año de duración
+ClasesContrato.lean,258,codigo-trabajo,23,sí,no,1.0,20,20,sí,en caso de no haberse celebrado contrato escrito el adolescente podrá probar la relación laboral por cualquier medio inc
+ClasesContrato.lean,264,codigo-trabajo,24,sí,no,1.0,20,20,sí,siempre que una persona se beneficie del trabajo de un adolescente se presume para todos los efectos legales la existenc
+ClasesContrato.lean,276,codigo-trabajo,10,sí,sí,1.0,21,21,sí,en el contrato escrito deberán consignarse necesariamente cláusulas referentes a
+ClasesContrato.lean,279,codigo-trabajo,9,sí,sí,1.0,11 12 14 16 17 19 20 21 40,21,sí,la clase o clases de trabajo objeto del contrato
+ClasesContrato.lean,281,codigo-trabajo,18,sí,sí,1.0,11 12 14 16 17 19 20 21 40,21,sí,la manera como ha de ejecutarse si por unidades de tiempo por unidades de obra por tarea etc
+ClasesContrato.lean,284,codigo-trabajo,9,sí,sí,1.0,11 12 14 16 17 19 20 21 40,21,sí,la cuantía y forma de pago de la remuneración
+ClasesContrato.lean,286,codigo-trabajo,5,sí,sí,1.0,11 12 14 16 17 19 20 21 40,21 234,sí,tiempo de duración del contrato
+ClasesContrato.lean,288,codigo-trabajo,11,sí,sí,1.0,11 12 14 16 17 19 20 21 40,21,sí,lugar en que debe ejecutarse la obra o el trabajo y
+ClasesContrato.lean,290,codigo-trabajo,9,sí,sí,1.0,11 12 14 16 17 19 20 21 40,21,sí,la declaración de si se establecen o no sanciones
+ClasesContrato.lean,305,codigo-trabajo,26,sí,sí,1.0,40,40,sí,el empleador no podrá hacer efectivas las obligaciones contraídas por el trabajador en los contratos que debiendo haber 
+ClasesContrato.lean,311,codigo-trabajo,13,sí,sí,1.0,40,40,sí,pero el trabajador sí podrá hacer valer los derechos emanados de tales contratos
+ClasesContrato.lean,315,codigo-trabajo,18,sí,sí,1.0,40,40,sí,todo motivo de nulidad que afecte a un contrato de trabajo sólo podrá ser alegado por el trabajador
+ClasesContrato.lean,335,codigo-trabajo,9,sí,no,1.0,11 12 14 16 17 19 20 21 40,16,sí,el teletrabajo puede revestir una de las siguientes formas
+ClasesContrato.lean,344,codigo-trabajo,29,sí,no,1.0,11 12 14 16 17 19 20 21 40,16,sí,no se considerará teletrabajo si el trabajador presta servicios en lugares designados y habilitados por el empleador aun
+ClasesContrato.lean,357,codigo-trabajo,18,sí,no,1.0,11 12 14 16 17 19 20 21 40,16,sí,el tiempo de desconexión deberá ser de al menos doce horas continuas en un periodo de veinticuatro horas
+ClasesContrato.lean,363,codigo-trabajo,25,sí,no,1.0,11 12 14 16 17 19 20 21 40,16,sí,en ningún caso el empleador podrá establecer comunicaciones ni formular órdenes u otros requerimientos en días de descan
+ContratoGrupo.lean,20,codigo-trabajo,30,sí,sí,1.0,31,31,sí,si se fijare una remuneración única para el grupo los individuos tendrán derecho a sus remuneraciones según lo pactado a
+ContratoGrupo.lean,35,codigo-trabajo,29,sí,sí,1.0,31,31,sí,si un individuo se separare del grupo antes de la terminación del trabajo tendrá derecho a la parte proporcional de la r
+ContratoGrupo.lean,62,codigo-trabajo,38,sí,no,1.0,32,32,sí,el empleador no podrá despedir a uno o más trabajadores del equipo y en caso de hacerlo se considerará como despido de t
+ContratoGrupo.lean,66,codigo-trabajo,12,sí,sí,1.0,32,32,sí,notificará al jefe o representante del equipo para la sustitución del trabajador
+ContratoGrupo.lean,105,codigo-trabajo,17,sí,sí,1.0,34,34,sí,si un trabajador dejare de pertenecer al equipo podrá ser sustituido por otro previa aceptación del empleador
+ContratoGrupo.lean,106,codigo-trabajo,18,sí,sí,1.0,34,34,sí,si el empleador pusiere auxiliares o ayudantes a disposición del equipo no se los considerará miembros de éste
 Contratos.lean,11,codigo-trabajo,70,sí,no,1.0,3 15,15,sí,en todo contrato de plazo indefinido cuando se celebre por primera vez podrá señalarse un tiempo de prueba de duración m
 Contratos.lean,11,codigo-trabajo,62,sí,no,1.0,3 15,15,sí,el empleador no podrá mantener simultáneamente trabajadores con período a prueba por un número que exceda al quince por 
+Contratos.lean,62,codigo-trabajo,22,sí,no,1.0,15,15,sí,el excedente de trabajadores del porcentaje antes indicado pasen a ser trabajadores permanentes en orden de antigüedad e
 Jornada.lean,13,codigo-trabajo,26,sí,sí,1.0,47,47,sí,la jornada máxima de trabajo será de ocho horas diarias de manera que no exceda de cuarenta horas semanales salvo dispos
 Jornada.lean,20,codigo-trabajo,17,sí,sí,1.0,55,55,sí,las horas suplementarias no podrán exceder de cuatro en un día ni de doce en la semana
 Jornada.lean,37,codigo-trabajo,7,sí,sí,1.0,47 55,55,sí,durante el día o hasta las 24h00
@@ -467,8 +521,45 @@ Jornada.lean,49,codigo-trabajo,20,sí,sí,1.0,55,55,sí,el trabajo que se ejecut
 Jornada.lean,54,codigo-trabajo,10,sí,sí,1.0,47 55,55,sí,la remuneración que corresponda a la hora de trabajo diurno
 Menores.lean,17,codigo-trabajo,35,sí,no,1.0,134,134,sí,prohíbese toda clase de trabajo por cuenta ajena a los niños niñas y adolescentes menores de quince años el empleador qu
 Menores.lean,40,codigo-trabajo,22,sí,no,1.0,136,136,sí,el trabajo de los adolescentes que han cumplido quince años no podrá exceder de seis horas diarias y de treinta horas se
+ObligacionesEmpleador.lean,41,codigo-trabajo,36,sí,sí,1.0,42,42,sí,establecer comedores para los trabajadores cuando éstos laboren en número de cincuenta o más en la fábrica o empresa y l
+ObligacionesEmpleador.lean,48,codigo-trabajo,43,sí,sí,1.0,42,42,sí,establecer escuelas elementales en beneficio de los hijos de los trabajadores cuando se trate de centros permanentes de 
+ObligacionesEmpleador.lean,55,codigo-trabajo,21,sí,sí,1.0,42,42,sí,si se trata de fábricas u otras empresas que tuvieren diez o más trabajadores establecer almacenes de artículos de prime
+ObligacionesEmpleador.lean,60,codigo-trabajo,16,sí,sí,1.0,42,42,sí,serán sancionados con multa de 4 a 20 dólares de los estados unidos de américa diarios
+ObligacionesEmpleador.lean,77,codigo-trabajo,29,sí,sí,1.0,42,42,sí,conceder a los trabajadores el tiempo necesario para el ejercicio del sufragio en las elecciones populares establecidas 
+ObligacionesEmpleador.lean,91,codigo-trabajo,38,sí,sí,1.0,42,42,sí,pagar al trabajador cuando no tenga derecho a la prestación por parte del instituto ecuatoriano de seguridad social el c
+ObligacionesEmpleador.lean,116,codigo-trabajo,35,sí,sí,1.0,42,42,sí,la empresa que cuente con cien o más trabajadores está obligada a contratar los servicios de un trabajador social titula
+ObligacionesEmpleador.lean,140,codigo-trabajo,15,sí,sí,1.0,42,42,sí,pagar al trabajador reemplazante una remuneración no inferior a la básica que corresponda al reemplazado
+ObligacionesEmpleador.lean,146,codigo-trabajo,10,sí,no,1.0,42,42,sí,informe favorable de la unidad de administración de talento humano
+ObligacionesEmpleador.lean,146,codigo-trabajo,10,sí,no,1.0,42,42,sí,la verificación del cumplimiento del perfil requerido para el cargo
+ObligacionesEmpleador.lean,148,codigo-trabajo,7,sí,no,1.0,42,42,sí,la aceptación expresa de la persona trabajadora
+ObligacionesEmpleador.lean,172,codigo-trabajo,28,sí,sí,1.0,42,42,sí,que teniendo más de cinco años de actividad laboral y no menos de dos años de trabajo en la misma empresa obtuviere beca
+ObligacionesEmpleador.lean,174,codigo-trabajo,25,sí,sí,1.0,42,42,sí,siempre que la empresa cuente con quince o más trabajadores y el número de becarios no exceda del dos por ciento del tot
+ObligacionesEmpleador.lean,181,codigo-trabajo,13,sí,sí,1.0,42,42,sí,hasta por un año y con derecho a remuneración hasta por seis meses
+ObligacionesEmpleador.lean,188,codigo-trabajo,20,sí,sí,1.0,42,42,sí,el becario al regresar al país deberá prestar sus servicios por lo menos durante dos años en la misma empresa
+ObligacionesEmpleador.lean,192,codigo-trabajo,16,sí,no,1.0,42,42,sí,los permisos por estudios se otorgarán hasta tres horas para estudios de educación media y superior
+ObligacionesEmpleador.lean,209,codigo-trabajo,37,sí,sí,1.0,42,42,sí,conceder tres días de licencia con remuneración completa al trabajador en caso de fallecimiento de su cónyuge o de su co
+ObligacionesEmpleador.lean,218,codigo-trabajo,27,sí,sí,1.0,42,42,sí,inscribir a los trabajadores en el instituto ecuatoriano de seguridad social desde el primer día de labores dando aviso 
+ObligacionesEmpleador.lean,230,codigo-trabajo,55,sí,no,1.0,42,42,sí,en el segundo año la contratación será del 1 del total de los trabajadores en el tercer año el 2 en el cuarto año el 3 h
+ObligacionesEmpleador.lean,239,codigo-trabajo,25,sí,no,1.0,42,42,sí,el empleador público o privado que cuente con un número mínimo de veinticinco trabajadores está obligado a contratar al 
+ObligacionesEmpleador.lean,251,codigo-trabajo,14,sí,no,1.0,42,42,sí,una multa mensual equivalente a diez remuneraciones básicas mínimas unificadas del trabajador en general
+ObligacionesEmpleador.lean,266,codigo-trabajo,25,sí,no,1.0,42,42,sí,la capacitación se realizará con un mínimo de 10 horas de acuerdo a lo que determine el reglamento expedido por el ente 
+ObligacionesEmpleador.lean,271,codigo-trabajo,11,sí,no,1.0,42,42,sí,a todas las y los trabajadores que consten en la nómina
+ObligacionesEmpleador.lean,285,codigo-trabajo,45,sí,no,1.0,42,42,sí,el empleador que cuente con veinticinco trabajadores deberá mantener a una o un trabajador mayor de cuarenta 40 años cua
+ObligacionesEmpleador.lean,288,codigo-trabajo,16,sí,no,1.0,42,42,sí,dicha obligación no podrá ser menor del cuatro por ciento de la totalidad de sus trabajadores
+ObligacionesEmpleador.lean,306,codigo-trabajo,28,sí,no,1.0,42,42,sí,el empleador que incumpla con lo dispuesto en el artículo precedente será sancionado con una multa de diez a veinte dóla
+ObligacionesEmpleador.lean,332,codigo-trabajo,10,sí,sí,1.0,43,43,sí,a pagarle el sueldo o salario en la siguiente proporción
+ObligacionesEmpleador.lean,333,codigo-trabajo,12,sí,sí,1.0,43,43,sí,durante el primer mes de ausencia al trabajo el ciento por ciento
+ObligacionesEmpleador.lean,334,codigo-trabajo,12,sí,sí,1.0,43,43,sí,durante el segundo mes de ausencia al trabajo el cincuenta por ciento
+ObligacionesEmpleador.lean,335,codigo-trabajo,12,sí,sí,1.0,43,43,sí,durante el tercer mes de ausencia al trabajo el veinticinco por ciento
+ObligacionesEmpleador.lean,347,codigo-trabajo,33,sí,sí,1.0,43,43,sí,a recibir al trabajador en el mismo cargo u ocupación que tenía al momento de ser llamado al servicio siempre que se pre
 Principios.lean,33,codigo-trabajo,15,sí,sí,1.0,4,4,sí,irrenunciabilidad de derechos los derechos del trabajador son irrenunciables será nula toda estipulación en contrario
 Principios.lean,46,codigo-trabajo,36,sí,sí,1.0,7 326,7,sí,aplicación favorable al trabajador en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contra
+Prohibiciones.lean,22,codigo-trabajo,14,sí,sí,1.0,44,44,sí,retener más del diez por ciento 10 de la remuneración por concepto de multas
+Prohibiciones.lean,47,codigo-trabajo,8,sí,sí,1.0,44,44,sí,en caso de reincidencia se duplicarán dichas multas
+Prohibiciones.lean,57,codigo-trabajo,44,sí,no,1.0,44,44,sí,prohíbase establecer restricciones de edad en los anuncios de empleo o para el desempeño de cargos de cualquier tipo a e
+Prohibiciones.lean,65,codigo-trabajo,36,sí,no,1.0,44,44,sí,prohíbase establecer límites de edad para programas de capacitación ascensos o cualquier mejoramiento a la situación lab
+Prohibiciones.lean,79,codigo-trabajo,24,sí,no,1.0,46,46,sí,el cambio de ocupación sin autorización expresa y escrita del trabajador constituye violencia psicológica y patrimonial 
+Prohibiciones.lean,106,codigo-trabajo,26,sí,no,1.0,46,46,sí,las personas trabajadoras y otras personas en el mundo del trabajo gozarán de protección contra la violencia y el acoso 
 Remuneraciones.lean,19,codigo-trabajo,19,sí,sí,1.0,97,97,sí,el empleador o empresa reconocerá en beneficio de sus trabajadores el quince por ciento 15 de las utilidades líquidas
 Remuneraciones.lean,24,codigo-trabajo,19,sí,sí,1.0,97 111 113,97,sí,se dividirá para los trabajadores de la empresa sin consideración a las remuneraciones recibidas por cada uno de ellos
 Remuneraciones.lean,29,codigo-trabajo,6,sí,sí,1.0,97 111 113,97,sí,en proporción a sus cargas familiares
@@ -483,5 +574,14 @@ Terminacion.lean,23,codigo-trabajo,49,sí,sí,1.0,188,188,sí,hasta tres años d
 Terminacion.lean,31,codigo-trabajo,22,sí,sí,1.0,188,188,sí,el cálculo de estas indemnizaciones se hará en base de la remuneración que hubiere estado percibiendo el trabajador al m
 Terminacion.lean,65,codigo-trabajo,32,sí,sí,1.0,185,185,sí,el empleador bonificará al trabajador con el veinticinco por ciento del equivalente a la última remuneración mensual por
 Terminacion.lean,95,codigo-trabajo,17,sí,sí,1.0,188,188,sí,sin perjuicio de pagar las bonificaciones a las que se alude en el caso del artículo 185
+TrabajoJuvenil.lean,23,codigo-trabajo,29,sí,no,1.0,34,34,sí,el contrato de trabajo juvenil es el convenio por el cual se vincula laboralmente a una persona joven comprendida entre 
+TrabajoJuvenil.lean,28,codigo-trabajo,11,sí,no,1.0,34,34,sí,los contratos de trabajo de empleo juvenil deberán celebrarse por escrito
+TrabajoJuvenil.lean,40,codigo-trabajo,17,sí,no,1.0,34,34,sí,la utilización de esta modalidad contractual siempre implicará aumento del número total de trabajadores estables del emp
+TrabajoJuvenil.lean,51,codigo-trabajo,22,sí,no,1.0,34,34,sí,siempre que el número de contratos juveniles no supere el 20 del total de la nómina estable de trabajadores de cada empr
+TrabajoJuvenil.lean,63,codigo-trabajo,32,sí,no,1.0,34,34,sí,si el número de trabajadores es superior al 20 de la nómina de trabajadores estables la totalidad de la aportación patro
+TrabajoJuvenil.lean,86,codigo-trabajo,18,sí,no,1.0,34,34,sí,será cubierto por el estado central hasta dos salarios básicos unificados del trabajador en general por un año
+TrabajoJuvenil.lean,88,codigo-trabajo,25,sí,no,1.0,34,34,sí,la obligación del estado central para el pago del aporte del empleador será cubierta siempre y cuando el trabajador teng
+TrabajoJuvenil.lean,103,codigo-trabajo,23,sí,no,1.0,34,34,sí,si el salario es superior a dos salarios básicos unificados del trabajador en general la diferencia de la aportación la 
+TrabajoJuvenil.lean,137,codigo-trabajo,35,sí,no,1.0,34,34,sí,solo el valor pagado al trabajador por concepto de remuneración se considerará gasto deducible para efectos del impuesto
 Vacaciones.lean,8,codigo-trabajo,57,sí,sí,1.0,69,69,sí,todo trabajador tendrá derecho a gozar anualmente de un período ininterrumpido de quince días de descanso incluidos los 
 Vacaciones.lean,8,codigo-trabajo,55,sí,sí,1.0,69,69,sí,los trabajadores menores de dieciséis años tendrán derecho a veinte días de vacaciones y los mayores de dieciséis y meno

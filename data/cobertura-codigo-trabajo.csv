@@ -6,57 +6,57 @@ articulo,estado,archivo,nota
 5,pendiente,,
 6,pendiente,,
 7,formalizado,LeyesEcuador/CodigoTrabajo/Principios.lean,
-8,pendiente,,
-9,pendiente,,
-10,pendiente,,
-11,pendiente,,
-12,pendiente,,
-13,pendiente,,
-14,pendiente,,
-15,formalizado,LeyesEcuador/CodigoTrabajo/Contratos.lean,
-16,pendiente,,
-innumerado-tras-16-1,pendiente,,
-16.1,pendiente,,
-17,pendiente,,
-18,pendiente,,
-19,pendiente,,
-20,pendiente,,
-21,pendiente,,
-22,pendiente,,
-23,pendiente,,
-23.1,pendiente,,
-24,derogado,,
-25,derogado,,
-26,derogado,,
-27,derogado,,
-28,derogado,,
-29,derogado,,
-30,derogado,,
-31,pendiente,,
-32,pendiente,,
-33,pendiente,,
-34,pendiente,,
-34.1,pendiente,,
-34.2,pendiente,,
-34.3,pendiente,,
-34.4,pendiente,,
-35,pendiente,,
-36,pendiente,,
-37,pendiente,,
-38,pendiente,,
-39,pendiente,,
-40,pendiente,,
-41,pendiente,,
-42,pendiente,,
-42.1,pendiente,,
-42.2,pendiente,,
-42.3,pendiente,,
-42.4,pendiente,,
-43,pendiente,,
-44,pendiente,,
-45,pendiente,,
-46,pendiente,,
-46.1,pendiente,,
+8,sin_regla,,Definición del contrato individual
+9,sin_regla,,Definición de trabajador
+10,sin_regla,,Definición de empleador y de los empleadores públicos
+11,sin_regla,,Lista de clases de contrato; ClasesContrato.lean la codifica como tipo
+12,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,Contrato expreso o tácito
+13,sin_regla,,Definición de las formas de remuneración
+14,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Contratos exceptuados de la estabilidad (I-66, I-69)"
+15,formalizado,LeyesEcuador/CodigoTrabajo/Contratos.lean,"Período de prueba, cupo del 15 % y excedente"
+16,sin_regla,,"Definición de obra cierta, tarea y destajo"
+innumerado-tras-16-1,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Teletrabajo: formas, desconexión de doce horas, comunicaciones en descanso (I-71)"
+16.1,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Recontratación, despido por no llamar y bonificación (Art. 185)"
+17,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Eventuales, ocasionales y temporada: 180 y 30 días, conversión, 35 % (I-67)"
+18,sin_regla,,Forma del contrato escrito: instrumento público o privado y libro especial
+19,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,"Cuándo el contrato debe ser escrito (I-68, I-70)"
+20,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,Prueba y presunción de relación laboral del adolescente; cruce de información sin regla
+21,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,Las seis cláusulas necesarias del contrato escrito
+22,sin_regla,,"Remite a leyes, pactos y costumbre; el contrato tácito rige como el expreso"
+23,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Contrato individual no inferior al colectivo (I-73)
+23.1,sin_regla,,Delegación al Ministerio para relaciones especiales
+24,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+25,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+26,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+27,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+28,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+29,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+30,derogado,,"Derogado por el artículo 8 de la ley del R.O.-S. 483, 20-IV-2015"
+31,formalizado,LeyesEcuador/CodigoTrabajo/ContratoGrupo.lean,Reparto de la remuneración única del grupo y parte por salida (I-72)
+32,formalizado,LeyesEcuador/CodigoTrabajo/ContratoGrupo.lean,Despido de un integrante es despido de todo el equipo
+33,sin_regla,,Representación del equipo por su jefe
+34,formalizado,LeyesEcuador/CodigoTrabajo/ContratoGrupo.lean,Sustitución con aceptación del empleador; auxiliares no cuentan
+34.1,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoJuvenil.lean,Edad de 18 a 29 años (I-74)
+34.2,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoJuvenil.lean,La modalidad aumenta la nómina estable
+34.3,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoJuvenil.lean,"Aporte a cargo del Estado: hasta dos salarios básicos, un año, tope del 20 % (I-75)"
+34.4,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoJuvenil.lean,Contrato escrito y estabilidad de doce meses; la tasa del aporte llega como dato
+35,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Capacidad desde los quince años; igual al Art. 134
+36,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,"Solidaridad de representantes, salvo sector público"
+37,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,El Código prima sobre lo pactado; igual al Art. 326.2 de la Constitución
+38,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Riesgos del trabajo a cargo del empleador salvo prestación del IESS
+39,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Último mes y luego la costumbre
+40,formalizado,LeyesEcuador/CodigoTrabajo/ClasesContrato.lean,Contrato que debía ser escrito: solo el trabajador puede exigir
+41,formalizado,LeyesEcuador/CodigoTrabajo/Capacidad.lean,Solidaridad de empleadores en la misma empresa
+42,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,"Numerales 4, 5, 6, 9, 19, 24, 25, 27, 30, 31 y 33; los demás sin cifra (I-76, I-77, I-80)"
+42.1,sin_regla,,"Remisión rota al artículo 19 (I-81); exige competencias, sin medida"
+42.2,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,Capacitación de diez horas como mínimo
+42.3,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,"Mayores de cuarenta años: 1 % y 4 % (I-78, I-79)"
+42.4,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,Multa de diez a veinte dólares diarios
+43,formalizado,LeyesEcuador/CodigoTrabajo/ObligacionesEmpleador.lean,"Servicio militar: 100, 50 y 25 % del sueldo y reintegro en treinta días"
+44,formalizado,LeyesEcuador/CodigoTrabajo/Prohibiciones.lean,"Tope de 10 % de multas, límites de edad y reincidencia (I-82)"
+45,sin_regla,,Obligaciones del trabajador sin cifra
+46,sin_regla,,Prohibiciones al trabajador sin cifra
+46.1,formalizado,LeyesEcuador/CodigoTrabajo/Prohibiciones.lean,Cambio de ocupación sin autorización escrita; personas protegidas (I-83)
 47,formalizado,LeyesEcuador/CodigoTrabajo/Jornada.lean,
 47.1,pendiente,,
 47.2,pendiente,,
