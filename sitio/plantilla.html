@@ -6,7 +6,7 @@
 <title>Montecristi.lean · La Constitución de 2008, verificada en Lean 4</title>
 <meta name="description" content="La Constitución del Ecuador de 2008, y después el resto de la legislación, escrita como código que Lean 4 comprueba: reglas, teoremas, interpretaciones y el avance commit por commit.">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='96' fill='%23e2b341'/%3E%3Ccircle cx='100' cy='100' r='88' fill='none' stroke='%23161b24' stroke-opacity='0.18' stroke-width='2'/%3E%3Cg fill='%23161b24'%3E%3Cpath d='M100 70C84 56 66 38 40 34L50 44L34 42L46 52L32 54L48 60L38 66C60 70 80 80 96 94Z'/%3E%3Cpath d='M100 70C116 56 134 38 160 34L150 44L166 42L154 52L168 54L152 60L162 66C140 70 120 80 104 94Z'/%3E%3Cellipse cx='100' cy='86' rx='13' ry='20'/%3E%3Cpath d='M90 102L100 116L110 102Z'/%3E%3Crect x='56' y='118' width='88' height='6' rx='3'/%3E%3Crect x='97' y='108' width='6' height='12'/%3E%3C/g%3E%3Cg stroke='%23161b24' stroke-width='2' fill='none'%3E%3Cpath d='M62 122L50 152M62 122L74 152M138 122L126 152M138 122L150 152'/%3E%3C/g%3E%3Cg fill='%23161b24'%3E%3Cpath d='M46 152H78Q76 166 62 166Q48 166 46 152Z'/%3E%3Cpath d='M122 152H154Q152 166 138 166Q124 166 122 152Z'/%3E%3C/g%3E%3Cpath d='M58 50C72 56 86 66 96 78C84 70 70 62 58 50Z M142 50C128 56 114 66 104 78C116 70 130 62 142 50Z' fill='%23ffffff' opacity='.85'/%3E%3Cellipse cx='100' cy='63' rx='13' ry='5' fill='%23ffffff'/%3E%3Cg transform='translate%2899 50%29 scale%281.02%29'%3E%3Cpath d='M-9 10C-11 -1 -7 -11 2 -12C10 -12 14 -6 14 0L21 4Q23 9 18 12L13 9C11 11 5 12 -9 10Z' fill='%23161b24'/%3E%3Crect x='-10.5' y='-6.5' width='23' height='6' rx='2' fill='%23ffffff'/%3E%3Cpath d='M-9.5 -5.5L-19 -10L-17 -2.5Z M-9.5 -1.5L-18 3.5L-14 -3Z' fill='%23ffffff'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='94' fill='%23FFFFFF' stroke='%2324344F' stroke-width='8'/%3E%3Cg transform='translate%28100 104%29 scale%280.86%29 translate%28-100 -100%29'%3E%3Cpath d='M100 22V30' transform='rotate%280 100 44%29' stroke='%2324344F' fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Cpath d='M100 22V30' transform='rotate%2830 100 44%29' stroke='%2324344F' fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Cpath d='M100 22V30' transform='rotate%2860 100 44%29' stroke='%2324344F' fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Cpath d='M100 22V30' transform='rotate%2890 100 44%29' stroke='%2324344F' fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Cpath d='M100 22V30' transform='rotate%28120 100 44%29' stroke='%2324344F' fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Cpath d='M100 22V30' transform='rotate%28150 100 44%29' stroke='%2324344F' fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Cpath d='M100 22V30' transform='rotate%28180 100 44%29' stroke='%2324344F' fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Cpath d='M100 22V30' transform='rotate%28210 100 44%29' stroke='%2324344F' fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Cpath d='M100 22V30' transform='rotate%28240 100 44%29' stroke='%2324344F' fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Cpath d='M100 22V30' transform='rotate%28270 100 44%29' stroke='%2324344F' fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Cpath d='M100 22V30' transform='rotate%28300 100 44%29' stroke='%2324344F' fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Cpath d='M100 22V30' transform='rotate%28330 100 44%29' stroke='%2324344F' fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Ccircle cx='100' cy='44' r='11' stroke='%2324344F' fill='none' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M28 80H172' stroke='%2324344F' fill='none' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' /%3E%3Ccircle cx='100' cy='80' r='4' fill='%2324344F'/%3E%3Cpath d='M40 80L24 130M40 80L56 130M160 80L144 130M160 80L176 130' stroke='%2324344F' stroke-width='2' fill='none'/%3E%3Cpath d='M20 130Q40 152 60 130Z M140 130Q160 152 180 130Z' stroke='%2324344F'  stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='%2324344F'/%3E%3Cpath d='M100 86L152 170H48Z' stroke='%2324344F'  stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='%2324344F'/%3E%3Cpath d='M100 86L113 107L106 104L100 110L94 104L87 107Z' fill='%23FFFFFF'/%3E%3C/g%3E%3C/svg%3E">
 <script>
   // El tema guardado (o el del sistema) se aplica antes de pintar la página.
   (function () {
@@ -291,37 +291,27 @@
   <defs>
     <!-- Cóndor andino de frente, con las alas abiertas, en una medalla dorada. -->
     <symbol id="condor" viewBox="0 0 200 200">
-      <circle cx="100" cy="100" r="96" fill="#e2b341"/>
-      <circle cx="100" cy="100" r="88" fill="none" stroke="#161b24" stroke-opacity="0.18" stroke-width="2"/>
-      <g fill="#161b24">
-      <path d="M100 70C84 56 66 38 40 34L50 44L34 42L46 52L32 54L48 60L38 66C60 70 80 80 96 94Z"/>
-      <path d="M100 70C116 56 134 38 160 34L150 44L166 42L154 52L168 54L152 60L162 66C140 70 120 80 104 94Z"/>
-      <ellipse cx="100" cy="86" rx="13" ry="20"/>
-      <path d="M90 102L100 116L110 102Z"/>
-      <rect x="56" y="118" width="88" height="6" rx="3"/>
-      <rect x="97" y="108" width="6" height="12"/>
-      </g>
-      <g stroke="#161b24" stroke-width="2" fill="none">
-      <path d="M62 122L50 152M62 122L74 152M138 122L126 152M138 122L150 152"/>
-      </g>
-      <g fill="#161b24">
-      <path d="M46 152H78Q76 166 62 166Q48 166 46 152Z"/>
-      <path d="M122 152H154Q152 166 138 166Q124 166 122 152Z"/>
-      </g>
-      <path d="M58 50C72 56 86 66 96 78C84 70 70 62 58 50Z M142 50C128 56 114 66 104 78C116 70 130 62 142 50Z" fill="#ffffff" opacity=".85"/>
-      <ellipse cx="100" cy="63" rx="13" ry="5" fill="#ffffff"/>
-      <g transform="translate(99 50) scale(1.02)">
-      <path d="M-9 10C-11 -1 -7 -11 2 -12C10 -12 14 -6 14 0L21 4Q23 9 18 12L13 9C11 11 5 12 -9 10Z" fill="#161b24"/>
-      <rect x="-10.5" y="-6.5" width="23" height="6" rx="2" fill="#ffffff"/>
-      <path d="M-9.5 -5.5L-19 -10L-17 -2.5Z M-9.5 -1.5L-18 3.5L-14 -3Z" fill="#ffffff"/>
-      </g>
-    </symbol>
+<defs><path id="sello-arriba" d="M100 100m-77 0a77 77 0 1 1 154 0"/><path id="sello-abajo" d="M100 100m-84 0a84 84 0 0 0 168 0"/></defs>
+<circle cx="100" cy="100" r="97" fill="#FFFFFF" stroke="#24344F" stroke-width="3"/>
+<circle cx="100" cy="100" r="91" fill="none" stroke="#24344F" stroke-width="1"/>
+<circle cx="100" cy="100" r="66" fill="none" stroke="#24344F" stroke-width="1"/>
+<text font-family="Georgia,'Times New Roman',serif" font-size="13" letter-spacing="2.2" fill="#24344F"><textPath href="#sello-arriba" startOffset="50%" text-anchor="middle">MONTECRISTI · LEAN</textPath></text>
+<text font-family="Georgia,'Times New Roman',serif" font-size="11" letter-spacing="2" fill="#24344F"><textPath href="#sello-abajo" startOffset="50%" text-anchor="middle">CONSTITUCIÓN DE 2008</textPath></text>
+<circle cx="27" cy="100" r="2" fill="#24344F"/><circle cx="173" cy="100" r="2" fill="#24344F"/>
+<g transform="translate(100 100) scale(0.62) translate(-100 -100)"><path d="M100 22V30" transform="rotate(0 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(30 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(60 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(90 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(120 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(150 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(180 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(210 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(240 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(270 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(300 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(330 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="100" cy="44" r="11" stroke="#24344F" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 80H172" stroke="#24344F" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="100" cy="80" r="4" fill="#24344F"/>
+<path d="M40 80L24 130M40 80L56 130M160 80L144 130M160 80L176 130" stroke="#24344F" stroke-width="2" fill="none"/><path d="M20 130Q40 152 60 130Z M140 130Q160 152 180 130Z" stroke="#24344F"  stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#24344F"/>
+<path d="M100 86L152 170H48Z" stroke="#24344F"  stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#24344F"/><path d="M100 86L113 107L106 104L100 110L94 104L87 107Z" fill="#FFFFFF"/></g></symbol>
+    <symbol id="emblema" viewBox="0 0 200 200"><circle cx="100" cy="100" r="94" fill="#FFFFFF" stroke="#24344F" stroke-width="8"/><g transform="translate(100 104) scale(0.86) translate(-100 -100)"><path d="M100 22V30" transform="rotate(0 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(30 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(60 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(90 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(120 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(150 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(180 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(210 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(240 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(270 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(300 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 22V30" transform="rotate(330 100 44)" stroke="#24344F" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="100" cy="44" r="11" stroke="#24344F" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 80H172" stroke="#24344F" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="100" cy="80" r="4" fill="#24344F"/>
+<path d="M40 80L24 130M40 80L56 130M160 80L144 130M160 80L176 130" stroke="#24344F" stroke-width="2" fill="none"/><path d="M20 130Q40 152 60 130Z M140 130Q160 152 180 130Z" stroke="#24344F"  stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#24344F"/>
+<path d="M100 86L152 170H48Z" stroke="#24344F"  stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#24344F"/><path d="M100 86L113 107L106 104L100 110L94 104L87 107Z" fill="#FFFFFF"/></g></symbol>
   </defs>
 </svg>
 
 <div class="barra">
   <div class="ancho">
-    <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#condor"/></svg>Montecristi.lean</a>
+    <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#emblema"/></svg>Montecristi.lean</a>
     <nav aria-label="Secciones">
       <a href="#como">Cómo funciona</a>
       <a href="#avance">Avance</a>
@@ -357,7 +347,7 @@
         <a class="boton claro" href="https://github.com/dsanchezp18/leyes-ecuador-lean">Código en GitHub</a>
       </div>
     </div>
-    <svg class="condor-grande" viewBox="0 0 200 200" role="img" aria-label="Cóndor con las alas abiertas y los ojos vendados que sostiene una balanza"><use href="#condor"/></svg>
+    <svg class="condor-grande" viewBox="0 0 200 200" role="img" aria-label="Sello de Montecristi.lean: una balanza apoyada en el Chimborazo, bajo el sol"><use href="#condor"/></svg>
   </div>
   <div class="ancho">
     <div class="cifras">
@@ -521,7 +511,7 @@
 
 <footer>
   <div class="ancho">
-    <svg aria-hidden="true"><use href="#condor"/></svg>
+    <svg aria-hidden="true"><use href="#emblema"/></svg>
     <div>Montecristi.lean, un proyecto de Daniel Sánchez Pazmiño. Código abierto en <a href="https://github.com/dsanchezp18/leyes-ecuador-lean">github.com/dsanchezp18/leyes-ecuador-lean</a>. No es asesoría legal: las interpretaciones del proyecto no tienen respaldo de ningún tribunal.</div>
   </div>
 </footer>
