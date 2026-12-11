@@ -123,6 +123,8 @@ structure CandidatoMinistro where
   enGoceDerechosPoliticos : Bool
   consanguinidad : Option Nat
   afinidad : Option Nat
+  /-- Contrato del tipo que indica el Art. 152, numeral 2: obras públicas, prestación de servicios
+  públicos o explotación de recursos naturales. -/
   contratistaDelEstado : Bool
   militarEnServicioActivo : Bool
   deriving Repr

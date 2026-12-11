@@ -68,11 +68,5 @@ dicen "Abierta" necesitan revisión de alguien con práctica en la materia.
 | I-55 | CRE 101 | El voto de quien ocupa la silla vacía cuenta como uno más en la votación. | Abierta |
 | I-56 | CRE 65, 108 | Se cuenta como paritaria una directiva en que la diferencia entre mujeres y hombres es a lo sumo uno. | Abierta |
 | I-57 | CRE 327 | La tercerización de actividades complementarias queda permitida; el texto prohíbe la tercerización en las actividades propias y habituales. | Abierta |
-| I-50 | CRE 373 | Las "prestaciones de salud" del seguro campesino se modelan como las contingencias de enfermedad y maternidad. El texto no dice si incluyen la paternidad o los riesgos de trabajo. | Abierta |
-| I-51 | CRE 318, 411 | El Art. 411 hace prioritarios la sustentabilidad de los ecosistemas y el consumo humano; el Art. 318 pone el caudal ecológico después del riego. El modelo sigue el orden del Art. 318. | Abierta |
-| I-52 | CRE 398 | La "oposición mayoritaria de la comunidad" se cuenta sobre quienes participan en la consulta, no sobre toda la comunidad. | Abierta |
-| I-53 | CRE 35 | "Doble vulnerabilidad" se cuenta como pertenecer a dos o más grupos de atención prioritaria distintos. El texto no la define. | Abierta |
-| I-54 | CRE 47 | El numeral 7 garantiza la educación regular y el numeral 8 la especializada para la discapacidad intelectual. El modelo no excluye a nadie del plantel regular; el texto no dice si la educación especializada puede sustituirla. | Abierta |
-| I-55 | CRE 101 | Quien ocupa la silla vacía vota y su voto cuenta en la mayoría. El texto dice que participa "en la toma de decisiones", sin decir cómo se cuenta. | Abierta |
-| I-56 | CRE 108 | Una directiva es "paritaria" si la diferencia entre mujeres y hombres es a lo sumo uno, la misma proporción que produce la lista alternada del Art. 65. | Abierta |
-| I-57 | CRE 327 | El texto prohíbe la tercerización "en las actividades propias y habituales". El modelo deja permitida la tercerización de actividades complementarias, que el texto no nombra. | Abierta |
+| I-58 | CRE 180 | "Probidad e idoneidad notorias" se modela como un solo campo de probidad notoria; la idoneidad no se distingue. | Abierta |
+| I-59 | CRE 286 | "De manera excepcional" no se modela: el modelo no decide cuándo una situación es excepcional, así que la financiación con ingresos no permanentes no tiene condición. | Abierta |

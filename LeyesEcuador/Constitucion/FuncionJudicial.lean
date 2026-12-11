@@ -193,7 +193,8 @@ theorem notario_mas_que_juez :
 estar en goce de los derechos políticos", tener "título de tercer nivel en Derecho"
 y haber ejercido "con probidad e idoneidad notorias" por "un lapso mínimo de diez
 años". Son los mismos requisitos del Art. 183 (judicatura nacional); las ramas
-afines se leen como título en Derecho (I-37). -/
+afines se leen como título en Derecho (I-37). La idoneidad notoria se recibe junto con la probidad
+notoria, en el mismo campo (I-58). -/
 def cumpleArt180 (a : Abogado) : Bool := cumpleArt183 a
 
 /-- Los requisitos de vocal del Consejo son los mismos que los del juez nacional. -/

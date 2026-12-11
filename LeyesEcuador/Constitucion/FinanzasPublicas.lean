@@ -31,7 +31,7 @@ def reglaGeneral286 (p : Presupuesto) : Bool := p.egresosPermanentes ≤ p.ingre
 /-- Art. 286: "Los egresos permanentes para salud, educación y justicia serán
 prioritarios y, de manera excepcional, podrán ser financiados con ingresos no
 permanentes." Lo demás tiene que caber en los ingresos permanentes. No se
-modela cuándo una situación es excepcional. -/
+modela cuándo una situación es excepcional (I-59). -/
 def cumpleArt286 (p : Presupuesto) : Bool :=
   p.egresosPermanentes - p.prioritarios ≤ p.ingresosPermanentes
 

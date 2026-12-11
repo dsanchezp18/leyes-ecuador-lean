@@ -286,13 +286,15 @@ theorem ningun_partido_postula_al_cpccs : puedePostularAlCPCCS = false := rfl
 
 /-- Lo que el Art. 113 necesita saber de quien quiere ser candidato. -/
 structure CandidatoPopular where
+  /-- Contrato del tipo que indica el Art. 113, numeral 1: obra pública, prestación de servicio público
+  o explotación de recursos naturales. -/
   contratoConEstado : Bool
   condenaGrave : Bool
   deudaAlimentos : Bool
   magistradoEnFuncion : Bool
   servicioExteriorFuera : Bool
   candidaturaDelExterior : Bool
-  libreNombramiento : Bool
+  libreNombramientoOPeriodoFijo : Bool
   renunciaSeisMesesAntes : Bool
   renunciaAntesDeInscribir : Bool
   gobiernoDeFacto : Bool
@@ -310,7 +312,7 @@ def inhabilitado (c : CandidatoPopular) : Bool :=
   c.contratoConEstado || c.condenaGrave || c.deudaAlimentos
     || (c.magistradoEnFuncion && !c.renunciaSeisMesesAntes)
     || (c.servicioExteriorFuera && c.candidaturaDelExterior && !c.renunciaSeisMesesAntes)
-    || (c.libreNombramiento && !c.renunciaAntesDeInscribir)
+    || (c.libreNombramientoOPeriodoFijo && !c.renunciaAntesDeInscribir)
     || c.gobiernoDeFacto || c.militarOPolicialActivo
 
 def puedeSerCandidato (c : CandidatoPopular) : Bool := !inhabilitado c
@@ -444,3 +446,4 @@ example : promocionIgualitaria [30, 30, 30] = true := by decide
 example : promocionIgualitaria [30, 30, 29] = false := by decide
 
 end LeyesEcuador.Constitucion
+
