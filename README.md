@@ -185,7 +185,7 @@ El estado de cada artículo de la Constitución (1 a 444) está en
 contarlo: `python scripts/cobertura_constitucion.py`.
 
 El Código del Trabajo tiene su ledger en `data/cobertura-codigo-trabajo.csv`
-(677 filas): 107 formalizados, 36 sin regla, 59 derogados y 475 pendientes. Para
+(677 filas): 159 formalizados, 56 sin regla, 60 derogados y 402 pendientes. Para
 contarlo y comprobar que cada artículo formalizado cita su texto:
 `python scripts/cobertura_codigo_trabajo.py`.
 
