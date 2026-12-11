@@ -43,6 +43,11 @@ Notas sobre artículos formalizados:
   referéndum del 4-II-2018. La cita de `Ambiente.lean` está palabra por
   palabra en el Anexo 5 de la convocatoria (R.O.-2S. 135, 7-XII-2017); el
   R.O.-S. 180, 14-II-2018, publica el resultado.
+- **Art. 79.** Lo sustituyó el referéndum del 21-IV-2024: el texto de 2008
+  prohibía extraditar a ecuatorianos; el vigente lo permite con condiciones.
+  La cita de `Garantias.lean` está palabra por palabra en el Anexo 1 de la
+  convocatoria (R.O.-S. 508, 29-II-2024); el R.O.-S. 554, 9-V-2024, publica
+  el resultado.
 - **Arts. 370 y 372.** Las enmiendas de 2015 que los reformaban fueron
   declaradas inconstitucionales (CC, Resolución 18, R.O.-S. 79, 30-IV-2019).
   Rige el texto de 2008.

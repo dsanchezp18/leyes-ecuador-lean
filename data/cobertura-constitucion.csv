@@ -64,7 +64,7 @@ articulo,estado,archivo,nota
 63,formalizado,DerechosPoliticos.lean,voto de extranjeros y suspensión de derechos políticos
 64,formalizado,DerechosPoliticos.lean,voto de extranjeros y suspensión de derechos políticos
 65,pendiente,,computable: cláusula operativa; formalizar en lote
-66,pendiente,,computable: cláusula operativa; formalizar en lote
+66,formalizado,Garantias.lean,"pena de muerte, prisión por deudas, salida del país, expulsión, datos, correspondencia, domicilio, peticiones"
 67,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
 68,formalizado,Familia.lean,adopción solo por parejas de distinto sexo
 69,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
@@ -77,22 +77,22 @@ articulo,estado,archivo,nota
 76,formalizado,Garantias.lean,"debido proceso: presunción de inocencia, prueba, sanción, non bis in idem y motivación"
 77,formalizado,FuncionJudicial.lean,
 78,sin_regla,,declaración o principio
-79,pendiente,,computable: cláusula operativa; formalizar en lote
-80,pendiente,,computable: cláusula operativa; formalizar en lote
+79,formalizado,Garantias.lean,extradición (texto de 2024)
+80,formalizado,Garantias.lean,"imprescriptibilidad, amnistía y obediencia debida"
 81,sin_regla,,procedimientos especiales y fiscalías especializadas; sin regla computable
 82,sin_regla,,declaración o principio
 83,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-84,pendiente,,computable: cláusula operativa; formalizar en lote
+84,formalizado,Garantias.lean,garantía normativa
 85,sin_regla,,declaración o principio
 86,formalizado,Garantias.lean,hábeas corpus: plazos y presunción de ciertos hechos
 87,sin_regla,,declaración o principio
-88,pendiente,,computable: cláusula operativa; formalizar en lote
+88,formalizado,Garantias.lean,procedencia de la acción de protección
 89,formalizado,Garantias.lean,hábeas corpus: plazos y presunción de ciertos hechos
-90,pendiente,,computable: cláusula operativa; formalizar en lote
+90,formalizado,Garantias.lean,convocatoria por lugar desconocido
 91,formalizado,Garantias.lean,"asistencia humanitaria preferente, privados de libertad y acceso a la información"
 92,sin_regla,,declaración o principio
-93,pendiente,,computable: cláusula operativa; formalizar en lote
-94,pendiente,,computable: cláusula operativa; formalizar en lote
+93,formalizado,Garantias.lean,acción por incumplimiento
+94,formalizado,Garantias.lean,acción extraordinaria de protección
 95,sin_regla,,declaración o principio
 96,sin_regla,,declaración o principio
 97,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar

@@ -1,12 +1,19 @@
 import LeyesEcuador.Basico
 
 /-!
-# Garantías (Constitución, Arts. 76, 86 y 89)
+# Derechos y garantías (Constitución, Arts. 42, 51, 66, 76, 79, 80, 84, 86, 88 a 91, 93 y 94)
 
 Autor: Daniel Sánchez
 
 Los plazos del hábeas corpus, la presunción de ciertos los hechos que la entidad pública
-no desvirtúa, y la destitución de servidores que incumplen una sentencia.
+no desvirtúa, y la destitución de servidores que incumplen una sentencia. También los
+derechos de libertad con una condición que se puede comprobar (Art. 66), la extradición, los
+delitos imprescriptibles, y cuándo proceden las acciones de protección, por incumplimiento y
+extraordinaria de protección.
+
+El Art. 79 vigente es el que aprobó el referéndum del 21 de abril de 2024 (texto en el Anexo 1
+del Registro Oficial, Suplemento 508, 29 de febrero de 2024; resultado en el Suplemento 554,
+9 de mayo de 2024). El texto de 2008 prohibía extraditar a ecuatorianos.
 -/
 
 namespace LeyesEcuador.Constitucion
@@ -133,5 +140,235 @@ def reservaOponible (declaradaAntesDeLaPeticion porAutoridadCompetente : Bool) :
 theorem reserva_no_declarada_no_es_oponible (c : Bool) : reservaOponible false c = false := rfl
 
 example : reservaOponible true true = true := by decide
+
+/-! ## Art. 66: derechos de libertad -/
+
+/-- Art. 66, numeral 1: "El derecho a la inviolabilidad de la vida. No habrá pena de muerte." -/
+def penaDeMuerteAdmitida : Bool := false
+
+/-- Las obligaciones por las que alguien podría ser privado de libertad. -/
+inductive Obligacion where
+  | deuda
+  | costas
+  | multa
+  | tributo
+  | pensionAlimenticia
+  | otra
+  deriving Repr, DecidableEq
+
+/-- Art. 66, numeral 29, letra c: "Que ninguna persona pueda ser privada de su libertad por
+deudas, costas, multas, tributos, ni otras obligaciones, excepto el caso de pensiones
+alimenticias." -/
+def prisionPorIncumplimiento : Obligacion → Bool
+  | .pensionAlimenticia => true
+  | _ => false
+
+/-- Las pensiones alimenticias son la única excepción en los tres artículos: prisión por deudas
+(Art. 66), embargo de la remuneración (Art. 328) y embargo de las prestaciones (Art. 371). -/
+theorem unica_excepcion_es_alimentos (o : Obligacion) :
+    prisionPorIncumplimiento o = true ↔ o = .pensionAlimenticia := by
+  cases o <;> simp [prisionPorIncumplimiento]
+
+/-- Art. 66, numeral 14: "La prohibición de salir del país sólo podrá ser ordenada por juez
+competente." -/
+def prohibicionDeSalidaValida (ordenadaPorJuezCompetente : Bool) : Bool :=
+  ordenadaPorJuezCompetente
+
+theorem prohibicion_administrativa_invalida : prohibicionDeSalidaValida false = false := rfl
+
+/-- Art. 66, numeral 14: "Las personas extranjeras no podrán ser devueltas o expulsadas a un
+país donde su vida, libertad, seguridad o integridad o la de sus familiares peligren" por las
+causas que enumera; y "Se prohíbe la expulsión de colectivos de extranjeros". -/
+def expulsionPermitida (peligraEnElPaisDeDestino colectiva : Bool) : Bool :=
+  !peligraEnElPaisDeDestino && !colectiva
+
+theorem expulsion_colectiva_prohibida (p : Bool) : expulsionPermitida p true = false := by
+  cases p <;> rfl
+
+/-- Art. 66, numeral 19: la recolección o difusión de datos personales "requerirán la
+autorización del titular o el mandato de la ley". -/
+def tratamientoDeDatosPermitido (autorizacionDelTitular mandatoDeLaLey : Bool) : Bool :=
+  autorizacionDelTitular || mandatoDeLaLey
+
+theorem sin_autorizacion_ni_ley : tratamientoDeDatosPermitido false false = false := rfl
+
+/-- Art. 66, numeral 21: la correspondencia "no podrá ser retenida, abierta ni examinada,
+excepto en los casos previstos en la ley, previa intervención judicial". Hacen falta las dos
+condiciones. -/
+def examenDeCorrespondenciaPermitido (casoPrevistoEnLaLey intervencionJudicial : Bool) : Bool :=
+  casoPrevistoEnLaLey && intervencionJudicial
+
+theorem ley_sin_juez_no_basta : examenDeCorrespondenciaPermitido true false = false := rfl
+
+/-- Art. 66, numeral 22: "No se podrá ingresar en el domicilio de una persona, ni realizar
+inspecciones o registros sin su autorización o sin orden judicial, salvo delito flagrante". -/
+def ingresoAlDomicilioPermitido (autorizacion ordenJudicial delitoFlagrante : Bool) : Bool :=
+  autorizacion || ordenJudicial || delitoFlagrante
+
+theorem sin_nada_no_se_ingresa : ingresoAlDomicilioPermitido false false false = false := rfl
+
+/-- El domicilio admite tres vías; la correspondencia exige ley y juez a la vez. Una orden
+judicial sola abre el domicilio pero no la correspondencia. -/
+theorem domicilio_menos_estricto_que_correspondencia :
+    ingresoAlDomicilioPermitido false true false = true
+      ∧ examenDeCorrespondenciaPermitido false true = false := ⟨rfl, rfl⟩
+
+/-- Art. 66, numeral 23: "No se podrá dirigir peticiones a nombre del pueblo." -/
+def peticionAdmisible (aNombreDelPueblo : Bool) : Bool := !aNombreDelPueblo
+
+theorem peticion_a_nombre_del_pueblo : peticionAdmisible true = false := rfl
+
+/-! ## Art. 79: extradición (texto de 2024) -/
+
+/-- La clase de delito por el que se pide la extradición. -/
+inductive DelitoExtradicion where
+  | comun
+  | politicoOConexo
+  | terrorismo
+  | contraLaHumanidad
+  deriving Repr, DecidableEq
+
+/-- Art. 79: "La extradición se concederá por los jueces establecidos en la Ley, a solicitud de
+autoridad competente, por delitos tipificados como tales por la legislación ecuatoriana y con la
+condición de no aplicarse la pena de muerte y otras inhumanas, crueles o degradantes. No se
+concederá la extradición por delitos políticos y conexos, con la exclusión del terrorismo, los
+delitos contra la humanidad y otros establecidos en los convenios internacionales."
+
+La nacionalidad de la persona no es un parámetro: desde 2024 un ecuatoriano puede ser
+extraditado. -/
+def extradicionConcedible (d : DelitoExtradicion)
+    (tipificadoEnEcuador sinPenaDeMuerteNiInhumana solicitudDeAutoridadCompetente : Bool) :
+    Bool :=
+  d != .politicoOConexo && tipificadoEnEcuador && sinPenaDeMuerteNiInhumana
+    && solicitudDeAutoridadCompetente
+
+/-- Un delito político nunca da lugar a extradición. -/
+theorem politico_no_se_extradita (t p s : Bool) :
+    extradicionConcedible .politicoOConexo t p s = false := by
+  simp [extradicionConcedible]
+
+/-- El terrorismo sí, aunque tenga motivación política. -/
+theorem terrorismo_se_extradita : extradicionConcedible .terrorismo true true true = true := rfl
+
+/-- Si el Estado requirente aplicaría la pena de muerte, no hay extradición: es la misma
+garantía que el Art. 66, numeral 1, da dentro del país. -/
+theorem sin_extradicion_hacia_pena_de_muerte (d : DelitoExtradicion) (t s : Bool) :
+    extradicionConcedible d t false s = false := by
+  simp [extradicionConcedible]
+
+/-! ## Art. 80: delitos imprescriptibles -/
+
+/-- Los delitos que enumera el Art. 80, y cualquier otro. -/
+inductive DelitoInternacional where
+  | genocidio
+  | lesaHumanidad
+  | crimenDeGuerra
+  | desaparicionForzada
+  | agresion
+  | otro
+  deriving Repr, DecidableEq
+
+/-- Art. 80: "Las acciones y penas por delitos de genocidio, lesa humanidad, crímenes de guerra,
+desaparición forzada de personas o crímenes de agresión a un Estado serán imprescriptibles." -/
+def imprescriptible : DelitoInternacional → Bool
+  | .otro => false
+  | _ => true
+
+/-- Art. 80: "Ninguno de estos casos será susceptible de amnistía." -/
+def amnistiable (d : DelitoInternacional) : Bool := !imprescriptible d
+
+/-- Los delitos imprescriptibles son exactamente los que no admiten amnistía. -/
+theorem imprescriptible_sin_amnistia (d : DelitoInternacional) :
+    imprescriptible d = true ↔ amnistiable d = false := by
+  cases d <;> simp [imprescriptible, amnistiable]
+
+/-- Art. 80: "El hecho de que una de estas infracciones haya sido cometida por un subordinado no
+eximirá de responsabilidad penal al superior que la ordenó ni al subordinado que la ejecutó." -/
+def respondePenalmente (ordenoElDelito ejecutoElDelito : Bool) : Bool :=
+  ordenoElDelito || ejecutoElDelito
+
+theorem obediencia_no_exime : respondePenalmente false true = true := rfl
+theorem orden_no_exime : respondePenalmente true false = true := rfl
+
+/-! ## Art. 84: garantía normativa -/
+
+/-- Art. 84: "En ningún caso, la reforma de la Constitución, las leyes, otras normas jurídicas ni
+los actos del poder público atentarán contra los derechos que reconoce la Constitución." -/
+def normaAdmisible (atentaContraDerechos : Bool) : Bool := !atentaContraDerechos
+
+theorem ni_la_reforma_constitucional_puede_atentar : normaAdmisible true = false := rfl
+
+/-! ## Art. 88: acción de protección -/
+
+/-- De dónde viene la vulneración. -/
+inductive OrigenVulneracion where
+  | autoridadPublicaNoJudicial
+  | politicaPublica
+  | particular
+  | autoridadJudicial
+  deriving Repr, DecidableEq
+
+/-- Art. 88: la acción de protección procede contra "actos u omisiones de cualquier autoridad
+pública no judicial; contra políticas públicas cuando supongan la privación del goce o
+ejercicio de los derechos constitucionales; y cuando la violación proceda de una persona
+particular, si la violación del derecho provoca daño grave, si presta servicios públicos
+impropios, si actúa por delegación o concesión, o si la persona afectada se encuentra en estado
+de subordinación, indefensión o discriminación".
+
+`privaDelGoce` se usa solo para las políticas públicas; `condicionDelParticular` agrupa las
+cuatro situaciones del particular. Contra una autoridad judicial la vía es la acción
+extraordinaria de protección (Art. 94). -/
+def procedeAccionDeProteccion (o : OrigenVulneracion) (privaDelGoce condicionDelParticular : Bool) :
+    Bool :=
+  match o with
+  | .autoridadPublicaNoJudicial => true
+  | .politicaPublica => privaDelGoce
+  | .particular => condicionDelParticular
+  | .autoridadJudicial => false
+
+theorem no_procede_contra_jueces (p c : Bool) :
+    procedeAccionDeProteccion .autoridadJudicial p c = false := rfl
+
+theorem particular_sin_condicion (p : Bool) :
+    procedeAccionDeProteccion .particular p false = false := rfl
+
+/-! ## Art. 90: privación de libertad en lugar desconocido -/
+
+/-- Art. 90: "Cuando se desconozca el lugar de la privación de libertad y existan indicios sobre
+la intervención de algún funcionario público o cualquier otro agente del Estado", el juez
+convocará "al máximo representante de la Policía Nacional y al ministro competente". -/
+def convocaAPoliciaYMinistro (lugarDesconocido indiciosDeAgenteEstatal : Bool) : Bool :=
+  lugarDesconocido && indiciosDeAgenteEstatal
+
+theorem lugar_conocido_sin_convocatoria (i : Bool) : convocaAPoliciaYMinistro false i = false := by
+  cases i <;> rfl
+
+/-! ## Arts. 93 y 94: acciones ante la Corte Constitucional -/
+
+/-- Art. 93: la acción por incumplimiento procede "cuando la norma o decisión cuyo cumplimiento
+se persigue contenga una obligación de hacer o no hacer clara, expresa y exigible". -/
+def procedeIncumplimiento (clara expresa exigible : Bool) : Bool := clara && expresa && exigible
+
+theorem obligacion_no_exigible : procedeIncumplimiento true true false = false := rfl
+
+/-- Art. 94: la acción extraordinaria de protección "procederá contra sentencias o autos
+definitivos en los que se haya violado por acción u omisión derechos reconocidos en la
+Constitución". Además: "El recurso procederá cuando se hayan agotado los recursos ordinarios y
+extraordinarios dentro del término legal, a menos que la falta de interposición de estos
+recursos no fuera atribuible a la negligencia de la persona titular del derecho constitucional
+vulnerado." -/
+def procedeExtraordinaria
+    (sentenciaOAutoDefinitivo violoDerechos agotoLosRecursos faltaPorNegligenciaPropia : Bool) :
+    Bool :=
+  sentenciaOAutoDefinitivo && violoDerechos && (agotoLosRecursos || !faltaPorNegligenciaPropia)
+
+/-- Quien no agotó los recursos por su propia negligencia no puede acudir a la Corte. -/
+theorem negligencia_cierra_la_via : procedeExtraordinaria true true false true = false := rfl
+
+/-- Si la falta de recursos no es culpa del titular, la vía sigue abierta. -/
+theorem sin_negligencia_procede : procedeExtraordinaria true true false false = true := rfl
+
+/-- Un auto que no es definitivo nunca abre la acción extraordinaria. -/
+theorem auto_no_definitivo (v a n : Bool) : procedeExtraordinaria false v a n = false := rfl
 
 end LeyesEcuador.Constitucion

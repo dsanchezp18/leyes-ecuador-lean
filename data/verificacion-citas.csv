@@ -206,19 +206,39 @@ FuncionJudicial.lean,305,constitucion-2008,11,sí,sí,1.0,192,192 196,sí,desemp
 FuncionJudicial.lean,312,constitucion-2008,22,sí,no,1.0,203,203,sí,únicamente las personas sancionadas con penas de privación de libertad mediante sentencia condenatoria ejecutoriada perm
 FuncionJudicial.lean,341,constitucion-2008,19,sí,sí,1.0,202,202,sí,la presidenta o presidente de la república designará a la ministra o ministro de estado que presidirá el organismo
 FuncionJudicial.lean,349,constitucion-2008,30,sí,sí,1.0,216,216,sí,será necesario cumplir con los mismos requisitos exigidos para las juezas y jueces de la corte nacional de justicia y ac
-Garantias.lean,14,constitucion-2008,21,sí,sí,1.0,89,89,sí,inmediatamente de interpuesta la acción la jueza o juez convocará a una audiencia que deberá realizarse en las veinticua
-Garantias.lean,18,constitucion-2008,17,sí,sí,1.0,89,89,sí,la jueza o juez resolverá dentro de las veinticuatro horas siguientes a la finalización de la audiencia
-Garantias.lean,31,constitucion-2008,11,sí,sí,1.0,89,89,sí,en caso de privación ilegítima o arbitraria se dispondrá la libertad
-Garantias.lean,37,constitucion-2008,23,sí,sí,1.0,86,86,sí,se presumirán ciertos los fundamentos alegados por la persona accionante cuando la entidad pública requerida no demuestr
-Garantias.lean,48,constitucion-2008,18,sí,sí,1.0,86,86,sí,por parte de servidoras o servidores públicos la jueza o juez ordenará su destitución del cargo o empleo
-Garantias.lean,59,constitucion-2008,24,sí,sí,1.0,76,76,sí,se presumirá la inocencia de toda persona y será tratada como tal mientras no se declare su responsabilidad mediante res
-Garantias.lean,65,constitucion-2008,22,sí,sí,1.0,76,76,sí,las pruebas obtenidas o actuadas con violación de la constitución o la ley no tendrán validez alguna y carecerán de efic
-Garantias.lean,71,constitucion-2008,14,sí,sí,1.0,76,76,sí,se aplicará la menos rigurosa aún cuando su promulgación sea posterior a la infracción
-Garantias.lean,84,constitucion-2008,14,sí,sí,1.0,76,76,sí,nadie podrá ser juzgado más de una vez por la misma causa y materia
-Garantias.lean,90,constitucion-2008,15,sí,sí,1.0,76,76,sí,los actos administrativos resoluciones o fallos que no se encuentren debidamente motivados se considerarán nulos
-Garantias.lean,98,constitucion-2008,25,sí,sí,1.0,42,42,sí,las niñas niños adolescentes mujeres embarazadas madres con hijas o hijos menores personas adultas mayores y personas co
-Garantias.lean,116,constitucion-2008,8,sí,sí,1.0,51,51,sí,no ser sometidas a aislamiento como sanción disciplinaria
-Garantias.lean,128,constitucion-2008,23,sí,sí,1.0,91,91,sí,el carácter reservado de la información deberá ser declarado con anterioridad a la petición por autoridad competente y d
+Garantias.lean,21,constitucion-2008,21,sí,sí,1.0,89,89,sí,inmediatamente de interpuesta la acción la jueza o juez convocará a una audiencia que deberá realizarse en las veinticua
+Garantias.lean,25,constitucion-2008,17,sí,sí,1.0,89,89,sí,la jueza o juez resolverá dentro de las veinticuatro horas siguientes a la finalización de la audiencia
+Garantias.lean,38,constitucion-2008,11,sí,sí,1.0,89,89,sí,en caso de privación ilegítima o arbitraria se dispondrá la libertad
+Garantias.lean,44,constitucion-2008,23,sí,sí,1.0,86,86,sí,se presumirán ciertos los fundamentos alegados por la persona accionante cuando la entidad pública requerida no demuestr
+Garantias.lean,55,constitucion-2008,18,sí,sí,1.0,86,86,sí,por parte de servidoras o servidores públicos la jueza o juez ordenará su destitución del cargo o empleo
+Garantias.lean,66,constitucion-2008,24,sí,sí,1.0,76,76,sí,se presumirá la inocencia de toda persona y será tratada como tal mientras no se declare su responsabilidad mediante res
+Garantias.lean,72,constitucion-2008,22,sí,sí,1.0,76,76,sí,las pruebas obtenidas o actuadas con violación de la constitución o la ley no tendrán validez alguna y carecerán de efic
+Garantias.lean,78,constitucion-2008,14,sí,sí,1.0,76,76,sí,se aplicará la menos rigurosa aún cuando su promulgación sea posterior a la infracción
+Garantias.lean,91,constitucion-2008,14,sí,sí,1.0,76,76,sí,nadie podrá ser juzgado más de una vez por la misma causa y materia
+Garantias.lean,97,constitucion-2008,15,sí,sí,1.0,76,76,sí,los actos administrativos resoluciones o fallos que no se encuentren debidamente motivados se considerarán nulos
+Garantias.lean,105,constitucion-2008,25,sí,sí,1.0,42,42,sí,las niñas niños adolescentes mujeres embarazadas madres con hijas o hijos menores personas adultas mayores y personas co
+Garantias.lean,123,constitucion-2008,8,sí,sí,1.0,51,51,sí,no ser sometidas a aislamiento como sanción disciplinaria
+Garantias.lean,135,constitucion-2008,23,sí,sí,1.0,91,91,sí,el carácter reservado de la información deberá ser declarado con anterioridad a la petición por autoridad competente y d
+Garantias.lean,146,constitucion-2008,13,sí,sí,1.0,66,66,sí,el derecho a la inviolabilidad de la vida no habrá pena de muerte
+Garantias.lean,159,constitucion-2008,23,sí,sí,1.0,66,66,sí,que ninguna persona pueda ser privada de su libertad por deudas costas multas tributos ni otras obligaciones excepto el 
+Garantias.lean,172,constitucion-2008,13,sí,sí,1.0,66,66,sí,la prohibición de salir del país sólo podrá ser ordenada por juez competente
+Garantias.lean,179,constitucion-2008,25,sí,sí,1.0,66,66,sí,las personas extranjeras no podrán ser devueltas o expulsadas a un país donde su vida libertad seguridad o integridad o 
+Garantias.lean,181,constitucion-2008,8,sí,sí,1.0,66,66,sí,se prohíbe la expulsión de colectivos de extranjeros
+Garantias.lean,188,constitucion-2008,11,sí,sí,1.0,66,66,sí,requerirán la autorización del titular o el mandato de la ley
+Garantias.lean,195,constitucion-2008,18,sí,sí,1.0,66,66,sí,no podrá ser retenida abierta ni examinada excepto en los casos previstos en la ley previa intervención judicial
+Garantias.lean,203,constitucion-2008,25,sí,sí,1.0,66,66,sí,no se podrá ingresar en el domicilio de una persona ni realizar inspecciones o registros sin su autorización o sin orden
+Garantias.lean,216,constitucion-2008,9,sí,sí,1.0,66,66,sí,no se podrá dirigir peticiones a nombre del pueblo
+Garantias.lean,231,constitucion-2008,69,sí,no,1.0,79,79,sí,la extradición se concederá por los jueces establecidos en la ley a solicitud de autoridad competente por delitos tipifi
+Garantias.lean,271,constitucion-2008,26,sí,sí,1.0,80,80,sí,las acciones y penas por delitos de genocidio lesa humanidad crímenes de guerra desaparición forzada de personas o críme
+Garantias.lean,277,constitucion-2008,8,sí,sí,1.0,80,80,sí,ninguno de estos casos será susceptible de amnistía
+Garantias.lean,285,constitucion-2008,30,sí,sí,1.0,80,80,sí,el hecho de que una de estas infracciones haya sido cometida por un subordinado no eximirá de responsabilidad penal al s
+Garantias.lean,295,constitucion-2008,27,sí,sí,1.0,84,84,sí,en ningún caso la reforma de la constitución las leyes otras normas jurídicas ni los actos del poder público atentarán c
+Garantias.lean,311,constitucion-2008,66,sí,sí,1.0,88 94,88,sí,actos u omisiones de cualquier autoridad pública no judicial contra políticas públicas cuando supongan la privación del 
+Garantias.lean,337,constitucion-2008,26,sí,sí,1.0,90,90,sí,cuando se desconozca el lugar de la privación de libertad y existan indicios sobre la intervención de algún funcionario 
+Garantias.lean,339,constitucion-2008,11,sí,sí,1.0,90,90,sí,al máximo representante de la policía nacional y al ministro competente
+Garantias.lean,348,constitucion-2008,21,sí,sí,1.0,93,93,sí,cuando la norma o decisión cuyo cumplimiento se persigue contenga una obligación de hacer o no hacer clara expresa y exi
+Garantias.lean,354,constitucion-2008,21,sí,sí,1.0,94,94,sí,procederá contra sentencias o autos definitivos en los que se haya violado por acción u omisión derechos reconocidos en 
+Garantias.lean,356,constitucion-2008,40,sí,sí,1.0,94,94,sí,el recurso procederá cuando se hayan agotado los recursos ordinarios y extraordinarios dentro del término legal a menos 
 Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,419 424 425 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
 Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico
