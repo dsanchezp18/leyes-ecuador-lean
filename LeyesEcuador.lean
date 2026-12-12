@@ -59,3 +59,7 @@ import LeyesEcuador.CodigoTrabajo.Capacidad
 import LeyesEcuador.CodigoTrabajo.ObligacionesEmpleador
 import LeyesEcuador.CodigoTrabajo.Prohibiciones
 
+import LeyesEcuador.CodigoTrabajo.IndemnizacionRiesgos
+import LeyesEcuador.CodigoTrabajo.PrevencionRiesgos
+import LeyesEcuador.CodigoTrabajo.Sindicatos
+import LeyesEcuador.CodigoTrabajo.ConflictoColectivo
