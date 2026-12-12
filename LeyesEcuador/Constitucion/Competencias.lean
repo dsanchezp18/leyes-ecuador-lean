@@ -27,7 +27,10 @@ def tieneDefensaNacional : NivelGobierno → Bool
   | .central => true
   | _ => false
 
-theorem solo_central_defiende : tieneDefensaNacional .municipal = false := rfl
+/-- Ningún nivel distinto del Estado central tiene la defensa nacional. -/
+theorem solo_central_defiende (n : NivelGobierno) (h : tieneDefensaNacional n = true) :
+    n = .central := by
+  cases n <;> simp_all [tieneDefensaNacional]
 
 /-- Art. 261, numeral 5: las "políticas económica, tributaria, aduanera, arancelaria; fiscal y
 monetaria" son del Estado central. -/

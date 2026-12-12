@@ -97,7 +97,9 @@ def suspendidoPorArt64 (interdiccionVigente interdiccionPorInsolvenciaNoFraudule
 theorem insolvencia_no_suspende : suspendidoPorArt64 true true false = false := rfl
 
 /-- Una condena privativa de libertad firme suspende mientras subsista. -/
-theorem condena_suspende : suspendidoPorArt64 false false true = true := rfl
+theorem condena_suspende (interdiccion insolvencia : Bool) :
+    suspendidoPorArt64 interdiccion insolvencia true = true := by
+  simp [suspendidoPorArt64]
 
 /-! ## Art. 61: derechos de participación -/
 

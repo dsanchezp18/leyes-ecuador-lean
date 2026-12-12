@@ -38,7 +38,11 @@ garantiza el Estado. -/
 def costoDeSaludParaAdultoMayor (edad precio : Nat) : Nat :=
   if esAdultoMayor edad then 0 else precio
 
-theorem salud_gratuita_desde_65 (precio : Nat) : costoDeSaludParaAdultoMayor 65 precio = 0 := rfl
+/-- Desde los 65 años, sea cual sea la edad y el precio, la salud no cuesta nada. -/
+theorem salud_gratuita_desde_65 (edad precio : Nat) (h : 65 ≤ edad) :
+    costoDeSaludParaAdultoMayor edad precio = 0 := by
+  unfold costoDeSaludParaAdultoMayor esAdultoMayor edadAdultoMayor
+  simp [h]
 
 /-- Qué clase de servicio se paga. -/
 inductive Servicio where

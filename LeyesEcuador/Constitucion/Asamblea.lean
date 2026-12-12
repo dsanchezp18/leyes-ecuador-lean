@@ -427,9 +427,12 @@ def perdioCalidadAsambleista (otraFuncionNoDocente recursosPGE gestionaNombramie
     || nombramientoRemunerado || directorioEstatal || contratoSectorPublico
 
 /-- Sin ninguna de las siete prohibiciones el asambleísta conserva el cargo. -/
-theorem sin_prohibicion_conserva_cargo : perdioCalidadAsambleista false false false false false false false = false := rfl
+theorem sin_prohibicion_conserva_cargo :
+    perdioCalidadAsambleista false false false false false false false = false := rfl
 
 /-- Un contrato con el sector público basta para perder el cargo. -/
-theorem contrato_publico_pierde_cargo : perdioCalidadAsambleista false false false false false false true = true := rfl
+theorem contrato_publico_pierde_cargo (a b c d e f : Bool) :
+    perdioCalidadAsambleista a b c d e f true = true := by
+  simp [perdioCalidadAsambleista]
 
 end LeyesEcuador.Constitucion

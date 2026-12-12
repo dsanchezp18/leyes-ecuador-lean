@@ -28,7 +28,8 @@ theorem rinde_cuentas_integra (f v : Bool) (h : rindeCuentas f = true) :
     integraElSistemaDeCultura f v = true := by
   simp_all [rindeCuentas, integraElSistemaDeCultura]
 
-theorem vinculado_sin_fondos_no_rinde : rindeCuentas false = false := rfl
+theorem vinculado_sin_fondos_no_rinde :
+    integraElSistemaDeCultura false true = true ∧ rindeCuentas false = false := ⟨rfl, rfl⟩
 
 /-- Art. 379: "Los bienes culturales patrimoniales del Estado serán inalienables, inembargables e
 imprescriptibles." -/

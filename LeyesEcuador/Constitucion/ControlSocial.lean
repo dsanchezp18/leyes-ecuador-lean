@@ -46,7 +46,11 @@ def funcionesDelEstado : Nat := 5
 
 def integrantesComisionSeleccion : Nat := 2 * funcionesDelEstado
 
-theorem comision_paritaria : integrantesComisionSeleccion = 2 * funcionesDelEstado := rfl
+/-- Con una delegada o delegado por cada una de las cinco Funciones y otros tantos de la
+ciudadanía, la comisión tiene diez integrantes: un número par, en el que cabe el empate que
+resuelve el voto dirimente. -/
+theorem comision_paritaria :
+    integrantesComisionSeleccion = 10 ∧ integrantesComisionSeleccion % 2 = 0 := by decide
 
 /-- Art. 209: "Las comisiones serán dirigidas por uno de los representantes de la
 ciudadanía, que tendrá voto dirimente". Se aplica solo a los empates (I-41). -/
@@ -104,7 +108,8 @@ República". -/
 def puedeSerSuperintendente (ternaDeLaPresidencia nombradoPorElConsejo : Bool) : Bool :=
   ternaDeLaPresidencia && nombradoPorElConsejo
 
-theorem superintendente_sin_terna_no_es_valido : puedeSerSuperintendente false true = false := rfl
+theorem superintendente_sin_terna_no_es_valido (nombrado : Bool) :
+    puedeSerSuperintendente false nombrado = false := rfl
 
 /-! ## Art. 206: instancia de coordinación de la Función de Transparencia -/
 

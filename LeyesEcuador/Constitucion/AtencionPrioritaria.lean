@@ -70,10 +70,13 @@ theorem medicamentos_gratuitos (precio : Nat) : costoDeMedicamentos true precio 
 transporte y espectáculos." -/
 def tieneRebajaPorDiscapacidad (s : Servicio) : Bool := tieneRebaja s
 
-/-- Las rebajas de las personas con discapacidad (Art. 47.3) son las mismas que las de las
+/-- Las rebajas de las personas con discapacidad (Art. 47.3) cubren los servicios públicos y los
+privados de transporte y espectáculos, y no otros servicios privados. Son las mismas que las de las
 personas adultas mayores (Art. 37.4): el texto es idéntico. -/
-theorem mismas_rebajas_que_adultos_mayores (s : Servicio) :
-    tieneRebajaPorDiscapacidad s = tieneRebaja s := rfl
+theorem rebajas_por_discapacidad :
+    tieneRebajaPorDiscapacidad .publico = true ∧ tieneRebajaPorDiscapacidad .transportePrivado = true ∧
+      tieneRebajaPorDiscapacidad .espectaculoPrivado = true ∧
+      tieneRebajaPorDiscapacidad .otroPrivado = false := ⟨rfl, rfl, rfl, rfl⟩
 
 /-- Art. 47, numeral 6: "Las personas con discapacidad que no puedan ser atendidas por sus
 familiares durante el día, o que no tengan donde residir de forma permanente, dispondrán de

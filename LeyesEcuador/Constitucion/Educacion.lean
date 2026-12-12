@@ -74,8 +74,9 @@ públicos, y estén debidamente calificadas". -/
 def puedeRecibirApoyoEducativo (cumplePrincipios rindeCuentas calificada : Bool) : Bool :=
   cumplePrincipios && rindeCuentas && calificada
 
-theorem sin_rendicion_de_cuentas_sin_apoyo : puedeRecibirApoyoEducativo true false true = false :=
-  rfl
+theorem sin_rendicion_de_cuentas_sin_apoyo (principios calificada : Bool) :
+    puedeRecibirApoyoEducativo principios false calificada = false := by
+  simp [puedeRecibirApoyoEducativo]
 
 /-- Art. 348: "Las instituciones educativas que reciban financiamiento público no tendrán fines
 de lucro." Art. 352: las instituciones de educación superior, "sean públicas o particulares, no
@@ -133,13 +134,14 @@ def creacionValida (tipo : TipoIES) (acto : ActoDeCreacion)
   | _, _ => false
 
 /-- Una universidad no se crea por resolución, aunque tenga todos los informes. -/
-theorem universidad_solo_por_ley :
-    creacionValida .universidadOPolitecnica .resolucionDelOrganismoDePlanificacion true true true
+theorem universidad_solo_por_ley (a b c : Bool) :
+    creacionValida .universidadOPolitecnica .resolucionDelOrganismoDePlanificacion a b c
       = false := rfl
 
 /-- Una ley no basta sin el informe vinculante del organismo del sistema. -/
-theorem ley_sin_informe_vinculante :
-    creacionValida .universidadOPolitecnica .ley false true true = false := rfl
+theorem ley_sin_informe_vinculante (calidad planificacion : Bool) :
+    creacionValida .universidadOPolitecnica .ley false calidad planificacion = false := by
+  simp [creacionValida]
 
 /-! ## Art. 355: autonomía universitaria -/
 
@@ -150,14 +152,29 @@ def allanamientoUniversitarioPermitido (autorizacion ordenJudicial delitoFlagran
     Bool :=
   ingresoAlDomicilioPermitido autorizacion ordenJudicial delitoFlagrante
 
-theorem recinto_como_domicilio (a o f : Bool) :
-    allanamientoUniversitarioPermitido a o f = ingresoAlDomicilioPermitido a o f := rfl
+theorem recinto_como_domicilio :
+    allanamientoUniversitarioPermitido false false false = false
+      ∧ (∀ o f, allanamientoUniversitarioPermitido false o f = true → o = true ∨ f = true)
+      ∧ allanamientoUniversitarioPermitido true false false = true := by
+  refine ⟨rfl, ?_, rfl⟩
+  intro o f h
+  cases o <;> cases f <;> simp_all [allanamientoUniversitarioPermitido, ingresoAlDomicilioPermitido]
 
 /-- Art. 355: "La Función Ejecutiva no podrá privar de sus rentas o asignaciones
 presupuestarias, o retardar las transferencias a ninguna institución del sistema, ni
 clausurarlas o reorganizarlas de forma total o parcial." -/
-def ejecutivoPuedeIntervenirUniversidad : Bool := false
+inductive AccionSobreUniversidad where
+  | privarDeRentas
+  | retardarTransferencias
+  | clausurar
+  | reorganizarTotalmente
+  | reorganizarParcialmente
+  deriving Repr, DecidableEq
 
-theorem ejecutivo_no_clausura : ejecutivoPuedeIntervenirUniversidad = false := rfl
+def ejecutivoPuedeIntervenirUniversidad (_accion : AccionSobreUniversidad) : Bool := false
+
+/-- Ninguna de las acciones que enumera el Art. 355 está permitida a la Función Ejecutiva. -/
+theorem ejecutivo_no_clausura (a : AccionSobreUniversidad) :
+    ejecutivoPuedeIntervenirUniversidad a = false := rfl
 
 end LeyesEcuador.Constitucion
