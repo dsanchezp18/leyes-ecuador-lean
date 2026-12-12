@@ -3,7 +3,9 @@
 # Inputs: texto del Código del Trabajo y comentarios Lean
 # Outputs: texto por identificador y referencias del comentario
 # ============================================================
+import csv
 import re
+from pathlib import Path
 
 # El consolidado usa tres grafías para los artículos sin número.
 heading_pattern = re.compile(
@@ -92,3 +94,32 @@ def collect_quotes(source: str):
 
 def labor_claims(comment: str, header: str) -> set[str]:
     return cited_articles(comment, labor=True) or cited_articles(header, labor=True)
+
+
+def verified_articles(modules: Path, report: Path, norm: str) -> set[tuple[str, str]]:
+    """Cruza el informe con las citas que todavía están en los mismos módulos."""
+    with report.open(encoding="utf-8", newline="") as handle:
+        snapshot = {
+            (row["archivo"], int(row["linea"]), row["cita"].rstrip(), article)
+            for row in csv.DictReader(handle)
+            if row["norma"] == norm
+            and row["en_vigente"] == "sí"
+            and row["en_articulo_citado"] == "sí"
+            for article in set(row["articulo_encontrado"].split())
+            & set(row["articulos_citados"].split())
+        }
+
+    verified = set()
+    for module in modules.glob("*.lean"):
+        for line, words, comment, header in collect_quotes(
+            module.read_text(encoding="utf-8")
+        ):
+            claimed = (
+                labor_claims(comment, header)
+                if norm == "codigo-trabajo"
+                else cited_articles(comment) or cited_articles(header)
+            )
+            for article in map(str, claimed):
+                if (module.name, line, words[:120].rstrip(), article) in snapshot:
+                    verified.add((module.name, article))
+    return verified

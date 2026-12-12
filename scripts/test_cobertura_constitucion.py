@@ -17,15 +17,21 @@ class CoverageTests(unittest.TestCase):
             script = root / "scripts/cobertura_constitucion.py"
             script.parent.mkdir()
             shutil.copyfile(Path(__file__).with_name(script.name), script)
+            shutil.copyfile(
+                Path(__file__).with_name("articulos_citas.py"),
+                script.with_name("articulos_citas.py"),
+            )
             modules = root / "LeyesEcuador/Constitucion"
             modules.mkdir(parents=True)
-            (modules / "A.lean").touch()
+            quote = "una frase de cinco palabras"
+            source = modules / "A.lean"
+            source.write_text(f'/-- Art. 1. "{quote}" -/', encoding="utf-8")
             (modules / "B.lean").touch()
             data = root / "data"
             data.mkdir()
             (data / "verificacion-citas.csv").write_text(
-                "norma,archivo,en_vigente,en_articulo_citado,articulos_citados,articulo_encontrado\n"
-                "constitucion-2008,A.lean,sí,sí,1,1 2\n",
+                "norma,archivo,en_vigente,en_articulo_citado,articulos_citados,articulo_encontrado,linea,cita\n"
+                f"constitucion-2008,A.lean,sí,sí,1,1 2,1,{quote}\n",
                 encoding="utf-8",
             )
             baseline = "articulo,estado,archivo\n1,formalizado,A.lean\n" + "".join(
@@ -55,3 +61,20 @@ class CoverageTests(unittest.TestCase):
                     )
                     self.assertNotIn("Traceback", run.stderr)
                     self.assertEqual(run.returncode, expected, run.stderr)
+
+            (data / "cobertura-constitucion.csv").write_text(baseline, encoding="utf-8")
+            for changed in (
+                f'/-- Art. 2. "{quote}" -/',
+                '/-- Art. 1. "una frase con otra palabra" -/',
+                "",
+            ):
+                with self.subTest(comentario=changed):
+                    source.write_text(changed, encoding="utf-8")
+                    run = subprocess.run(
+                        [sys.executable, str(script)],
+                        check=False,
+                        capture_output=True,
+                        text=True,
+                    )
+                    self.assertEqual(run.returncode, 1, run.stderr)
+                    self.assertIn("fuera del texto citado", run.stderr)

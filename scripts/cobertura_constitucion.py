@@ -17,6 +17,8 @@ import logging
 import sys
 from pathlib import Path
 
+from articulos_citas import verified_articles
+
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 logger = logging.getLogger("cobertura_constitucion")
 
@@ -29,19 +31,6 @@ states = ["formalizado", "sin_regla", "pendiente"]
 with ledger_path.open(encoding="utf-8", newline="") as handle:
     ledger = list(csv.DictReader(handle))
 
-with citas_path.open(encoding="utf-8", newline="") as handle:
-    citas = [
-        row for row in csv.DictReader(handle) if row["norma"] == "constitucion-2008"
-    ]
-
-found_in_citas = {
-    (row["archivo"], number)
-    for row in citas
-    if row["en_vigente"] == "sí" and row["en_articulo_citado"] == "sí"
-    for number in set(row["articulo_encontrado"].split())
-    & set(row["articulos_citados"].split())
-}
-
 # %% 2. Count the ledger
 numbers = [row["articulo"] for row in ledger]
 complete = numbers == [str(n) for n in range(1, 445)]
@@ -51,14 +40,12 @@ counts = {state: sum(row["estado"] == state for row in ledger) for state in stat
 # %% 3. Check formalized rows against the quote check
 missing = []
 modules = project_root / "LeyesEcuador" / "Constitucion"
+verified = verified_articles(modules, citas_path, "constitucion-2008")
 for row in ledger:
     if row["estado"] != "formalizado":
         continue
     names = row["archivo"].split()
-    if not names or any(
-        not (modules / name).is_file() or (name, row["articulo"]) not in found_in_citas
-        for name in names
-    ):
+    if not names or any((name, row["articulo"]) not in verified for name in names):
         missing.append(row["articulo"])
 
 # %% 4. Write outputs

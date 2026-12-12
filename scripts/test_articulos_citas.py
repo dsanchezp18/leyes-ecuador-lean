@@ -74,6 +74,15 @@ class ArticleTests(unittest.TestCase):
                     )
                     if expected == "sí":
                         runpy.run_path(str(checker))
+                        report = root / "data/verificacion-citas.csv"
+                        original = report.stat()
+                        pending = report.with_suffix(".csv.tmp")
+                        pending.write_bytes(b"ejecucion interrumpida")
+                        runpy.run_path(str(checker))
+                        self.assertFalse(pending.exists())
+                        self.assertEqual(
+                            report.stat().st_mtime_ns, original.st_mtime_ns
+                        )
                     else:
                         with self.assertRaises(SystemExit) as error:
                             runpy.run_path(str(checker))

@@ -25,6 +25,7 @@ import csv
 import logging
 import re
 import subprocess
+from io import StringIO
 from pathlib import Path
 
 from articulos_citas import (
@@ -193,10 +194,20 @@ for file_name, folder_norm, line, words, comment, header_text in quotes:
     )
 
 # %% 4. Write outputs
-with output_path.open("w", newline="", encoding="utf-8") as handle:
-    writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
-    writer.writeheader()
-    writer.writerows(rows)
+if not rows:
+    raise SystemExit("No se encontraron citas. Se conserva el informe anterior.")
+buffer = StringIO(newline="")
+writer = csv.DictWriter(buffer, fieldnames=list(rows[0]), lineterminator="\n")
+writer.writeheader()
+writer.writerows(rows)
+content = buffer.getvalue().encode("utf-8")
+pending = output_path.with_suffix(".csv.tmp")
+try:
+    if not output_path.exists() or output_path.read_bytes() != content:
+        pending.write_bytes(content)
+        pending.replace(output_path)
+finally:
+    pending.unlink(missing_ok=True)
 
 logger.info(
     "%d citas, %d en el texto vigente, %d solo en el original, "

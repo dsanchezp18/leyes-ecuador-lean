@@ -18,11 +18,12 @@ identificador del ledger entre acentos graves, por ejemplo
 del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
 cita falta en el consolidado o está fuera de los artículos indicados.
 
-El informe contiene 777 citas laborales. El control de cobertura laboral
-cruza cada artículo formalizado con una cita
-verificada en su módulo. La integración continua usa el CSV del repositorio
-y textos ficticios para las pruebas. Hay que regenerar el CSV con los PDF
-del proyecto al cambiar las citas o las fuentes.
+El informe contiene 777 citas laborales. Los controles de ambas normas
+cruzan cada artículo formalizado con el módulo, la línea y los primeros
+120 caracteres normalizados de la cita actual. La integración continua
+usa el CSV del repositorio y textos ficticios. Para verificar el texto
+completo hay que regenerar el CSV con los PDF al cambiar las citas o las
+fuentes.
 
 El script también comprueba que cada cita esté dentro del artículo que
 nombra su comentario (o, si el comentario no nombra ninguno, alguno de los
