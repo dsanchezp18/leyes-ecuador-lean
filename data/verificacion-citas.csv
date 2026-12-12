@@ -1,26 +1,26 @@
 archivo,linea,norma,palabras,en_vigente,en_original,coincidencia_vigente,articulos_citados,articulo_encontrado,en_articulo_citado,cita
 AdultosMayores.lean,14,constitucion-2008,17,sí,sí,1.0,36,36,sí,se considerarán personas adultas mayores aquellas personas que hayan cumplido los sesenta y cinco años de edad
 AdultosMayores.lean,35,constitucion-2008,14,sí,sí,1.0,37,37,sí,la atención gratuita y especializada de salud así como el acceso gratuito a medicinas
-AdultosMayores.lean,51,constitucion-2008,13,sí,sí,1.0,37,37 47,sí,rebajas en los servicios públicos y en servicios privados de transporte y espectáculos
-AdultosMayores.lean,75,constitucion-2008,37,sí,sí,1.0,38,38,sí,en caso de condena a pena privativa de libertad siempre que no se apliquen otras medidas alternativas cumplirán su sente
+AdultosMayores.lean,55,constitucion-2008,13,sí,sí,1.0,37,37 47,sí,rebajas en los servicios públicos y en servicios privados de transporte y espectáculos
+AdultosMayores.lean,79,constitucion-2008,37,sí,sí,1.0,38,38,sí,en caso de condena a pena privativa de libertad siempre que no se apliquen otras medidas alternativas cumplirán su sente
 Ambiente.lean,32,constitucion-2008,22,sí,sí,1.0,318,318,sí,que se destinarán a consumo humano riego que garantice la soberanía alimentaria caudal ecológico y actividades productiv
 Ambiente.lean,64,constitucion-2008,18,sí,sí,1.0,318 411,411,sí,la sustentabilidad de los ecosistemas y el consumo humano serán prioritarios en el uso y aprovechamiento del agua
 Ambiente.lean,79,constitucion-2008,22,sí,sí,1.0,318,318,sí,el servicio público de saneamiento el abastecimiento de agua potable y el riego serán prestados únicamente por personas 
 Ambiente.lean,87,constitucion-2008,27,sí,sí,1.0,318,318,sí,se requerirá autorización del estado para el aprovechamiento del agua con fines productivos por parte de los sectores pú
 Ambiente.lean,96,constitucion-2008,5,sí,sí,1.0,396,396,sí,cuando exista certidumbre de daño
 Ambiente.lean,97,constitucion-2008,28,sí,sí,1.0,396,396,sí,en caso de duda sobre el impacto ambiental de alguna acción u omisión aunque no exista evidencia científica del daño el 
-Ambiente.lean,106,constitucion-2008,7,sí,sí,1.0,396,396,sí,la responsabilidad por daños ambientales es objetiva
-Ambiente.lean,112,constitucion-2008,17,sí,sí,1.0,396,396,sí,implicará también la obligación de restaurar integralmente los ecosistemas e indemnizar a las personas y comunidades afe
-Ambiente.lean,120,constitucion-2008,12,sí,sí,1.0,396,396,sí,las acciones legales para perseguir y sancionar por daños ambientales serán imprescriptibles
-Ambiente.lean,128,constitucion-2008,18,sí,sí,1.0,397,397,sí,ejercer las acciones legales y acudir a los órganos judiciales y administrativos sin perjuicio de su interés directo
-Ambiente.lean,140,constitucion-2008,23,sí,sí,1.0,397,397,sí,la carga de la prueba sobre la inexistencia de daño potencial o real recaerá sobre el gestor de la actividad o el demand
-Ambiente.lean,157,constitucion-2008,34,sí,sí,1.0,398,398,sí,si del referido proceso de consulta resulta una oposición mayoritaria de la comunidad respectiva la decisión de ejecutar
-Ambiente.lean,170,constitucion-2008,40,sí,sí,1.0,401,401,sí,se declara al ecuador libre de cultivos y semillas transgénicas excepcionalmente y sólo en caso de interés nacional debi
-Ambiente.lean,183,constitucion-2008,9,sí,sí,1.0,401,401,sí,se prohíbe la aplicación de biotecnologías riesgosas o experimentales
-Ambiente.lean,190,constitucion-2008,25,sí,sí,1.0,405,405,sí,las personas naturales o jurídicas extranjeras no podrán adquirir a ningún título tierras o concesiones en las áreas de 
-Ambiente.lean,204,constitucion-2008,50,sí,sí,1.0,407,407,sí,se prohíbe la actividad extractiva de recursos no renovables en las áreas protegidas y en zonas declaradas como intangib
-Ambiente.lean,215,constitucion-2008,20,sí,no,1.0,407,407,sí,se prohíbe todo tipo de minería metálica en cualquiera de sus fases en áreas protegidas centros urbanos y zonas intangib
-Ambiente.lean,236,constitucion-2008,26,sí,sí,1.0,408,408,sí,el estado participará en los beneficios del aprovechamiento de estos recursos en un monto que no será inferior a los de 
+Ambiente.lean,107,constitucion-2008,7,sí,sí,1.0,396,396,sí,la responsabilidad por daños ambientales es objetiva
+Ambiente.lean,113,constitucion-2008,17,sí,sí,1.0,396,396,sí,implicará también la obligación de restaurar integralmente los ecosistemas e indemnizar a las personas y comunidades afe
+Ambiente.lean,125,constitucion-2008,12,sí,sí,1.0,396,396,sí,las acciones legales para perseguir y sancionar por daños ambientales serán imprescriptibles
+Ambiente.lean,133,constitucion-2008,18,sí,sí,1.0,397,397,sí,ejercer las acciones legales y acudir a los órganos judiciales y administrativos sin perjuicio de su interés directo
+Ambiente.lean,146,constitucion-2008,23,sí,sí,1.0,397,397,sí,la carga de la prueba sobre la inexistencia de daño potencial o real recaerá sobre el gestor de la actividad o el demand
+Ambiente.lean,167,constitucion-2008,34,sí,sí,1.0,398,398,sí,si del referido proceso de consulta resulta una oposición mayoritaria de la comunidad respectiva la decisión de ejecutar
+Ambiente.lean,180,constitucion-2008,40,sí,sí,1.0,401,401,sí,se declara al ecuador libre de cultivos y semillas transgénicas excepcionalmente y sólo en caso de interés nacional debi
+Ambiente.lean,193,constitucion-2008,9,sí,sí,1.0,401,401,sí,se prohíbe la aplicación de biotecnologías riesgosas o experimentales
+Ambiente.lean,200,constitucion-2008,25,sí,sí,1.0,405,405,sí,las personas naturales o jurídicas extranjeras no podrán adquirir a ningún título tierras o concesiones en las áreas de 
+Ambiente.lean,214,constitucion-2008,50,sí,sí,1.0,407,407,sí,se prohíbe la actividad extractiva de recursos no renovables en las áreas protegidas y en zonas declaradas como intangib
+Ambiente.lean,225,constitucion-2008,20,sí,no,1.0,407,407,sí,se prohíbe todo tipo de minería metálica en cualquiera de sus fases en áreas protegidas centros urbanos y zonas intangib
+Ambiente.lean,246,constitucion-2008,26,sí,sí,1.0,408,408,sí,el estado participará en los beneficios del aprovechamiento de estos recursos en un monto que no será inferior a los de 
 Asamblea.lean,46,constitucion-2008,21,sí,sí,1.0,118,118,sí,la función legislativa se ejerce por la asamblea nacional que se integrará por asambleístas elegidos para un periodo de 
 Asamblea.lean,53,constitucion-2008,6,sí,sí,1.0,118,118,sí,quince asambleístas elegidos en circunscripción nacional
 Asamblea.lean,59,constitucion-2008,31,sí,sí,1.0,118,118,sí,dos asambleístas elegidos por cada provincia y uno más por cada doscientos mil habitantes o fracción que supere los cien
@@ -46,59 +46,59 @@ Asamblea.lean,366,constitucion-2008,11,sí,sí,1.0,130 145,145,sí,con los votos
 Asamblea.lean,389,constitucion-2008,36,sí,sí,1.0,150,150,sí,en caso de falta definitiva de la vicepresidenta o vicepresidente de la república la asamblea nacional con el voto confo
 Asamblea.lean,394,constitucion-2008,26,sí,sí,1.0,150,150,sí,si la asamblea nacional omite pronunciarse en el plazo de treinta días de notificada la petición se entenderá elegida la
 Asamblea.lean,422,constitucion-2008,11,sí,sí,1.0,127,127,sí,quien incumpla alguna de estas prohibiciones perderá la calidad de asambleísta
-Asamblea.lean,438,constitucion-2008,11,sí,sí,1.0,125,125,sí,integrará comisiones especializadas permanentes en las que participarán todos sus miembros
+Asamblea.lean,441,constitucion-2008,11,sí,sí,1.0,125,125,sí,integrará comisiones especializadas permanentes en las que participarán todos sus miembros
 AtencionPrioritaria.lean,31,constitucion-2008,11,sí,sí,1.0,35,35 36,sí,recibirán atención prioritaria y especializada en los ámbitos público y privado
 AtencionPrioritaria.lean,36,constitucion-2008,13,sí,sí,1.0,35,35,sí,el estado prestará especial protección a las personas en condición de doble vulnerabilidad
 AtencionPrioritaria.lean,62,constitucion-2008,19,sí,sí,1.0,47,47,sí,incluirá la provisión de medicamentos de forma gratuita en particular para aquellas personas que requieran tratamiento d
 AtencionPrioritaria.lean,69,constitucion-2008,13,sí,sí,1.0,47,37 47,sí,rebajas en los servicios públicos y en servicios privados de transporte y espectáculos
-AtencionPrioritaria.lean,78,constitucion-2008,32,sí,sí,1.0,47,47,sí,las personas con discapacidad que no puedan ser atendidas por sus familiares durante el día o que no tengan donde residi
-AtencionPrioritaria.lean,92,constitucion-2008,9,sí,sí,1.0,47,47,sí,se garantizará su educación dentro de la educación regular
-AtencionPrioritaria.lean,103,constitucion-2008,16,sí,sí,1.0,330,330,sí,se prohíbe disminuir la remuneración del trabajador con discapacidad por cualquier circunstancia relativa a su condición
+AtencionPrioritaria.lean,81,constitucion-2008,32,sí,sí,1.0,47,47,sí,las personas con discapacidad que no puedan ser atendidas por sus familiares durante el día o que no tengan donde residi
+AtencionPrioritaria.lean,95,constitucion-2008,9,sí,sí,1.0,47,47,sí,se garantizará su educación dentro de la educación regular
+AtencionPrioritaria.lean,106,constitucion-2008,16,sí,sí,1.0,330,330,sí,se prohíbe disminuir la remuneración del trabajador con discapacidad por cualquier circunstancia relativa a su condición
 Competencias.lean,24,constitucion-2008,8,sí,sí,1.0,261,261,sí,la defensa nacional protección interna y orden público
-Competencias.lean,32,constitucion-2008,8,sí,sí,1.0,261,261,sí,políticas económica tributaria aduanera arancelaria fiscal y monetaria
-Competencias.lean,38,constitucion-2008,10,sí,sí,1.0,262,262 263 264 267,sí,gestionar la cooperación internacional para el cumplimiento de sus competencias
-Competencias.lean,50,constitucion-2008,7,sí,sí,1.0,262,262,sí,en tanto no lo asuman las municipalidades
-Competencias.lean,57,constitucion-2008,5,sí,sí,1.0,263 264,263,sí,no incluya las zonas urbanas
-Competencias.lean,58,constitucion-2008,7,sí,sí,1.0,263 264,264,sí,planificar construir y mantener la vialidad urbana
-Competencias.lean,74,constitucion-2008,21,sí,sí,1.0,266,266,sí,ejercerán las competencias que corresponden a los gobiernos cantonales y todas las que sean aplicables de los gobiernos 
-Competencias.lean,89,constitucion-2008,29,sí,sí,1.0,274,274,sí,los gobiernos autónomos descentralizados en cuyo territorio se exploten o industrialicen recursos naturales no renovable
+Competencias.lean,35,constitucion-2008,8,sí,sí,1.0,261,261,sí,políticas económica tributaria aduanera arancelaria fiscal y monetaria
+Competencias.lean,41,constitucion-2008,10,sí,sí,1.0,262,262 263 264 267,sí,gestionar la cooperación internacional para el cumplimiento de sus competencias
+Competencias.lean,53,constitucion-2008,7,sí,sí,1.0,262,262,sí,en tanto no lo asuman las municipalidades
+Competencias.lean,60,constitucion-2008,5,sí,sí,1.0,263 264,263,sí,no incluya las zonas urbanas
+Competencias.lean,61,constitucion-2008,7,sí,sí,1.0,263 264,264,sí,planificar construir y mantener la vialidad urbana
+Competencias.lean,77,constitucion-2008,21,sí,sí,1.0,266,266,sí,ejercerán las competencias que corresponden a los gobiernos cantonales y todas las que sean aplicables de los gobiernos 
+Competencias.lean,94,constitucion-2008,29,sí,sí,1.0,274,274,sí,los gobiernos autónomos descentralizados en cuyo territorio se exploten o industrialicen recursos naturales no renovable
 ControlSocial.lean,15,constitucion-2008,13,sí,sí,1.0,207,207,sí,el consejo se integrará por siete consejeras o consejeros principales y siete suplentes
 ControlSocial.lean,21,constitucion-2008,15,sí,no,1.0,207,207,sí,cada cuatro años coincidiendo con las elecciones a las autoridades de los gobiernos autónomos descentralizados
 ControlSocial.lean,25,constitucion-2008,12,sí,sí,1.0,207,207,sí,por un tiempo que se extenderá a la mitad de su período
 ControlSocial.lean,31,constitucion-2008,17,sí,no,1.0,207,207,sí,no podrán ser afiliados adherentes o dirigentes de partidos o movimientos políticos durante los últimos cinco años
 ControlSocial.lean,42,constitucion-2008,22,sí,sí,1.0,209 225,209,sí,por una delegada o delegado por cada función del estado e igual número de representantes por las organizaciones sociales
-ControlSocial.lean,51,constitucion-2008,16,sí,sí,1.0,209,209,sí,las comisiones serán dirigidas por uno de los representantes de la ciudadanía que tendrá voto dirimente
-ControlSocial.lean,66,constitucion-2008,8,sí,sí,1.0,210,210,sí,en ejercicio de sus funciones no podrán presentarse
-ControlSocial.lean,74,constitucion-2008,28,sí,no,1.0,205,205,sí,ejercerán sus funciones durante un periodo de cinco años a excepción de los miembros del consejo de participación ciudad
-ControlSocial.lean,87,constitucion-2008,8,sí,sí,1.0,205,205,sí,se deberá realizar un nuevo proceso de designación
-ControlSocial.lean,88,constitucion-2008,14,sí,no,1.0,205,205,sí,en cuyo caso se principalizará el correspondiente suplente hasta la finalización de ese período
-ControlSocial.lean,101,constitucion-2008,28,sí,sí,1.0,213,213,sí,las superintendentas o los superintendentes serán nombrados por el consejo de participación ciudadana y control social d
-ControlSocial.lean,111,constitucion-2008,14,sí,sí,1.0,206,206,sí,elegirán de entre ellos cada año a la presidenta o presidente de la función
-ControlSocial.lean,114,constitucion-2008,15,sí,sí,1.0,206,206,sí,informar anualmente a la asamblea nacional de las actividades relativas al cumplimiento de sus funciones
-ControlSocial.lean,128,constitucion-2008,21,sí,sí,1.0,212,212,sí,determinar responsabilidades administrativas y civiles culposas e indicios de responsabilidad penal relacionadas con los
-ControlSocial.lean,151,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
+ControlSocial.lean,55,constitucion-2008,16,sí,sí,1.0,209,209,sí,las comisiones serán dirigidas por uno de los representantes de la ciudadanía que tendrá voto dirimente
+ControlSocial.lean,70,constitucion-2008,8,sí,sí,1.0,210,210,sí,en ejercicio de sus funciones no podrán presentarse
+ControlSocial.lean,78,constitucion-2008,28,sí,no,1.0,205,205,sí,ejercerán sus funciones durante un periodo de cinco años a excepción de los miembros del consejo de participación ciudad
+ControlSocial.lean,91,constitucion-2008,8,sí,sí,1.0,205,205,sí,se deberá realizar un nuevo proceso de designación
+ControlSocial.lean,92,constitucion-2008,14,sí,no,1.0,205,205,sí,en cuyo caso se principalizará el correspondiente suplente hasta la finalización de ese período
+ControlSocial.lean,105,constitucion-2008,28,sí,sí,1.0,213,213,sí,las superintendentas o los superintendentes serán nombrados por el consejo de participación ciudadana y control social d
+ControlSocial.lean,116,constitucion-2008,14,sí,sí,1.0,206,206,sí,elegirán de entre ellos cada año a la presidenta o presidente de la función
+ControlSocial.lean,119,constitucion-2008,15,sí,sí,1.0,206,206,sí,informar anualmente a la asamblea nacional de las actividades relativas al cumplimiento de sus funciones
+ControlSocial.lean,133,constitucion-2008,21,sí,sí,1.0,212,212,sí,determinar responsabilidades administrativas y civiles culposas e indicios de responsabilidad penal relacionadas con los
+ControlSocial.lean,156,constitucion-2008,13,sí,sí,1.0,208,208,sí,de entre las ternas propuestas por la presidenta o presidente de la república
 Cultura.lean,15,constitucion-2008,30,sí,sí,1.0,378,378,sí,el sistema nacional de cultura estará integrado por todas las instituciones del ámbito cultural que reciban fondos públi
 Cultura.lean,21,constitucion-2008,15,sí,sí,1.0,378,378,sí,las entidades culturales que reciban fondos públicos estarán sujetas a control y rendición de cuentas
-Cultura.lean,33,constitucion-2008,11,sí,sí,1.0,379,379,sí,los bienes culturales patrimoniales del estado serán inalienables inembargables e imprescriptibles
-Cultura.lean,50,constitucion-2008,15,sí,sí,1.0,379,379,sí,el estado tendrá derecho de prelación en la adquisición de los bienes del patrimonio cultural
+Cultura.lean,34,constitucion-2008,11,sí,sí,1.0,379,379,sí,los bienes culturales patrimoniales del estado serán inalienables inembargables e imprescriptibles
+Cultura.lean,51,constitucion-2008,15,sí,sí,1.0,379,379,sí,el estado tendrá derecho de prelación en la adquisición de los bienes del patrimonio cultural
 DerechosPoliticos.lean,8,constitucion-2008,97,sí,sí,1.0,61 62,62,sí,art 62 las personas en goce de derechos políticos tienen derecho al voto universal igual directo secreto y escrutado púb
 DerechosPoliticos.lean,78,constitucion-2008,12,sí,sí,1.0,63,63,sí,siempre que hayan residido legalmente en el país al menos cinco años
 DerechosPoliticos.lean,88,constitucion-2008,36,sí,sí,1.0,64,64,sí,por las razones siguientes 1 interdicción judicial mientras ésta subsista salvo en caso de insolvencia o quiebra que no 
-DerechosPoliticos.lean,117,constitucion-2008,13,sí,sí,1.0,61 63,61,sí,las personas extranjeras gozarán de estos derechos en lo que les sea aplicable
-DerechosPoliticos.lean,151,constitucion-2008,14,sí,sí,1.0,65,65,sí,en las candidaturas a las elecciones pluripersonales se respetará su participación alternada y secuencial
+DerechosPoliticos.lean,119,constitucion-2008,13,sí,sí,1.0,61 63,61,sí,las personas extranjeras gozarán de estos derechos en lo que les sea aplicable
+DerechosPoliticos.lean,153,constitucion-2008,14,sí,sí,1.0,65,65,sí,en las candidaturas a las elecciones pluripersonales se respetará su participación alternada y secuencial
 Educacion.lean,22,constitucion-2008,10,sí,sí,1.0,356,356,sí,la educación superior pública será gratuita hasta el tercer nivel
 Educacion.lean,42,constitucion-2008,12,sí,sí,1.0,28,28,sí,la obligatoriedad en el nivel inicial básico y bachillerato o su equivalente
 Educacion.lean,48,constitucion-2008,21,sí,sí,1.0,28,28,sí,la educación pública será universal y laica en todos sus niveles y gratuita hasta el tercer nivel de educación superior 
 Educacion.lean,66,constitucion-2008,16,sí,sí,1.0,345,345,sí,en los establecimientos educativos se proporcionarán sin costo servicios de carácter social y de apoyo psicológico
 Educacion.lean,70,constitucion-2008,40,sí,sí,1.0,348,348,sí,podrá apoyar financieramente a la educación fiscomisional artesanal y comunitaria siempre que cumplan con los principios
-Educacion.lean,80,constitucion-2008,12,sí,sí,1.0,348 352,348,sí,las instituciones educativas que reciban financiamiento público no tendrán fines de lucro
-Educacion.lean,81,constitucion-2008,9,sí,sí,1.0,348 352,352,sí,sean públicas o particulares no tendrán fines de lucro
-Educacion.lean,93,constitucion-2008,29,sí,sí,1.0,348,348,sí,la falta de transferencia de recursos en las condiciones señaladas será sancionada con la destitución de la autoridad y 
-Educacion.lean,100,constitucion-2008,11,sí,sí,1.0,353,353,sí,no podrá conformarse por representantes de las instituciones objeto de regulación
-Educacion.lean,119,constitucion-2008,19,sí,sí,1.0,354,354,sí,se crearán por ley previo informe favorable vinculante del organismo encargado de la planificación regulación y coordina
-Educacion.lean,121,constitucion-2008,34,sí,sí,1.0,354,354,sí,se crearán por resolución del organismo encargado de la planificación regulación y coordinación del sistema previo infor
-Educacion.lean,146,constitucion-2008,21,sí,sí,1.0,66 355,355,sí,son inviolables no podrán ser allanados sino en los casos y términos en que pueda serlo el domicilio de una persona
-Educacion.lean,156,constitucion-2008,30,sí,sí,1.0,355,355,sí,la función ejecutiva no podrá privar de sus rentas o asignaciones presupuestarias o retardar las transferencias a ningun
+Educacion.lean,81,constitucion-2008,12,sí,sí,1.0,348 352,348,sí,las instituciones educativas que reciban financiamiento público no tendrán fines de lucro
+Educacion.lean,82,constitucion-2008,9,sí,sí,1.0,348 352,352,sí,sean públicas o particulares no tendrán fines de lucro
+Educacion.lean,94,constitucion-2008,29,sí,sí,1.0,348,348,sí,la falta de transferencia de recursos en las condiciones señaladas será sancionada con la destitución de la autoridad y 
+Educacion.lean,101,constitucion-2008,11,sí,sí,1.0,353,353,sí,no podrá conformarse por representantes de las instituciones objeto de regulación
+Educacion.lean,120,constitucion-2008,19,sí,sí,1.0,354,354,sí,se crearán por ley previo informe favorable vinculante del organismo encargado de la planificación regulación y coordina
+Educacion.lean,122,constitucion-2008,34,sí,sí,1.0,354,354,sí,se crearán por resolución del organismo encargado de la planificación regulación y coordinación del sistema previo infor
+Educacion.lean,148,constitucion-2008,21,sí,sí,1.0,66 355,355,sí,son inviolables no podrán ser allanados sino en los casos y términos en que pueda serlo el domicilio de una persona
+Educacion.lean,163,constitucion-2008,30,sí,sí,1.0,355,355,sí,la función ejecutiva no podrá privar de sus rentas o asignaciones presupuestarias o retardar las transferencias a ningun
 Elecciones.lean,27,constitucion-2008,18,sí,sí,1.0,143,143,sí,la presidenta o presidente y la vicepresidenta o vicepresidente serán elegidos por mayoría absoluta de votos válidos emi
 Elecciones.lean,33,constitucion-2008,45,sí,sí,1.0,143,143,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
 Elecciones.lean,69,constitucion-2008,18,sí,sí,1.0,114,114 146 148,sí,las autoridades de elección popular podrán reelegirse por una sola vez consecutiva o no para el mismo cargo
@@ -128,15 +128,15 @@ Elecciones.lean,308,constitucion-2008,13,sí,sí,1.0,113,113 152,sí,miembros de
 Elecciones.lean,333,constitucion-2008,17,sí,sí,1.0,117,117,sí,se prohíbe realizar reformas legales en materia electoral durante el año anterior a la celebración de elecciones
 Elecciones.lean,356,constitucion-2008,56,sí,sí,1.0,107,107,sí,los gastos que demande la realización de los procesos electorales que se convoquen por disposición de los gobiernos autó
 Elecciones.lean,373,constitucion-2008,15,sí,sí,1.0,221,221,sí,sus fallos y resoluciones constituirán jurisprudencia electoral y serán de última instancia e inmediato cumplimiento
-Elecciones.lean,382,constitucion-2008,8,sí,sí,1.0,219,219,sí,designar los integrantes de los organismos electorales desconcentrados
-Elecciones.lean,383,constitucion-2008,7,sí,sí,1.0,219,219,sí,controlar la propaganda y el gasto electoral
-Elecciones.lean,383,constitucion-2008,8,sí,sí,1.0,219,219,sí,mantener el registro permanente de las organizaciones políticas
-Elecciones.lean,384,constitucion-2008,8,sí,sí,1.0,219,219,sí,controlar el financiamiento estatal de las campañas electorales
-Elecciones.lean,410,constitucion-2008,13,sí,sí,1.0,108,108,sí,seleccionarán a sus directivas y candidaturas mediante procesos electorales internos o elecciones primarias
-Elecciones.lean,418,constitucion-2008,9,sí,sí,1.0,65 108,108,sí,conformación paritaria entre mujeres y hombres en sus directivas
-Elecciones.lean,430,constitucion-2008,15,sí,sí,1.0,115,115,sí,los sujetos políticos no podrán contratar publicidad en los medios de comunicación y vallas publicitarias
-Elecciones.lean,436,constitucion-2008,26,sí,sí,1.0,115,115,sí,se prohíbe el uso de los recursos y la infraestructura estatales así como la publicidad gubernamental en todos los nivel
-Elecciones.lean,440,constitucion-2008,8,sí,sí,1.0,115,115,sí,de forma equitativa e igualitaria la promoción electoral
+Elecciones.lean,383,constitucion-2008,8,sí,sí,1.0,219,219,sí,designar los integrantes de los organismos electorales desconcentrados
+Elecciones.lean,384,constitucion-2008,7,sí,sí,1.0,219,219,sí,controlar la propaganda y el gasto electoral
+Elecciones.lean,384,constitucion-2008,8,sí,sí,1.0,219,219,sí,mantener el registro permanente de las organizaciones políticas
+Elecciones.lean,385,constitucion-2008,8,sí,sí,1.0,219,219,sí,controlar el financiamiento estatal de las campañas electorales
+Elecciones.lean,411,constitucion-2008,13,sí,sí,1.0,108,108,sí,seleccionarán a sus directivas y candidaturas mediante procesos electorales internos o elecciones primarias
+Elecciones.lean,419,constitucion-2008,9,sí,sí,1.0,65 108,108,sí,conformación paritaria entre mujeres y hombres en sus directivas
+Elecciones.lean,431,constitucion-2008,15,sí,sí,1.0,115,115,sí,los sujetos políticos no podrán contratar publicidad en los medios de comunicación y vallas publicitarias
+Elecciones.lean,437,constitucion-2008,26,sí,sí,1.0,115,115,sí,se prohíbe el uso de los recursos y la infraestructura estatales así como la publicidad gubernamental en todos los nivel
+Elecciones.lean,441,constitucion-2008,8,sí,sí,1.0,115,115,sí,de forma equitativa e igualitaria la promoción electoral
 EmpresasPublicas.lean,14,constitucion-2008,20,sí,sí,1.0,316,313 316,sí,podrá delegar la participación en los sectores estratégicos y servicios públicos a empresas mixtas en las cuales tenga m
 EmpresasPublicas.lean,23,constitucion-2008,15,sí,sí,1.0,316,313 316,sí,de forma excepcional delegar a la iniciativa privada y a la economía popular y solidaria
 EmpresasPublicas.lean,24,constitucion-2008,7,sí,sí,1.0,316,313 316,sí,en los casos que establezca la ley
@@ -173,33 +173,33 @@ FinanzasPublicas.lean,207,constitucion-2008,40,sí,sí,1.0,301,301,sí,sólo por
 FinanzasPublicas.lean,228,constitucion-2008,13,sí,sí,1.0,296,296,sí,presentará cada semestre a la asamblea nacional el informe sobre la ejecución presupuestaria
 FinanzasPublicas.lean,244,constitucion-2008,16,sí,sí,1.0,287,287,sí,toda norma que cree una obligación financiada con recursos públicos establecerá la fuente de financiamiento correspondie
 FinanzasPublicas.lean,251,constitucion-2008,16,sí,sí,1.0,287,287,sí,solamente las instituciones de derecho público podrán financiarse con tasas y contribuciones especiales establecidas por
-FinanzasPublicas.lean,257,constitucion-2008,17,sí,sí,1.0,288,288,sí,se priorizarán los productos y servicios nacionales en particular los provenientes de la economía popular y solidaria
-FinanzasPublicas.lean,263,constitucion-2008,16,sí,sí,1.0,291,291,sí,realizarán análisis financieros sociales y ambientales previos del impacto de los proyectos que impliquen endeudamiento 
-FinanzasPublicas.lean,269,constitucion-2008,28,sí,sí,1.0,292,292,sí,todos los ingresos y egresos del sector público con excepción de los pertenecientes a la seguridad social la banca públi
-FinanzasPublicas.lean,277,constitucion-2008,10,sí,sí,1.0,293,293,sí,se ajustarán a los planes regionales provinciales cantonales y parroquiales
-FinanzasPublicas.lean,284,constitucion-2008,17,sí,sí,1.0,299,299,sí,se prohíbe a las entidades del sector público invertir sus recursos en el exterior sin autorización legal
-FinanzasPublicas.lean,290,constitucion-2008,7,sí,sí,1.0,300,300,sí,se priorizarán los impuestos directos y progresivos
-FinanzasPublicas.lean,295,constitucion-2008,17,sí,sí,1.0,303,303,sí,la formulación de las políticas monetaria crediticia cambiaria y financiera es facultad exclusiva de la función ejecutiv
-FinanzasPublicas.lean,314,constitucion-2008,17,sí,sí,1.0,305,305,sí,la creación de aranceles y la fijación de sus niveles son competencia exclusiva de la función ejecutiva
-FinanzasPublicas.lean,320,constitucion-2008,17,sí,sí,1.0,307,307,sí,llevarán implícita la renuncia de éstas a toda reclamación diplomática salvo contrataciones que correspondan al servicio
-FinanzasPublicas.lean,329,constitucion-2008,10,sí,sí,1.0,308,308,sí,se prohíben las prácticas colusorias el anatocismo y la usura
-FinanzasPublicas.lean,334,constitucion-2008,23,sí,sí,1.0,308,308,sí,la regulación y el control del sector financiero privado no trasladarán la responsabilidad de la solvencia bancaria ni s
-FinanzasPublicas.lean,340,constitucion-2008,16,sí,sí,1.0,309,309,sí,los directivos de las entidades de control serán responsables administrativa civil y penalmente por sus decisiones
-FinanzasPublicas.lean,346,constitucion-2008,7,sí,sí,1.0,311,311,sí,un tratamiento diferenciado y preferencial del estado
-FinanzasPublicas.lean,352,constitucion-2008,34,sí,sí,1.0,312,312,sí,se prohíbe la participación en el control del capital la inversión o el patrimonio de los medios de comunicación social 
-FinanzasPublicas.lean,367,constitucion-2008,14,sí,sí,1.0,280,280,sí,será de carácter obligatorio para el sector público e indicativo para los demás sectores
-FinanzasPublicas.lean,374,constitucion-2008,21,sí,sí,1.0,289,289,sí,se regirá por las directrices de la respectiva planificación y presupuesto y será autorizada por un comité de deuda y fi
-FinanzasPublicas.lean,382,constitucion-2008,15,sí,sí,1.0,294,294,sí,la función ejecutiva elaborará cada año la proforma presupuestaria anual y la programación presupuestaria cuatrianual
-FinanzasPublicas.lean,393,constitucion-2008,30,sí,sí,1.0,294,294,sí,controlará que la proforma anual y la programación cuatrianual se adecuen a la constitución a la ley y al plan nacional 
-FinanzasPublicas.lean,402,constitucion-2008,16,sí,sí,1.0,297,297,sí,todo programa financiado con recursos públicos tendrá objetivos metas y un plazo predeterminado para ser evaluado
-FinanzasPublicas.lean,415,constitucion-2008,6,sí,sí,1.0,339,339,sí,otorgando prioridad a la inversión nacional
-FinanzasPublicas.lean,416,constitucion-2008,5,sí,sí,1.0,339,339,sí,será complementaria a la nacional
+FinanzasPublicas.lean,262,constitucion-2008,17,sí,sí,1.0,288,288,sí,se priorizarán los productos y servicios nacionales en particular los provenientes de la economía popular y solidaria
+FinanzasPublicas.lean,268,constitucion-2008,16,sí,sí,1.0,291,291,sí,realizarán análisis financieros sociales y ambientales previos del impacto de los proyectos que impliquen endeudamiento 
+FinanzasPublicas.lean,281,constitucion-2008,28,sí,sí,1.0,292,292,sí,todos los ingresos y egresos del sector público con excepción de los pertenecientes a la seguridad social la banca públi
+FinanzasPublicas.lean,289,constitucion-2008,19,sí,sí,1.0,293,293,sí,se ajustarán a los planes regionales provinciales cantonales y parroquiales respectivamente en el marco del plan naciona
+FinanzasPublicas.lean,303,constitucion-2008,17,sí,sí,1.0,299,299,sí,se prohíbe a las entidades del sector público invertir sus recursos en el exterior sin autorización legal
+FinanzasPublicas.lean,314,constitucion-2008,7,sí,sí,1.0,300,300,sí,se priorizarán los impuestos directos y progresivos
+FinanzasPublicas.lean,324,constitucion-2008,17,sí,sí,1.0,303,303,sí,la formulación de las políticas monetaria crediticia cambiaria y financiera es facultad exclusiva de la función ejecutiv
+FinanzasPublicas.lean,343,constitucion-2008,17,sí,sí,1.0,305,305,sí,la creación de aranceles y la fijación de sus niveles son competencia exclusiva de la función ejecutiva
+FinanzasPublicas.lean,353,constitucion-2008,17,sí,sí,1.0,307,307,sí,llevarán implícita la renuncia de éstas a toda reclamación diplomática salvo contrataciones que correspondan al servicio
+FinanzasPublicas.lean,362,constitucion-2008,10,sí,sí,1.0,308,308,sí,se prohíben las prácticas colusorias el anatocismo y la usura
+FinanzasPublicas.lean,367,constitucion-2008,23,sí,sí,1.0,308,308,sí,la regulación y el control del sector financiero privado no trasladarán la responsabilidad de la solvencia bancaria ni s
+FinanzasPublicas.lean,373,constitucion-2008,16,sí,sí,1.0,309,309,sí,los directivos de las entidades de control serán responsables administrativa civil y penalmente por sus decisiones
+FinanzasPublicas.lean,387,constitucion-2008,7,sí,sí,1.0,311,311,sí,un tratamiento diferenciado y preferencial del estado
+FinanzasPublicas.lean,396,constitucion-2008,34,sí,sí,1.0,312,312,sí,se prohíbe la participación en el control del capital la inversión o el patrimonio de los medios de comunicación social 
+FinanzasPublicas.lean,411,constitucion-2008,14,sí,sí,1.0,280,280,sí,será de carácter obligatorio para el sector público e indicativo para los demás sectores
+FinanzasPublicas.lean,418,constitucion-2008,21,sí,sí,1.0,289,289,sí,se regirá por las directrices de la respectiva planificación y presupuesto y será autorizada por un comité de deuda y fi
+FinanzasPublicas.lean,426,constitucion-2008,15,sí,sí,1.0,294,294,sí,la función ejecutiva elaborará cada año la proforma presupuestaria anual y la programación presupuestaria cuatrianual
+FinanzasPublicas.lean,437,constitucion-2008,30,sí,sí,1.0,294,294,sí,controlará que la proforma anual y la programación cuatrianual se adecuen a la constitución a la ley y al plan nacional 
+FinanzasPublicas.lean,446,constitucion-2008,16,sí,sí,1.0,297,297,sí,todo programa financiado con recursos públicos tendrá objetivos metas y un plazo predeterminado para ser evaluado
+FinanzasPublicas.lean,459,constitucion-2008,6,sí,sí,1.0,339,339,sí,otorgando prioridad a la inversión nacional
+FinanzasPublicas.lean,460,constitucion-2008,5,sí,sí,1.0,339,339,sí,será complementaria a la nacional
 FuerzasArmadas.lean,22,constitucion-2008,41,sí,sí,1.0,160,160,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función judicial en el
 FuerzasArmadas.lean,25,constitucion-2008,7,sí,sí,1.0,160,160,sí,los órganos competentes establecidos en la ley
 FuerzasArmadas.lean,48,constitucion-2008,14,sí,sí,1.0,162,162,sí,las fuerzas armadas sólo podrán participar en actividades económicas relacionadas con la defensa nacional
-FuerzasArmadas.lean,52,constitucion-2008,14,sí,sí,1.0,162,162,sí,podrán aportar su contingente para apoyar el desarrollo nacional de acuerdo con la ley
-FuerzasArmadas.lean,56,constitucion-2008,17,sí,sí,1.0,188,188,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por la justicia ordinaria
-FuerzasArmadas.lean,58,constitucion-2008,8,sí,sí,1.0,188,188,sí,serán sometidas a sus propias normas de procedimiento
+FuerzasArmadas.lean,53,constitucion-2008,14,sí,sí,1.0,162,162,sí,podrán aportar su contingente para apoyar el desarrollo nacional de acuerdo con la ley
+FuerzasArmadas.lean,57,constitucion-2008,17,sí,sí,1.0,188,188,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por la justicia ordinaria
+FuerzasArmadas.lean,59,constitucion-2008,8,sí,sí,1.0,188,188,sí,serán sometidas a sus propias normas de procedimiento
 FuncionEjecutiva.lean,29,constitucion-2008,50,sí,sí,1.0,142,142,sí,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
 FuncionEjecutiva.lean,38,constitucion-2008,21,sí,sí,1.0,144,144,sí,la presidenta o presidente de la república permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola ve
 FuncionEjecutiva.lean,63,constitucion-2008,33,sí,sí,1.0,146,146 148,sí,se considerará ausencia temporal la enfermedad u otra circunstancia de fuerza mayor que le impida ejercer su función dur
@@ -235,34 +235,34 @@ FuncionJudicial.lean,192,constitucion-2008,12,sí,sí,1.0,180 183,180 192 196,s�
 FuncionJudicial.lean,193,constitucion-2008,6,sí,sí,1.0,180 183,180 183 192 196 200 220 433,sí,título de tercer nivel en derecho
 FuncionJudicial.lean,194,constitucion-2008,5,sí,sí,1.0,180 183,180,sí,con probidad e idoneidad notorias
 FuncionJudicial.lean,194,constitucion-2008,6,sí,sí,1.0,180 183,180 183 192 196 220 433,sí,un lapso mínimo de diez años
-FuncionJudicial.lean,203,constitucion-2008,12,sí,no,1.0,181,181,sí,las decisiones del consejo de la judicatura se tomarán por mayoría simple
-FuncionJudicial.lean,211,constitucion-2008,6,sí,sí,1.0,184 185,184,sí,en los fallos de triple reiteración
-FuncionJudicial.lean,212,constitucion-2008,11,sí,sí,1.0,184 185,185,sí,reiteren por tres ocasiones la misma opinión sobre un mismo punto
-FuncionJudicial.lean,220,constitucion-2008,17,sí,sí,1.0,185,185,sí,si en dicho plazo no se pronuncia o sí ratifica el criterio esta opinión constituirá jurisprudencia obligatoria
-FuncionJudicial.lean,231,constitucion-2008,11,sí,sí,1.0,185,185,sí,su fallo deberá ser aprobado de forma unánime por la sala
-FuncionJudicial.lean,243,constitucion-2008,25,sí,sí,1.0,186,186,sí,en cada cantón existirá al menos una jueza o juez especializado en familia niñez y adolescencia y una jueza o juez espec
-FuncionJudicial.lean,245,constitucion-2008,18,sí,sí,1.0,186,186,sí,en las localidades donde exista un centro de rehabilitación social existirá al menos un juzgado de garantías penitenciar
-FuncionJudicial.lean,258,constitucion-2008,18,sí,sí,1.0,187,187,sí,tienen derecho a permanecer en el desempeño de sus cargos mientras no exista una causa legal para separarlos
-FuncionJudicial.lean,260,constitucion-2008,9,sí,sí,1.0,187,187,sí,aquellos que no alcancen los mínimos requeridos serán removidos
-FuncionJudicial.lean,270,constitucion-2008,16,sí,sí,1.0,189,189,sí,en ningún caso podrá disponer la privación de la libertad ni prevalecerá sobre la justicia indígena
-FuncionJudicial.lean,274,constitucion-2008,14,sí,sí,1.0,189,189,sí,para ser jueza o juez de paz no se requerirá ser profesional en derecho
-FuncionJudicial.lean,286,constitucion-2008,21,sí,sí,1.0,174,174,sí,no podrán ejercer la abogacía ni desempeñar otro empleo público o privado excepto la docencia universitaria fuera de hor
-FuncionJudicial.lean,293,constitucion-2008,25,sí,sí,1.0,174,174,sí,las juezas y jueces no podrán ejercer funciones de dirección en los partidos y movimientos políticos ni participar como 
-FuncionJudicial.lean,306,constitucion-2008,11,sí,sí,1.0,192,192 196,sí,desempeñará sus funciones durante seis años y no podrá ser reelegido
-FuncionJudicial.lean,313,constitucion-2008,22,sí,no,1.0,203,203,sí,únicamente las personas sancionadas con penas de privación de libertad mediante sentencia condenatoria ejecutoriada perm
-FuncionJudicial.lean,342,constitucion-2008,19,sí,sí,1.0,202,202,sí,la presidenta o presidente de la república designará a la ministra o ministro de estado que presidirá el organismo
-FuncionJudicial.lean,350,constitucion-2008,30,sí,sí,1.0,216,216,sí,será necesario cumplir con los mismos requisitos exigidos para las juezas y jueces de la corte nacional de justicia y ac
-FuncionJudicial.lean,369,constitucion-2008,28,sí,sí,1.0,171,171,sí,normas y procedimientos propios para la solución de sus conflictos internos y que no sean contrarios a la constitución y
-FuncionJudicial.lean,376,constitucion-2008,26,sí,sí,1.0,171,171,sí,el estado garantizará que las decisiones de la jurisdicción indígena sean respetadas por las instituciones y autoridades
-FuncionJudicial.lean,386,constitucion-2008,26,sí,sí,1.0,172,172,sí,las juezas y jueces serán responsables por el perjuicio que se cause a las partes por retardo negligencia denegación de 
-FuncionJudicial.lean,396,constitucion-2008,40,sí,sí,1.0,176,176,sí,con excepción de las juezas y jueces de la corte nacional de justicia las servidoras y servidores judiciales deberán apr
-FuncionJudicial.lean,403,constitucion-2008,12,sí,sí,1.0,176,176,sí,deberán contemplar un concurso de oposición y méritos impugnación y control social
-FuncionJudicial.lean,416,constitucion-2008,11,sí,sí,1.0,190,190,sí,en materias en las que por su naturaleza se pueda transigir
-FuncionJudicial.lean,417,constitucion-2008,18,sí,sí,1.0,190,190 422,sí,en la contratación pública procederá el arbitraje en derecho previo pronunciamiento favorable de la procuraduría general
-FuncionJudicial.lean,435,constitucion-2008,19,sí,sí,1.0,193,193,sí,para que otras organizaciones puedan brindar dicho servicio deberán acreditarse y ser evaluadas por parte de la defensor
-FuncionJudicial.lean,443,constitucion-2008,12,sí,sí,1.0,195,195,sí,de hallar mérito acusará a los presuntos infractores ante el juez competente
-FuncionJudicial.lean,452,constitucion-2008,28,sí,sí,1.0,215,215,sí,la protección y tutela de los derechos de los habitantes del ecuador y la defensa de los derechos de las ecuatorianas y 
-FuncionJudicial.lean,474,constitucion-2008,41,sí,sí,1.0,215,215,sí,el patrocinio de oficio o a petición de parte de las acciones de protección hábeas corpus acceso a la información públic
+FuncionJudicial.lean,206,constitucion-2008,12,sí,no,1.0,181,181,sí,las decisiones del consejo de la judicatura se tomarán por mayoría simple
+FuncionJudicial.lean,214,constitucion-2008,6,sí,sí,1.0,184 185,184,sí,en los fallos de triple reiteración
+FuncionJudicial.lean,215,constitucion-2008,11,sí,sí,1.0,184 185,185,sí,reiteren por tres ocasiones la misma opinión sobre un mismo punto
+FuncionJudicial.lean,223,constitucion-2008,17,sí,sí,1.0,185,185,sí,si en dicho plazo no se pronuncia o sí ratifica el criterio esta opinión constituirá jurisprudencia obligatoria
+FuncionJudicial.lean,234,constitucion-2008,11,sí,sí,1.0,185,185,sí,su fallo deberá ser aprobado de forma unánime por la sala
+FuncionJudicial.lean,246,constitucion-2008,25,sí,sí,1.0,186,186,sí,en cada cantón existirá al menos una jueza o juez especializado en familia niñez y adolescencia y una jueza o juez espec
+FuncionJudicial.lean,248,constitucion-2008,18,sí,sí,1.0,186,186,sí,en las localidades donde exista un centro de rehabilitación social existirá al menos un juzgado de garantías penitenciar
+FuncionJudicial.lean,261,constitucion-2008,18,sí,sí,1.0,187,187,sí,tienen derecho a permanecer en el desempeño de sus cargos mientras no exista una causa legal para separarlos
+FuncionJudicial.lean,263,constitucion-2008,9,sí,sí,1.0,187,187,sí,aquellos que no alcancen los mínimos requeridos serán removidos
+FuncionJudicial.lean,273,constitucion-2008,16,sí,sí,1.0,189,189,sí,en ningún caso podrá disponer la privación de la libertad ni prevalecerá sobre la justicia indígena
+FuncionJudicial.lean,277,constitucion-2008,14,sí,sí,1.0,189,189,sí,para ser jueza o juez de paz no se requerirá ser profesional en derecho
+FuncionJudicial.lean,289,constitucion-2008,21,sí,sí,1.0,174,174,sí,no podrán ejercer la abogacía ni desempeñar otro empleo público o privado excepto la docencia universitaria fuera de hor
+FuncionJudicial.lean,298,constitucion-2008,25,sí,sí,1.0,174,174,sí,las juezas y jueces no podrán ejercer funciones de dirección en los partidos y movimientos políticos ni participar como 
+FuncionJudicial.lean,311,constitucion-2008,11,sí,sí,1.0,192,192 196,sí,desempeñará sus funciones durante seis años y no podrá ser reelegido
+FuncionJudicial.lean,321,constitucion-2008,22,sí,no,1.0,203,203,sí,únicamente las personas sancionadas con penas de privación de libertad mediante sentencia condenatoria ejecutoriada perm
+FuncionJudicial.lean,350,constitucion-2008,19,sí,sí,1.0,202,202,sí,la presidenta o presidente de la república designará a la ministra o ministro de estado que presidirá el organismo
+FuncionJudicial.lean,363,constitucion-2008,30,sí,sí,1.0,216,216,sí,será necesario cumplir con los mismos requisitos exigidos para las juezas y jueces de la corte nacional de justicia y ac
+FuncionJudicial.lean,382,constitucion-2008,28,sí,sí,1.0,171,171,sí,normas y procedimientos propios para la solución de sus conflictos internos y que no sean contrarios a la constitución y
+FuncionJudicial.lean,389,constitucion-2008,26,sí,sí,1.0,171,171,sí,el estado garantizará que las decisiones de la jurisdicción indígena sean respetadas por las instituciones y autoridades
+FuncionJudicial.lean,399,constitucion-2008,26,sí,sí,1.0,172,172,sí,las juezas y jueces serán responsables por el perjuicio que se cause a las partes por retardo negligencia denegación de 
+FuncionJudicial.lean,411,constitucion-2008,40,sí,sí,1.0,176,176,sí,con excepción de las juezas y jueces de la corte nacional de justicia las servidoras y servidores judiciales deberán apr
+FuncionJudicial.lean,418,constitucion-2008,12,sí,sí,1.0,176,176,sí,deberán contemplar un concurso de oposición y méritos impugnación y control social
+FuncionJudicial.lean,431,constitucion-2008,11,sí,sí,1.0,190,190,sí,en materias en las que por su naturaleza se pueda transigir
+FuncionJudicial.lean,432,constitucion-2008,18,sí,sí,1.0,190,190 422,sí,en la contratación pública procederá el arbitraje en derecho previo pronunciamiento favorable de la procuraduría general
+FuncionJudicial.lean,450,constitucion-2008,19,sí,sí,1.0,193,193,sí,para que otras organizaciones puedan brindar dicho servicio deberán acreditarse y ser evaluadas por parte de la defensor
+FuncionJudicial.lean,458,constitucion-2008,12,sí,sí,1.0,195,195,sí,de hallar mérito acusará a los presuntos infractores ante el juez competente
+FuncionJudicial.lean,467,constitucion-2008,28,sí,sí,1.0,215,215,sí,la protección y tutela de los derechos de los habitantes del ecuador y la defensa de los derechos de las ecuatorianas y 
+FuncionJudicial.lean,489,constitucion-2008,41,sí,sí,1.0,215,215,sí,el patrocinio de oficio o a petición de parte de las acciones de protección hábeas corpus acceso a la información públic
 Garantias.lean,21,constitucion-2008,21,sí,sí,1.0,89,89,sí,inmediatamente de interpuesta la acción la jueza o juez convocará a una audiencia que deberá realizarse en las veinticua
 Garantias.lean,25,constitucion-2008,17,sí,sí,1.0,89,89,sí,la jueza o juez resolverá dentro de las veinticuatro horas siguientes a la finalización de la audiencia
 Garantias.lean,38,constitucion-2008,11,sí,sí,1.0,89,89,sí,en caso de privación ilegítima o arbitraria se dispondrá la libertad
@@ -275,29 +275,29 @@ Garantias.lean,91,constitucion-2008,14,sí,sí,1.0,76,76,sí,nadie podrá ser ju
 Garantias.lean,97,constitucion-2008,15,sí,sí,1.0,76,76,sí,los actos administrativos resoluciones o fallos que no se encuentren debidamente motivados se considerarán nulos
 Garantias.lean,105,constitucion-2008,25,sí,sí,1.0,42,42,sí,las niñas niños adolescentes mujeres embarazadas madres con hijas o hijos menores personas adultas mayores y personas co
 Garantias.lean,123,constitucion-2008,8,sí,sí,1.0,51,51,sí,no ser sometidas a aislamiento como sanción disciplinaria
-Garantias.lean,135,constitucion-2008,23,sí,sí,1.0,91,91,sí,el carácter reservado de la información deberá ser declarado con anterioridad a la petición por autoridad competente y d
-Garantias.lean,146,constitucion-2008,13,sí,sí,1.0,66,66,sí,el derecho a la inviolabilidad de la vida no habrá pena de muerte
-Garantias.lean,159,constitucion-2008,23,sí,sí,1.0,66,66,sí,que ninguna persona pueda ser privada de su libertad por deudas costas multas tributos ni otras obligaciones excepto el 
-Garantias.lean,172,constitucion-2008,13,sí,sí,1.0,66,66,sí,la prohibición de salir del país sólo podrá ser ordenada por juez competente
-Garantias.lean,179,constitucion-2008,25,sí,sí,1.0,66,66,sí,las personas extranjeras no podrán ser devueltas o expulsadas a un país donde su vida libertad seguridad o integridad o 
-Garantias.lean,181,constitucion-2008,8,sí,sí,1.0,66,66,sí,se prohíbe la expulsión de colectivos de extranjeros
-Garantias.lean,188,constitucion-2008,11,sí,sí,1.0,66,66,sí,requerirán la autorización del titular o el mandato de la ley
-Garantias.lean,195,constitucion-2008,18,sí,sí,1.0,66,66,sí,no podrá ser retenida abierta ni examinada excepto en los casos previstos en la ley previa intervención judicial
-Garantias.lean,203,constitucion-2008,25,sí,sí,1.0,66,66,sí,no se podrá ingresar en el domicilio de una persona ni realizar inspecciones o registros sin su autorización o sin orden
-Garantias.lean,216,constitucion-2008,9,sí,sí,1.0,66,66,sí,no se podrá dirigir peticiones a nombre del pueblo
-Garantias.lean,231,constitucion-2008,69,sí,no,1.0,79,79,sí,la extradición se concederá por los jueces establecidos en la ley a solicitud de autoridad competente por delitos tipifi
-Garantias.lean,271,constitucion-2008,26,sí,sí,1.0,80,80,sí,las acciones y penas por delitos de genocidio lesa humanidad crímenes de guerra desaparición forzada de personas o críme
-Garantias.lean,277,constitucion-2008,8,sí,sí,1.0,80,80,sí,ninguno de estos casos será susceptible de amnistía
-Garantias.lean,286,constitucion-2008,30,sí,sí,1.0,80,80,sí,el hecho de que una de estas infracciones haya sido cometida por un subordinado no eximirá de responsabilidad penal al s
-Garantias.lean,296,constitucion-2008,27,sí,sí,1.0,84,84,sí,en ningún caso la reforma de la constitución las leyes otras normas jurídicas ni los actos del poder público atentarán c
-Garantias.lean,312,constitucion-2008,66,sí,sí,1.0,88 94,88,sí,actos u omisiones de cualquier autoridad pública no judicial contra políticas públicas cuando supongan la privación del 
-Garantias.lean,338,constitucion-2008,37,sí,sí,1.0,90,90,sí,cuando se desconozca el lugar de la privación de libertad y existan indicios sobre la intervención de algún funcionario 
-Garantias.lean,340,constitucion-2008,11,sí,sí,1.0,90,90,sí,al máximo representante de la policía nacional y al ministro competente
-Garantias.lean,351,constitucion-2008,21,sí,sí,1.0,93,93,sí,cuando la norma o decisión cuyo cumplimiento se persigue contenga una obligación de hacer o no hacer clara expresa y exi
-Garantias.lean,357,constitucion-2008,21,sí,sí,1.0,94,94,sí,procederá contra sentencias o autos definitivos en los que se haya violado por acción u omisión derechos reconocidos en 
-Garantias.lean,359,constitucion-2008,40,sí,sí,1.0,94,94,sí,el recurso procederá cuando se hayan agotado los recursos ordinarios y extraordinarios dentro del término legal a menos 
-Garantias.lean,380,constitucion-2008,26,sí,sí,1.0,11,11,sí,para el ejercicio de los derechos y las garantías constitucionales no se exigirán condiciones o requisitos que no estén 
-Garantias.lean,389,constitucion-2008,20,sí,sí,1.0,11,11,sí,será inconstitucional cualquier acción u omisión de carácter regresivo que disminuya menoscabe o anule injustificadament
+Garantias.lean,136,constitucion-2008,23,sí,sí,1.0,91,91,sí,el carácter reservado de la información deberá ser declarado con anterioridad a la petición por autoridad competente y d
+Garantias.lean,147,constitucion-2008,13,sí,sí,1.0,66,66,sí,el derecho a la inviolabilidad de la vida no habrá pena de muerte
+Garantias.lean,160,constitucion-2008,23,sí,sí,1.0,66,66,sí,que ninguna persona pueda ser privada de su libertad por deudas costas multas tributos ni otras obligaciones excepto el 
+Garantias.lean,173,constitucion-2008,13,sí,sí,1.0,66,66,sí,la prohibición de salir del país sólo podrá ser ordenada por juez competente
+Garantias.lean,180,constitucion-2008,25,sí,sí,1.0,66,66,sí,las personas extranjeras no podrán ser devueltas o expulsadas a un país donde su vida libertad seguridad o integridad o 
+Garantias.lean,182,constitucion-2008,8,sí,sí,1.0,66,66,sí,se prohíbe la expulsión de colectivos de extranjeros
+Garantias.lean,189,constitucion-2008,11,sí,sí,1.0,66,66,sí,requerirán la autorización del titular o el mandato de la ley
+Garantias.lean,196,constitucion-2008,18,sí,sí,1.0,66,66,sí,no podrá ser retenida abierta ni examinada excepto en los casos previstos en la ley previa intervención judicial
+Garantias.lean,204,constitucion-2008,25,sí,sí,1.0,66,66,sí,no se podrá ingresar en el domicilio de una persona ni realizar inspecciones o registros sin su autorización o sin orden
+Garantias.lean,217,constitucion-2008,9,sí,sí,1.0,66,66,sí,no se podrá dirigir peticiones a nombre del pueblo
+Garantias.lean,232,constitucion-2008,69,sí,no,1.0,79,79,sí,la extradición se concederá por los jueces establecidos en la ley a solicitud de autoridad competente por delitos tipifi
+Garantias.lean,272,constitucion-2008,26,sí,sí,1.0,80,80,sí,las acciones y penas por delitos de genocidio lesa humanidad crímenes de guerra desaparición forzada de personas o críme
+Garantias.lean,278,constitucion-2008,8,sí,sí,1.0,80,80,sí,ninguno de estos casos será susceptible de amnistía
+Garantias.lean,287,constitucion-2008,30,sí,sí,1.0,80,80,sí,el hecho de que una de estas infracciones haya sido cometida por un subordinado no eximirá de responsabilidad penal al s
+Garantias.lean,297,constitucion-2008,27,sí,sí,1.0,84,84,sí,en ningún caso la reforma de la constitución las leyes otras normas jurídicas ni los actos del poder público atentarán c
+Garantias.lean,313,constitucion-2008,66,sí,sí,1.0,88 94,88,sí,actos u omisiones de cualquier autoridad pública no judicial contra políticas públicas cuando supongan la privación del 
+Garantias.lean,339,constitucion-2008,37,sí,sí,1.0,90,90,sí,cuando se desconozca el lugar de la privación de libertad y existan indicios sobre la intervención de algún funcionario 
+Garantias.lean,341,constitucion-2008,11,sí,sí,1.0,90,90,sí,al máximo representante de la policía nacional y al ministro competente
+Garantias.lean,352,constitucion-2008,21,sí,sí,1.0,93,93,sí,cuando la norma o decisión cuyo cumplimiento se persigue contenga una obligación de hacer o no hacer clara expresa y exi
+Garantias.lean,358,constitucion-2008,21,sí,sí,1.0,94,94,sí,procederá contra sentencias o autos definitivos en los que se haya violado por acción u omisión derechos reconocidos en 
+Garantias.lean,360,constitucion-2008,40,sí,sí,1.0,94,94,sí,el recurso procederá cuando se hayan agotado los recursos ordinarios y extraordinarios dentro del término legal a menos 
+Garantias.lean,381,constitucion-2008,26,sí,sí,1.0,11,11,sí,para el ejercicio de los derechos y las garantías constitucionales no se exigirán condiciones o requisitos que no estén 
+Garantias.lean,390,constitucion-2008,20,sí,sí,1.0,11,11,sí,será inconstitucional cualquier acción u omisión de carácter regresivo que disminuya menoscabe o anule injustificadament
 Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,417 419 420 422 424 425 426 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
 Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico
@@ -312,11 +312,11 @@ Jerarquia.lean,210,constitucion-2008,25,sí,sí,1.0,418,418,sí,un tratado sólo
 Jerarquia.lean,219,constitucion-2008,19,sí,sí,1.0,417 426,417,sí,se aplicarán los principios pro ser humano de no restricción de derechos de aplicabilidad directa y de cláusula abierta
 Jerarquia.lean,221,constitucion-2008,25,sí,sí,1.0,417 426,426,sí,directamente las normas constitucionales y las previstas en los instrumentos internacionales de derechos humanos siempre
 Jerarquia.lean,241,constitucion-2008,24,sí,sí,1.0,426,426,sí,no podrá alegarse falta de ley o desconocimiento de las normas para justificar la vulneración de los derechos y garantía
-Jerarquia.lean,253,constitucion-2008,36,sí,sí,1.0,420,420,sí,la denuncia de un tratado aprobado corresponderá a la presidenta o presidente de la república en caso de denuncia de un 
-Jerarquia.lean,262,constitucion-2008,21,sí,sí,1.0,420,420,sí,la ratificación de tratados se podrá solicitar por referéndum por iniciativa ciudadana o por la presidenta o presidente 
-Jerarquia.lean,275,constitucion-2008,38,sí,sí,1.0,422,422,sí,no se podrá celebrar tratados o instrumentos internacionales en los que el estado ecuatoriano ceda jurisdicción soberana
-Jerarquia.lean,278,constitucion-2008,24,sí,sí,1.0,422,422,sí,la solución de controversias entre estados y ciudadanos en latinoamérica por instancias arbitrales regionales o por órga
-Jerarquia.lean,294,constitucion-2008,18,sí,sí,1.0,422,422,sí,no podrán intervenir jueces de los estados que como tales o sus nacionales sean parte de la controversia
+Jerarquia.lean,254,constitucion-2008,36,sí,sí,1.0,420,420,sí,la denuncia de un tratado aprobado corresponderá a la presidenta o presidente de la república en caso de denuncia de un 
+Jerarquia.lean,263,constitucion-2008,21,sí,sí,1.0,420,420,sí,la ratificación de tratados se podrá solicitar por referéndum por iniciativa ciudadana o por la presidenta o presidente 
+Jerarquia.lean,276,constitucion-2008,38,sí,sí,1.0,422,422,sí,no se podrá celebrar tratados o instrumentos internacionales en los que el estado ecuatoriano ceda jurisdicción soberana
+Jerarquia.lean,279,constitucion-2008,24,sí,sí,1.0,422,422,sí,la solución de controversias entre estados y ciudadanos en latinoamérica por instancias arbitrales regionales o por órga
+Jerarquia.lean,295,constitucion-2008,18,sí,sí,1.0,422,422,sí,no podrán intervenir jueces de los estados que como tales o sus nacionales sean parte de la controversia
 Legislacion.lean,21,constitucion-2008,34,sí,sí,1.0,137,137,sí,sancionado el proyecto de ley o de no haber objeciones dentro del plazo de treinta días posteriores a su recepción por p
 Legislacion.lean,33,constitucion-2008,57,sí,sí,1.0,138,138,sí,si la presidenta o presidente de la república objeta totalmente el proyecto de ley la asamblea podrá volver a considerar
 Legislacion.lean,51,constitucion-2008,19,sí,sí,1.0,132 133 138,138,sí,allanarse a ella y enmendar el proyecto con el voto favorable de la mayoría de asistentes a la sesión
@@ -359,16 +359,16 @@ Organismos.lean,107,constitucion-2008,7,sí,sí,1.0,433,180 183 192 196 220 433,
 Organismos.lean,131,constitucion-2008,20,sí,sí,1.0,434,434,sí,estará integrada por dos personas nombradas por cada una de las funciones legislativa ejecutiva y de transparencia y con
 Organismos.lean,155,constitucion-2008,26,sí,sí,1.0,436,436,sí,efectuar de oficio y de modo inmediato el control de constitucionalidad de las declaratorias de los estados de excepción
 Organismos.lean,165,constitucion-2008,13,sí,sí,1.0,236,236,sí,deberán reunir los mismos requisitos exigidos para ser miembros de la corte constitucional
-Organismos.lean,172,constitucion-2008,29,sí,no,1.0,237,237,sí,con carácter vinculante sobre la inteligencia o aplicación de la ley en aquellos temas en que la constitución o la ley n
-Organismos.lean,181,constitucion-2008,25,sí,sí,1.0,436,436 444,sí,si transcurrido el plazo la omisión persiste la corte de manera provisional expedirá la norma o ejecutará el acto omitid
-Organismos.lean,199,constitucion-2008,7,sí,sí,1.0,235,235,sí,designado para un período de cuatro años
-Organismos.lean,204,constitucion-2008,17,sí,sí,1.0,428,428,sí,en un plazo no mayor a cuarenta y cinco días resolverá sobre la constitucionalidad de la norma
-Organismos.lean,208,constitucion-2008,17,sí,sí,1.0,428,428,sí,si transcurrido el plazo previsto la corte no se pronuncia el perjudicado podrá interponer la acción correspondiente
-Organismos.lean,219,constitucion-2008,16,sí,sí,1.0,431,431,sí,su destitución será decidida por las dos terceras partes de los integrantes de la corte constitucional
-Organismos.lean,226,constitucion-2008,14,sí,sí,1.0,435,435,sí,desempeñarán sus funciones durante tres años y no podrán ser reelegidos de forma inmediata
-Organismos.lean,233,constitucion-2008,10,sí,sí,1.0,437,437,sí,el debido proceso u otros derechos reconocidos en la constitución
-Organismos.lean,242,constitucion-2008,18,sí,sí,1.0,429,429,sí,las decisiones relacionadas con las atribuciones previstas en la constitución serán adoptadas por el pleno de la corte
-Organismos.lean,246,constitucion-2008,16,sí,sí,1.0,440,440,sí,las sentencias y los autos de la corte constitucional tendrán el carácter de definitivos e inapelables
+Organismos.lean,176,constitucion-2008,29,sí,no,1.0,237,237,sí,con carácter vinculante sobre la inteligencia o aplicación de la ley en aquellos temas en que la constitución o la ley n
+Organismos.lean,185,constitucion-2008,25,sí,sí,1.0,436,436 444,sí,si transcurrido el plazo la omisión persiste la corte de manera provisional expedirá la norma o ejecutará el acto omitid
+Organismos.lean,203,constitucion-2008,7,sí,sí,1.0,235,235,sí,designado para un período de cuatro años
+Organismos.lean,208,constitucion-2008,17,sí,sí,1.0,428,428,sí,en un plazo no mayor a cuarenta y cinco días resolverá sobre la constitucionalidad de la norma
+Organismos.lean,212,constitucion-2008,17,sí,sí,1.0,428,428,sí,si transcurrido el plazo previsto la corte no se pronuncia el perjudicado podrá interponer la acción correspondiente
+Organismos.lean,223,constitucion-2008,16,sí,sí,1.0,431,431,sí,su destitución será decidida por las dos terceras partes de los integrantes de la corte constitucional
+Organismos.lean,230,constitucion-2008,14,sí,sí,1.0,435,435,sí,desempeñarán sus funciones durante tres años y no podrán ser reelegidos de forma inmediata
+Organismos.lean,237,constitucion-2008,10,sí,sí,1.0,437,437,sí,el debido proceso u otros derechos reconocidos en la constitución
+Organismos.lean,246,constitucion-2008,18,sí,sí,1.0,429,429,sí,las decisiones relacionadas con las atribuciones previstas en la constitución serán adoptadas por el pleno de la corte
+Organismos.lean,250,constitucion-2008,16,sí,sí,1.0,440,440,sí,las sentencias y los autos de la corte constitucional tendrán el carácter de definitivos e inapelables
 Participacion.lean,40,constitucion-2008,24,sí,sí,1.0,103 104 441 442 444,103,sí,un número no inferior al cero punto veinte y cinco por ciento de las personas inscritas en el registro electoral de la j
 Participacion.lean,43,constitucion-2008,21,sí,sí,1.0,103 104 441 442 444,104,sí,cuando sea de carácter local el respaldo será de un número no inferior al diez por ciento del correspondiente registro e
 Participacion.lean,46,constitucion-2008,24,sí,sí,1.0,103 104 441 442 444,442,sí,a solicitud de la ciudadanía con el respaldo de al menos el uno por ciento de ciudadanas y ciudadanos inscritos en el re
@@ -422,7 +422,7 @@ SeguridadSocial.lean,204,constitucion-2008,23,sí,sí,1.0,372,372,sí,los fondos
 SeguridadSocial.lean,213,constitucion-2008,15,sí,sí,1.0,373,373,sí,para proteger a la población rural y a las personas dedicadas a la pesca artesanal
 SeguridadSocial.lean,219,constitucion-2008,17,sí,sí,1.0,369 373,373,sí,el seguro ofrecerá prestaciones de salud y protección contra las contingencias de invalidez discapacidad vejez y muerte
 SeguridadSocial.lean,240,constitucion-2008,14,sí,sí,1.0,373,373,sí,los seguros públicos y privados sin excepción contribuirán al financiamiento del seguro social campesino
-SeguridadSocial.lean,249,constitucion-2008,21,sí,sí,1.0,49,49,sí,las personas y las familias que cuiden a personas con discapacidad que requieran atención permanente serán cubiertas por
+SeguridadSocial.lean,251,constitucion-2008,21,sí,sí,1.0,49,49,sí,las personas y las familias que cuiden a personas con discapacidad que requieran atención permanente serán cubiertas por
 ServicioPublico.lean,15,constitucion-2008,19,sí,sí,1.0,230,230,sí,desempeñar más de un cargo público simultáneamente a excepción de la docencia universitaria siempre que su horario lo pe
 ServicioPublico.lean,29,constitucion-2008,10,sí,sí,1.0,231,231,sí,quienes incumplan este deber no podrán posesionarse en sus cargos
 ServicioPublico.lean,34,constitucion-2008,24,sí,sí,1.0,231,231,sí,la falta de presentación de la declaración al término de las funciones o la inconsistencia no justificada entre las decl
@@ -432,11 +432,11 @@ ServicioPublico.lean,62,constitucion-2008,8,sí,sí,1.0,225,225,sí,las entidade
 ServicioPublico.lean,63,constitucion-2008,11,sí,sí,1.0,225,225,sí,los organismos y entidades creados por la constitución o la ley
 ServicioPublico.lean,63,constitucion-2008,12,sí,sí,1.0,225,225,sí,las personas jurídicas creadas por acto normativo de los gobiernos autónomos descentralizados
 ServicioPublico.lean,79,constitucion-2008,21,sí,no,1.0,233,233,sí,estarán impedidos para ser candidatos a cargos de elección popular para contratar con el estado para desempeñar empleos 
-ServicioPublico.lean,86,constitucion-2008,10,sí,sí,1.0,233,233,sí,la acción para perseguirlos y las penas correspondientes serán imprescriptibles
-ServicioPublico.lean,93,constitucion-2008,16,sí,sí,1.0,226,226,sí,ejercerán solamente las competencias y facultades que les sean atribuidas en la constitución y la ley
-ServicioPublico.lean,109,constitucion-2008,22,sí,sí,1.0,228,228,sí,el ingreso al servicio público el ascenso y la promoción en la carrera administrativa se realizarán mediante concurso de
-ServicioPublico.lean,110,constitucion-2008,17,sí,sí,1.0,228,228,sí,con excepción de las servidoras y servidores públicos de elección popular o de libre nombramiento y remoción
-ServicioPublico.lean,116,constitucion-2008,9,sí,sí,1.0,228,228,sí,su inobservancia provocará la destitución de la autoridad nominadora
+ServicioPublico.lean,96,constitucion-2008,10,sí,sí,1.0,233,233,sí,la acción para perseguirlos y las penas correspondientes serán imprescriptibles
+ServicioPublico.lean,104,constitucion-2008,16,sí,sí,1.0,226,226,sí,ejercerán solamente las competencias y facultades que les sean atribuidas en la constitución y la ley
+ServicioPublico.lean,120,constitucion-2008,22,sí,sí,1.0,228,228,sí,el ingreso al servicio público el ascenso y la promoción en la carrera administrativa se realizarán mediante concurso de
+ServicioPublico.lean,121,constitucion-2008,17,sí,sí,1.0,228,228,sí,con excepción de las servidoras y servidores públicos de elección popular o de libre nombramiento y remoción
+ServicioPublico.lean,127,constitucion-2008,9,sí,sí,1.0,228,228,sí,su inobservancia provocará la destitución de la autoridad nominadora
 Territorio.lean,15,constitucion-2008,14,sí,sí,1.0,243,243,sí,dos o más regiones provincias cantones o parroquias contiguas podrán agruparse y formar mancomunidades
 Territorio.lean,22,constitucion-2008,41,sí,sí,1.0,244,244,sí,dos o más provincias con continuidad territorial superficie regional mayor a veinte mil kilómetros cuadrados y un número
 Territorio.lean,40,constitucion-2008,6,sí,sí,1.0,251,251,sí,por un período de cuatro años
@@ -455,14 +455,14 @@ Territorio.lean,130,constitucion-2008,11,sí,sí,1.0,269,269,sí,excepto aquella
 Territorio.lean,137,constitucion-2008,16,sí,sí,1.0,257,257,sí,luego de una consulta aprobada por al menos las dos terceras partes de los votos válidos
 Territorio.lean,155,constitucion-2008,21,sí,sí,1.0,238,238,sí,constituyen gobiernos autónomos descentralizados las juntas parroquiales rurales los concejos municipales los concejos m
 Territorio.lean,163,constitucion-2008,14,sí,sí,1.0,238,238,sí,en ningún caso el ejercicio de la autonomía permitirá la secesión del territorio nacional
-Territorio.lean,170,constitucion-2008,20,sí,sí,1.0,258,258,sí,su administración estará a cargo de un consejo de gobierno presidido por el representante de la presidencia de la repúbl
-Territorio.lean,177,constitucion-2008,21,sí,sí,1.0,273,273,sí,no habrá transferencia de competencias sin la transferencia de recursos suficientes salvo expresa aceptación de la entid
-Territorio.lean,185,constitucion-2008,18,sí,sí,1.0,273,273,sí,se integrará en partes iguales por delegados del ejecutivo y de cada uno de los gobiernos autónomos descentralizados
-Territorio.lean,200,constitucion-2008,27,sí,sí,1.0,240,240,sí,de las regiones distritos metropolitanos provincias y cantones tendrán facultades legislativas en el ámbito de sus compe
-Territorio.lean,208,constitucion-2008,17,sí,sí,1.0,240,240,sí,todos los gobiernos autónomos descentralizados ejercerán facultades ejecutivas en el ámbito de sus competencias y jurisd
-Territorio.lean,219,constitucion-2008,22,sí,sí,1.0,246,246,sí,las reformas al estatuto se realizarán con sujeción al proceso en él establecido y requerirán de dictamen favorable de l
-Territorio.lean,228,constitucion-2008,23,sí,sí,1.0,389,389,sí,asegurar que todas las instituciones públicas y privadas incorporen obligatoriamente y en forma transversal la gestión d
-Territorio.lean,235,constitucion-2008,40,sí,sí,1.0,390,390,sí,cuando sus capacidades para la gestión del riesgo sean insuficientes las instancias de mayor ámbito territorial y mayor 
+Territorio.lean,169,constitucion-2008,20,sí,sí,1.0,258,258,sí,su administración estará a cargo de un consejo de gobierno presidido por el representante de la presidencia de la repúbl
+Territorio.lean,176,constitucion-2008,21,sí,sí,1.0,273,273,sí,no habrá transferencia de competencias sin la transferencia de recursos suficientes salvo expresa aceptación de la entid
+Territorio.lean,184,constitucion-2008,18,sí,sí,1.0,273,273,sí,se integrará en partes iguales por delegados del ejecutivo y de cada uno de los gobiernos autónomos descentralizados
+Territorio.lean,199,constitucion-2008,27,sí,sí,1.0,240,240,sí,de las regiones distritos metropolitanos provincias y cantones tendrán facultades legislativas en el ámbito de sus compe
+Territorio.lean,207,constitucion-2008,17,sí,sí,1.0,240,240,sí,todos los gobiernos autónomos descentralizados ejercerán facultades ejecutivas en el ámbito de sus competencias y jurisd
+Territorio.lean,218,constitucion-2008,22,sí,sí,1.0,246,246,sí,las reformas al estatuto se realizarán con sujeción al proceso en él establecido y requerirán de dictamen favorable de l
+Territorio.lean,227,constitucion-2008,23,sí,sí,1.0,389,389,sí,asegurar que todas las instituciones públicas y privadas incorporen obligatoriamente y en forma transversal la gestión d
+Territorio.lean,234,constitucion-2008,40,sí,sí,1.0,390,390,sí,cuando sus capacidades para la gestión del riesgo sean insuficientes las instancias de mayor ámbito territorial y mayor 
 Trabajo.lean,9,constitucion-2008,9,sí,sí,1.0,33 46 326 327 328 332,33,sí,el trabajo es un derecho y un deber social
 Trabajo.lean,18,constitucion-2008,19,sí,sí,1.0,46,46,sí,se prohíbe el trabajo de menores de quince años y se implementarán políticas de erradicación progresiva del trabajo infa
 Trabajo.lean,25,constitucion-2008,13,sí,sí,1.0,326,326,sí,los derechos laborales son irrenunciables e intangibles será nula toda estipulación en contrario
@@ -483,6 +483,13 @@ Aprendices.lean,102,codigo-trabajo,32,sí,sí,1.0,161 164,164,sí,el aprendiz pu
 Aprendices.lean,116,codigo-trabajo,18,sí,sí,1.0,164,164,sí,en ambos casos el aprendiz tendrá derecho a que se le abone un mes de salario como indemnización
 Aprendices.lean,123,codigo-trabajo,46,sí,sí,1.0,165,165,sí,en toda empresa industrial manufacturera fabril o textil deberá admitirse por lo menos el cinco por ciento de aprendices
 Aprendices.lean,133,codigo-trabajo,14,sí,no,1.0,168,168,sí,no podrán exceder del diez por ciento del número de trabajadores de la empresa
+AutoridadesTrabajo.lean,21,codigo-trabajo,34,sí,sí,1.0,518,518,sí,para desempeñar el cargo de director regional del trabajo se requiere estar en ejercicio de los derechos políticos ser a
+AutoridadesTrabajo.lean,32,codigo-trabajo,40,sí,sí,1.0,518,518,sí,para desempeñar la función de secretario de la dirección regional del trabajo o de los tribunales superiores de concilia
+AutoridadesTrabajo.lean,37,codigo-trabajo,31,sí,sí,1.0,522,522,sí,de estas resoluciones se podrá apelar dentro de dos días ante el subsecretario de trabajo de la respectiva jurisdicción 
+AutoridadesTrabajo.lean,62,codigo-trabajo,20,sí,sí,1.0,539,539,sí,la dirección regional del trabajo de quito tendrá jurisdicción en las provincias de carchi imbabura pichincha sucumbíos 
+AutoridadesTrabajo.lean,64,codigo-trabajo,22,sí,no,1.0,539,539,sí,la dirección regional del trabajo de guayaquil tendrá jurisdicción en las provincias de esmeraldas manabí los ríos guaya
+AutoridadesTrabajo.lean,66,codigo-trabajo,21,sí,sí,1.0,539,539,sí,la dirección regional del trabajo de cuenca tendrá jurisdicción en las provincias del cañar azuay loja morona santiago y
+AutoridadesTrabajo.lean,68,codigo-trabajo,20,sí,sí,1.0,539,539,sí,y la dirección regional del trabajo de ambato tendrá jurisdicción en las provincias de cotopaxi tungurahua chimborazo bo
 Capacidad.lean,22,codigo-trabajo,18,sí,sí,1.0,23,23,sí,de existir contratos colectivos los individuales no podrán realizarse sino en la forma y condiciones fijadas en aquellos
 Capacidad.lean,49,codigo-trabajo,42,sí,no,1.0,35,35,sí,son hábiles para celebrar contratos de trabajo todos los que la ley reconoce con capacidad civil para obligarse sin emba
 Capacidad.lean,82,codigo-trabajo,14,sí,sí,1.0,36,36,sí,el empleador y sus representantes serán solidariamente responsables en sus relaciones con el trabajador
@@ -635,6 +642,22 @@ FondoReserva.lean,103,codigo-trabajo,45,sí,sí,1.0,199,199,sí,el trabajador no
 FondoReserva.lean,131,codigo-trabajo,27,sí,sí,1.0,200,200,sí,el fondo de reserva no podrá ser embargado cedido o renunciado en todo o en parte ni se admitirá compensación ni limitac
 FondoReserva.lean,150,codigo-trabajo,31,sí,sí,1.0,200,200,sí,el empleador tendrá derecho a retener la suma equivalente a las indemnizaciones que le deba el trabajador por abandono d
 FondoReserva.lean,157,codigo-trabajo,27,sí,sí,1.0,200,200,sí,el fondo de reserva será compensable en la cuantía que fije el reglamento respectivo con los préstamos concedidos de con
+Huelga.lean,30,codigo-trabajo,43,sí,sí,1.0,503 509,503,sí,terminada la huelga volverán a sus puestos todos los trabajadores salvo el caso de huelga ilícita y quedará garantizada 
+Huelga.lean,32,codigo-trabajo,18,sí,sí,1.0,503 509,509,sí,los huelguistas solidarios no gozarán de la garantía de estabilidad prevista en el artículo 503 de este código
+Huelga.lean,59,codigo-trabajo,18,sí,sí,1.0,504,504,sí,los trabajadores tendrán derecho a cobrar su remuneración durante los días de huelga excepto en los casos siguientes
+Huelga.lean,61,codigo-trabajo,8,sí,sí,1.0,504,504,sí,cuando el tribunal así lo resuelva por unanimidad
+Huelga.lean,63,codigo-trabajo,12,sí,sí,1.0,504,504,sí,cuando el fallo rechace en su totalidad el pliego de peticiones y
+Huelga.lean,65,codigo-trabajo,24,sí,sí,1.0,504,504,sí,si declararen la huelga fuera de los casos indicados en el artículo 497 de este código o la continuaren después de ejecu
+Huelga.lean,81,codigo-trabajo,16,sí,sí,1.0,505,505,sí,el empleador no estará obligado al pago de la remuneración por los días de huelga solidaria
+Huelga.lean,84,codigo-trabajo,27,sí,sí,1.0,506,506,sí,la suspensión de labores a consecuencia de la huelga solidaria sólo podrá hacerse efectiva tres días después de haberse 
+Huelga.lean,88,codigo-trabajo,12,sí,sí,1.0,506,506,sí,la huelga solidaria no podrá durar más de tres días hábiles consecutivos
+Huelga.lean,91,codigo-trabajo,10,sí,sí,1.0,506,506,sí,quien hará conocer al empleador en las veinticuatro horas siguientes
+Huelga.lean,103,codigo-trabajo,21,sí,sí,1.0,507,507,sí,la huelga solidaria será calificada como ilícita en los casos señalados en el inciso segundo del artículo 513 de este có
+Huelga.lean,109,codigo-trabajo,23,sí,sí,1.0,513,513,sí,la huelga se considerará ilícita sólo cuando los huelguistas ejecutaren actos violentos contra las personas o causaren p
+Huelga.lean,113,codigo-trabajo,15,sí,sí,1.0,513,513,sí,si la huelga fuere declarada ilícita el empleador tendrá derecho para despedir a los huelguistas
+Huelga.lean,125,codigo-trabajo,12,sí,sí,1.0,514,514,sí,sólo podrán suspender las labores veinte días después de declarada la huelga
+Huelga.lean,128,codigo-trabajo,22,sí,sí,1.0,514,514,sí,el plazo de veinte días empezará a contarse a partir de la fecha de notificación al empleador con la declaratoria de hue
+Huelga.lean,140,codigo-trabajo,58,sí,sí,1.0,515,515,sí,dentro de las cuarenta y ocho horas de recibida por el empleador la notificación a que alude el artículo anterior las pa
 Indemnizaciones.lean,31,codigo-trabajo,29,sí,no,1.0,184,184,sí,dicha notificación se realizará con al menos quince días del cese definitivo de las labores dicho plazo puede reducirse 
 Indemnizaciones.lean,47,codigo-trabajo,33,sí,no,1.0,185,185,sí,el empleador en el plazo de quince días posteriores al aviso del desahucio procederá a liquidar el valor que representan
 Indemnizaciones.lean,65,codigo-trabajo,38,sí,sí,1.0,188,188,sí,si el trabajo fuere a destajo se fijará la remuneración mensual a base del promedio percibido por el trabajador en el añ
@@ -735,6 +758,13 @@ ObligacionesEmpleador.lean,333,codigo-trabajo,12,sí,sí,1.0,43,43,sí,durante e
 ObligacionesEmpleador.lean,334,codigo-trabajo,12,sí,sí,1.0,43,43,sí,durante el segundo mes de ausencia al trabajo el cincuenta por ciento
 ObligacionesEmpleador.lean,335,codigo-trabajo,12,sí,sí,1.0,43,43,sí,durante el tercer mes de ausencia al trabajo el veinticinco por ciento
 ObligacionesEmpleador.lean,347,codigo-trabajo,33,sí,sí,1.0,43,43,sí,a recibir al trabajador en el mismo cargo u ocupación que tenía al momento de ser llamado al servicio siempre que se pre
+Paro.lean,20,codigo-trabajo,41,sí,sí,1.0,527,527,sí,dentro de veinte y cuatro horas de recibida la comunicación el inspector del trabajo se dirigirá a los trabajadores y le
+Paro.lean,29,codigo-trabajo,8,sí,sí,1.0,528,528,sí,notificados los trabajadores tendrán tres días para contestar
+Paro.lean,37,codigo-trabajo,12,sí,sí,1.0,531,531,sí,el empleador no podrá declarar el paro sino en los casos siguientes
+Paro.lean,39,codigo-trabajo,40,sí,sí,1.0,531,531,sí,cuando a consecuencia de una crisis económica general o por causas especiales que afecten directamente a una empresa o g
+Paro.lean,41,codigo-trabajo,33,sí,sí,1.0,531,531,sí,por falta de materia prima si la industria o empresa necesita proveerse de ella fuera del país y si la falta se debe a c
+Paro.lean,60,codigo-trabajo,29,sí,sí,1.0,535,535,sí,por medio de tres publicaciones en un periódico o por carteles con ocho días por lo menos de anticipación para que se pr
+Paro.lean,66,codigo-trabajo,27,sí,sí,1.0,535,535,sí,si no se presentaren durante los tres primeros días de trabajo el empleador quedará en libertad de sustituirlos salvo qu
 PoliticaSalarial.lean,26,codigo-trabajo,30,sí,sí,1.0,81,81,sí,los sueldos y salarios se estipularán libremente pero en ningún caso podrán ser inferiores a los mínimos legales de conf
 PoliticaSalarial.lean,64,codigo-trabajo,87,sí,no,1.0,81,81,sí,se entiende por salario básico la retribución económica mínima que debe recibir una persona por su trabajo de parte de s
 PoliticaSalarial.lean,105,codigo-trabajo,85,sí,no,1.0,118,118,sí,respecto de la fijación de remuneraciones si el consejo nacional del trabajo y salarios no adoptare una resolución por c
@@ -751,6 +781,12 @@ PoliticaSalarial.lean,283,codigo-trabajo,32,sí,no,1.0,132,132,sí,prohíbese ex
 PoliticaSalarial.lean,289,codigo-trabajo,18,sí,sí,1.0,131 132,131,sí,cuya suma a la fecha es de cuarenta dólares de los estados unidos de américa us 40 mensuales
 PoliticaSalarial.lean,297,codigo-trabajo,41,sí,no,1.0,133,133,sí,el ministerio rector del trabajo para establecer la remuneración máxima de los gerentes generales o altos directivos tom
 PoliticaSalarial.lean,304,codigo-trabajo,47,sí,no,1.0,133,133,sí,el exceso del límite de remuneraciones que establezca el ministerio rector del trabajo no será deducible para efectos de
+Prescripcion.lean,23,codigo-trabajo,47,sí,sí,1.0,635,635,sí,las acciones provenientes de los actos y contratos de trabajo prescriben en tres años contados desde la terminación de l
+Prescripcion.lean,26,codigo-trabajo,24,sí,sí,1.0,637,637,sí,pero transcurridos cinco años desde que la obligación se hizo exigible no se aceptará motivo alguno de suspensión y toda
+Prescripcion.lean,91,codigo-trabajo,6,sí,sí,1.0,636,636,sí,prescriben en un mes estas acciones
+Prescripcion.lean,93,codigo-trabajo,17,sí,sí,1.0,636,636,sí,la de los trabajadores para volver a ocupar el puesto que hayan dejado provisionalmente por causas legales
+Prescripcion.lean,95,codigo-trabajo,16,sí,sí,1.0,636,636,sí,la de los empleadores para despedir o dar por terminado el contrato con el trabajador y
+Prescripcion.lean,97,codigo-trabajo,20,sí,sí,1.0,636,636,sí,la de los empleadores para exigir del trabajador indemnización por imperfecta o defectuosa ejecución del trabajo ya conc
 Principios.lean,33,codigo-trabajo,15,sí,sí,1.0,4,4,sí,irrenunciabilidad de derechos los derechos del trabajador son irrenunciables será nula toda estipulación en contrario
 Principios.lean,46,codigo-trabajo,36,sí,sí,1.0,7 326,7,sí,aplicación favorable al trabajador en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contra
 Prohibiciones.lean,22,codigo-trabajo,14,sí,sí,1.0,44,44,sí,retener más del diez por ciento 10 de la remuneración por concepto de multas
@@ -820,6 +856,12 @@ Salarios.lean,325,codigo-trabajo,9,sí,sí,1.0,79 82 95,95 131,sí,componentes s
 Salarios.lean,328,codigo-trabajo,9,sí,sí,1.0,79 82 95,95,sí,el beneficio que representan los servicios de orden social
 Salarios.lean,332,codigo-trabajo,70,sí,sí,1.0,95,95,sí,para el pago de indemnizaciones a que tiene derecho el trabajador se entiende como remuneración todo lo que el trabajado
 Salarios.lean,356,codigo-trabajo,50,sí,no,1.0,95,95,sí,se exceptúan el porcentaje legal de utilidades el pago mensual del fondo de reserva los viáticos o subsidios ocasionales
+Sanciones.lean,23,codigo-trabajo,18,sí,sí,1.0,628,628,sí,el director regional del trabajo podrá imponer multas de hasta doscientos dólares de los estados unidos de américa
+Sanciones.lean,26,codigo-trabajo,20,sí,sí,1.0,628,628,sí,los jueces y los inspectores del trabajo podrán imponer multas hasta de cincuenta dólares de los estados unidos de améri
+Sanciones.lean,41,codigo-trabajo,47,sí,sí,1.0,520,520,sí,pudiendo éstos imponer una multa en el monto previsto en el artículo 628 de este código para los inspectores de trabajo 
+Sanciones.lean,53,codigo-trabajo,30,sí,sí,1.0,547,547,sí,serán sancionados por el director regional del trabajo con multa de cuatro dólares de los estados unidos de américa y ad
+Sanciones.lean,61,codigo-trabajo,18,sí,sí,1.0,588,588,sí,la o las sancionará con multa de cinco a veinte remuneraciones básicas mínimas unificadas del trabajador en general
+Sanciones.lean,71,codigo-trabajo,28,sí,sí,1.0,588,588,sí,las costas judiciales y los honorarios de la defensa del trabajador serán de cuenta del empleador demandado siempre y cu
 Terminacion.lean,17,codigo-trabajo,10,sí,sí,1.0,188,188,sí,la fracción de un año se considerará como año completo
 Terminacion.lean,23,codigo-trabajo,49,sí,sí,1.0,188,188,sí,hasta tres años de servicio con el valor correspondiente a tres meses de remuneración y de más de tres años con el valor
 Terminacion.lean,31,codigo-trabajo,22,sí,sí,1.0,188,188,sí,el cálculo de estas indemnizaciones se hará en base de la remuneración que hubiere estado percibiendo el trabajador al m
@@ -868,3 +910,9 @@ VacacionesPago.lean,107,codigo-trabajo,37,sí,sí,1.0,74,74,sí,cuando se trate 
 VacacionesPago.lean,114,codigo-trabajo,34,sí,sí,1.0,74,74,sí,en este caso si el trabajador no llegare a gozar de las vacaciones por salir del servicio tendrá derecho a las remunerac
 VacacionesPago.lean,129,codigo-trabajo,22,sí,sí,1.0,75,75,sí,el trabajador podrá no hacer uso de las vacaciones hasta por tres años consecutivos a fin de acumularlas en el cuarto añ
 VacacionesPago.lean,138,codigo-trabajo,41,sí,sí,1.0,76,76,sí,si el trabajador no hubiere gozado de las vacaciones tendrá derecho al equivalente de las remuneraciones que corresponda
+VistoBueno.lean,22,codigo-trabajo,13,sí,sí,1.0,621,621,sí,notificará al interesado dentro de veinticuatro horas concediéndole dos días para que conteste
+VistoBueno.lean,25,codigo-trabajo,6,sí,sí,1.0,621,621,sí,concediéndole dos días para que conteste
+VistoBueno.lean,28,codigo-trabajo,13,sí,sí,1.0,621,621,sí,dictará su resolución dentro del tercer día otorgando o negando el visto bueno
+VistoBueno.lean,46,codigo-trabajo,12,sí,sí,1.0,622,622,sí,siempre que consigne el valor de la remuneración equivalente a un mes
+VistoBueno.lean,49,codigo-trabajo,13,sí,sí,1.0,622,622,sí,la misma que será entregada al trabajador si el visto bueno fuere negado
+VistoBueno.lean,60,codigo-trabajo,11,sí,sí,1.0,623,623,sí,dictará su resolución en el término máximo de cuatro días improrrogables

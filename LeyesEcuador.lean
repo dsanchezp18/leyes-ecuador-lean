@@ -60,4 +60,10 @@ import LeyesEcuador.CodigoTrabajo.TrabajoJuvenil
 import LeyesEcuador.CodigoTrabajo.Capacidad
 import LeyesEcuador.CodigoTrabajo.ObligacionesEmpleador
 import LeyesEcuador.CodigoTrabajo.Prohibiciones
+import LeyesEcuador.CodigoTrabajo.Prescripcion
+import LeyesEcuador.CodigoTrabajo.Huelga
+import LeyesEcuador.CodigoTrabajo.Paro
+import LeyesEcuador.CodigoTrabajo.Sanciones
+import LeyesEcuador.CodigoTrabajo.AutoridadesTrabajo
+import LeyesEcuador.CodigoTrabajo.VistoBueno
 
