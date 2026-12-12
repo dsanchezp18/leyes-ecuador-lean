@@ -1,0 +1,87 @@
+# ============================================================
+# Pruebas del comparador con textos ficticios, sin descargar los PDF.
+# Ejecutar con python -m unittest discover -s scripts
+# ============================================================
+import csv
+import runpy
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from articulos_citas import cited_articles, split_labor_articles
+
+
+class ArticleTests(unittest.TestCase):
+    def test_numeral_constitucional_y_articulo_laboral(self):
+        self.assertEqual(cited_articles("Art. 77.1"), {77})
+        self.assertEqual(
+            cited_articles("Arts. 152.1 y 152.2", labor=True), {"152.1", "152.2"}
+        )
+
+    def test_innumerados_y_articulos_con_punto(self):
+        text = (
+            "Art. 1.- base Art. (...).- uno Art. 1.1.- otro "
+            "Art. ...- dos Art. ... .- tres Art. 2.- fin"
+        )
+        articles = split_labor_articles(text)
+        self.assertEqual(
+            {n: body.strip() for n, body in articles.items()},
+            {
+                "1": "base",
+                "innumerado-tras-1-1": "uno",
+                "1.1": "otro",
+                "innumerado-tras-1.1-1": "dos",
+                "innumerado-tras-1.1-2": "tres",
+                "2": "fin",
+            },
+        )
+
+    def test_innumerado_no_se_confunde_con_su_ancla(self):
+        self.assertEqual(
+            cited_articles("`innumerado-tras-156-2` Art. 156", labor=True),
+            {"innumerado-tras-156-2"},
+        )
+
+    def test_nota_no_desplaza_el_conteo(self):
+        articles = split_labor_articles(
+            "Art. 1.- texto Nota: Art. 90.- otro Art. 2.- final"
+        )
+        self.assertEqual(list(articles), ["1", "2"])
+
+    def test_cambiar_solo_el_numero_invalida_la_cita(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            checker = root / "scripts" / "comparar_citas.py"
+            checker.parent.mkdir()
+            shutil.copyfile(Path(__file__).with_name(checker.name), checker)
+            texts = root / "data" / "texto"
+            texts.mkdir(parents=True)
+            for norm in ("constitucion-2008", "codigo-trabajo"):
+                (texts / f"{norm}.txt").write_text("", encoding="utf-8")
+            source = root / "LeyesEcuador" / "CodigoTrabajo" / "Caso.lean"
+            source.parent.mkdir(parents=True)
+            quote = "texto ficticio de una licencia especial"
+            labor = " ".join(f"Art. {n}.- base" for n in range(1, 153))
+            labor += f" Art. 152.1.- otra licencia Art. 152.2.- {quote}"
+
+            for number, expected in [("152.2", "sí"), ("152.1", "no"), ("152", "no")]:
+                with self.subTest(number=number), patch("subprocess.run") as extract:
+                    extract.return_value.stdout = labor.encode()
+                    source.write_text(
+                        f'/-- Art. {number}: "{quote}" -/', encoding="utf-8"
+                    )
+                    if expected == "sí":
+                        runpy.run_path(str(checker))
+                    else:
+                        with self.assertRaises(SystemExit) as error:
+                            runpy.run_path(str(checker))
+                        self.assertEqual(error.exception.code, 1)
+                    with (root / "data" / "verificacion-citas.csv").open(
+                        encoding="utf-8"
+                    ) as handle:
+                        (row,) = csv.DictReader(handle)
+                    self.assertEqual(row["articulos_citados"], number)
+                    self.assertEqual(row["articulo_encontrado"], "152.2")
+                    self.assertEqual(row["en_articulo_citado"], expected)

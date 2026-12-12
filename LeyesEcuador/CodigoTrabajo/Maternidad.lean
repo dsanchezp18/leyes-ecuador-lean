@@ -163,7 +163,7 @@ def licenciaAdopcionDias : Nat := 30
 
 /-! ## Artículo innumerado después del Art. 152.4: hijos hospitalizados -/
 
-/-- Art. 152.4, artículo innumerado siguiente: "La trabajadora y el
+/-- `innumerado-tras-152.4-1` Art. 152.4, artículo innumerado siguiente: "La trabajadora y el
 trabajador tendrán derecho a veinte y cinco días de licencia con remuneración
 para atender los casos de hija o hijo hospitalizados o con patologías
 degenerativas; licencia que podrá ser tomada en forma conjunta o alternada."

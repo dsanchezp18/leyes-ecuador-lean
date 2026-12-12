@@ -19,6 +19,8 @@ import re
 from collections import Counter
 from pathlib import Path
 
+from articulos_citas import cited_articles
+
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 logger = logging.getLogger("mutar_citas")
 
@@ -88,11 +90,12 @@ checker = checker_path.read_text(encoding="utf-8")
 namespace: dict = {"__file__": str(checker_path)}
 exec(compile(checker[: checker.index("# %% 3.")], str(checker_path), "exec"), namespace)  # noqa: S102
 sources = namespace["sources"][norm]
-quotes = [q for q in namespace["quotes"] if q[2] == norm and q[3] in sources["vigente"]]
+quotes = [q for q in namespace["quotes"] if q[1] == norm and q[3] in sources["vigente"]]
 
 # %% 2. Mutate each quote
 rows = []
-for file_name, line, _, words, claimed in quotes:
+for file_name, _, line, words, comment, header_text in quotes:
+    claimed = cited_articles(comment) or cited_articles(header_text)
     for operator, mutant in mutants(words):
         if mutant == words:
             continue

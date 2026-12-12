@@ -162,7 +162,7 @@ theorem herederos_tampoco_despiden :
 
 /-! ## Artículo innumerado posterior al 268: jornada y descanso -/
 
-/-- Artículo innumerado posterior al 268: "A los empleados y trabajadores
+/-- `innumerado-tras-268-1` Artículo innumerado posterior al 268: "A los empleados y trabajadores
 domésticos se garantiza los mismos beneficios de cualquier otro trabajador en
 general, debiendo sus jornadas de trabajo y descanso ser de cinco días a la
 semana o sea cuarenta horas hebdomadarias y los días sábados y domingos serán

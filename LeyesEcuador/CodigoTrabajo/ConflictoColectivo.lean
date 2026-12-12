@@ -195,9 +195,9 @@ La inasistencia del empleador a la audiencia se considerará como negativa". -/
 def causalSinConciliacion (huboConciliacion basesUnanimesAceptadasEnTotal : Bool) : Bool :=
   !huboConciliacion && !basesUnanimesAceptadasEnTotal
 
-/-- Art. 479: el tribunal concede "seis días improrrogables" de prueba y dicta el
-fallo "dentro de tres días". Días del tribunal para fallar desde que abre la
-prueba. -/
+/-- Art. 479: el tribunal concede un "término de prueba e indagaciones por seis días
+improrrogables". Luego "el tribunal dictará su fallo dentro de tres días".
+Días del tribunal para fallar desde que abre la prueba. -/
 def diasParaFallarDesdeLaPrueba : Nat := 6 + 3
 
 /-- Art. 497, numeral 5: "Si no se pronuncia el fallo en el término previsto en

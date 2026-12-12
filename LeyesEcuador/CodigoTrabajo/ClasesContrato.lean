@@ -329,9 +329,9 @@ tendría con el contrato escrito. -/
 theorem escritura_no_quita_derechos (d s : Bool) :
     trabajadorPuedeExigir d s = true := rfl
 
-/-! ## Artículo innumerado posterior al 16.1: teletrabajo -/
+/-! ## Artículo innumerado posterior al 16: teletrabajo -/
 
-/-- Artículo innumerado del teletrabajo, agregado por la ley del R.O.-S. 229,
+/-- `innumerado-tras-16-1` Artículo innumerado del teletrabajo, agregado por la ley del R.O.-S. 229,
 22-VI-2020: "El teletrabajo puede revestir una de las siguientes
 formas:" autónomos, móviles, parciales y ocasionales. -/
 inductive FormaTeletrabajo where
@@ -341,7 +341,7 @@ inductive FormaTeletrabajo where
   | ocasional
   deriving Repr, DecidableEq
 
-/-- Artículo innumerado del teletrabajo: "No se considerará teletrabajo si el
+/-- `innumerado-tras-16-1` Artículo innumerado del teletrabajo: "No se considerará teletrabajo si el
 trabajador presta servicios en lugares designados y habilitados por el
 empleador, aun cuando se encuentren ubicados fuera de las dependencias de la
 empresa." -/
@@ -354,13 +354,13 @@ def esTeletrabajo (usaTecnologiasDeLaInformacion sinPresenciaEnSitioEspecifico
 período de veinticuatro horas. -/
 def horasDeDesconexion : Nat := 12
 
-/-- Artículo innumerado del teletrabajo: "El tiempo de desconexión deberá ser
+/-- `innumerado-tras-16-1` Artículo innumerado del teletrabajo: "El tiempo de desconexión deberá ser
 de al menos doce horas continuas en un periodo de veinticuatro horas." Recibe
 las horas continuas sin órdenes ni requerimientos. -/
 def desconexionRespetada (horasContinuasSinRequerimientos : Nat) : Bool :=
   horasDeDesconexion ≤ horasContinuasSinRequerimientos
 
-/-- Artículo innumerado del teletrabajo: "en ningún caso el empleador podrá
+/-- `innumerado-tras-16-1` Artículo innumerado del teletrabajo: "en ningún caso el empleador podrá
 establecer comunicaciones ni formular órdenes u otros requerimientos en días
 de descanso, permisos o feriado anual de los trabajadores." -/
 def comunicacionPermitida (diaDeDescanso enPermiso enFeriadoAnual : Bool) : Bool :=

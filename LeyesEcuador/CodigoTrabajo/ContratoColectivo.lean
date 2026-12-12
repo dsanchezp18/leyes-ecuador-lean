@@ -395,7 +395,7 @@ theorem nulidad_colectiva_como_art40 (b : Bool) :
 2015), como número `AAAAMMDD`. -/
 def fechaDeLasEnmiendasDe2015 : Nat := 20151221
 
-/-- Art. 247, artículo innumerado posterior: "La negociación y contratación
+/-- `innumerado-tras-247-1` Art. 247, artículo innumerado posterior: "La negociación y contratación
 colectiva en el sector público prevista en el presente Título, se aplica
 únicamente respecto de quienes con anterioridad a la fecha de la publicación
 de las enmiendas constitucionales en el Registro Oficial Suplemento No. 653 de

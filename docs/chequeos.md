@@ -17,7 +17,19 @@ que nombra el encabezado del archivo). Para eso parte el texto vigente por
 encabezados "Art. N.-", y descarta los que no siguen la numeración, como los
 de las notas de Lexis que copian artículos de otras normas.
 
-Las 1.250 citas aparecen palabra por palabra en el texto vigente, cada una en
+En el Código del Trabajo se distingue cada artículo con punto (152, 152.1 y
+152.2) y cada innumerado. Para estos últimos, el comentario lleva el
+identificador del ledger entre acentos graves, por ejemplo
+`innumerado-tras-156-2`. En la Constitución, 77.1 sigue siendo el numeral 1
+del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
+cita falta en el consolidado o está fuera de los artículos indicados.
+
+El control de cobertura laboral cruza cada artículo formalizado con una cita
+verificada en su módulo. La integración continua usa el CSV del repositorio
+y textos ficticios para las pruebas. Hay que regenerar el CSV con los PDF
+del proyecto al cambiar las citas o las fuentes.
+
+Las 1.252 citas aparecen palabra por palabra en el texto vigente, cada una en
 el artículo que dice citar (`data/verificacion-citas.csv`). Ninguna quedó
 desactualizada por una reforma. Las que vienen de reformas también aparecen en la edición oficial
 de la reforma:
@@ -290,7 +302,7 @@ Hay cuatro, para revisar a mano (`data/fallas/codigo-trabajo.csv`):
 
 `data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre de la lectura completa: 140 formalizados, 200 sin regla y 104 pendientes (computables claros, por formalizar). Hoy: 253 formalizados, 191 sin regla y 0 pendientes. `scripts/cobertura_constitucion.py`
 cuenta el ledger y confirma que cada formalizado aparece en el texto que cita
-su módulo. Las 1.250 citas de los módulos están en el texto vigente y ninguna
+su módulo. Las 1.252 citas de los módulos están en el texto vigente y ninguna
 queda fuera de su artículo.
 
 **Formalizados (253):** 6–8, 11, 28, 35–38, 42, 46–47, 49, 51, 57, 61–68, 76–77, 79–80, 84, 86, 88–91, 93–94, 100–101, 103–110, 112–115, 117–140, 142–154, 157, 160, 162, 164–166, 171–172, 174, 176, 179–190, 192–193, 195–196, 200, 202–203, 205–210, 212–213, 215–216, 218–222, 224–226, 228, 230–233, 235–238, 240, 243–247, 249, 251–258, 261–264, 266–267, 269, 271, 273–274, 279–280, 286–301, 303, 305, 307–309, 311–313, 315–316, 318, 323, 326–328, 330, 332, 339, 345, 348, 352–356, 362, 366, 369–374, 376, 378–379, 389–390, 396–398, 401, 405, 407–408, 411, 417–420, 422, 424–426, 428–429, 431–438, 440–442, 444.

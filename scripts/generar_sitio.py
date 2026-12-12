@@ -114,7 +114,7 @@ for law in laws:
 # Una cita cuenta para cada artículo en el que se encontró.
 quotes_by_law = Counter(row["norma"] for row in citas)
 quotes_by_article = Counter(
-    (row["norma"], int(number))
+    (row["norma"], number)
     for row in citas
     for number in row["articulo_encontrado"].split()
 )
@@ -131,7 +131,7 @@ for law in laws:
             "estado": row["estado"],
             "archivo": row["archivo"],
             "nota": row["nota"],
-            "citas": quotes_by_article[(law["norma_citas"], int(row["articulo"]))],
+            "citas": quotes_by_article[(law["norma_citas"], row["articulo"])],
         }
         for row in ledger_rows
     ]

@@ -27,6 +27,15 @@ import re
 import subprocess
 from pathlib import Path
 
+from articulos_citas import (
+    article_order,
+    cited_articles,
+    collect_quotes,
+    labor_claims,
+    split_labor_articles,
+    to_words,
+)
+
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 logger = logging.getLogger("comparar_citas")
 
@@ -40,16 +49,6 @@ current_files = {
     "constitucion-2008": "constitucion-lexis-2024.pdf",
     "codigo-trabajo": "codigo-trabajo-lexis-2026.pdf",
 }
-
-# Citas de menos de cinco palabras ("durante el día") no identifican un
-# artículo y se dejan fuera.
-min_words = 5
-
-
-def to_words(text: str) -> str:
-    """Texto en minúsculas, sin puntuación ni cortes de palabra."""
-    text = re.sub(r"-\s*\n\s*", "", text.lower())
-    return " ".join(re.findall(r"[0-9a-záéíóúñü]+", text))
 
 
 def split_articles(text: str, strict: bool = False) -> dict[int, str]:
@@ -75,15 +74,6 @@ def split_articles(text: str, strict: bool = False) -> dict[int, str]:
             body = f"Art. {heading}.- {body}"
         articles[current] = articles.get(current, "") + " " + to_words(body)
     return articles
-
-
-def cited_articles(text: str) -> set[int]:
-    """Números de artículo que nombra un comentario ("Art. 7.2" cuenta 7)."""
-    numbers = set()
-    listings = re.findall(r"Arts?\.\s*((?:\d+(?:\.\d+)?(?:,\s*|\s+y\s+)?)+)", text)
-    for listing in listings:
-        numbers |= {int(n) for n in re.findall(r"(\d+)(?:\.\d+)?", listing)}
-    return numbers
 
 
 # %% 1. Read inputs
@@ -124,7 +114,11 @@ for norm, file_name in current_files.items():
     sources[norm] = {
         "vigente": to_words(current),
         "original": to_words(base),
-        "articulos": split_articles(current, strict=norm == "constitucion-2008"),
+        "articulos": split_articles(current, strict=True)
+        if norm == "constitucion-2008"
+        else {
+            key: to_words(body) for key, body in split_labor_articles(current).items()
+        },
     }
 
 # %% 2. Collect the quotes in the Lean comments
@@ -132,27 +126,12 @@ quotes = []
 for folder, norm in lean_dirs.items():
     for lean_path in sorted((project_root / "LeyesEcuador" / folder).glob("*.lean")):
         source = lean_path.read_text(encoding="utf-8")
-        header = re.search(r"/-!.*?-/", source, flags=re.DOTALL)
-        header_articles = cited_articles(header.group(0)) if header else set()
-        for comment in re.finditer(r"/-.*?-/", source, flags=re.DOTALL):
-            start_line = source[: comment.start()].count("\n") + 1
-            body = comment.group(0)
-            claimed = cited_articles(body) or header_articles
-
-            # Bloques de líneas que empiezan con "> ", y frases entre comillas.
-            blocks = re.finditer(r"(?:^> .*\n?)+", body, flags=re.MULTILINE)
-            inline = re.finditer(r'"([^"]+)"', body)
-            for match in list(blocks) + list(inline):
-                text = re.sub(r"^> ", "", match.group(0), flags=re.MULTILINE).strip('"')
-                line = start_line + body[: match.start()].count("\n")
-                for fragment in re.split(r"\[\.\.\.\]|\[…\]", text):
-                    words = to_words(fragment)
-                    if len(words.split()) >= min_words:
-                        quotes.append((lean_path.name, line, norm, words, claimed))
+        for quote in collect_quotes(source):
+            quotes.append((lean_path.name, norm, *quote))
 
 # %% 3. Find each quote in the current and original texts
 rows = []
-for file_name, line, folder_norm, words, claimed in quotes:
+for file_name, folder_norm, line, words, comment, header_text in quotes:
     # Un archivo del Código del Trabajo también cita la Constitución (Art.
     # 328 en Remuneraciones.lean): la cita se atribuye a la norma donde
     # aparece, empezando por la de su carpeta.
@@ -165,6 +144,13 @@ for file_name, line, folder_norm, words, claimed in quotes:
         folder_norm,
     )
 
+    labor = norm == "codigo-trabajo"
+    claimed = (
+        labor_claims(comment, header_text)
+        if labor
+        else cited_articles(comment) or cited_articles(header_text)
+    )
+
     # Si no aparece entera, cuánto de ella aparece en el texto vigente: la
     # parte de sus tramos de cinco palabras que sí están.
     tokens = words.split()
@@ -174,10 +160,19 @@ for file_name, line, folder_norm, words, claimed in quotes:
     # Artículos del texto vigente que contienen la cita. Una cita que empieza
     # con el encabezado ("Art. 62.- Las personas...") se busca sin él.
     body_words = re.sub(r"^art \d+ ", "", words)
+    if labor:
+        for number in claimed:
+            prefix = "art " + number.replace(".", " ") + " "
+            if "." in number and words.startswith(prefix):
+                body_words = words.removeprefix(prefix)
+                break
     found = sorted(
-        number
-        for number, text in sources[norm]["articulos"].items()
-        if body_words in text
+        (
+            number
+            for number, text in sources[norm]["articulos"].items()
+            if body_words in text
+        ),
+        key=article_order,
     )
     rows.append(
         {
@@ -190,16 +185,16 @@ for file_name, line, folder_norm, words, claimed in quotes:
             "coincidencia_vigente": round(
                 sum(span in current for span in spans) / len(spans), 2
             ),
-            "articulos_citados": " ".join(map(str, sorted(claimed))),
+            "articulos_citados": " ".join(map(str, sorted(claimed, key=article_order))),
             "articulo_encontrado": " ".join(map(str, found)),
             "en_articulo_citado": "sí" if set(found) & claimed else "no",
-            "cita": words[:120],
+            "cita": words[:120].rstrip(),
         }
     )
 
 # %% 4. Write outputs
 with output_path.open("w", newline="", encoding="utf-8") as handle:
-    writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+    writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(rows)
 
@@ -211,3 +206,6 @@ logger.info(
     sum(r["en_vigente"] == "no" and r["en_original"] == "sí" for r in rows),
     sum(r["en_articulo_citado"] == "no" for r in rows),
 )
+
+if any(r["en_vigente"] != "sí" or r["en_articulo_citado"] != "sí" for r in rows):
+    raise SystemExit(1)
