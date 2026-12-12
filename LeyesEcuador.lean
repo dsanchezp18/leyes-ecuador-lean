@@ -76,3 +76,10 @@ import LeyesEcuador.CodigoTrabajo.IndemnizacionRiesgos
 import LeyesEcuador.CodigoTrabajo.PrevencionRiesgos
 import LeyesEcuador.CodigoTrabajo.Sindicatos
 import LeyesEcuador.CodigoTrabajo.ConflictoColectivo
+import LeyesEcuador.CodigoTrabajo.FondoReservaDisponibilidad
+import LeyesEcuador.CodigoTrabajo.JubilacionPatronal
+import LeyesEcuador.CodigoTrabajo.ContratoColectivo
+import LeyesEcuador.CodigoTrabajo.ContratoColectivoVigencia
+import LeyesEcuador.CodigoTrabajo.TrabajoDelHogar
+import LeyesEcuador.CodigoTrabajo.TrabajoADomicilio
+import LeyesEcuador.CodigoTrabajo.Artesanos
