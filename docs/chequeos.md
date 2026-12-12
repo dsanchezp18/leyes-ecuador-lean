@@ -280,16 +280,19 @@ su texto anterior a la Resolución 2 de la Corte Constitucional (R.O.-S. 40,
 
 ### Chequeo 4: artículos innumerados
 
-El texto vigente tiene diez artículos sin número propio ("Art. ...-"),
-agregados a continuación de otro:
+El registro del Código del Trabajo incluye 15 filas de artículos sin número
+propio, contando las distintas grafías del encabezado. Hay una después de
+cada uno de los Arts. 16, 152.4, 154, 247, 268, 304 y 557, cinco después
+del 156 y tres después del 346. El registro clasifica como derogadas las
+de los Arts. 154 y 557. Se conservan sus posiciones.
 
-- uno después del 152.4 (licencia para el tratamiento médico de hijos);
-- cinco después del 156 (exámenes médicos de menores y trabajadores);
-- uno después del 304 (trabajador minero);
-- tres después del 346 (personas con discapacidad).
-
-Un undécimo, después del 557, se agregó en 2006 y se derogó después. Ningún
-artículo remite a un innumerado: no se pueden citar por número.
+`scripts/cobertura_codigo_trabajo.py` contrasta el orden de las 677 filas
+con el índice del consolidado del 9 de abril de 2026. A los números 1 a 637
+se añaden 25 artículos con punto y los 15 innumerados. Por ejemplo, el
+innumerado tras el 16 precede al 16.1. Al cambiar de edición, hay que
+contrastar los encabezados de la nueva fuente con `expected_articles` y
+actualizar las excepciones si cambia la numeración. La comprobación diaria
+se puede ejecutar sin los PDF.
 
 ### Chequeo 5: remisiones a la Constitución
 
