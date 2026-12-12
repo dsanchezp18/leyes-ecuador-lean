@@ -52,6 +52,14 @@ Notas sobre artículos formalizados:
   declaradas inconstitucionales (CC, Resolución 18, R.O.-S. 79, 30-IV-2019).
   Rige el texto de 2008.
 
+Para el **Art. 67** se distingue el texto de 2008 del alcance reconocido por
+la Corte Constitucional en 2019. La sentencia
+[10-18-CN/19](https://www.corteconstitucional.gob.ec/extracto-sentencia-n010-18-cn-19/)
+examina las normas civiles sobre matrimonio y la
+[11-18-CN/19](https://www.corteconstitucional.gob.ec/extracto-sentencia-n-11-18-cn-matrimonio-igualitario/)
+interpreta el artículo en relación con la Opinión Consultiva OC-24/17.
+Ver I-254.
+
 ## Código del Trabajo
 
 Codificación 2005-017, R.O.-S. 167, 16-XII-2005.
