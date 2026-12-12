@@ -600,6 +600,44 @@ ClasesContrato.lean,335,codigo-trabajo,9,sí,no,1.0,11 12 14 16 17 19 20 21 40,1
 ClasesContrato.lean,344,codigo-trabajo,29,sí,no,1.0,11 12 14 16 17 19 20 21 40,16,sí,no se considerará teletrabajo si el trabajador presta servicios en lugares designados y habilitados por el empleador aun
 ClasesContrato.lean,357,codigo-trabajo,18,sí,no,1.0,11 12 14 16 17 19 20 21 40,16,sí,el tiempo de desconexión deberá ser de al menos doce horas continuas en un periodo de veinticuatro horas
 ClasesContrato.lean,363,codigo-trabajo,25,sí,no,1.0,11 12 14 16 17 19 20 21 40,16,sí,en ningún caso el empleador podrá establecer comunicaciones ni formular órdenes u otros requerimientos en días de descan
+ConflictoColectivo.lean,33,codigo-trabajo,5,sí,sí,1.0,468,227 468,sí,concediéndole tres días para contestar
+ConflictoColectivo.lean,48,codigo-trabajo,6,sí,sí,1.0,497,497,sí,no contestare en el término legal
+ConflictoColectivo.lean,52,codigo-trabajo,27,sí,sí,1.0,469,469,sí,si la contestación fuere favorable a las peticiones de los trabajadores se extenderá un acta firmada por las partes ante
+ConflictoColectivo.lean,59,codigo-trabajo,17,sí,sí,1.0,469 470,470,sí,si no hubiere contestación o si ésta no fuere enteramente favorable a las peticiones de los trabajadores
+ConflictoColectivo.lean,74,codigo-trabajo,10,sí,sí,1.0,470,470,sí,con veinte y cuatro horas de anticipación por lo menos
+ConflictoColectivo.lean,78,codigo-trabajo,25,sí,sí,1.0,470,470,sí,dentro del término de quince días contados desde la fecha de inicio de su intervención este término podrá ampliarse a pe
+ConflictoColectivo.lean,80,codigo-trabajo,18,sí,sí,1.0,470,470,sí,si los empleadores no concurrieren en forma injustificada a dos reuniones consecutivas terminará la etapa de mediación o
+ConflictoColectivo.lean,82,codigo-trabajo,8,sí,sí,1.0,470,470,sí,forzosamente se cumplirá el término de quince días
+ConflictoColectivo.lean,124,codigo-trabajo,36,sí,sí,1.0,471,471,sí,los trabajadores reclamantes no podrán declararse en huelga mientras duren las negociaciones de que trata el artículo an
+ConflictoColectivo.lean,143,codigo-trabajo,21,sí,sí,1.0,497,497,sí,si notificado el empleador con el pliego de peticiones no contestare en el término legal o si la contestación fuere nega
+ConflictoColectivo.lean,165,codigo-trabajo,41,sí,no,1.0,497,497,sí,si después de notificado el empleador despidiere a uno o más trabajadores exceptúase el caso de despido del trabajador q
+ConflictoColectivo.lean,176,codigo-trabajo,56,sí,sí,1.0,497,497,sí,si no se organizare el tribunal de conciliación y arbitraje en el término fijado en el artículo 472 de este código o si 
+ConflictoColectivo.lean,192,codigo-trabajo,32,sí,sí,1.0,497,497,sí,si no se produjere la conciliación salvo que las bases dictadas por unanimidad sean aceptadas en su totalidad por el emp
+ConflictoColectivo.lean,203,codigo-trabajo,17,sí,sí,1.0,497,497,sí,si no se pronuncia el fallo en el término previsto en el artículo 479 de este código
+ConflictoColectivo.lean,209,codigo-trabajo,35,sí,sí,1.0,470 497,497,sí,en forma injustificada a dos reuniones consecutivas convocadas por el funcionario de la dirección de mediación laboral s
+ConflictoColectivo.lean,232,codigo-trabajo,14,sí,sí,1.0,497,497,sí,el empleador sacare maquinaria con el claro objetivo de desmantelar su industria o negocio
+ConflictoColectivo.lean,234,codigo-trabajo,20,sí,sí,1.0,497,497,sí,verificará tal hecho y si no fuere ese el caso dicha autoridad ordenará el reinicio inmediato de las actividades product
+ConflictoColectivo.lean,241,codigo-trabajo,28,sí,sí,1.0,498,498,sí,la huelga no podrá declararse sino por el comité de empresa donde lo hubiere o por la mitad más uno de los trabajadores 
+ConflictoColectivo.lean,266,codigo-trabajo,18,sí,sí,1.0,485,485,sí,los huelguistas no podrán apelar sino por acuerdo de la mayoría absoluta de votos la votación será secreta
+ConflictoColectivo.lean,274,codigo-trabajo,29,sí,sí,1.0,474,474,sí,el tribunal de conciliación y arbitraje estará compuesto por cinco vocales el inspector del trabajo quien lo presidirá d
+ConflictoColectivo.lean,279,codigo-trabajo,7,sí,sí,1.0,474,474,sí,los suplentes serán dos por cada parte
+ConflictoColectivo.lean,282,codigo-trabajo,39,sí,sí,1.0,480,480,sí,el tribunal podrá sesionar y resolver siempre que se encuentren presentes por lo menos tres de sus vocales pero en todo 
+ConflictoColectivo.lean,316,codigo-trabajo,12,sí,sí,1.0,487,487,sí,dos vocales designados por los empleadores y dos designados por los trabajadores
+ConflictoColectivo.lean,325,codigo-trabajo,6,sí,sí,1.0,472 475 479,472 488,sí,dentro de cuarenta y ocho horas
+ConflictoColectivo.lean,326,codigo-trabajo,7,sí,sí,1.0,472 475 479,472,sí,dentro de las veinte y cuatro horas
+ConflictoColectivo.lean,327,codigo-trabajo,9,sí,sí,1.0,472 475 479,475,sí,dentro de los dos días siguientes a la posesión
+ConflictoColectivo.lean,336,codigo-trabajo,16,sí,sí,1.0,481,481,sí,notificado el fallo las partes podrán pedir aclaración o ampliación en el término de dos días
+ConflictoColectivo.lean,337,codigo-trabajo,17,sí,sí,1.0,481,481,sí,también será de dos días el término para apelar ante el tribunal superior de conciliación y arbitraje
+ConflictoColectivo.lean,341,codigo-trabajo,14,sí,sí,1.0,483,483,sí,si no se interpusiere el recurso dentro del término legal el fallo quedará ejecutoriado
+ConflictoColectivo.lean,345,codigo-trabajo,6,sí,sí,1.0,488,472 488,sí,dentro de cuarenta y ocho horas
+ConflictoColectivo.lean,346,codigo-trabajo,6,sí,sí,1.0,488,52 488,sí,dentro de las veinticuatro horas siguientes
+ConflictoColectivo.lean,347,codigo-trabajo,14,sí,sí,1.0,488,488,sí,dentro de las cuarenta y ocho horas siguientes a la posesión de los vocales
+ConflictoColectivo.lean,352,codigo-trabajo,36,sí,sí,1.0,478,478,sí,en ningún caso el tribunal admitirá como condición para el arreglo la remoción de ninguno de los trabajadores reclamante
+ConflictoColectivo.lean,361,codigo-trabajo,19,sí,sí,1.0,495,495,sí,e imputarla al valor de su crédito sin consignar el diez por ciento del valor total de la oferta
+ConflictoColectivo.lean,362,codigo-trabajo,30,sí,sí,1.0,495,495,sí,si el avalúo de los bienes embargados fuere superior al valor del crédito materia de la ejecución consignarán el diez po
+ConflictoColectivo.lean,396,codigo-trabajo,20,sí,sí,1.0,496,496,sí,en ningún caso se suspenderá la ejecución de una sentencia o acta transaccional que ponga fin a un conflicto colectivo
+ConflictoColectivo.lean,397,codigo-trabajo,18,sí,sí,1.0,496,496,sí,salvo el caso en que aquél o aquellos efectúen el pago en dinero en efectivo o cheque certificado
+ConflictoColectivo.lean,424,codigo-trabajo,67,sí,no,1.0,486,486,sí,el de quito tendrá jurisdicción en las provincias de carchi imbabura pichincha sucumbíos napo y orellana el de guayaquil
 ContratoGrupo.lean,20,codigo-trabajo,30,sí,sí,1.0,31,31,sí,si se fijare una remuneración única para el grupo los individuos tendrán derecho a sus remuneraciones según lo pactado a
 ContratoGrupo.lean,35,codigo-trabajo,29,sí,sí,1.0,31,31,sí,si un individuo se separare del grupo antes de la terminación del trabajo tendrá derecho a la parte proporcional de la r
 ContratoGrupo.lean,62,codigo-trabajo,38,sí,no,1.0,32,32,sí,el empleador no podrá despedir a uno o más trabajadores del equipo y en caso de hacerlo se considerará como despido de t
@@ -719,6 +757,14 @@ IndemnizacionAccidente.lean,424,codigo-trabajo,16,sí,sí,1.0,382,382,sí,tales 
 IndemnizacionAccidente.lean,429,codigo-trabajo,27,sí,sí,1.0,382,382,sí,estas pensiones cesarán respecto de las beneficiarias que contrajeren matrimonio y de los beneficiarios que llegaren a l
 IndemnizacionAccidente.lean,446,codigo-trabajo,37,sí,sí,1.0,383,383,sí,serán cubiertas íntegramente sin deducción de las remuneraciones o gastos de curación que haya pagado el empleador duran
 IndemnizacionAccidente.lean,456,codigo-trabajo,35,sí,sí,1.0,384,384,sí,si el trabajador a quien se indemnizó por incapacidad absoluta fallece a consecuencia del accidente o enfermedad profesi
+IndemnizacionRiesgos.lean,34,codigo-trabajo,22,sí,sí,1.0,401,401,sí,lo que se deba por concepto de indemnizaciones según este título se tendrá como crédito privilegiado con preferencia aun
+IndemnizacionRiesgos.lean,57,codigo-trabajo,20,sí,sí,1.0,402,402,sí,dentro del plazo que se le conceda el que no podrá exceder de sesenta días ni ser menor de treinta
+IndemnizacionRiesgos.lean,67,codigo-trabajo,9,sí,sí,1.0,402,402,sí,se recargarán las indemnizaciones en un cincuenta por ciento
+IndemnizacionRiesgos.lean,72,codigo-trabajo,26,sí,sí,1.0,402,402,sí,se abonen dobladas las rentas o pensiones vencidas desde la fecha en que feneció el plazo dado por el inspector hasta el
+IndemnizacionRiesgos.lean,126,codigo-trabajo,18,sí,no,1.0,403,403,sí,las acciones provenientes de este título prescribirán en tres años contados desde que sobrevino el accidente o enfermeda
+IndemnizacionRiesgos.lean,128,codigo-trabajo,13,sí,no,1.0,403,403,sí,desde la fecha del informe médico conferido por un facultativo autorizado del iess
+IndemnizacionRiesgos.lean,129,codigo-trabajo,15,sí,no,1.0,403,403,sí,en ningún caso podrá presentarse la reclamación después de cuatro años de producido el mismo
+IndemnizacionRiesgos.lean,172,codigo-trabajo,17,sí,sí,1.0,409,409,sí,cuando la cuantía de la demanda excediere de us 200 dólares de los estados unidos de américa
 Indemnizaciones.lean,31,codigo-trabajo,29,sí,no,1.0,184,184,sí,dicha notificación se realizará con al menos quince días del cese definitivo de las labores dicho plazo puede reducirse 
 Indemnizaciones.lean,47,codigo-trabajo,33,sí,no,1.0,185,185,sí,el empleador en el plazo de quince días posteriores al aviso del desahucio procederá a liquidar el valor que representan
 Indemnizaciones.lean,65,codigo-trabajo,38,sí,sí,1.0,188,188,sí,si el trabajo fuere a destajo se fijará la remuneración mensual a base del promedio percibido por el trabajador en el añ
@@ -848,6 +894,26 @@ Prescripcion.lean,91,codigo-trabajo,6,sí,sí,1.0,636,636,sí,prescriben en un m
 Prescripcion.lean,93,codigo-trabajo,17,sí,sí,1.0,636,636,sí,la de los trabajadores para volver a ocupar el puesto que hayan dejado provisionalmente por causas legales
 Prescripcion.lean,95,codigo-trabajo,16,sí,sí,1.0,636,636,sí,la de los empleadores para despedir o dar por terminado el contrato con el trabajador y
 Prescripcion.lean,97,codigo-trabajo,20,sí,sí,1.0,636,636,sí,la de los empleadores para exigir del trabajador indemnización por imperfecta o defectuosa ejecución del trabajo ya conc
+PrevencionRiesgos.lean,21,codigo-trabajo,8,sí,no,1.0,412 415 417 419 421 429 430 431 434 437 438 439,438,sí,para leer cuadro ver registro oficial suplemento 167
+PrevencionRiesgos.lean,33,codigo-trabajo,39,sí,sí,1.0,412,412,sí,constituye justa causa para la terminación del contrato de trabajo siempre que hubieren decurrido treinta días desde la 
+PrevencionRiesgos.lean,50,codigo-trabajo,8,sí,sí,1.0,415,415,sí,los andamios de altura superior a tres metros
+PrevencionRiesgos.lean,51,codigo-trabajo,15,sí,sí,1.0,415,415,sí,a cada lado de un pasamano de defensa de noventa centímetros o más de altura
+PrevencionRiesgos.lean,67,codigo-trabajo,5,sí,sí,1.0,417,417,sí,queda prohibido el transporte manual
+PrevencionRiesgos.lean,67,codigo-trabajo,16,sí,sí,1.0,417,417,sí,sacos fardos o bultos de cualquier naturaleza cuyo peso de carga sea superior a 175 libras
+PrevencionRiesgos.lean,68,codigo-trabajo,9,sí,sí,1.0,417,417,sí,se podrán establecer límites máximos inferiores a 175 libras
+PrevencionRiesgos.lean,98,codigo-trabajo,36,sí,sí,1.0,419,419,sí,ninguna persona podrá ser empleada a bordo de un barco de pesca en cualquier calidad si no presenta un certificado médic
+PrevencionRiesgos.lean,103,codigo-trabajo,25,sí,sí,1.0,421,421,sí,en el caso de personas menores de 21 años el certificado médico será válido durante un año a partir de la fecha que fue 
+PrevencionRiesgos.lean,104,codigo-trabajo,21,sí,sí,1.0,421,421,sí,cuando se trate de personas que hayan alcanzado la edad de 21 años el certificado médico será válido por dos años
+PrevencionRiesgos.lean,110,codigo-trabajo,22,sí,sí,1.0,421,421,sí,si el período de validez del certificado expirara durante una travesía el certificado seguirá siendo válido hasta el fin
+PrevencionRiesgos.lean,127,codigo-trabajo,16,sí,sí,1.0,422,422,sí,los exámenes médicos exigidos por los artículos anteriores no deberán ocasionar gasto alguno a los pescadores
+PrevencionRiesgos.lean,135,codigo-trabajo,13,sí,sí,1.0,429,429,sí,están obligados a disponer de no menos de seis dosis de suero antiofídico
+PrevencionRiesgos.lean,151,codigo-trabajo,10,sí,sí,1.0,430,430,sí,todo empleador conservará en el lugar de trabajo un botiquín
+PrevencionRiesgos.lean,152,codigo-trabajo,16,sí,sí,1.0,430,430,sí,si el empleador tuviera veinticinco o más trabajadores dispondrá además de un local destinado a enfermería
+PrevencionRiesgos.lean,153,codigo-trabajo,14,sí,sí,1.0,430,430,sí,el empleador que tuviere más de cien trabajadores establecerá en el lugar de trabajo
+PrevencionRiesgos.lean,173,codigo-trabajo,21,sí,sí,1.0,431,431,sí,está obligado a marcar el peso bruto de todo fardo u objeto que tenga más de mil kilogramos una tonelada métrica
+PrevencionRiesgos.lean,180,codigo-trabajo,21,sí,sí,1.0,434,434,sí,en todo medio colectivo y permanente de trabajo que cuente con más de diez trabajadores los empleadores están obligados 
+PrevencionRiesgos.lean,185,codigo-trabajo,5,sí,sí,1.0,434,434,sí,será renovado cada dos años
+PrevencionRiesgos.lean,200,codigo-trabajo,28,sí,sí,1.0,439,439,sí,las deformaciones puramente estéticas según su carácter serán indemnizadas sólo en el caso de que en alguna forma dismin
 Principios.lean,33,codigo-trabajo,15,sí,sí,1.0,4,4,sí,irrenunciabilidad de derechos los derechos del trabajador son irrenunciables será nula toda estipulación en contrario
 Principios.lean,46,codigo-trabajo,36,sí,sí,1.0,7 326,7,sí,aplicación favorable al trabajador en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contra
 Prohibiciones.lean,22,codigo-trabajo,14,sí,sí,1.0,44,44,sí,retener más del diez por ciento 10 de la remuneración por concepto de multas
@@ -959,6 +1025,26 @@ Sanciones.lean,41,codigo-trabajo,47,sí,sí,1.0,520,520,sí,pudiendo éstos impo
 Sanciones.lean,53,codigo-trabajo,30,sí,sí,1.0,547,547,sí,serán sancionados por el director regional del trabajo con multa de cuatro dólares de los estados unidos de américa y ad
 Sanciones.lean,61,codigo-trabajo,18,sí,sí,1.0,588,588,sí,la o las sancionará con multa de cinco a veinte remuneraciones básicas mínimas unificadas del trabajador en general
 Sanciones.lean,71,codigo-trabajo,28,sí,sí,1.0,588,588,sí,las costas judiciales y los honorarios de la defensa del trabajador serán de cuenta del empleador demandado siempre y cu
+Sindicatos.lean,32,codigo-trabajo,16,sí,sí,1.0,440,440,sí,todo trabajador mayor de catorce años puede pertenecer a una asociación profesional o a un sindicato
+Sindicatos.lean,53,codigo-trabajo,17,sí,sí,1.0,440 443,443,sí,en número no menor de treinta al tratarse de trabajadores o de tres al tratarse de empleadores
+Sindicatos.lean,56,codigo-trabajo,23,sí,sí,1.0,440 443,440,sí,los requisitos de número y los demás que exija la ley se establecerán en relación con cada una de tales agencias o sucur
+Sindicatos.lean,70,codigo-trabajo,22,sí,sí,1.0,444 445,444,sí,recibida la documentación en el ministerio de trabajo y empleo el ministro en el plazo máximo de treinta días ordenará e
+Sindicatos.lean,71,codigo-trabajo,33,sí,sí,1.0,444 445,444,sí,en caso de que el ministro no hubiere cumplido con lo dispuesto en el inciso anterior o en el artículo siguiente quedará
+Sindicatos.lean,75,codigo-trabajo,8,sí,sí,1.0,444 445,445,sí,dentro del plazo fijado en el artículo anterior
+Sindicatos.lean,92,codigo-trabajo,20,sí,sí,1.0,447,447,sí,la cuota mínima que deberá pagar cada trabajador que no podrá ser inferior al uno por ciento de su remuneración
+Sindicatos.lean,108,codigo-trabajo,28,sí,sí,1.0,447,447,sí,en las empresas donde exista la asociación profesional o sindicato formado de acuerdo a la ley aun los trabajadores no s
+Sindicatos.lean,124,codigo-trabajo,50,sí,no,1.0,452 453,452,sí,el empleador no podrá despedir a ninguno de sus trabajadores desde el momento en que éstos notifiquen al respectivo insp
+Sindicatos.lean,129,codigo-trabajo,66,sí,sí,1.0,452 453,453,sí,no podrá durar más de treinta días contados desde la fecha en que se hubiere verificado la notificación al inspector de 
+Sindicatos.lean,175,codigo-trabajo,7,sí,sí,1.0,454,454,sí,dentro de veinticuatro horas de haberla recibido
+Sindicatos.lean,179,codigo-trabajo,5,sí,sí,1.0,172 452,169 452,sí,los casos del artículo 172
+Sindicatos.lean,185,codigo-trabajo,15,sí,no,1.0,455,455,sí,indemnizará al trabajador despedido con una suma equivalente al sueldo o salario de un año
+Sindicatos.lean,209,codigo-trabajo,33,sí,sí,1.0,452 459,452,sí,para organizar un comité de empresa la asamblea deberá estar constituida por más del cincuenta por ciento de los trabaja
+Sindicatos.lean,213,codigo-trabajo,17,sí,sí,1.0,452 459,459,sí,participen en la junta constituyente el número de trabajadores señalado en el artículo 452 de este código
+Sindicatos.lean,218,codigo-trabajo,16,sí,sí,1.0,459,459,sí,en toda empresa que cuente con treinta trabajadores o más podrá organizarse un comité de empresa
+Sindicatos.lean,240,codigo-trabajo,23,sí,sí,1.0,459,459,sí,los miembros de la directiva han de ser afiliados a la asociación de su correspondiente rama de trabajo ecuatorianos y m
+Sindicatos.lean,248,codigo-trabajo,12,sí,sí,1.0,464 465,464,sí,a ser inferior al fijado en el primer inciso del artículo 459
+Sindicatos.lean,250,codigo-trabajo,14,sí,sí,1.0,464 465,465,sí,reducidos a menos del cincuenta por ciento del total de trabajadores de la empresa
+Sindicatos.lean,251,codigo-trabajo,14,sí,sí,1.0,464 465,465,sí,salvo que su número llegue a ser inferior al veinticinco por ciento del total
 Terminacion.lean,17,codigo-trabajo,10,sí,sí,1.0,188,188,sí,la fracción de un año se considerará como año completo
 Terminacion.lean,23,codigo-trabajo,49,sí,sí,1.0,188,188,sí,hasta tres años de servicio con el valor correspondiente a tres meses de remuneración y de más de tres años con el valor
 Terminacion.lean,31,codigo-trabajo,22,sí,sí,1.0,188,188,sí,el cálculo de estas indemnizaciones se hará en base de la remuneración que hubiere estado percibiendo el trabajador al m

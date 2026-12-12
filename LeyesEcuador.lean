@@ -72,3 +72,7 @@ import LeyesEcuador.CodigoTrabajo.ResponsabilidadRiesgosTrabajo
 import LeyesEcuador.CodigoTrabajo.IndemnizacionAccidente
 import LeyesEcuador.CodigoTrabajo.ReglasIndemnizacion
 
+import LeyesEcuador.CodigoTrabajo.IndemnizacionRiesgos
+import LeyesEcuador.CodigoTrabajo.PrevencionRiesgos
+import LeyesEcuador.CodigoTrabajo.Sindicatos
+import LeyesEcuador.CodigoTrabajo.ConflictoColectivo
