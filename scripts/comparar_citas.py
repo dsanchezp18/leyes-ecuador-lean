@@ -15,7 +15,7 @@
 #          La comparación es por palabras: se ignoran mayúsculas, puntuación,
 #          saltos de línea, guiones de corte de palabra, pies de página y las
 #          notas de reforma entre paréntesis.
-# Inputs:  LeyesEcuador/{Constitucion,CodigoTrabajo}/*.lean
+# Inputs:  LeyesEcuador/<carpeta>/*.lean de cada norma en `norms`
 #          data/raw/comparacion/*.pdf (pdftotext), data/texto/*.txt
 # Outputs: data/verificacion-citas.csv
 # ============================================================
@@ -45,11 +45,16 @@ text_dir = project_root / "data" / "texto"
 current_dir = project_root / "data" / "raw" / "comparacion"
 output_path = project_root / "data" / "verificacion-citas.csv"
 
-lean_dirs = {"Constitucion": "constitucion-2008", "CodigoTrabajo": "codigo-trabajo"}
-current_files = {
-    "constitucion-2008": "constitucion-lexis-2024.pdf",
-    "codigo-trabajo": "codigo-trabajo-lexis-2026.pdf",
+# Una entrada por norma: carpeta de sus módulos Lean y PDF del texto vigente
+# en data/raw/comparacion/. Para sumar una ley basta agregar su línea. Fuera
+# de la Constitución, los artículos se identifican como en el Código del
+# Trabajo ("47.1", "innumerado-tras-16-1").
+norms = {
+    "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
+    "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
 }
+lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
+current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
 
 
 def split_articles(text: str, strict: bool = False) -> dict[int, str]:
@@ -88,9 +93,9 @@ for norm, file_name in current_files.items():
         capture_output=True,
         check=True,
     ).stdout.decode("utf-8")
+    # Pie de Lexis: el nombre de la norma en mayúsculas y "Página N de M".
     current = re.sub(
-        r"(?:C[ÓO]DIGO DEL TRABAJO|CONSTITUCI[ÓO]N DE LA REP[ÚU]BLICA DEL ECUADOR)"
-        r"\s+P[áa]gina \d+ de \d+",
+        r"[A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ ,.-]{3,}\s+P[áa]gina \d+ de \d+",
         " ",
         current,
     )
@@ -111,7 +116,9 @@ for norm, file_name in current_files.items():
         current,
         flags=re.DOTALL,
     )
-    base = (text_dir / f"{norm}.txt").read_text(encoding="utf-8")
+    # El texto original del Registro Oficial es opcional para una ley nueva.
+    base_path = text_dir / f"{norm}.txt"
+    base = base_path.read_text(encoding="utf-8") if base_path.exists() else ""
     sources[norm] = {
         "vigente": to_words(current),
         "original": to_words(base),
@@ -145,7 +152,7 @@ for file_name, folder_norm, line, words, comment, header_text in quotes:
         folder_norm,
     )
 
-    labor = norm == "codigo-trabajo"
+    labor = norm != "constitucion-2008"
     claimed = (
         labor_claims(comment, header_text)
         if labor

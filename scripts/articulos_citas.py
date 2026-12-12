@@ -116,7 +116,7 @@ def verified_articles(modules: Path, report: Path, norm: str) -> set[tuple[str, 
         ):
             claimed = (
                 labor_claims(comment, header)
-                if norm == "codigo-trabajo"
+                if norm != "constitucion-2008"
                 else cited_articles(comment) or cited_articles(header)
             )
             for article in map(str, claimed):
