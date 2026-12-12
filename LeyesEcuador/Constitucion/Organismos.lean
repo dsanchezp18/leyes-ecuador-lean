@@ -166,8 +166,12 @@ example : controlDeOficioEstadoExcepcion false = false := by decide
 para ser miembros de la Corte Constitucional". -/
 def puedeEnTernaProcuraduria (c : CandidaturaCorte) : Bool := cumpleArt433 c
 
-theorem terna_con_requisitos_de_la_corte (c : CandidaturaCorte) :
-    puedeEnTernaProcuraduria c = cumpleArt433 c := rfl
+theorem terna_con_requisitos_de_la_corte (c : CandidaturaCorte)
+    (h : puedeEnTernaProcuraduria c = true) :
+    c.ecuatoriano = true ∧ c.tituloTercerNivelDerecho = true ∧ 10 ≤ c.aniosEjercicio
+      ∧ sinDirectivaReciente c.aniosDesdeDirectiva = true := by
+  simp only [puedeEnTernaProcuraduria, cumpleArt433, Bool.and_eq_true, decide_eq_true_eq] at h
+  exact ⟨h.1.1.1.1.1, h.1.1.1.2, h.1.1.2, h.2⟩
 
 /-- Art. 237, numeral 3: el asesoramiento del Procurador es "con carácter vinculante,
 sobre la inteligencia o aplicación de la ley, en aquellos temas en que la Constitución o

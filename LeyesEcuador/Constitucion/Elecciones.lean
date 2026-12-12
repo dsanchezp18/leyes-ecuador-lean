@@ -280,9 +280,9 @@ def firmasMovimiento (respaldos registroJurisdiccion : Nat) : Bool :=
 /-- Art. 112: "Los partidos y movimientos políticos o sus alianzas no podrán postular
 candidatas o candidatos a las elecciones al Consejo de Participación Ciudadana y
 Control Social". -/
-def puedePostularAlCPCCS : Bool := false
+def puedePostularAlCPCCS (esPartidoMovimientoOAlianza : Bool) : Bool := !esPartidoMovimientoOAlianza
 
-theorem ningun_partido_postula_al_cpccs : puedePostularAlCPCCS = false := rfl
+theorem ningun_partido_postula_al_cpccs : puedePostularAlCPCCS true = false := rfl
 
 /-- Lo que el Art. 113 necesita saber de quien quiere ser candidato. -/
 structure CandidatoPopular where
@@ -375,7 +375,8 @@ instancia e inmediato cumplimiento". -/
 def puedeRecurrirFallo (esFalloDelTribunal existeInstanciaSuperior : Bool) : Bool :=
   !esFalloDelTribunal && existeInstanciaSuperior
 
-theorem fallo_del_tribunal_no_se_recurre : puedeRecurrirFallo true true = false := rfl
+theorem fallo_del_tribunal_no_se_recurre (existeInstanciaSuperior : Bool) :
+    puedeRecurrirFallo true existeInstanciaSuperior = false := rfl
 
 /-! ## Art. 219: funciones del Consejo Nacional Electoral -/
 

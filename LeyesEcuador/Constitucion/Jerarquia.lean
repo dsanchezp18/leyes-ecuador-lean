@@ -240,9 +240,10 @@ theorem tratado_no_restringe (c i : Nat) : c ≤ proteccionAplicada c i := by
 
 /-- Art. 426: "No podrá alegarse falta de ley o desconocimiento de las normas para justificar la
 vulneración de los derechos y garantías establecidos en la Constitución". -/
-def faltaDeLeyEsExcusa : Bool := false
+def faltaDeLeyEsExcusa (_alegaFaltaDeLey _alegaDesconocimiento : Bool) : Bool := false
 
-theorem falta_de_ley_no_excusa : faltaDeLeyEsExcusa = false := rfl
+theorem falta_de_ley_no_excusa (ley desconocimiento : Bool) :
+    faltaDeLeyEsExcusa ley desconocimiento = false := rfl
 
 /-- Quién decide sobre un tratado. -/
 inductive ProcedimientoTratado where

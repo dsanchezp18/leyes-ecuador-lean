@@ -41,7 +41,10 @@ patrimonio genético, el espectro radioeléctrico, el agua, y los demás que det
 def esSectorEstrategico (listadoEnLaConstitucion determinadoPorLaLey : Bool) : Bool :=
   listadoEnLaConstitucion || determinadoPorLaLey
 
-theorem agua_es_estrategica : esSectorEstrategico true false = true := rfl
+/-- Un sector que la Constitución enumera (energía, telecomunicaciones, agua, entre otros) es
+estratégico, lo diga o no la ley. -/
+theorem sector_listado_es_estrategico (determinadoPorLaLey : Bool) :
+    esSectorEstrategico true determinadoPorLaLey = true := rfl
 
 theorem sin_listado_ni_ley_no_es_estrategico : esSectorEstrategico false false = false := rfl
 

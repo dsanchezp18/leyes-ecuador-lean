@@ -250,9 +250,14 @@ theorem obligacion_sin_fuente_no_es_valida : normaValidaSinFuente true false = f
 
 /-- Art. 287, segunda frase: "Solamente las instituciones de derecho público podrán financiarse con tasas
 y contribuciones especiales establecidas por ley". -/
-def puedeCobrarTasas (derechoPublico : Bool) : Bool := derechoPublico
+def puedeCobrarTasas (derechoPublico establecidasPorLey : Bool) : Bool :=
+  derechoPublico && establecidasPorLey
+theorem solo_derecho_publico_cobra_tasas (ley : Bool) : puedeCobrarTasas false ley = false := rfl
 
-theorem solo_derecho_publico_cobra_tasas : puedeCobrarTasas false = false := rfl
+/-- Aun una institución de derecho público necesita que las tasas estén establecidas por ley. -/
+theorem tasas_sin_ley_no_se_cobran (derechoPublico : Bool) :
+    puedeCobrarTasas derechoPublico false = false := by
+  cases derechoPublico <;> rfl
 
 /-- Art. 288: "Se priorizarán los productos y servicios nacionales, en particular los provenientes de la
 economía popular y solidaria". -/
@@ -262,9 +267,16 @@ theorem nacional_tiene_prioridad : prioridadEnCompras true false = true := rfl
 
 /-- Art. 291: "realizarán análisis financieros, sociales y ambientales previos del impacto de los
 proyectos que impliquen endeudamiento público". -/
-def endeudamientoConAnalisis (analisisPrevioRealizado : Bool) : Bool := analisisPrevioRealizado
+def endeudamientoConAnalisis (implicaEndeudamientoPublico analisisFinanciero analisisSocial
+    analisisAmbiental : Bool) : Bool :=
+  !implicaEndeudamientoPublico || (analisisFinanciero && analisisSocial && analisisAmbiental)
+theorem endeudarse_sin_analisis_no_puede (financiero social : Bool) :
+    endeudamientoConAnalisis true financiero social false = false := by
+  simp [endeudamientoConAnalisis]
 
-theorem endeudarse_sin_analisis_no_puede : endeudamientoConAnalisis false = false := rfl
+/-- Los tres análisis hacen falta: con el financiero y el social no basta. -/
+theorem endeudarse_con_los_tres_analisis : endeudamientoConAnalisis true true true true = true :=
+  rfl
 
 /-- Art. 292: el Presupuesto General del Estado incluye "todos los ingresos y egresos del sector público,
 con excepción de los pertenecientes a la seguridad social, la banca pública, las empresas públicas y los
@@ -274,23 +286,40 @@ def enPresupuestoGeneral (seguridadSocial bancaPublica empresaPublica gobiernoAu
 
 theorem gad_fuera_del_presupuesto_general : enPresupuestoGeneral false false false true = false := rfl
 
-/-- Art. 293: "se ajustarán a los planes regionales, provinciales, cantonales y parroquiales". -/
-def presupuestoAjustadoAPlan (planDelMismoNivel : Bool) : Bool := planDelMismoNivel
+/-- Art. 293: "se ajustarán a los planes regionales, provinciales, cantonales y parroquiales,
+respectivamente, en el marco del Plan Nacional de Desarrollo". -/
+def presupuestoAjustadoAPlan (planDelMismoNivel enElMarcoDelPlanNacional : Bool) : Bool :=
+  planDelMismoNivel && enElMarcoDelPlanNacional
+theorem presupuesto_sin_plan_no_es_ajustado (marco : Bool) :
+    presupuestoAjustadoAPlan false marco = false := rfl
 
-theorem presupuesto_sin_plan_no_es_ajustado : presupuestoAjustadoAPlan false = false := rfl
+/-- Ajustarse al plan del propio nivel no basta si sale del marco del Plan Nacional. -/
+theorem presupuesto_fuera_del_plan_nacional (plan : Bool) :
+    presupuestoAjustadoAPlan plan false = false := by
+  cases plan <;> rfl
 
 /-! ## Arts. 299, 300, 303, 305 y 307: cuenta única, tributación, política monetaria, aranceles y renuncia diplomática -/
 
 /-- Art. 299: "Se prohíbe a las entidades del sector público invertir sus recursos en el exterior sin
 autorización legal". -/
-def puedeInvertirEnExterior (autorizacionLegal : Bool) : Bool := autorizacionLegal
+def puedeInvertirEnExterior (entidadDelSectorPublico autorizacionLegal : Bool) : Bool :=
+  !entidadDelSectorPublico || autorizacionLegal
+theorem inversion_exterior_sin_autorizacion_prohibida :
+    puedeInvertirEnExterior true false = false := rfl
 
-theorem inversion_exterior_sin_autorizacion_prohibida : puedeInvertirEnExterior false = false := rfl
+/-- La prohibición alcanza solo al sector público: un particular no la necesita. -/
+theorem particular_invierte_en_exterior (autorizacion : Bool) :
+    puedeInvertirEnExterior false autorizacion = true := rfl
 
 /-- Art. 300: "Se priorizarán los impuestos directos y progresivos". -/
-def prioridadImpuestoDirectoProgresivo (directoYProgresivo : Bool) : Bool := directoYProgresivo
+def prioridadImpuestoDirectoProgresivo (directo progresivo : Bool) : Bool := directo && progresivo
+theorem impuesto_directo_progresivo_prioritario :
+    prioridadImpuestoDirectoProgresivo true true = true := rfl
 
-theorem impuesto_directo_progresivo_prioritario : prioridadImpuestoDirectoProgresivo true = true := rfl
+/-- Un impuesto que es solo directo, o solo progresivo, no entra en la prioridad. -/
+theorem solo_una_cualidad_no_basta :
+    prioridadImpuestoDirectoProgresivo true false = false
+      ∧ prioridadImpuestoDirectoProgresivo false true = false := ⟨rfl, rfl⟩
 
 /-- Art. 303: "La formulación de las políticas monetaria, crediticia, cambiaria y financiera es facultad
 exclusiva de la Función Ejecutiva". -/
@@ -313,9 +342,13 @@ theorem politica_monetaria_solo_ejecutiva (f : FuncionDelEstado)
 
 /-- Art. 305: "La creación de aranceles y la fijación de sus niveles son competencia exclusiva de la Función
 Ejecutiva". -/
-def competenciaArancelaria (esFuncionEjecutiva : Bool) : Bool := esFuncionEjecutiva
-
-theorem arancel_solo_ejecutiva : competenciaArancelaria false = false := rfl
+def competenciaArancelaria : FuncionDelEstado → Bool
+  | .ejecutiva => true
+  | _ => false
+/-- Si una función tiene la competencia arancelaria, es la Función Ejecutiva. -/
+theorem arancel_solo_ejecutiva (f : FuncionDelEstado) (h : competenciaArancelaria f = true) :
+    f = .ejecutiva := by
+  cases f <;> simp_all [competenciaArancelaria]
 
 /-- Art. 307: los contratos con extranjeros "llevarán implícita la renuncia de éstas a toda reclamación
 diplomática, salvo contrataciones que correspondan al servicio diplomático". -/
@@ -333,21 +366,32 @@ theorem anatocismo_prohibido : cobroPermitido true = false := rfl
 
 /-- Art. 308: "La regulación y el control del sector financiero privado no trasladarán la responsabilidad
 de la solvencia bancaria ni supondrán garantía alguna del Estado". -/
-def garantiaEstatalDeSolvencia : Bool := false
-
-theorem sin_garantia_estatal_de_solvencia : garantiaEstatalDeSolvencia = false := rfl
+def garantiaEstatalDeSolvencia (_hayRegulacionOControl : Bool) : Bool := false
+theorem sin_garantia_estatal_de_solvencia (regulacion : Bool) :
+    garantiaEstatalDeSolvencia regulacion = false := rfl
 
 /-- Art. 309: "Los directivos de las entidades de control serán responsables administrativa, civil y
 penalmente por sus decisiones". -/
-def directivoResponsable (responsableDeSuDecision : Bool) : Bool := responsableDeSuDecision
-
-theorem directivo_de_control_responde : directivoResponsable true = true := rfl
+inductive TipoDeResponsabilidad where
+  | administrativa
+  | civil
+  | penal
+  deriving Repr, DecidableEq
+def directivoResponsable (directivoDeEntidadDeControl : Bool) (_tipo : TipoDeResponsabilidad) :
+    Bool :=
+  directivoDeEntidadDeControl
+/-- El directivo responde en las tres clases de responsabilidad. -/
+theorem directivo_de_control_responde (t : TipoDeResponsabilidad) :
+    directivoResponsable true t = true := rfl
 
 /-- Art. 311: el sector popular y solidario recibe "un tratamiento diferenciado y preferencial del Estado",
 en la medida en que impulse la economía popular y solidaria. -/
-def tratamientoPreferencial (impulsaEconomiaPopularYSolidaria : Bool) : Bool := impulsaEconomiaPopularYSolidaria
-
-theorem preferencia_condicionada : tratamientoPreferencial false = false := rfl
+def tratamientoPreferencial (iniciativaDelSectorPopularOMipyme impulsaEconomiaPopularYSolidaria : Bool) :
+    Bool :=
+  iniciativaDelSectorPopularOMipyme && impulsaEconomiaPopularYSolidaria
+theorem preferencia_condicionada (iniciativa : Bool) :
+    tratamientoPreferencial iniciativa false = false := by
+  cases iniciativa <;> rfl
 
 /-- Art. 312: "Se prohíbe la participación en el control del capital, la inversión o el patrimonio de los
 medios de comunicación social, a entidades o grupos financieros, sus representantes legales, miembros de su

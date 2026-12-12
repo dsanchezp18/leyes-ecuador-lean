@@ -21,6 +21,8 @@ import LeyesEcuador.Constitucion.Educacion
 import LeyesEcuador.Constitucion.Garantias
 import LeyesEcuador.Constitucion.AdultosMayores
 import LeyesEcuador.Constitucion.Familia
+import LeyesEcuador.Constitucion.Propiedad
+import LeyesEcuador.Constitucion.Planificacion
 import LeyesEcuador.Constitucion.Competencias
 import LeyesEcuador.Constitucion.SeguridadSocial
 import LeyesEcuador.Constitucion.Ambiente
@@ -58,4 +60,26 @@ import LeyesEcuador.CodigoTrabajo.TrabajoJuvenil
 import LeyesEcuador.CodigoTrabajo.Capacidad
 import LeyesEcuador.CodigoTrabajo.ObligacionesEmpleador
 import LeyesEcuador.CodigoTrabajo.Prohibiciones
+import LeyesEcuador.CodigoTrabajo.Prescripcion
+import LeyesEcuador.CodigoTrabajo.Huelga
+import LeyesEcuador.CodigoTrabajo.Paro
+import LeyesEcuador.CodigoTrabajo.Sanciones
+import LeyesEcuador.CodigoTrabajo.AutoridadesTrabajo
+import LeyesEcuador.CodigoTrabajo.VistoBueno
+import LeyesEcuador.CodigoTrabajo.ArtesanosYEmpleadosPrivados
+import LeyesEcuador.CodigoTrabajo.TransporteAgricolaDiscapacidad
+import LeyesEcuador.CodigoTrabajo.ResponsabilidadRiesgosTrabajo
+import LeyesEcuador.CodigoTrabajo.IndemnizacionAccidente
+import LeyesEcuador.CodigoTrabajo.ReglasIndemnizacion
 
+import LeyesEcuador.CodigoTrabajo.IndemnizacionRiesgos
+import LeyesEcuador.CodigoTrabajo.PrevencionRiesgos
+import LeyesEcuador.CodigoTrabajo.Sindicatos
+import LeyesEcuador.CodigoTrabajo.ConflictoColectivo
+import LeyesEcuador.CodigoTrabajo.FondoReservaDisponibilidad
+import LeyesEcuador.CodigoTrabajo.JubilacionPatronal
+import LeyesEcuador.CodigoTrabajo.ContratoColectivo
+import LeyesEcuador.CodigoTrabajo.ContratoColectivoVigencia
+import LeyesEcuador.CodigoTrabajo.TrabajoDelHogar
+import LeyesEcuador.CodigoTrabajo.TrabajoADomicilio
+import LeyesEcuador.CodigoTrabajo.Artesanos

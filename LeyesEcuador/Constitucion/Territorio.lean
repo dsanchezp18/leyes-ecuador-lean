@@ -161,9 +161,8 @@ def esGAD : EntidadTerritorial → Bool
 theorem gobierno_central_no_es_gad : esGAD .gobiernoCentral = false := rfl
 
 /-- Art. 238: "En ningún caso el ejercicio de la autonomía permitirá la secesión del territorio nacional". -/
-def permiteSecesion : Bool := false
-
-theorem autonomia_no_permite_secesion : permiteSecesion = false := rfl
+def permiteSecesion (_ejercicioDeLaAutonomia : Bool) : Bool := false
+theorem autonomia_no_permite_secesion (autonomia : Bool) : permiteSecesion autonomia = false := rfl
 
 /-! ## Arts. 258 y 273: Galápagos y transferencia de competencias -/
 
@@ -230,7 +229,7 @@ privadas incorporen obligatoriamente, y en forma transversal, la gestión de rie
 planificación y gestión". -/
 def debeIncorporarGestionDeRiesgo (_institucionPublica : Bool) : Bool := true
 
-theorem privada_tambien_incorpora : debeIncorporarGestionDeRiesgo false = true := rfl
+theorem privada_tambien_incorpora (publica : Bool) : debeIncorporarGestionDeRiesgo publica = true := rfl
 
 /-- Art. 390: los riesgos se gestionan por "descentralización subsidiaria". "Cuando sus
 capacidades para la gestión del riesgo sean insuficientes, las instancias de mayor ámbito

@@ -119,7 +119,8 @@ def puedeReasignarFondos : DestinoFondos → Bool
 
 /-- La vida y el debido proceso no pueden suspenderse en un estado de excepción
 (Art. 165). -/
-theorem vida_no_suspendible : suspendible .vida = false := rfl
+theorem vida_no_suspendible : suspendible .vida = false ∧ suspendible .debidoProceso = false :=
+  ⟨rfl, rfl⟩
 
 /-- Los fondos de salud y educación no pueden reasignarse (Art. 165, numeral 2). -/
 theorem salud_y_educacion_protegidos :

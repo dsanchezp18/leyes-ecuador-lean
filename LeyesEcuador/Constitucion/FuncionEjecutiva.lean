@@ -229,9 +229,16 @@ theorem informe_y_proforma_a_la_asamblea :
 /-- Art. 154: las ministras y los ministros tienen, entre otras, "Ejercer la rectoría de las
 políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas que
 requiera su gestión", y "comparecer cuando sean convocados o sometidos a enjuiciamiento político". -/
-def puedeExpedirAcuerdo (materiaDeSuArea : Bool) : Bool := materiaDeSuArea
+def puedeExpedirAcuerdo (materiaDeSuArea requiereSuGestion : Bool) : Bool :=
+  materiaDeSuArea && requiereSuGestion
 
-theorem acuerdo_fuera_de_su_area_no_es_valido : puedeExpedirAcuerdo false = false := rfl
+theorem acuerdo_fuera_de_su_area_no_es_valido (requiere : Bool) :
+    puedeExpedirAcuerdo false requiere = false := rfl
+
+/-- Dentro de su área, el acuerdo que no requiere su gestión tampoco es válido. -/
+theorem acuerdo_sin_gestion_no_es_valido (area : Bool) :
+    puedeExpedirAcuerdo area false = false := by
+  cases area <;> rfl
 
 def debeComparecer (convocado sometidoAEnjuiciamientoPolitico : Bool) : Bool :=
   convocado || sometidoAEnjuiciamientoPolitico

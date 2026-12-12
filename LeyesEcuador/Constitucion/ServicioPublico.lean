@@ -78,15 +78,26 @@ example : esSectorPublico false false false false = false := by decide
 /-- Art. 233: quienes tienen sentencia condenatoria ejecutoriada por los delitos listados
 "estarán impedidos para ser candidatos a cargos de elección popular, para contratar con el Estado,
 para desempeñar empleos o cargos públicos". -/
-def inhabilitadoPorCorrupcion (condenaEjecutoriadaPorDelitoListado : Bool) : Bool :=
+inductive ActividadVedada where
+  | candidatoAEleccionPopular
+  | contratarConElEstado
+  | empleoOCargoPublico
+  deriving Repr, DecidableEq
+def inhabilitadoPorCorrupcion (condenaEjecutoriadaPorDelitoListado : Bool) (_actividad : ActividadVedada) :
+    Bool :=
   condenaEjecutoriadaPorDelitoListado
+theorem sin_condena_ejecutoriada_no_inhabilita (a : ActividadVedada) :
+    inhabilitadoPorCorrupcion false a = false := rfl
 
-theorem sin_condena_ejecutoriada_no_inhabilita : inhabilitadoPorCorrupcion false = false := rfl
+/-- La condena ejecutoriada impide las tres actividades a la vez. -/
+theorem condena_inhabilita_en_las_tres (a : ActividadVedada) :
+    inhabilitadoPorCorrupcion true a = true := rfl
 
 /-- Art. 233: "La acción para perseguirlos y las penas correspondientes serán imprescriptibles". -/
-def accionImprescriptible (delitoDeCorrupcion : Bool) : Bool := delitoDeCorrupcion
-
-theorem corrupcion_imprescriptible : accionImprescriptible true = true := rfl
+def accionPersiguible (delitoDeCorrupcion : Bool) (aniosTranscurridos plazoOrdinario : Nat) : Bool :=
+  delitoDeCorrupcion || aniosTranscurridos ≤ plazoOrdinario
+theorem corrupcion_imprescriptible (anios plazo : Nat) : accionPersiguible true anios plazo = true := by
+  simp [accionPersiguible]
 
 /-! ## Art. 226: principio de legalidad -/
 

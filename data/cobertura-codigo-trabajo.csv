@@ -1,10 +1,10 @@
 articulo,estado,archivo,nota
-1,pendiente,,
-2,pendiente,,
-3,pendiente,,
+1,sin_regla,,declaración general o remisión a otras leyes; sin regla computable
+2,sin_regla,,declaración general o remisión a otras leyes; sin regla computable
+3,sin_regla,,declaración general o remisión a otras leyes; sin regla computable
 4,formalizado,LeyesEcuador/CodigoTrabajo/Principios.lean,
-5,pendiente,,
-6,pendiente,,
+5,sin_regla,,declaración general o remisión a otras leyes; sin regla computable
+6,sin_regla,,declaración general o remisión a otras leyes; sin regla computable
 7,formalizado,LeyesEcuador/CodigoTrabajo/Principios.lean,
 8,sin_regla,,Definición del contrato individual
 9,sin_regla,,Definición de trabajador
@@ -231,409 +231,409 @@ innumerado-tras-156-5,sin_regla,,derecho a conocer los resultados y a su confide
 198,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,el cambio de empleador no interrumpe el tiempo
 199,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,el pago indebido es nulo y no se devuelve
 200,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,inembargable; retención y compensación; I-123
-201,pendiente,,
-202,pendiente,,
-203,pendiente,,
-204,pendiente,,
-205,pendiente,,
-206,pendiente,,
-207,pendiente,,
-208,pendiente,,
-209,pendiente,,
-210,pendiente,,
-211,pendiente,,
-212,pendiente,,
-213,pendiente,,
-214,pendiente,,
-215,pendiente,,
-216,pendiente,,
-217,pendiente,,
-218,pendiente,,
-219,pendiente,,
-220,pendiente,,
-221,pendiente,,
-222,pendiente,,
-223,pendiente,,
-224,pendiente,,
-225,pendiente,,
-226,pendiente,,
-227,pendiente,,
-228,pendiente,,
-229,pendiente,,
-230,pendiente,,
-231,pendiente,,
-232,pendiente,,
-233,pendiente,,
-234,pendiente,,
-235,pendiente,,
-236,pendiente,,
-237,pendiente,,
-238,pendiente,,
-239,pendiente,,
-240,pendiente,,
-241,pendiente,,
-242,pendiente,,
-243,pendiente,,
-244,pendiente,,
-245,pendiente,,
-246,pendiente,,
-247,pendiente,,
-innumerado-tras-247-1,pendiente,,
-248,pendiente,,
-249,pendiente,,
-250,pendiente,,
-251,pendiente,,
-252,pendiente,,
-253,pendiente,,
-254,pendiente,,
-255,pendiente,,
-256,pendiente,,
-257,pendiente,,
-258,pendiente,,
-259,pendiente,,
-260,pendiente,,
-261,pendiente,,
-262,pendiente,,
-262.1,pendiente,,
-263,pendiente,,
-264,derogado,,
-265,pendiente,,
-266,pendiente,,
-267,pendiente,,
-268,pendiente,,
-innumerado-tras-268-1,pendiente,,
-269,derogado,,
-270,pendiente,,
-271,pendiente,,
-272,pendiente,,
-273,pendiente,,
-274,pendiente,,
-275,pendiente,,
-276,pendiente,,
-277,derogado,,
-278,pendiente,,
-279,pendiente,,
-280,pendiente,,
-281,pendiente,,
-282,pendiente,,
-283,pendiente,,
-284,pendiente,,
-285,pendiente,,
-286,pendiente,,
-287,pendiente,,
-288,pendiente,,
-289,pendiente,,
-290,pendiente,,
-291,pendiente,,
-292,pendiente,,
-293,pendiente,,
-294,pendiente,,
-295,pendiente,,
-296,pendiente,,
-297,pendiente,,
-298,pendiente,,
-299,pendiente,,
-300,pendiente,,
-301,pendiente,,
-302,pendiente,,
-303,pendiente,,
-304,pendiente,,
-innumerado-tras-304-1,pendiente,,
-305,pendiente,,
-306,pendiente,,
-307,pendiente,,
-308,pendiente,,
-309,pendiente,,
-310,pendiente,,
-311,derogado,,
-312,derogado,,
-313,pendiente,,
-314,pendiente,,
-315,pendiente,,
-316,pendiente,,
-317,pendiente,,
-318,pendiente,,
-319,pendiente,,
-320,pendiente,,
-321,pendiente,,
-322,pendiente,,
-323,pendiente,,
-324,pendiente,,
-325,pendiente,,
-326,pendiente,,
-327,pendiente,,
-328,pendiente,,
-329,pendiente,,
-330,pendiente,,
-331,pendiente,,
-332,pendiente,,
-333,pendiente,,
-334,pendiente,,
-335,pendiente,,
-336,pendiente,,
-337,pendiente,,
-338,pendiente,,
-339,pendiente,,
-340,pendiente,,
-341,pendiente,,
-342,pendiente,,
-343,pendiente,,
-344,pendiente,,
-345,pendiente,,
-346,pendiente,,
-innumerado-tras-346-1,pendiente,,
-innumerado-tras-346-2,pendiente,,
-innumerado-tras-346-3,pendiente,,
-347,pendiente,,
-348,pendiente,,
-349,pendiente,,
-350,pendiente,,
-351,pendiente,,
-352,pendiente,,
-353,pendiente,,
-354,pendiente,,
-355,pendiente,,
-356,pendiente,,
-357,pendiente,,
-358,pendiente,,
-359,pendiente,,
-360,pendiente,,
-361,pendiente,,
-362,pendiente,,
-363,pendiente,,
-364,pendiente,,
-365,pendiente,,
-366,pendiente,,
-367,pendiente,,
-368,pendiente,,
-369,pendiente,,
-370,pendiente,,
-371,pendiente,,
-372,pendiente,,
-373,pendiente,,
-374,pendiente,,
-375,pendiente,,
-376,pendiente,,
-377,pendiente,,
-378,pendiente,,
-379,pendiente,,
-380,pendiente,,
-381,pendiente,,
-382,pendiente,,
-383,pendiente,,
-384,pendiente,,
-385,pendiente,,
-386,pendiente,,
-387,pendiente,,
-388,pendiente,,
-389,pendiente,,
-390,pendiente,,
-391,pendiente,,
-392,pendiente,,
-393,pendiente,,
-394,pendiente,,
-395,pendiente,,
-396,pendiente,,
-397,pendiente,,
-398,pendiente,,
-399,pendiente,,
-400,pendiente,,
-401,pendiente,,
-402,pendiente,,
-403,pendiente,,
-404,pendiente,,
-405,pendiente,,
-406,pendiente,,
-407,pendiente,,
-408,pendiente,,
-409,pendiente,,
-410,pendiente,,
-411,pendiente,,
-412,pendiente,,
-413,pendiente,,
-414,pendiente,,
-415,pendiente,,
-416,pendiente,,
-417,pendiente,,
-418,pendiente,,
-419,pendiente,,
-420,pendiente,,
-421,pendiente,,
-422,pendiente,,
-423,pendiente,,
-424,pendiente,,
-425,pendiente,,
-426,pendiente,,
-427,pendiente,,
-428,pendiente,,
-429,pendiente,,
-430,pendiente,,
-431,pendiente,,
-432,pendiente,,
-433,pendiente,,
-434,pendiente,,
-435,pendiente,,
-436,pendiente,,
-437,pendiente,,
-438,pendiente,,
-439,pendiente,,
-440,pendiente,,
-441,pendiente,,
-442,pendiente,,
-443,pendiente,,
-444,pendiente,,
-445,pendiente,,
-446,pendiente,,
-447,pendiente,,
-448,pendiente,,
-449,pendiente,,
-450,pendiente,,
-451,pendiente,,
-452,pendiente,,
-453,pendiente,,
-454,pendiente,,
-455,pendiente,,
-456,pendiente,,
-457,pendiente,,
-458,pendiente,,
-459,pendiente,,
-460,pendiente,,
-461,pendiente,,
-462,pendiente,,
-463,pendiente,,
-464,pendiente,,
-465,pendiente,,
-466,pendiente,,
-467,pendiente,,
-468,pendiente,,
-469,pendiente,,
-470,pendiente,,
-471,pendiente,,
-472,pendiente,,
-473,pendiente,,
-474,pendiente,,
-475,pendiente,,
-476,pendiente,,
-477,pendiente,,
-478,pendiente,,
-479,pendiente,,
-480,pendiente,,
-481,pendiente,,
-482,pendiente,,
-483,pendiente,,
-484,pendiente,,
-485,pendiente,,
-486,pendiente,,
-487,pendiente,,
-488,pendiente,,
-489,pendiente,,
-490,pendiente,,
-491,pendiente,,
-492,pendiente,,
-493,pendiente,,
-494,pendiente,,
-495,pendiente,,
-496,pendiente,,
-497,pendiente,,
-498,pendiente,,
-499,pendiente,,
-500,pendiente,,
-501,pendiente,,
-502,pendiente,,
-503,pendiente,,
-504,pendiente,,
-505,pendiente,,
-506,pendiente,,
-507,pendiente,,
-508,pendiente,,
-509,pendiente,,
-510,pendiente,,
-511,pendiente,,
-512,pendiente,,
-513,pendiente,,
-514,pendiente,,
-515,pendiente,,
-516,pendiente,,
-517,pendiente,,
-518,pendiente,,
-519,pendiente,,
-520,pendiente,,
-521,pendiente,,
-522,pendiente,,
-523,pendiente,,
-524,pendiente,,
-525,pendiente,,
-526,pendiente,,
-527,pendiente,,
-528,pendiente,,
-529,pendiente,,
-530,pendiente,,
-531,pendiente,,
-532,pendiente,,
-533,pendiente,,
-534,pendiente,,
-535,pendiente,,
-536,pendiente,,
-537,pendiente,,
-538,pendiente,,
-539,pendiente,,
-540,pendiente,,
-541,pendiente,,
-542,pendiente,,
-543,pendiente,,
-544,pendiente,,
-545,pendiente,,
-546,pendiente,,
-547,pendiente,,
-548,pendiente,,
-549,pendiente,,
-550,pendiente,,
-551,pendiente,,
-552,pendiente,,
-553,pendiente,,
-554,pendiente,,
-555,pendiente,,
-556,pendiente,,
-557,pendiente,,
+201,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,depósito mensual en el IESS si está afiliado y no recibe el fondo mensual; I-130
+202,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,"entrega directa al no afiliado, interés del 6 % anual, recargo del 50 % por sentencia; I-131, I-132"
+203,sin_regla,,los deudos al fondo de reserva: remite a las disposiciones comunes de riesgos del trabajo (Arts. 371 a 397)
+204,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,liquidación por el promedio de los tres últimos años; I-133
+205,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,préstamos hipotecarios solo si no se debe depositar en el IESS y lo pide la mayoría
+206,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,los tres fines de los préstamos hipotecarios
+207,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,tasa máxima del 6 % anual; I-134
+208,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,caducidad del seguro de desgravamen por tres dividendos impagos; I-135
+209,sin_regla,,el seguro de desgravamen no acepta el riesgo y la empresa puede otorgar préstamo de amortización gradual; facultad sin cifra
+210,sin_regla,,cancelación de la deuda por el seguro de desgravamen; procedimiento
+211,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,el empleador mantiene reservas para pagar a quienes salen
+212,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,el fondo del trabajador que sale se divide en 10 % para la deuda y 90 % para él; I-135
+213,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,el trabajador puede pactar un porcentaje mayor al 10 %
+214,sin_regla,,reglamento del Presidente para operaciones de descuento de títulos hipotecarios
+215,sin_regla,,remite a las normas del IESS para trabajadores aún no incorporados
+216,formalizado,LeyesEcuador/CodigoTrabajo/JubilacionPatronal.lean,"25 años de servicio, haber individual, pensión mínima y tope, piso del fondo global, rebaja por lo depositado en el IESS; I-136 a I-139"
+217,formalizado,LeyesEcuador/CodigoTrabajo/JubilacionPatronal.lean,pensión a los herederos durante un año; I-140
+218,sin_regla,,la tabla de coeficientes es un anexo del Registro Oficial que el texto no trae; I-138
+219,formalizado,LeyesEcuador/CodigoTrabajo/JubilacionPatronal.lean,las pensiones jubilares no pagan impuesto
+220,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,"el colectivo ampara a todos los trabajadores, sindicalizados o no"
+221,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,"con quién se celebra: comité de empresa, asociación con más de la mitad, comité central único; I-141"
+222,sin_regla,,cómo se justifica la capacidad de las partes para contratar
+223,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,notificación del proyecto en 48 horas
+224,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,"espera de 15 días, negociación de 30 y cláusulas desmedidas del sector público; I-142, I-143"
+225,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,el tribunal conoce obligatoriamente si no hay acuerdo en los plazos
+226,sin_regla,,contenido de la reclamación
+227,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,notificación al requerido en 24 horas y tres días para contestar
+228,sin_regla,,contenido de la contestación a la reclamación
+229,sin_regla,,"si la contestación es totalmente favorable, el tribunal convoca a firmar"
+230,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,audiencia de conciliación en 48 horas
+231,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,"seis días de indagaciones, tres para resolver, dos más para aclarar; I-142"
+232,sin_regla,,"el acuerdo, la contestación afirmativa y la resolución tienen los efectos del colectivo"
+233,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,indemnización de doce meses por despedir en el trámite y pliego prohibido; I-146
+234,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,archivo del pliego sobre temas ya contemplados
+235,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,huelga si el empleador despide tras la notificación; I-148
+236,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,"escrito, ante la autoridad y por triplicado; I-145"
+237,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,contenido que debe fijar el colectivo
+238,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,"empresa, establecimientos y circunscripción territorial"
+239,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,"tiempo indefinido, tiempo fijo o duración de la obra; I-142"
+240,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,número de miembros de la asociación y de trabajadores
+241,sin_regla,,suspensión temporal por pacto; la cláusula la fijan las partes
+242,sin_regla,,las asociaciones ejercen las acciones del contrato en nombre propio
+243,sin_regla,,los asociados siguen en las condiciones del colectivo si la asociación se disuelve
+244,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,preeminencia del colectivo sobre el individual; contraste con el Art. 326.2; I-144
+245,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,representantes mayores de dieciocho años; I-04
+246,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,la nulidad sigue la regla del Art. 40
+247,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,no ampara a directivos ni administrativos de entidades públicas
+innumerado-tras-247-1,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,la negociación colectiva pública solo rige a quienes eran trabajadores antes del 21-XII-2015
+248,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,"revisión cada dos años o al vencer el plazo, mayoría de más del 50 % y 60 días de anticipación; I-146"
+249,sin_regla,,el empleador que no acepta la reforma se separa y contrata con sus trabajadores
+250,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,"causas 1, 2, 3, 4 y 6 del Art. 169 y disolución de la asociación"
+251,sin_regla,,"el incumplimiento se rige por lo convenido; a falta de pacto, opción entre terminar o exigir"
+252,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,dos terceras partes de empleadores y de trabajadores de la rama y provincia
+253,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,solo quienes reúnen la mayoría del Art. 252 piden la obligatoriedad
+254,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,oposición dentro de quince días
+255,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,declaratoria sin oposición pasados quince días
+256,sin_regla,,trámite de la oposición; no dice qué ocurre si la oposición tiene fundamento; I-148
+257,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,el obligatorio rige salvo estipulaciones más favorables
+258,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,vigencia de hasta dos años y prórroga; I-147
+259,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,revisión a pedido de las dos terceras partes
+260,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,fin del colectivo obligatorio sin nuevo acuerdo
+261,sin_regla,,acción de daños y perjuicios por incumplimiento
+262,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,"definición, afiliación y edad mínima de dieciocho años; I-149"
+262.1,sin_regla,,garantía de cuidado: deber del Estado sin cifra
+263,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,establecimientos excluidos del trabajo del hogar
+264,derogado,,"Derogado por el artículo 38 de la ley del R.O.-S. 483, 20-IV-2015"
+265,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,indefinido vencida la prueba; indemnización sobre la remuneración percibida
+266,sin_regla,,"recepción temprana de denuncias, deber del Ministerio del Trabajo; existe además un Art. 266 derogado en 2015; I-150"
+267,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,el contrato subsiste con los herederos; I-151
+268,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,alimentación y albergue; derechos del adolescente; I-151
+innumerado-tras-268-1,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,jornada de cinco días y cuarenta horas con descanso sábado y domingo
+269,derogado,,"Derogado por la ley del R.O.-S. 797, 26-IX-2012"
+270,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,"no se despide al doméstico imposibilitado por largo servicio; I-152, I-153"
+271,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,definición del trabajo a domicilio
+272,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,trabajadores a domicilio; excluye servicio doméstico y trabajo familiar
+273,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,definición del trabajo familiar
+274,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,empleadores; da igual quién suministre los materiales
+275,sin_regla,,registro de trabajadores a domicilio: datos que deben constar
+276,sin_regla,,libreta de trabajo: datos que deben constar
+277,derogado,,"Derogado por el artículo 42 de la ley del R.O.-S. 483, 20-IV-2015"
+278,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,multa máxima de la sexta parte; contraste con el Art. 44; I-154
+279,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,decisión de la comisión por mayoría y empate al presidente; I-155
+280,sin_regla,,factores para fijar los sueldos del trabajo a domicilio
+281,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,"pago íntegro del sueldo fijado, sin deducción para el empresario"
+282,sin_regla,,publicación de las decisiones de las comisiones
+283,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,inspección periódica con más de cinco obreros
+284,sin_regla,,aviso de enfermedad contagiosa
+285,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,quince operarios y cinco aprendices; cantidad invertida por la ley; I-156
+286,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,requisitos del maestro de taller
+287,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,definición del artesano autónomo
+288,sin_regla,,definición de operario
+289,sin_regla,,definición de contratista
+290,sin_regla,,"facultades de maestros, artesanos autónomos y aprendices"
+291,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,el artesano autónomo debe inscribirse
+292,sin_regla,,cómo se obtiene el título de maestro de taller
+293,sin_regla,,el maestro de taller es empleador de operarios y aprendices
+294,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,se reputa contrato de trabajo la obra cierta
+295,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,"rebaja del 1 % diario con tope del precio; contraste con el Art. 195; I-121, I-157"
+296,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,"obra que el contratista no retira: venta, indemnización, subasta; I-158"
+297,sin_regla,,el juez falla con criterio judicial sobre peritajes
+298,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,precio corriente en plaza a falta de estipulación
+299,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,pago por la cesación del trabajo; I-159
+300,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,responsabilidad del artesano por el material del contratista
+301,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+302,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+303,sin_regla,,El IESS atiende las indemnizaciones de los operarios con fondos de la Ley de Defensa del Artesano
+304,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+innumerado-tras-304-1,sin_regla,,"Protección social del trabajador minero y deberes de inspección y prevención, sin cifra"
+305,sin_regla,,Definición de empleado privado o particular
+306,sin_regla,,Servicios inmateriales sujetos al capítulo
+307,sin_regla,,Alcance del capítulo: no comprende a los empleados públicos
+308,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+309,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+310,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+311,derogado,,"Derogado por el artículo 46 de la Ley Orgánica para la Justicia Laboral (R.O.-S. 483, 2015)"
+312,derogado,,"Derogado por el artículo 46 de la Ley Orgánica para la Justicia Laboral (R.O.-S. 483, 2015)"
+313,sin_regla,,Define quiénes son empleados privados entre los agentes de comercio y de seguros
+314,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+315,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+316,sin_regla,,A quiénes comprende el capítulo de transporte
+317,sin_regla,,Choferes amparados por el capítulo
+318,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+319,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+320,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+321,sin_regla,,Obligación de llevar la libreta; la multa la fija el reglamento
+322,sin_regla,,"Prohibición de trasladar al trabajador de transporte fuera de su circunscripción, sin cifra"
+323,sin_regla,,"Remite a la prohibición del Art. 82, que no contiene ninguna; ver TransporteAgricolaDiscapacidad.lean"
+324,sin_regla,,No exige fijar la duración exacta del viaje
+325,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+326,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+327,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+328,sin_regla,,Escalafón de trabajadores de transporte
+329,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+330,sin_regla,,"En huelga, el Tribunal de Conciliación fija cuántos continúan; es un juicio"
+331,sin_regla,,Define el alcance del capítulo agrícola
+332,sin_regla,,Definición de empleador agrícola
+333,sin_regla,,Definición de obrero agrícola
+334,sin_regla,,Definición de jornalero
+335,sin_regla,,Definición de destajero
+336,sin_regla,,Los salarios mínimos de los jornaleros los fijan las comisiones sectoriales
+337,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+338,sin_regla,,"Remite a las normas generales de jornada, descansos y vacaciones"
+339,sin_regla,,"Lista de obligaciones del obrero agrícola, sin cifra"
+340,sin_regla,,El inspector del trabajo puede reducir las tareas a límites razonables
+341,sin_regla,,"Lista de prohibiciones a los empleadores agrícolas, sin cifra"
+342,sin_regla,,Reclamaciones que resuelve el inspector del trabajo sin juicio; es un procedimiento
+343,sin_regla,,"A falta de inspector, el Juez del Trabajo u otra autoridad"
+344,sin_regla,,Apelación ante la Dirección Regional del Trabajo
+345,sin_regla,,El Presidente expide los reglamentos del trabajo agrícola
+346,sin_regla,,Las leyes especiales rigen primero y el Código es supletorio
+innumerado-tras-346-1,sin_regla,,Declaración de inclusión al trabajo de las personas con discapacidad e inspecciones
+innumerado-tras-346-2,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+innumerado-tras-346-3,sin_regla,,Remite a las normas y procedimientos generales para las reclamaciones
+347,sin_regla,,Definición de riesgos del trabajo
+348,sin_regla,,Definición de accidente de trabajo
+349,sin_regla,,Definición de enfermedades profesionales
+350,sin_regla,,El derecho a indemnización es de toda clase de trabajadores; la excepción del Art. 353 está en ResponsabilidadRiesgosTrabajo.lean
+351,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+352,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+353,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+354,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+355,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+356,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+357,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+358,sin_regla,,Los daños no comprendidos quedan sujetos al derecho común
+359,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+360,sin_regla,,"Lista de lesiones que producen incapacidad permanente y absoluta, descriptiva"
+361,sin_regla,,"Remite al cuadro valorativo de disminución de capacidad, que el Código no contiene"
+362,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+363,sin_regla,,Catálogo de enfermedades profesionales y de los oficios que las causan
+364,sin_regla,,La Comisión Calificadora de Riesgos determina otras enfermedades; sus informes no tienen recurso
+365,sin_regla,,"Asistencia médica, quirúrgica y farmacéutica sin reembolso, hasta el alta; deber sin cifra"
+366,sin_regla,,Provisión y renovación de prótesis y aparatos de ortopedia; deber sin cifra
+367,sin_regla,,Remite a las normas del IESS para calcular las indemnizaciones de los no afiliados
+368,sin_regla,,"Presunción de que el trayecto del domicilio al trabajo es lugar de trabajo, según reglamento"
+369,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+370,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+371,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+372,sin_regla,,"Remite a los Arts. 374, 385 y 398 para modificar los porcentajes del cuadro"
+373,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+374,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+375,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+376,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+377,sin_regla,,Los herederos del Código Civil tienen derecho a la indemnización
+378,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+379,sin_regla,,"A falta de herederos, quien dependía económicamente del trabajador, a criterio de la autoridad"
+380,sin_regla,,Libre apreciación de las pruebas del estado civil
+381,sin_regla,,Capacidad de los padres menores de edad; el segundo inciso remite a una atribución que el Art. 380 no señala
+382,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+383,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+384,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+385,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+386,sin_regla,,La denuncia del accidente se hace ante el inspector del trabajo; es un procedimiento
+387,sin_regla,,Contenido de la denuncia
+388,sin_regla,,El inspector comprueba la denuncia y levanta acta
+389,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+390,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+391,sin_regla,,Remite al Art. 390 para la remuneración anual en el trabajo a destajo
+392,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+393,sin_regla,,La remuneración no pagada en dinero se fija por acuerdo o por el juez
+394,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+395,sin_regla,,Remite a lo que el IESS paga a sus afiliados
+396,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+397,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+398,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+399,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+400,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+401,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionRiesgos.lean,Crédito de las indemnizaciones antes que el hipotecario (I-192)
+402,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionRiesgos.lean,"Plazo de 30 a 60 días, recargo del 50 % y rentas dobladas (I-191)"
+403,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionRiesgos.lean,Prescripción de tres años y tope de cuatro (I-190)
+404,sin_regla,,"Integración y funciones de las comisiones de riesgos, sin cifra calculable"
+405,sin_regla,,"Integración y funciones de las comisiones de riesgos, sin cifra calculable"
+406,sin_regla,,"Integración y funciones de las comisiones de riesgos, sin cifra calculable"
+407,sin_regla,,"Integración y funciones de las comisiones de riesgos, sin cifra calculable"
+408,sin_regla,,"Integración y funciones de las comisiones de riesgos, sin cifra calculable"
+409,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionRiesgos.lean,Revisión central si la cuantía pasa de US$ 200 (I-200); lo demás es organización
+410,sin_regla,,Obligación de prevención y causa de terminación; sin cifra
+411,sin_regla,,Aprobación de planos por la autoridad
+412,formalizado,LeyesEcuador/CodigoTrabajo/PrevencionRiesgos.lean,Numeral 5: ficha de salud y treinta días (I-194); los demás numerales son preceptos sin cifra
+413,sin_regla,,Prohibición o deber sin cifra calculable
+414,sin_regla,,Prohibición o deber sin cifra calculable
+415,formalizado,LeyesEcuador/CodigoTrabajo/PrevencionRiesgos.lean,Andamios de más de tres metros y pasamano de 90 cm (I-195)
+416,sin_regla,,Prohibición sin cifra
+417,formalizado,LeyesEcuador/CodigoTrabajo/PrevencionRiesgos.lean,Tope de 175 libras en el transporte manual (I-196)
+418,sin_regla,,"Formación del trabajador, sin cifra"
+419,formalizado,LeyesEcuador/CodigoTrabajo/PrevencionRiesgos.lean,Certificado médico para el barco de pesca
+420,sin_regla,,"Contenido del certificado médico, sin cifra"
+421,formalizado,LeyesEcuador/CodigoTrabajo/PrevencionRiesgos.lean,"Validez del certificado: un año bajo los 21, dos desde los 21 (I-197)"
+422,formalizado,LeyesEcuador/CodigoTrabajo/PrevencionRiesgos.lean,Gasto del pescador por el examen: cero
+423,sin_regla,,Deber de prevención o trámite sin cifra calculable
+424,sin_regla,,Deber de prevención o trámite sin cifra calculable
+425,sin_regla,,Deber de prevención o trámite sin cifra calculable
+426,sin_regla,,Deber de prevención o trámite sin cifra calculable
+427,sin_regla,,Deber de prevención o trámite sin cifra calculable
+428,sin_regla,,Deber de prevención o trámite sin cifra calculable
+429,formalizado,LeyesEcuador/CodigoTrabajo/PrevencionRiesgos.lean,Seis dosis de suero antiofídico
+430,formalizado,LeyesEcuador/CodigoTrabajo/PrevencionRiesgos.lean,"Botiquín, enfermería desde 25 y servicio médico sobre 100 (I-198)"
+431,formalizado,LeyesEcuador/CodigoTrabajo/PrevencionRiesgos.lean,Peso marcado en fardos de más de mil kilogramos
+432,sin_regla,,"Remisión a normas del IESS y deber de difusión, sin cifra"
+433,sin_regla,,"Remisión a normas del IESS y deber de difusión, sin cifra"
+434,formalizado,LeyesEcuador/CodigoTrabajo/PrevencionRiesgos.lean,"Reglamento de higiene sobre diez trabajadores, renovado cada dos años (I-199)"
+435,sin_regla,,Atribuciones y sanciones de la autoridad; la multa remite al Art. 628
+436,sin_regla,,Atribuciones y sanciones de la autoridad; la multa remite al Art. 628
+437,sin_regla,,"Cuadro de valoración que el texto remite al R.O.-S. 167, fuera de Lexis (I-193)"
+438,sin_regla,,"Cuadro de valoración que el texto remite al R.O.-S. 167, fuera de Lexis (I-193)"
+439,formalizado,LeyesEcuador/CodigoTrabajo/PrevencionRiesgos.lean,Deformación estética indemnizable solo si baja la capacidad
+440,formalizado,LeyesEcuador/CodigoTrabajo/Sindicatos.lean,Afiliación desde los quince años (I-201) y 30 trabajadores por sucursal
+441,sin_regla,,"Fines protegidos y personería, sin regla calculable"
+442,sin_regla,,"Fines protegidos y personería, sin regla calculable"
+443,formalizado,LeyesEcuador/CodigoTrabajo/Sindicatos.lean,Treinta fundadores trabajadores o tres empleadores
+444,formalizado,LeyesEcuador/CodigoTrabajo/Sindicatos.lean,Personería reconocida de hecho si el Ministro no responde en treinta días (I-202)
+445,sin_regla,,"Negativa de registro y reforma de estatutos, trámite sin cifra"
+446,sin_regla,,"Negativa de registro y reforma de estatutos, trámite sin cifra"
+447,formalizado,LeyesEcuador/CodigoTrabajo/Sindicatos.lean,Cuota mínima del uno por ciento (I-203)
+448,sin_regla,,"Voluntad de asociarse, directivas y fomento, sin cifra calculable"
+449,sin_regla,,"Voluntad de asociarse, directivas y fomento, sin cifra calculable"
+450,sin_regla,,"Voluntad de asociarse, directivas y fomento, sin cifra calculable"
+451,sin_regla,,"Voluntad de asociarse, directivas y fomento, sin cifra calculable"
+452,formalizado,LeyesEcuador/CodigoTrabajo/Sindicatos.lean,"Protección contra el despido y junta del comité de empresa (I-204, I-206)"
+453,formalizado,LeyesEcuador/CodigoTrabajo/Sindicatos.lean,Treinta días de proceso y cinco de extensión (I-204)
+454,formalizado,LeyesEcuador/CodigoTrabajo/Sindicatos.lean,Notificación al empleador en veinticuatro horas
+455,formalizado,LeyesEcuador/CodigoTrabajo/Sindicatos.lean,Indemnización de un año de remuneración (I-205)
+456,sin_regla,,"Registro y reconocimiento de asociaciones, sin cifra"
+457,sin_regla,,"Registro y reconocimiento de asociaciones, sin cifra"
+458,sin_regla,,"Registro y reconocimiento de asociaciones, sin cifra"
+459,formalizado,LeyesEcuador/CodigoTrabajo/Sindicatos.lean,"Comité desde treinta trabajadores y directiva (I-206, I-207)"
+460,sin_regla,,"Derechos, funciones y obligaciones del comité, sin cifra calculable"
+461,sin_regla,,"Derechos, funciones y obligaciones del comité, sin cifra calculable"
+462,sin_regla,,"Derechos, funciones y obligaciones del comité, sin cifra calculable"
+463,sin_regla,,"Derechos, funciones y obligaciones del comité, sin cifra calculable"
+464,formalizado,LeyesEcuador/CodigoTrabajo/Sindicatos.lean,Bajar de treinta miembros no disuelve el comité (I-208)
+465,formalizado,LeyesEcuador/CodigoTrabajo/Sindicatos.lean,Disolución bajo el veinticinco por ciento de los trabajadores (I-208)
+466,sin_regla,,"Fraccionamiento de la empresa, sin regla calculable"
+467,sin_regla,,Definición de huelga
+468,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Notificación en veinticuatro horas y tres días para contestar
+469,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,La contestación favorable termina el conflicto
+470,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Mediación de quince días y dos faltas del empleador (I-209)
+471,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,"Causales permitidas en la mediación: 1, 2 y 7 (I-210)"
+472,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Cuarenta y ocho horas para nombrar vocales y veinticuatro para posesionarse
+473,sin_regla,,Designación de vocales por la autoridad
+474,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Cinco vocales y dos suplentes por parte
+475,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Audiencia dentro de dos días de la posesión
+476,sin_regla,,Representación en la audiencia
+477,sin_regla,,"Acta de conciliación con fuerza ejecutoria, sin cifra"
+478,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,No se admite la remoción de reclamantes salvo atentado
+479,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Seis días de prueba y tres para el fallo (I-211)
+480,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,"Quórum de tres, presidente necesario y tres votos (I-218)"
+481,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Dos días para aclarar y apelar
+482,sin_regla,,"Trámite de los recursos, plazo de dos días sin otra regla"
+483,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Ejecutoria si no hay recurso en el término
+484,sin_regla,,Los trámites no se suspenden en vacancia judicial
+485,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Apelación de huelguistas por mayoría absoluta (I-215)
+486,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Sedes y provincias; Santo Domingo de los Tsáchilas y Santa Elena sin tribunal (I-217)
+487,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Cinco vocales del tribunal superior (I-218)
+488,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Plazos de la segunda instancia
+489,sin_regla,,"Efectos, ejecución y sanciones; la multa remite al Art. 628"
+490,sin_regla,,"Efectos, ejecución y sanciones; la multa remite al Art. 628"
+491,sin_regla,,"Efectos, ejecución y sanciones; la multa remite al Art. 628"
+492,sin_regla,,"Efectos, ejecución y sanciones; la multa remite al Art. 628"
+493,sin_regla,,"Efectos, ejecución y sanciones; la multa remite al Art. 628"
+494,sin_regla,,"Efectos, ejecución y sanciones; la multa remite al Art. 628"
+495,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Depósito del trabajador en el remate (I-216)
+496,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,La ejecución solo se suspende con pago en efectivo o cheque certificado
+497,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,"Las siete causales de huelga (I-210, I-211, I-212, I-213)"
+498,formalizado,LeyesEcuador/CodigoTrabajo/ConflictoColectivo.lean,Declaratoria por el comité o por la mitad más uno (I-214)
+499,sin_regla,,"Providencias de seguridad y permanencia de huelguistas, sin cifra"
+500,sin_regla,,"Providencias de seguridad y permanencia de huelguistas, sin cifra"
+501,sin_regla,,"prohibición de sustitutos durante la huelga, sin cifra"
+502,sin_regla,,"formas de terminar la huelga, enumeración"
+503,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,permanencia de un año tras la huelga; I-220
+504,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,cobro durante la huelga y sus cuatro excepciones
+505,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,sin pago de remuneración en huelga solidaria
+506,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,"huelga solidaria: aviso en 24 horas, suspensión a los tres días, máximo tres días hábiles"
+507,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,huelga solidaria ilícita según el inciso segundo del Art. 513
+508,sin_regla,,remite al Art. 514 y al capítulo de procedimiento
+509,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,el huelguista solidario no tiene garantía de estabilidad
+510,sin_regla,,responsabilidad civil y penal por actos violentos
+511,sin_regla,,la huelga suspende el contrato sin extinguirlo
+512,sin_regla,,representación de los trabajadores en los trámites
+513,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,huelga ilícita: actos violentos o perjuicios de consideración; I-221
+514,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,suspensión en servicios de interés social tras veinte días desde la notificación; I-223
+515,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,"servicio mínimo del 20 % del plantel, convenido en 48 horas; I-224"
+516,sin_regla,,efectos de la inobservancia; sin cifra y con remisión al Art. 172
+517,sin_regla,,atribuciones de los presidentes de los tribunales
+518,formalizado,LeyesEcuador/CodigoTrabajo/AutoridadesTrabajo.lean,requisitos del Director Regional y del secretario
+519,sin_regla,,planteamiento de reclamaciones y comparecencia para conciliar
+520,formalizado,LeyesEcuador/CodigoTrabajo/Sanciones.lean,multas por no comparecer: tope del Art. 628 según la instancia
+521,sin_regla,,"fallos contradictorios; nombra el CONESUP, organismo extinto"
+522,formalizado,LeyesEcuador/CodigoTrabajo/AutoridadesTrabajo.lean,plazos de dos días para apelar y para fallar honorarios
+523,sin_regla,,delito de concusión en los honorarios
+524,sin_regla,,destino de las multas al Consejo de la Niñez
+525,sin_regla,,"concepto de paro, sin cifra"
+526,sin_regla,,"comunicación y autorización del paro, procedimiento"
+527,formalizado,LeyesEcuador/CodigoTrabajo/Paro.lean,el inspector se dirige a los trabajadores en veinticuatro horas
+528,formalizado,LeyesEcuador/CodigoTrabajo/Paro.lean,tres días para contestar el paro
+529,sin_regla,,"formación del tribunal para el paro, remisión"
+530,sin_regla,,procedimiento en rebeldía
+531,formalizado,LeyesEcuador/CodigoTrabajo/Paro.lean,causas en las que el empleador puede declarar el paro; I-225
+532,sin_regla,,la duración la fija el tribunal
+533,sin_regla,,suspensión de contratos durante el paro autorizado
+534,sin_regla,,paro ilegal: remuneraciones e indemnizaciones; efectos sin cifra
+535,formalizado,LeyesEcuador/CodigoTrabajo/Paro.lean,reanudación parcial: aviso de ocho días y tres días para presentarse; I-225
+536,sin_regla,,sanciones penales por paro decretado con falsedades
+537,sin_regla,,obligaciones del empleador tras la sanción penal
+538,sin_regla,,enumeración de autoridades y organismos
+539,formalizado,LeyesEcuador/CodigoTrabajo/AutoridadesTrabajo.lean,jurisdicción de las cuatro direcciones regionales; faltan Santa Elena y Santo Domingo (I-226)
+540,sin_regla,,dependencia de las direcciones regionales
+541,sin_regla,,"plan de labores anual, sin cifra"
+542,sin_regla,,"atribuciones de las direcciones regionales, procedimiento"
+543,sin_regla,,"dependencias de las direcciones regionales, enumeración"
+544,sin_regla,,"inspectores provinciales, enumeración"
+545,sin_regla,,"atribuciones de los inspectores, sin cifra"
+546,sin_regla,,responsabilidad de los inspectores por divulgar procedimientos
+547,formalizado,LeyesEcuador/CodigoTrabajo/Sanciones.lean,multa de cuatro dólares al inspector que se extralimita
+548,sin_regla,,"registros de la estadística del trabajo, enumeración"
+549,sin_regla,,"oficinas de estadística, enumeración"
+550,sin_regla,,atribuciones de la oficina central de estadística
+551,sin_regla,,ramas que comprende la estadística
+552,sin_regla,,"prohibición de intervenir en huelgas, funcionarios de estadística"
+553,sin_regla,,"departamentos de seguridad e higiene, sin cifra"
+554,sin_regla,,funciones de los departamentos de seguridad e higiene
+555,sin_regla,,"funciones de la mediación laboral, enumeración"
+556,sin_regla,,"funciones de la dirección de empleo, enumeración"
+557,sin_regla,,"servicio de colocación: fines, sin cifra"
 innumerado-tras-557-1,derogado,,
-558,pendiente,,
-559,pendiente,,
+558,sin_regla,,obligación de suministrar información para la colocación
+559,sin_regla,,"equilibrio del mercado de trabajo, procedimiento"
 560,derogado,,
-561,pendiente,,
+561,sin_regla,,"comisiones asesoras, composición"
 562,derogado,,
 563,derogado,,
-564,pendiente,,
-565,pendiente,,
-566,pendiente,,
-567,pendiente,,
+564,sin_regla,,reglamentación del servicio de empleo por el Presidente
+565,sin_regla,,"juzgados y tribunales, remisión a la Función Judicial"
+566,sin_regla,,competencia de la Corte Nacional y las cortes provinciales
+567,sin_regla,,"atribuciones de los tribunales de conciliación, remisión"
 568,derogado,,
-569,pendiente,,
+569,sin_regla,,"judicatura del trabajo, remisión a la Función Judicial"
 570,derogado,,
-571,pendiente,,
-572,pendiente,,
-573,pendiente,,
+571,sin_regla,,"incompetencia como excepción previa, procedimiento"
+572,sin_regla,,"excusa y recusación, remisión al COGEP"
+573,sin_regla,,"trámite de las controversias, remisión"
 574,derogado,,
-575,pendiente,,
+575,sin_regla,,"controversias individuales en procedimiento sumario, remisión al COGEP"
 576,derogado,,
-577,pendiente,,
+577,sin_regla,,"medios de prueba, remisión al COGEP"
 578,derogado,,
 579,derogado,,
 580,derogado,,
-581,pendiente,,
+581,derogado,,derogado por la Disposición Derogatoria Octava de la Ley de 2015
 582,derogado,,
 583,derogado,,
 584,derogado,,
 585,derogado,,
 586,derogado,,
 587,derogado,,
-588,pendiente,,
-589,pendiente,,
+588,formalizado,LeyesEcuador/CodigoTrabajo/Sanciones.lean,multa por temeridad: de cinco a veinte remuneraciones básicas; I-228
+589,sin_regla,,"informe del inspector en el visto bueno, procedimiento"
 590,derogado,,
 591,derogado,,
 592,derogado,,
 593,derogado,,
-594,pendiente,,
-595,pendiente,,
+594,sin_regla,,"medidas precautelatorias, procedimiento"
+595,sin_regla,,"impugnación del finiquito, procedimiento y precedente"
 596,derogado,,
 597,derogado,,
 598,derogado,,
@@ -644,7 +644,7 @@ innumerado-tras-557-1,derogado,,
 603,derogado,,
 604,derogado,,
 605,derogado,,
-606,pendiente,,
+606,sin_regla,,"prohibición de incidentes en el reparto, procedimiento"
 607,derogado,,
 608,derogado,,
 609,derogado,,
@@ -653,26 +653,26 @@ innumerado-tras-557-1,derogado,,
 612,derogado,,
 613,derogado,,
 614,derogado,,
-615,pendiente,,
+615,sin_regla,,"demanda sin cuantía determinada, procedimiento"
 616,derogado,,
-617,pendiente,,
+617,sin_regla,,prohibición de ceder derechos litigiosos
 618,derogado,,
 619,derogado,,
 620,derogado,,
-621,pendiente,,
-622,pendiente,,
-623,pendiente,,
-624,pendiente,,
-625,pendiente,,
-626,pendiente,,
-627,pendiente,,
-628,pendiente,,
-629,pendiente,,
-630,pendiente,,
-631,pendiente,,
-632,pendiente,,
-633,pendiente,,
-634,pendiente,,
-635,pendiente,,
-636,pendiente,,
-637,pendiente,,
+621,formalizado,LeyesEcuador/CodigoTrabajo/VistoBueno.lean,"notificación en 24 horas, dos días para contestar, resolución al tercer día; I-229"
+622,formalizado,LeyesEcuador/CodigoTrabajo/VistoBueno.lean,suspensión con depósito de un mes de remuneración; I-230
+623,formalizado,LeyesEcuador/CodigoTrabajo/VistoBueno.lean,resolución de los bomberos en cuatro días improrrogables
+624,sin_regla,,"forma de notificar el desahucio, remisión al Art. 184"
+625,sin_regla,,"jueces como inspectores donde no los hay, sin cifra"
+626,sin_regla,,demandas individuales por otros conceptos
+627,sin_regla,,"las sanciones se imponen en acta, previa audiencia"
+628,formalizado,LeyesEcuador/CodigoTrabajo/Sanciones.lean,"topes de multas: 200 dólares el Director Regional, 50 jueces e inspectores; I-227"
+629,sin_regla,,"recursos contra multas, sin cifra"
+630,sin_regla,,"procedimiento coactivo; cita el Código de Procedimiento Civil, derogado"
+631,sin_regla,,"competencia para imponer sanciones, enumeración"
+632,sin_regla,,"reincidencia: aumento prudencial o máximo, no cuantificable"
+633,sin_regla,,"destino de las multas, procedimiento"
+634,sin_regla,,"término de abandono, remisión al COGEP"
+635,formalizado,LeyesEcuador/CodigoTrabajo/Prescripcion.lean,prescripción de tres años desde la terminación; I-231
+636,formalizado,LeyesEcuador/CodigoTrabajo/Prescripcion.lean,prescripción de un mes para tres acciones especiales; I-232
+637,formalizado,LeyesEcuador/CodigoTrabajo/Prescripcion.lean,"suspensión y tope de cinco años; I-233, I-234, I-235"

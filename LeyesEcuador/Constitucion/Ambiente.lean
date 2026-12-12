@@ -101,13 +101,14 @@ def debeAdoptarMedidas (certidumbreDeDanio dudaSobreElImpacto : Bool) : Bool :=
   certidumbreDeDanio || dudaSobreElImpacto
 
 /-- Principio de precaución: la duda basta, sin evidencia científica del daño. -/
-theorem la_duda_basta : debeAdoptarMedidas false true = true := rfl
+theorem la_duda_basta (certidumbre : Bool) : debeAdoptarMedidas certidumbre true = true := by
+  cases certidumbre <;> rfl
 
 /-- Art. 396: "La responsabilidad por daños ambientales es objetiva". Responde quien causó el
 daño, haya o no culpa. -/
 def respondePorDanio (causoElDanio _huboCulpa : Bool) : Bool := causoElDanio
 
-theorem responde_sin_culpa : respondePorDanio true false = true := rfl
+theorem responde_sin_culpa (culpa : Bool) : respondePorDanio true culpa = true := rfl
 
 /-- Art. 396: todo daño "implicará también la obligación de restaurar integralmente los
 ecosistemas e indemnizar a las personas y comunidades afectadas". Las dos obligaciones van
@@ -115,13 +116,17 @@ juntas: pagar la indemnización no exime de restaurar. -/
 def reparacionCompleta (restauraLosEcosistemas indemnizaALosAfectados : Bool) : Bool :=
   restauraLosEcosistemas && indemnizaALosAfectados
 
-theorem indemnizar_no_basta : reparacionCompleta false true = false := rfl
+theorem indemnizar_no_basta (indemniza : Bool) : reparacionCompleta false indemniza = false := rfl
+
+/-- Restaurar sin indemnizar tampoco basta. -/
+theorem restaurar_no_basta (restaura : Bool) : reparacionCompleta restaura false = false := by
+  cases restaura <;> rfl
 
 /-- Art. 396: "Las acciones legales para perseguir y sancionar por daños ambientales serán
 imprescriptibles". La acción sigue viva sin importar los años transcurridos. -/
 def accionAmbientalVigente (_aniosDesdeElDanio : Nat) : Bool := true
 
-theorem vigente_a_los_cien_anios : accionAmbientalVigente 100 = true := rfl
+theorem accion_ambiental_imprescriptible (anios : Nat) : accionAmbientalVigente anios = true := rfl
 
 /-! ## Art. 397: acceso a la justicia ambiental -/
 
@@ -129,7 +134,8 @@ theorem vigente_a_los_cien_anios : accionAmbientalVigente 100 = true := rfl
 órganos judiciales y administrativos, sin perjuicio de su interés directo". -/
 def legitimadoParaDemandar (_tieneInteresDirecto : Bool) : Bool := true
 
-theorem sin_interes_directo_puede_demandar : legitimadoParaDemandar false = true := rfl
+theorem sin_interes_directo_puede_demandar (interes : Bool) : legitimadoParaDemandar interes = true :=
+  rfl
 
 /-- Las partes de un juicio ambiental. -/
 inductive ParteAmbiental where
@@ -141,10 +147,14 @@ inductive ParteAmbiental where
 recaerá sobre el gestor de la actividad o el demandado". -/
 def cargaDeLaPrueba : ParteAmbiental := .gestorODemandado
 
-/-- Si nadie prueba nada, hay daño: quien debía probar que no lo hay es el gestor. -/
+/-- Si el gestor no prueba que no hay daño, pierde la carga de la prueba; el modelo no concluye
+que el daño esté probado. -/
 def pierdeCargaDeLaPrueba (gestorProboLaInexistencia : Bool) : Bool := !gestorProboLaInexistencia
 
 theorem sin_prueba_del_gestor_pierde_la_carga : pierdeCargaDeLaPrueba false = true := rfl
+
+/-- Si el gestor prueba la inexistencia de daño, no pierde la carga. -/
+theorem con_prueba_del_gestor_no_pierde_la_carga : pierdeCargaDeLaPrueba true = false := rfl
 
 /-! ## Art. 398: consulta ambiental -/
 
