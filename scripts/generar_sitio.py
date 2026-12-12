@@ -111,12 +111,19 @@ for law in laws:
 
 # %% 3. Prepare articles, quotes and interpretations
 
-# Una cita cuenta para cada artículo en el que se encontró.
-quotes_by_law = Counter(row["norma"] for row in citas)
+
+def verified(row: dict[str, str]) -> bool:
+    return row["en_vigente"] == "sí" and row["en_articulo_citado"] == "sí"
+
+
+# Solo cuenta la coincidencia con un artículo que la cita nombra.
+quotes_by_law = Counter(row["norma"] for row in citas if verified(row))
 quotes_by_article = Counter(
     (row["norma"], number)
     for row in citas
+    if verified(row)
     for number in row["articulo_encontrado"].split()
+    if number in row["articulos_citados"].split()
 )
 
 articles = {}
@@ -125,11 +132,23 @@ for law in laws:
     if law["ledger"]:
         with (project_root / law["ledger"]).open(encoding="utf-8") as handle:
             ledger_rows = list(csv.DictReader(handle))
+        if law["total_articulos"] is None:
+            law["total_articulos"] = len(ledger_rows)
+    # El CSV anterior agrupaba los artículos con punto y los innumerados
+    # bajo un número entero. En ese caso solo es fiable el total por norma.
+    special_ids = {
+        row["articulo"]
+        for row in ledger_rows
+        if row["estado"] == "formalizado" and not row["articulo"].isdigit()
+    }
+    law["citas_por_articulo"] = all(
+        (law["norma_citas"], number) in quotes_by_article for number in special_ids
+    )
     articles[law["clave"]] = [
         {
-            "n": int(row["articulo"]),
+            "n": row["articulo"],
             "estado": row["estado"],
-            "archivo": row["archivo"],
+            "modulos": [Path(name).name for name in row["archivo"].split()],
             "nota": row["nota"],
             "citas": quotes_by_article[(law["norma_citas"], row["articulo"])],
         }
@@ -225,6 +244,7 @@ for law in laws:
         "citas": quotes_by_law[law["norma_citas"]],
         "formalizados": sum(a["estado"] == "formalizado" for a in law_articles),
         "sin_regla": sum(a["estado"] == "sin_regla" for a in law_articles),
+        "derogados": sum(a["estado"] == "derogado" for a in law_articles),
         "pendientes": sum(a["estado"] == "pendiente" for a in law_articles),
         "interpretaciones": sum(i["clave"] == law["clave"] for i in interpretations),
     }
@@ -266,7 +286,15 @@ for key, value in summary.items():
     page = page.replace("{{" + key + "}}", f"{value:,}".replace(",", "."))
 
 # %% 8. Write outputs
-(site_dir / "index.html").write_text(page, encoding="utf-8")
+output = site_dir / "index.html"
+pending = site_dir / "index.html.tmp"
+content = page.encode("utf-8")
+try:
+    if not output.exists() or output.read_bytes() != content:
+        pending.write_bytes(content)
+        pending.replace(output)
+finally:
+    pending.unlink(missing_ok=True)
 logger.info(
     "sitio/index.html: %d normas, %d módulos, %d teoremas, %d commits",
     summary["normas"],

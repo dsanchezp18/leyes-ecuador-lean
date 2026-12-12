@@ -57,6 +57,11 @@ verificación de citas, las tablas de `data/remisiones/` y `data/fallas/`,
 (no se guarda en git). El flujo `.github/workflows/pages.yml` la genera y la
 publica en GitHub Pages en cada push a `main`.
 
+En la pestaña de la Constitución o del Código del Trabajo se puede elegir
+un artículo por la lista o el mapa. La ficha distingue los derogados y
+enlaza cada módulo por separado. Si el informe agrupa artículos con punto
+o innumerados, solo se muestra el total de citas de esa norma.
+
 - `sitio/normas.json`: una entrada por norma (carpeta de Lean, ledger, prefijo
   de interpretaciones, tablas de referencias). Para sumar una ley a la página
   basta agregar su entrada.
