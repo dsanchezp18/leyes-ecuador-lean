@@ -38,7 +38,7 @@ def tienePoliticaTributaria : NivelGobierno → Bool
   | .central => true
   | _ => false
 
-/-- Art. 262, numeral 9; 263, numeral 8; 264, numeral 14; 267, numeral 7: "Gestionar la
+/-- Art. 262, numeral 9, Art. 263, numeral 8, Art. 264, numeral 14 y Art. 267, numeral 7: "Gestionar la
 cooperación internacional para el cumplimiento de sus competencias" aparece en cada gobierno
 descentralizado. El Estado central tiene relaciones internacionales, no esa competencia. -/
 def gestionaCooperacion : NivelGobierno → Bool
