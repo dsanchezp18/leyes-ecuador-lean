@@ -17,6 +17,7 @@ import csv
 import logging
 import re
 from collections import Counter
+from io import StringIO
 from pathlib import Path
 
 logging.basicConfig(level=logging.INFO, format="%(message)s")
@@ -81,6 +82,39 @@ def mutants(words: str) -> list[tuple[str, str]]:
     return out
 
 
+def next_article(
+    claimed: set[int], found: set[int], articles: dict[int, str]
+) -> int | None:
+    """Cambiar una atribución válida por el siguiente artículo no citado."""
+    matches = claimed & found
+    if not matches:
+        return None
+    start = min(matches)
+    candidates = sorted(n for n in articles if n > 0 and n not in claimed)
+    if not candidates:
+        return None
+    return next((n for n in candidates if n > start), candidates[0])
+
+
+def write_report(path: Path, rows: list[dict]) -> None:
+    """Conservar el informe anterior hasta tener el nuevo CSV completo."""
+    if not rows:
+        raise ValueError("No se generaron mutaciones. Revise las citas y las fuentes.")
+    buffer = StringIO(newline="")
+    writer = csv.DictWriter(buffer, fieldnames=list(rows[0]), lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(rows)
+    data = buffer.getvalue().encode("utf-8")
+    pending = path.with_suffix(".csv.tmp")
+    try:
+        if path.exists() and path.read_bytes() == data:
+            return
+        pending.write_bytes(data)
+        pending.replace(path)
+    finally:
+        pending.unlink(missing_ok=True)
+
+
 # %% 1. Read inputs
 # Las secciones 0 a 2 del verificador leen los textos y juntan las citas. Se
 # ejecutan tal cual, para que la prueba use exactamente las mismas reglas.
@@ -102,23 +136,24 @@ for file_name, line, _, words, claimed in quotes:
                 "linea": line,
                 "operador": operator,
                 "detectada": "no" if mutant in sources["vigente"] else "sí",
-                "mutacion": mutant[:120],
+                "mutacion": mutant[:120].rstrip(),
             }
         )
 
-    # Atribuir la cita al artículo siguiente: el verificador debe notar que
-    # no está en el artículo que dice el comentario.
+    # El destino se elige sin excluir coincidencias. Si también contiene la
+    # frase, el verificador acepta la nueva atribución y la mutación sobrevive.
     body = re.sub(r"^art \d+ ", "", words)
     found = {n for n, text in sources["articulos"].items() if body in text}
-    if found & claimed:
-        wrong = {n + 1 for n in claimed} - found
+    target = next_article(claimed, found, sources["articulos"])
+    if target is not None:
+        mutated_claim = namespace["cited_articles"](f"Art. {target}")
         rows.append(
             {
                 "archivo": file_name,
                 "linea": line,
                 "operador": "otro_articulo",
-                "detectada": "no" if found & wrong else "sí",
-                "mutacion": " ".join(map(str, sorted(wrong))),
+                "detectada": "no" if found & mutated_claim else "sí",
+                "mutacion": str(target),
             }
         )
 
@@ -130,10 +165,7 @@ for operator in sorted({r["operador"] for r in rows}):
     logger.info("%-18s %4d de %4d detectadas", operator, killed, total)
 
 # %% 4. Write outputs
-with output_path.open("w", newline="", encoding="utf-8") as handle:
-    writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
-    writer.writeheader()
-    writer.writerows(rows)
+write_report(output_path, rows)
 
 logger.info(
     "%d citas, %d mutaciones, %d detectadas, %d sobreviven",

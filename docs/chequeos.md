@@ -38,15 +38,26 @@ de la reforma:
 
 ## Prueba de mutación del verificador
 
-`scripts/mutar_citas.py` comprueba que `comparar_citas.py` detecta una cita alterada. Toma las 458
-citas de la Constitución que están en el texto vigente y a cada una le aplica cinco cambios: quitar
-una palabra, invertir dos, insertar "no", cambiar un número escrito en letras y atribuirla al
-artículo siguiente. Luego busca cada versión alterada con las mismas reglas del verificador.
+`scripts/mutar_citas.py` toma las citas de los módulos constitucionales que
+aparecen en el texto vigente. Quita una palabra, invierte dos, inserta «no»
+o cambia un número cuando hay uno en el diccionario. Busca el texto alterado
+en toda la Constitución.
 
-De 1.947 mutaciones, el verificador detecta 1.946. La que sobrevive cambia "tercera parte de sus
-miembros" por "cuarta parte de sus miembros" en una cita del Art. 129; ese texto también está en la
-Constitución (Art. 131). El chequeo de artículo la detecta, porque no está en el Art. 129.
-Resultado por mutación: `data/mutacion-citas.csv`.
+Para cambiar la atribución parte del primer artículo citado que contiene la
+frase. Elige el siguiente artículo existente que el comentario no nombra y
+vuelve al primero al llegar al final. Si no hay otro, omite esa prueba. El
+destino puede contener la misma frase. En ese caso la mutación sobrevive.
+
+Con los módulos de `c85994c`, el [informe](../data/mutacion-citas.csv)
+registra 474 citas y 2.011 mutaciones. Se detectan 2.008 y sobreviven tres.
+
+- Dos frases también aparecen en el artículo siguiente (35 y 36, 262 y 263).
+- Al cambiar «tercera» por «cuarta» en una cita del Art. 129 se obtiene una
+  frase del Art. 131. El control de artículo sí distingue esa atribución.
+
+Para repetir la prueba con textos ficticios se usa
+`python -m unittest discover -s scripts -p test_mutar_citas.py`. Para
+regenerar el CSV con las fuentes locales se usa `python scripts/mutar_citas.py`.
 
 ## Texto vigente frente al Registro Oficial
 
