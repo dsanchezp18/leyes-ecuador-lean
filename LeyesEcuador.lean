@@ -58,4 +58,9 @@ import LeyesEcuador.CodigoTrabajo.TrabajoJuvenil
 import LeyesEcuador.CodigoTrabajo.Capacidad
 import LeyesEcuador.CodigoTrabajo.ObligacionesEmpleador
 import LeyesEcuador.CodigoTrabajo.Prohibiciones
+import LeyesEcuador.CodigoTrabajo.ArtesanosYEmpleadosPrivados
+import LeyesEcuador.CodigoTrabajo.TransporteAgricolaDiscapacidad
+import LeyesEcuador.CodigoTrabajo.ResponsabilidadRiesgosTrabajo
+import LeyesEcuador.CodigoTrabajo.IndemnizacionAccidente
+import LeyesEcuador.CodigoTrabajo.ReglasIndemnizacion
 

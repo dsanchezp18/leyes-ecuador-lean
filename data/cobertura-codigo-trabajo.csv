@@ -334,110 +334,110 @@ innumerado-tras-268-1,pendiente,,
 298,pendiente,,
 299,pendiente,,
 300,pendiente,,
-301,pendiente,,
-302,pendiente,,
-303,pendiente,,
-304,pendiente,,
-innumerado-tras-304-1,pendiente,,
-305,pendiente,,
-306,pendiente,,
-307,pendiente,,
-308,pendiente,,
-309,pendiente,,
-310,pendiente,,
-311,derogado,,
-312,derogado,,
-313,pendiente,,
-314,pendiente,,
-315,pendiente,,
-316,pendiente,,
-317,pendiente,,
-318,pendiente,,
-319,pendiente,,
-320,pendiente,,
-321,pendiente,,
-322,pendiente,,
-323,pendiente,,
-324,pendiente,,
-325,pendiente,,
-326,pendiente,,
-327,pendiente,,
-328,pendiente,,
-329,pendiente,,
-330,pendiente,,
-331,pendiente,,
-332,pendiente,,
-333,pendiente,,
-334,pendiente,,
-335,pendiente,,
-336,pendiente,,
-337,pendiente,,
-338,pendiente,,
-339,pendiente,,
-340,pendiente,,
-341,pendiente,,
-342,pendiente,,
-343,pendiente,,
-344,pendiente,,
-345,pendiente,,
-346,pendiente,,
-innumerado-tras-346-1,pendiente,,
-innumerado-tras-346-2,pendiente,,
-innumerado-tras-346-3,pendiente,,
-347,pendiente,,
-348,pendiente,,
-349,pendiente,,
-350,pendiente,,
-351,pendiente,,
-352,pendiente,,
-353,pendiente,,
-354,pendiente,,
-355,pendiente,,
-356,pendiente,,
-357,pendiente,,
-358,pendiente,,
-359,pendiente,,
-360,pendiente,,
-361,pendiente,,
-362,pendiente,,
-363,pendiente,,
-364,pendiente,,
-365,pendiente,,
-366,pendiente,,
-367,pendiente,,
-368,pendiente,,
-369,pendiente,,
-370,pendiente,,
-371,pendiente,,
-372,pendiente,,
-373,pendiente,,
-374,pendiente,,
-375,pendiente,,
-376,pendiente,,
-377,pendiente,,
-378,pendiente,,
-379,pendiente,,
-380,pendiente,,
-381,pendiente,,
-382,pendiente,,
-383,pendiente,,
-384,pendiente,,
-385,pendiente,,
-386,pendiente,,
-387,pendiente,,
-388,pendiente,,
-389,pendiente,,
-390,pendiente,,
-391,pendiente,,
-392,pendiente,,
-393,pendiente,,
-394,pendiente,,
-395,pendiente,,
-396,pendiente,,
-397,pendiente,,
-398,pendiente,,
-399,pendiente,,
-400,pendiente,,
+301,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+302,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+303,sin_regla,,El IESS atiende las indemnizaciones de los operarios con fondos de la Ley de Defensa del Artesano
+304,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+innumerado-tras-304-1,sin_regla,,"Protección social del trabajador minero y deberes de inspección y prevención, sin cifra"
+305,sin_regla,,Definición de empleado privado o particular
+306,sin_regla,,Servicios inmateriales sujetos al capítulo
+307,sin_regla,,Alcance del capítulo: no comprende a los empleados públicos
+308,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+309,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+310,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+311,derogado,,"Derogado por el artículo 46 de la Ley Orgánica para la Justicia Laboral (R.O.-S. 483, 2015)"
+312,derogado,,"Derogado por el artículo 46 de la Ley Orgánica para la Justicia Laboral (R.O.-S. 483, 2015)"
+313,sin_regla,,Define quiénes son empleados privados entre los agentes de comercio y de seguros
+314,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+315,formalizado,LeyesEcuador/CodigoTrabajo/ArtesanosYEmpleadosPrivados.lean,
+316,sin_regla,,A quiénes comprende el capítulo de transporte
+317,sin_regla,,Choferes amparados por el capítulo
+318,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+319,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+320,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+321,sin_regla,,Obligación de llevar la libreta; la multa la fija el reglamento
+322,sin_regla,,"Prohibición de trasladar al trabajador de transporte fuera de su circunscripción, sin cifra"
+323,sin_regla,,"Remite a la prohibición del Art. 82, que no contiene ninguna; ver TransporteAgricolaDiscapacidad.lean"
+324,sin_regla,,No exige fijar la duración exacta del viaje
+325,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+326,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+327,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+328,sin_regla,,Escalafón de trabajadores de transporte
+329,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+330,sin_regla,,"En huelga, el Tribunal de Conciliación fija cuántos continúan; es un juicio"
+331,sin_regla,,Define el alcance del capítulo agrícola
+332,sin_regla,,Definición de empleador agrícola
+333,sin_regla,,Definición de obrero agrícola
+334,sin_regla,,Definición de jornalero
+335,sin_regla,,Definición de destajero
+336,sin_regla,,Los salarios mínimos de los jornaleros los fijan las comisiones sectoriales
+337,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+338,sin_regla,,"Remite a las normas generales de jornada, descansos y vacaciones"
+339,sin_regla,,"Lista de obligaciones del obrero agrícola, sin cifra"
+340,sin_regla,,El inspector del trabajo puede reducir las tareas a límites razonables
+341,sin_regla,,"Lista de prohibiciones a los empleadores agrícolas, sin cifra"
+342,sin_regla,,Reclamaciones que resuelve el inspector del trabajo sin juicio; es un procedimiento
+343,sin_regla,,"A falta de inspector, el Juez del Trabajo u otra autoridad"
+344,sin_regla,,Apelación ante la Dirección Regional del Trabajo
+345,sin_regla,,El Presidente expide los reglamentos del trabajo agrícola
+346,sin_regla,,Las leyes especiales rigen primero y el Código es supletorio
+innumerado-tras-346-1,sin_regla,,Declaración de inclusión al trabajo de las personas con discapacidad e inspecciones
+innumerado-tras-346-2,formalizado,LeyesEcuador/CodigoTrabajo/TransporteAgricolaDiscapacidad.lean,
+innumerado-tras-346-3,sin_regla,,Remite a las normas y procedimientos generales para las reclamaciones
+347,sin_regla,,Definición de riesgos del trabajo
+348,sin_regla,,Definición de accidente de trabajo
+349,sin_regla,,Definición de enfermedades profesionales
+350,sin_regla,,El derecho a indemnización es de toda clase de trabajadores; la excepción del Art. 353 está en ResponsabilidadRiesgosTrabajo.lean
+351,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+352,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+353,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+354,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+355,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+356,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+357,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+358,sin_regla,,Los daños no comprendidos quedan sujetos al derecho común
+359,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+360,sin_regla,,"Lista de lesiones que producen incapacidad permanente y absoluta, descriptiva"
+361,sin_regla,,"Remite al cuadro valorativo de disminución de capacidad, que el Código no contiene"
+362,formalizado,LeyesEcuador/CodigoTrabajo/ResponsabilidadRiesgosTrabajo.lean,
+363,sin_regla,,Catálogo de enfermedades profesionales y de los oficios que las causan
+364,sin_regla,,La Comisión Calificadora de Riesgos determina otras enfermedades; sus informes no tienen recurso
+365,sin_regla,,"Asistencia médica, quirúrgica y farmacéutica sin reembolso, hasta el alta; deber sin cifra"
+366,sin_regla,,Provisión y renovación de prótesis y aparatos de ortopedia; deber sin cifra
+367,sin_regla,,Remite a las normas del IESS para calcular las indemnizaciones de los no afiliados
+368,sin_regla,,"Presunción de que el trayecto del domicilio al trabajo es lugar de trabajo, según reglamento"
+369,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+370,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+371,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+372,sin_regla,,"Remite a los Arts. 374, 385 y 398 para modificar los porcentajes del cuadro"
+373,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+374,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+375,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+376,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+377,sin_regla,,Los herederos del Código Civil tienen derecho a la indemnización
+378,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+379,sin_regla,,"A falta de herederos, quien dependía económicamente del trabajador, a criterio de la autoridad"
+380,sin_regla,,Libre apreciación de las pruebas del estado civil
+381,sin_regla,,Capacidad de los padres menores de edad; el segundo inciso remite a una atribución que el Art. 380 no señala
+382,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+383,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+384,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+385,formalizado,LeyesEcuador/CodigoTrabajo/IndemnizacionAccidente.lean,
+386,sin_regla,,La denuncia del accidente se hace ante el inspector del trabajo; es un procedimiento
+387,sin_regla,,Contenido de la denuncia
+388,sin_regla,,El inspector comprueba la denuncia y levanta acta
+389,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+390,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+391,sin_regla,,Remite al Art. 390 para la remuneración anual en el trabajo a destajo
+392,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+393,sin_regla,,La remuneración no pagada en dinero se fija por acuerdo o por el juez
+394,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+395,sin_regla,,Remite a lo que el IESS paga a sus afiliados
+396,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+397,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+398,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+399,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
+400,formalizado,LeyesEcuador/CodigoTrabajo/ReglasIndemnizacion.lean,
 401,pendiente,,
 402,pendiente,,
 403,pendiente,,
