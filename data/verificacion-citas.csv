@@ -483,6 +483,27 @@ Aprendices.lean,102,codigo-trabajo,32,sí,sí,1.0,161 164,164,sí,el aprendiz pu
 Aprendices.lean,116,codigo-trabajo,18,sí,sí,1.0,164,164,sí,en ambos casos el aprendiz tendrá derecho a que se le abone un mes de salario como indemnización
 Aprendices.lean,123,codigo-trabajo,46,sí,sí,1.0,165,165,sí,en toda empresa industrial manufacturera fabril o textil deberá admitirse por lo menos el cinco por ciento de aprendices
 Aprendices.lean,133,codigo-trabajo,14,sí,no,1.0,168,168,sí,no podrán exceder del diez por ciento del número de trabajadores de la empresa
+ArtesanosYEmpleadosPrivados.lean,29,codigo-trabajo,13,sí,sí,1.0,301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 593,304,sí,la exención a la que se refiere el inciso primero del artículo 302
+ArtesanosYEmpleadosPrivados.lean,42,codigo-trabajo,24,sí,sí,1.0,40 301,301,sí,para los contratos a los que se refiere el artículo 294 de este código no rigen las prescripciones del artículo 40 de es
+ArtesanosYEmpleadosPrivados.lean,43,codigo-trabajo,17,sí,sí,1.0,40 301,301,sí,en estos casos la nulidad podrá ser alegada según las reglas generales por cualquiera de las partes
+ArtesanosYEmpleadosPrivados.lean,67,codigo-trabajo,8,sí,sí,1.0,301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 593,122 279 280 302,sí,sueldos salarios básicos y remuneraciones básicas mínimas unificadas
+ArtesanosYEmpleadosPrivados.lean,69,codigo-trabajo,5,sí,sí,1.0,301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 593,302,sí,indemnizaciones legales por despido intempestivo
+ArtesanosYEmpleadosPrivados.lean,71,codigo-trabajo,6,sí,sí,1.0,301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 593,302,sí,los operarios gozarán también de vacaciones
+ArtesanosYEmpleadosPrivados.lean,73,codigo-trabajo,8,sí,sí,1.0,301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 593,302,sí,rige para ellos la jornada máxima de trabajo
+ArtesanosYEmpleadosPrivados.lean,79,codigo-trabajo,24,sí,sí,1.0,302 304,302,sí,los artesanos calificados por la junta nacional de defensa del artesano no están sujetos a las obligaciones impuestas a 
+ArtesanosYEmpleadosPrivados.lean,81,codigo-trabajo,27,sí,sí,1.0,302 304,304,sí,los artesanos que pertenezcan a organizaciones clasistas o interprofesionales con personería jurídica gozarán de la exen
+ArtesanosYEmpleadosPrivados.lean,88,codigo-trabajo,32,sí,sí,1.0,302,302,sí,sin embargo los artesanos jefes de taller están sometidos con respecto a sus operarios a las disposiciones sobre sueldos
+ArtesanosYEmpleadosPrivados.lean,91,codigo-trabajo,23,sí,sí,1.0,302,302,sí,los operarios gozarán también de vacaciones y rige para ellos la jornada máxima de trabajo de conformidad con lo dispues
+ArtesanosYEmpleadosPrivados.lean,123,codigo-trabajo,9,sí,sí,1.0,301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 593,308,sí,poder general para representar y obligar a la empresa
+ArtesanosYEmpleadosPrivados.lean,125,codigo-trabajo,11,sí,sí,1.0,301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 593,308,sí,el mandato se refiere únicamente al régimen interno de la empresa
+ArtesanosYEmpleadosPrivados.lean,131,codigo-trabajo,30,sí,sí,1.0,308,308,sí,cuando una persona tenga poder general para representar y obligar a la empresa será mandatario y no empleado y sus relac
+ArtesanosYEmpleadosPrivados.lean,133,codigo-trabajo,19,sí,no,1.0,308,308,sí,más si el mandato se refiere únicamente al régimen interno de la empresa el mandatario será considerado como empleado
+ArtesanosYEmpleadosPrivados.lean,159,codigo-trabajo,14,sí,sí,1.0,309 314,309,sí,los contratos de trabajo entre empleadores y empleados privados se consignarán necesariamente por escrito
+ArtesanosYEmpleadosPrivados.lean,160,codigo-trabajo,5,sí,sí,1.0,309 314,314,sí,se celebrarán necesariamente por escrito
+ArtesanosYEmpleadosPrivados.lean,176,codigo-trabajo,27,sí,no,1.0,310,310,sí,estos contratos terminan por las causas generales sin perjuicio de que el empleador pueda también dar por concluido el c
+ArtesanosYEmpleadosPrivados.lean,178,codigo-trabajo,13,sí,sí,1.0,310,310,sí,cuando el empleado revele secretos o haga divulgaciones que ocasionen perjuicios al empleador
+ArtesanosYEmpleadosPrivados.lean,180,codigo-trabajo,14,sí,sí,1.0,310,310,sí,cuando el empleado haya inducido al empleador a celebrar el contrato mediante certificados falsos
+ArtesanosYEmpleadosPrivados.lean,199,codigo-trabajo,20,sí,sí,1.0,315,315,sí,las obligaciones laborales de éstas se regularán a prorrata del valor de las comisiones pagadas por cada una de ellas
 AutoridadesTrabajo.lean,21,codigo-trabajo,34,sí,sí,1.0,518,518,sí,para desempeñar el cargo de director regional del trabajo se requiere estar en ejercicio de los derechos políticos ser a
 AutoridadesTrabajo.lean,32,codigo-trabajo,40,sí,sí,1.0,518,518,sí,para desempeñar la función de secretario de la dirección regional del trabajo o de los tribunales superiores de concilia
 AutoridadesTrabajo.lean,37,codigo-trabajo,31,sí,sí,1.0,522,522,sí,de estas resoluciones se podrá apelar dentro de dos días ante el subsecretario de trabajo de la respectiva jurisdicción 
@@ -658,6 +679,46 @@ Huelga.lean,113,codigo-trabajo,15,sí,sí,1.0,513,513,sí,si la huelga fuere dec
 Huelga.lean,125,codigo-trabajo,12,sí,sí,1.0,514,514,sí,sólo podrán suspender las labores veinte días después de declarada la huelga
 Huelga.lean,128,codigo-trabajo,22,sí,sí,1.0,514,514,sí,el plazo de veinte días empezará a contarse a partir de la fecha de notificación al empleador con la declaratoria de hue
 Huelga.lean,140,codigo-trabajo,58,sí,sí,1.0,515,515,sí,dentro de las cuarenta y ocho horas de recibida por el empleador la notificación a que alude el artículo anterior las pa
+IndemnizacionAccidente.lean,29,codigo-trabajo,6,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los ciento ochenta días
+IndemnizacionAccidente.lean,30,codigo-trabajo,13,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los trescientos sesenta y cinco días pero antes de dos años
+IndemnizacionAccidente.lean,42,codigo-trabajo,5,sí,no,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,381,sí,padres menores de quince años
+IndemnizacionAccidente.lean,43,codigo-trabajo,8,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,381,sí,la atribución señalada en el artículo que precede
+IndemnizacionAccidente.lean,58,codigo-trabajo,43,sí,sí,1.0,369,369,sí,si el accidente causa la muerte del trabajador y ésta se produce dentro de los ciento ochenta días siguientes al acciden
+IndemnizacionAccidente.lean,76,codigo-trabajo,39,sí,sí,1.0,369,369,sí,si la muerte debida al accidente sobreviene después de los ciento ochenta días contados desde la fecha del accidente el 
+IndemnizacionAccidente.lean,79,codigo-trabajo,39,sí,sí,1.0,369,369,sí,si por consecuencia del accidente el trabajador falleciere después de los trescientos sesenta y cinco días pero antes de
+IndemnizacionAccidente.lean,83,codigo-trabajo,19,sí,sí,1.0,369,369,sí,si la víctima falleciere después de dos años del accidente no habrá derecho a reclamar la indemnización por muerte
+IndemnizacionAccidente.lean,92,codigo-trabajo,37,sí,sí,1.0,369,369,sí,en los casos contemplados en los dos incisos anteriores el empleador podrá eximirse del pago de la indemnización proband
+IndemnizacionAccidente.lean,128,codigo-trabajo,6,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los ciento ochenta días
+IndemnizacionAccidente.lean,129,codigo-trabajo,13,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los trescientos sesenta y cinco días pero antes de dos años
+IndemnizacionAccidente.lean,153,codigo-trabajo,15,sí,sí,1.0,370,370,sí,la indemnización consistirá en una cantidad igual al sueldo o salario total de cuatro años
+IndemnizacionAccidente.lean,158,codigo-trabajo,24,sí,sí,1.0,370,370,sí,o en una renta vitalicia equivalente a un sesenta y seis por ciento de la última renta o remuneración mensual percibida 
+IndemnizacionAccidente.lean,177,codigo-trabajo,31,sí,sí,1.0,371,371,sí,si el trabajador accidentado tuviere a su cargo y cuidado tres o más hijos menores o tres o más hijas solteras se pagará
+IndemnizacionAccidente.lean,179,codigo-trabajo,18,sí,sí,1.0,371,371,sí,se tomará el tanto por ciento que corresponda entre el máximo y el mínimo fijados en el cuadro
+IndemnizacionAccidente.lean,187,codigo-trabajo,19,sí,sí,1.0,371,371,sí,los porcentajes fijados en el antedicho cuadro se computarán sobre el importe del sueldo o salario de cuatro años
+IndemnizacionAccidente.lean,210,codigo-trabajo,23,sí,sí,1.0,373,373,sí,la indemnización por incapacidad temporal será del setenta y cinco por ciento de la remuneración que tuvo el trabajador 
+IndemnizacionAccidente.lean,216,codigo-trabajo,7,sí,sí,1.0,373,373,sí,no excederá del plazo de un año
+IndemnizacionAccidente.lean,231,codigo-trabajo,16,sí,sí,1.0,373,373,sí,debiendo ser entregada por semanas o mensualidades vencidas según se trate de obrero o de empleado
+IndemnizacionAccidente.lean,235,codigo-trabajo,47,sí,sí,1.0,373,373,sí,si a los seis meses de iniciada una incapacidad no estuviere el trabajador en aptitud de volver a sus labores él o su em
+IndemnizacionAccidente.lean,243,codigo-trabajo,7,sí,sí,1.0,373,373,sí,estos exámenes pueden repetirse cada tres meses
+IndemnizacionAccidente.lean,251,codigo-trabajo,50,sí,sí,1.0,374,374,sí,si el accidente se produjere en la persona de un trabajador llamado a ejecutar un trabajo ocasional que por su índole de
+IndemnizacionAccidente.lean,259,codigo-trabajo,25,sí,sí,1.0,385,385,sí,la disminución no podrá ser en caso alguno mayor del treinta por ciento sin perjuicio de lo dispuesto en el artículo 374
+IndemnizacionAccidente.lean,261,codigo-trabajo,19,sí,sí,1.0,385,385,sí,siendo concurrentes las aludidas circunstancias la rebaja no excederá del cincuenta por ciento del monto de la indemniza
+IndemnizacionAccidente.lean,296,codigo-trabajo,33,sí,sí,1.0,375,375,sí,declarada una disminución permanente parcial para el trabajo si ésta aumentare puede ser revisada dentro del plazo de un
+IndemnizacionAccidente.lean,307,codigo-trabajo,60,sí,sí,1.0,376,376,sí,la enfermedad debe ser de las catalogadas en el artículo 363 de este código para la clase de trabajo realizado por la ví
+IndemnizacionAccidente.lean,316,codigo-trabajo,35,sí,sí,1.0,376,376,sí,los empleadores que ocuparon a la víctima en el trabajo o trabajos a que se debió la enfermedad estarán obligados a paga
+IndemnizacionAccidente.lean,357,codigo-trabajo,35,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,el varón mayor de dieciocho años a no ser que por incapacidad total y permanente para el trabajo y que por carecer de bi
+IndemnizacionAccidente.lean,359,codigo-trabajo,19,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,toda persona que pasa de sesenta años se entenderá incapacitada para el trabajo en los términos del numeral anterior
+IndemnizacionAccidente.lean,367,codigo-trabajo,11,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,las descendientes casadas a la fecha del fallecimiento de la víctima
+IndemnizacionAccidente.lean,372,codigo-trabajo,26,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,la viuda que por su culpa hubiere estado separada de su marido durante los tres últimos años por lo menos a la fecha de 
+IndemnizacionAccidente.lean,377,codigo-trabajo,11,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,la madre que hubiere abandonado a su hijo en la infancia
+IndemnizacionAccidente.lean,381,codigo-trabajo,26,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,las hermanas casadas así como las solteras que no hubieren vivido a cargo del trabajador cuando menos el año anterior a 
+IndemnizacionAccidente.lean,388,codigo-trabajo,9,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,los nietos que subsistieren a expensas de su padre
+IndemnizacionAccidente.lean,392,codigo-trabajo,6,sí,sí,1.0,378,378,sí,no tendrán derecho a la indemnización
+IndemnizacionAccidente.lean,417,codigo-trabajo,37,sí,sí,1.0,382,382,sí,el empleador podrá otorgar pensiones vitalicias en vez de las indemnizaciones establecidas en el inciso primero del artí
+IndemnizacionAccidente.lean,424,codigo-trabajo,16,sí,sí,1.0,382,382,sí,tales pensiones serán equivalentes al cuarenta por ciento de la última remuneración percibida por el trabajador
+IndemnizacionAccidente.lean,429,codigo-trabajo,27,sí,sí,1.0,382,382,sí,estas pensiones cesarán respecto de las beneficiarias que contrajeren matrimonio y de los beneficiarios que llegaren a l
+IndemnizacionAccidente.lean,446,codigo-trabajo,37,sí,sí,1.0,383,383,sí,serán cubiertas íntegramente sin deducción de las remuneraciones o gastos de curación que haya pagado el empleador duran
+IndemnizacionAccidente.lean,456,codigo-trabajo,35,sí,sí,1.0,384,384,sí,si el trabajador a quien se indemnizó por incapacidad absoluta fallece a consecuencia del accidente o enfermedad profesi
 Indemnizaciones.lean,31,codigo-trabajo,29,sí,no,1.0,184,184,sí,dicha notificación se realizará con al menos quince días del cese definitivo de las labores dicho plazo puede reducirse 
 Indemnizaciones.lean,47,codigo-trabajo,33,sí,no,1.0,185,185,sí,el empleador en el plazo de quince días posteriores al aviso del desahucio procederá a liquidar el valor que representan
 Indemnizaciones.lean,65,codigo-trabajo,38,sí,sí,1.0,188,188,sí,si el trabajo fuere a destajo se fijará la remuneración mensual a base del promedio percibido por el trabajador en el añ
@@ -815,6 +876,21 @@ ProteccionMenores.lean,365,codigo-trabajo,17,sí,sí,1.0,136 150,150,sí,prohíb
 ProteccionMenores.lean,399,codigo-trabajo,8,sí,no,1.0,156,156,sí,pena que se doblará en caso de reincidencia
 ProteccionMenores.lean,411,codigo-trabajo,34,sí,no,1.0,156,156,sí,tales exámenes médicos se practicarán al menos una vez al año o cuando el menor o sus padres lo solicitaren serán gratui
 ProteccionMenores.lean,425,codigo-trabajo,28,sí,no,1.0,156,156,sí,previo a la incorporación de adolescentes mayores de quince años a las actividades permitidas por la legislación ecuator
+ReglasIndemnizacion.lean,18,codigo-trabajo,5,sí,sí,1.0,389 390 391 392 393 394 395 396 397 398 399 400,393,sí,por acuerdo de los interesados
+ReglasIndemnizacion.lean,24,codigo-trabajo,6,sí,sí,1.0,389 390 391 392 393 394 395 396 397 398 399 400,389,sí,cuadros estadísticos de accidentes de trabajo
+ReglasIndemnizacion.lean,46,codigo-trabajo,30,sí,sí,1.0,389,389,sí,el inspector del trabajo impondrá una multa de conformidad con lo previsto en este código al empleador que no hubiere de
+ReglasIndemnizacion.lean,59,codigo-trabajo,35,sí,sí,1.0,389,389,sí,en caso de juicio el juez de oficio impondrá al demandado el máximo de la sanción antes prevista de no aparecer de autos
+ReglasIndemnizacion.lean,67,codigo-trabajo,26,sí,sí,1.0,95 390,390,sí,entiéndese por remuneración anual la recibida por el trabajador durante el año anterior al accidente o enfermedad de acu
+ReglasIndemnizacion.lean,69,codigo-trabajo,29,sí,sí,1.0,95 390,390,sí,para el trabajador que no ha laborado un año completo se obtendrá el promedio correspondiente en base a la remuneración 
+ReglasIndemnizacion.lean,95,codigo-trabajo,45,sí,sí,1.0,392,392,sí,cuando se trate de un trabajador que sirva o haya servido a dos o más empleadores en distintas horas del día se computar
+ReglasIndemnizacion.lean,106,codigo-trabajo,38,sí,sí,1.0,394,394,sí,si el trabajador no hubiere pactado el monto de su sueldo o jornal éste se considerará equivalente a la remuneración pag
+ReglasIndemnizacion.lean,123,codigo-trabajo,22,sí,sí,1.0,396,396,sí,los trabajadores podrán estipular con sus empleadores indemnizaciones mayores que las establecidas por este código para 
+ReglasIndemnizacion.lean,140,codigo-trabajo,28,sí,sí,1.0,397,397,sí,aun cuando el accidente provenga de fuerza mayor extraña al trabajo si acaece en el lugar en que éste se ejecuta el empl
+ReglasIndemnizacion.lean,146,codigo-trabajo,24,sí,sí,1.0,397,397,sí,si no lo hace se le impondrá una multa de ocho a cuarenta dólares de los estados unidos de américa en beneficio del trab
+ReglasIndemnizacion.lean,158,codigo-trabajo,34,sí,sí,1.0,398,398,sí,las indemnizaciones determinadas por este título se aumentarán en el cincuenta por ciento cuando el riesgo se produzca p
+ReglasIndemnizacion.lean,161,codigo-trabajo,6,sí,sí,1.0,398,398,sí,o se especificaren en los reglamentos
+ReglasIndemnizacion.lean,186,codigo-trabajo,23,sí,sí,1.0,399,399,sí,los derechos que las disposiciones de este título conceden a los trabajadores o a sus derechohabientes no pueden cederse
+ReglasIndemnizacion.lean,191,codigo-trabajo,40,sí,sí,1.0,400,400,sí,de la cantidad que el empleador debiere por concepto de indemnización se descontará lo que el trabajador adeudare al emp
 Remuneraciones.lean,19,codigo-trabajo,19,sí,sí,1.0,97,97,sí,el empleador o empresa reconocerá en beneficio de sus trabajadores el quince por ciento 15 de las utilidades líquidas
 Remuneraciones.lean,24,codigo-trabajo,19,sí,sí,1.0,97 111 113,97,sí,se dividirá para los trabajadores de la empresa sin consideración a las remuneraciones recibidas por cada uno de ellos
 Remuneraciones.lean,29,codigo-trabajo,6,sí,sí,1.0,97 111 113,97,sí,en proporción a sus cargas familiares
@@ -824,6 +900,27 @@ Remuneraciones.lean,85,constitucion-2008,16,sí,sí,1.0,328,328,sí,en las empre
 Remuneraciones.lean,93,codigo-trabajo,27,sí,no,1.0,111,111,sí,los trabajadores tienen derecho a que sus empleadores les paguen mensualmente la parte proporcional a la doceava parte d
 Remuneraciones.lean,99,codigo-trabajo,26,sí,no,1.0,111,111,sí,a pedido escrito de la trabajadora o el trabajador este valor podrá recibirse de forma acumulada hasta el veinte y cuatr
 Remuneraciones.lean,114,codigo-trabajo,19,sí,no,1.0,113,113,sí,una bonificación mensual equivalente a la doceava parte de la remuneración básica mínima unificada para los trabajadores
+ResponsabilidadRiesgosTrabajo.lean,23,codigo-trabajo,9,sí,sí,1.0,347 348 349 350 351 353 358 360 361 363 364 371,361 371 372 409,sí,cuadro valorativo de disminución de capacidad para el trabajo
+ResponsabilidadRiesgosTrabajo.lean,41,codigo-trabajo,35,sí,sí,1.0,351,351,sí,el estado los consejos provinciales las municipalidades y demás instituciones de derecho público están obligados a indem
+ResponsabilidadRiesgosTrabajo.lean,44,codigo-trabajo,20,sí,sí,1.0,351,351,sí,tienen el mismo deber cuando el accidente fuere consecuencia directa del cumplimiento de comisiones de servicio legalmen
+ResponsabilidadRiesgosTrabajo.lean,46,codigo-trabajo,17,sí,sí,1.0,351,351,sí,se exceptúan de esta disposición los individuos del ejército y en general los que ejerzan funciones militares
+ResponsabilidadRiesgosTrabajo.lean,62,codigo-trabajo,58,sí,sí,1.0,352,352,sí,reconócese el derecho que tienen los deudos de los médicos especialistas estudiantes de medicina enfermeras y empleados 
+ResponsabilidadRiesgosTrabajo.lean,79,codigo-trabajo,15,sí,sí,1.0,354,354,sí,provocado intencionalmente por la víctima o se produjere exclusivamente por culpa grave de la misma
+ResponsabilidadRiesgosTrabajo.lean,82,codigo-trabajo,26,sí,sí,1.0,354,354,sí,fuerza mayor extraña al trabajo entendiéndose por tal la que no guarda ninguna relación con el ejercicio de la profesión
+ResponsabilidadRiesgosTrabajo.lean,86,codigo-trabajo,16,sí,sí,1.0,355,355,sí,o sea la que es consecuencia de la confianza que inspira el ejercicio habitual del trabajo
+ResponsabilidadRiesgosTrabajo.lean,89,codigo-trabajo,12,sí,sí,1.0,354,354,sí,la prueba de las excepciones señaladas en este artículo corresponde al empleador
+ResponsabilidadRiesgosTrabajo.lean,93,codigo-trabajo,12,sí,sí,1.0,354 355,354,sí,el empleador quedará exento de toda responsabilidad por los accidentes del trabajo
+ResponsabilidadRiesgosTrabajo.lean,95,codigo-trabajo,6,sí,sí,1.0,354 355,355,sí,no exime al empleador de responsabilidad
+ResponsabilidadRiesgosTrabajo.lean,111,codigo-trabajo,48,sí,sí,1.0,353 354,353,sí,el empleador está obligado a cubrir las indemnizaciones y prestaciones establecidas en este título en todo caso de accid
+ResponsabilidadRiesgosTrabajo.lean,125,codigo-trabajo,27,sí,sí,1.0,354,354,sí,respecto de los derechohabientes de la víctima que hayan provocado voluntariamente el accidente u ocasionándolo por su c
+ResponsabilidadRiesgosTrabajo.lean,138,codigo-trabajo,41,sí,sí,1.0,356,356,sí,podrá contratar un seguro facultativo a su cargo constituido a favor de sus trabajadores en la propia institución o en u
+ResponsabilidadRiesgosTrabajo.lean,146,codigo-trabajo,19,sí,sí,1.0,356,356,sí,si no surtiere efecto tal seguro subsistirá el derecho de los trabajadores o de sus derechohabientes contra el empleador
+ResponsabilidadRiesgosTrabajo.lean,165,codigo-trabajo,26,sí,sí,1.0,357,357,sí,la indemnización que se reciba de terceros libera al empleador de su responsabilidad en la parte que el tercero causante
+ResponsabilidadRiesgosTrabajo.lean,171,codigo-trabajo,47,sí,sí,1.0,357,357,sí,la acción contra terceros puede ser ejercida por el empleador a su costa y a nombre de la víctima o al de los que tienen
+ResponsabilidadRiesgosTrabajo.lean,190,codigo-trabajo,16,sí,sí,1.0,359,359,sí,para el efecto del pago de indemnizaciones se distinguen las siguientes consecuencias del accidente de trabajo
+ResponsabilidadRiesgosTrabajo.lean,195,codigo-trabajo,7,sí,sí,1.0,347 348 349 350 351 353 358 360 361 363 364 371,359 360,sí,incapacidad permanente y absoluta para todo trabajo
+ResponsabilidadRiesgosTrabajo.lean,197,codigo-trabajo,8,sí,sí,1.0,347 348 349 350 351 353 358 360 361 363 364 371,359 361 371,sí,disminución permanente de la capacidad para el trabajo
+ResponsabilidadRiesgosTrabajo.lean,209,codigo-trabajo,24,sí,sí,1.0,362,362,sí,ocasiona incapacidad temporal toda lesión curada dentro del plazo de un año de producida y que deja al trabajador capaci
 Salarios.lean,23,codigo-trabajo,9,sí,no,1.0,79 82 95,79,sí,la naturaleza de las funciones o tareas efectivamente encomendadas
 Salarios.lean,25,codigo-trabajo,10,sí,no,1.0,79 82 95,79,sí,las condiciones profesionales o de formación exigidas para su ejercicio
 Salarios.lean,28,codigo-trabajo,7,sí,no,1.0,79 82 95,79,sí,los factores estrictamente relacionados con su desempeño
@@ -876,6 +973,26 @@ TrabajoJuvenil.lean,86,codigo-trabajo,18,sí,no,1.0,34,34,sí,será cubierto por
 TrabajoJuvenil.lean,88,codigo-trabajo,25,sí,no,1.0,34,34,sí,la obligación del estado central para el pago del aporte del empleador será cubierta siempre y cuando el trabajador teng
 TrabajoJuvenil.lean,103,codigo-trabajo,23,sí,no,1.0,34,34,sí,si el salario es superior a dos salarios básicos unificados del trabajador en general la diferencia de la aportación la 
 TrabajoJuvenil.lean,137,codigo-trabajo,35,sí,no,1.0,34,34,sí,solo el valor pagado al trabajador por concepto de remuneración se considerará gasto deducible para efectos del impuesto
+TransporteAgricolaDiscapacidad.lean,31,codigo-trabajo,7,sí,sí,1.0,82 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 337 346,323,sí,la prohibición que contempla el artículo 82
+TransporteAgricolaDiscapacidad.lean,51,codigo-trabajo,21,sí,sí,1.0,318,318,sí,en esta clase de empresas el personal de trabajadores estará integrado por lo menos con un ochenta por ciento de ecuator
+TransporteAgricolaDiscapacidad.lean,70,codigo-trabajo,7,sí,sí,1.0,82 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 337 346,319,sí,el nombre y la edad del trabajador
+TransporteAgricolaDiscapacidad.lean,74,codigo-trabajo,6,sí,sí,1.0,82 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 337 346,319,sí,las fechas de ingreso y cese
+TransporteAgricolaDiscapacidad.lean,78,codigo-trabajo,11,sí,sí,1.0,82 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 337 346,319,sí,el cargo que desempeña y la clase y número del vehículo
+TransporteAgricolaDiscapacidad.lean,80,codigo-trabajo,10,sí,sí,1.0,82 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 337 346,319,sí,el número y fecha del brevet o autorización del manejo
+TransporteAgricolaDiscapacidad.lean,88,codigo-trabajo,11,sí,sí,1.0,320,320,sí,el empleador no podrá ocupar trabajadores que carezcan de esta libreta
+TransporteAgricolaDiscapacidad.lean,97,codigo-trabajo,14,sí,sí,1.0,325,325,sí,su duración podrá exceder de las ocho horas diarias siempre que se establezcan turnos
+TransporteAgricolaDiscapacidad.lean,98,codigo-trabajo,32,sí,sí,1.0,325,325,sí,la empresa o el propietario de vehículos hará la distribución de los turnos de modo que sumadas las horas de servicio de
+TransporteAgricolaDiscapacidad.lean,118,codigo-trabajo,19,sí,sí,1.0,55 326,326,sí,de haber trabajos suplementarios el trabajador tendrá derecho a percibir los aumentos que en cada caso prescribe este có
+TransporteAgricolaDiscapacidad.lean,129,codigo-trabajo,30,sí,sí,1.0,327,327,sí,no se considerarán horas extraordinarias las que el trabajador ocupe fuera de sus turnos a causa de errores en la ruta o
+TransporteAgricolaDiscapacidad.lean,143,codigo-trabajo,45,sí,sí,1.0,329,329,sí,además de las causas puntualizadas en el artículo 172 de este código son faltas graves que autorizan el despido de los c
+TransporteAgricolaDiscapacidad.lean,147,codigo-trabajo,18,sí,sí,1.0,329,329,sí,desempeñar el servicio bajo la influencia de bebidas alcohólicas o de alucinógenos o de substancias estupefacientes o ps
+TransporteAgricolaDiscapacidad.lean,149,codigo-trabajo,16,sí,sí,1.0,329,329,sí,faltar a su trabajo sin previo aviso y sin causa justificada por más de veinticuatro horas
+TransporteAgricolaDiscapacidad.lean,150,codigo-trabajo,18,sí,sí,1.0,329,329,sí,el retraso sin causa justa al servicio cuando se repita por más de tres veces en el mes
+TransporteAgricolaDiscapacidad.lean,152,codigo-trabajo,24,sí,sí,1.0,329,329,sí,la inobservancia de los reglamentos de tránsito y de los especiales de la empresa legalmente aprobados en lo que se refi
+TransporteAgricolaDiscapacidad.lean,172,codigo-trabajo,13,sí,sí,1.0,337,337,sí,la deducción no podrá ser superior al veinticinco por ciento del salario mínimo
+TransporteAgricolaDiscapacidad.lean,177,codigo-trabajo,14,sí,sí,1.0,337,337,sí,en ningún caso el trabajador recibirá en dinero un salario inferior al mínimo legal
+TransporteAgricolaDiscapacidad.lean,220,codigo-trabajo,15,sí,no,1.0,346,346,sí,serán sancionados con una multa de diez remuneraciones básicas mínimas unificadas del trabajador en general
+TransporteAgricolaDiscapacidad.lean,240,codigo-trabajo,41,sí,no,1.0,346,346,sí,asumirán las obligaciones que sobre la responsabilidad patronal por accidentes de trabajo y enfermedades profesionales e
 Utilidades.lean,25,codigo-trabajo,30,sí,sí,1.0,98,98,sí,los trabajadores que percibieren sobresueldos o gratificaciones cuyo monto fuere igual o excediere al porcentaje que se 
 Utilidades.lean,28,codigo-trabajo,8,sí,sí,1.0,98,98,sí,si fueren menores tendrán derecho a la diferencia
 Utilidades.lean,60,codigo-trabajo,14,sí,sí,1.0,99,99,sí,se aplicarán luego de deducido el quince por ciento correspondiente a participación de utilidades

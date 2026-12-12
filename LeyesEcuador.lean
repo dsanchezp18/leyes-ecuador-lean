@@ -66,4 +66,9 @@ import LeyesEcuador.CodigoTrabajo.Paro
 import LeyesEcuador.CodigoTrabajo.Sanciones
 import LeyesEcuador.CodigoTrabajo.AutoridadesTrabajo
 import LeyesEcuador.CodigoTrabajo.VistoBueno
+import LeyesEcuador.CodigoTrabajo.ArtesanosYEmpleadosPrivados
+import LeyesEcuador.CodigoTrabajo.TransporteAgricolaDiscapacidad
+import LeyesEcuador.CodigoTrabajo.ResponsabilidadRiesgosTrabajo
+import LeyesEcuador.CodigoTrabajo.IndemnizacionAccidente
+import LeyesEcuador.CodigoTrabajo.ReglasIndemnizacion
 
