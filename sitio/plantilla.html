@@ -238,6 +238,15 @@
   .mapa { display: grid; grid-template-columns: repeat(auto-fill, minmax(18px, 1fr)); gap: 3px; margin-top: 16px; }
   .mapa button { aspect-ratio: 1; border: 0; border-radius: 4px; padding: 0; cursor: pointer; background: var(--celda); }
   .mapa button.formalizado { background: var(--serie); }
+  .mapa button.derogado, .leyenda i.derogado {
+    background: repeating-linear-gradient(135deg, var(--celda) 0 4px, var(--muted) 4px 6px);
+  }
+  .mapa button.pendiente, .leyenda i.pendiente { background: transparent; border: 1px dashed var(--muted); }
+  .selector-articulo { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; }
+  .selector-articulo select {
+    max-width: 100%; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px;
+    font: inherit; color: var(--ink); background: var(--surface);
+  }
   .mapa button:hover, .mapa button:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
   .mapa button.activo { outline: 3px solid var(--gold); outline-offset: 1px; }
   .leyenda { display: flex; gap: 18px; margin-top: 12px; font-size: 0.88rem; color: var(--muted); flex-wrap: wrap; }
@@ -704,10 +713,19 @@
     ].filter(Boolean).map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
     const mapa = articulos.length ? `
       <h3 class="subtitulo">Los ${numero(articulos.length)} artículos</h3>
-      <p class="intro">Cada cuadro es un artículo. "Sin regla calculable" no quiere decir que el artículo no importe: son declaraciones de derechos o remisiones a la ley sin una condición propia que calcular.</p>
-      <div class="leyenda"><span><i style="background: var(--serie)"></i>Formalizado (${numero(r.formalizados)})</span><span><i style="background: var(--celda)"></i>Sin regla calculable (${numero(r.sin_regla)})</span>${r.pendientes ? `<span>Pendientes: ${numero(r.pendientes)}</span>` : ""}</div>
-      <div class="mapa" data-norma="${norma.clave}"></div>
-      <div class="ficha" aria-live="polite"><p>Elige un artículo para ver su módulo, su nota y cuántas citas suyas se verificaron.</p></div>` : "";
+      <p class="intro">Cada cuadro representa un artículo en el orden de la norma. Puedes elegirlo en el mapa o buscarlo en la lista.</p>
+      <div class="leyenda">
+        <span><i style="background: var(--serie)"></i>Formalizado (${numero(r.formalizados)})</span>
+        <span><i style="background: var(--celda)"></i>Sin regla calculable (${numero(r.sin_regla)})</span>
+        ${r.derogados ? `<span><i class="derogado"></i>Derogado (${numero(r.derogados)})</span>` : ""}
+        ${r.pendientes ? `<span><i class="pendiente"></i>Pendiente (${numero(r.pendientes)})</span>` : ""}
+      </div>
+      ${norma.citas_por_articulo ? "" : '<p class="nota">El informe de citas agrupa algunos artículos. Solo se muestra el total de la norma.</p>'}
+      <label class="selector-articulo">Ir al artículo
+        <select><option value="" disabled selected>Elige un artículo</option></select>
+      </label>
+      <div class="ficha" aria-live="polite"><p>Elige un artículo para ver su estado, su nota y sus módulos.</p></div>
+      <div class="mapa" data-norma="${norma.clave}"></div>` : "";
     const listaModulos = modulos.map((mod, i) => `
       <details data-modulo="${i}">
         <summary><span><span class="nombre">${escapar(mod.titulo)}</span><br><span class="archivo mono">${escapar(mod.ruta)}</span></span>
@@ -755,23 +773,48 @@
   $("#pestanas").addEventListener("click", e => { if (e.target.dataset.clave) abrir(e.target.dataset.clave); });
   abrir(datos.normas[0].clave);
 
+  const estados = { formalizado: "Formalizado", sin_regla: "Sin regla calculable", derogado: "Derogado", pendiente: "Pendiente" };
+  function nombreArticulo(id) {
+    const sinNumero = /^innumerado-tras-([\d.]+)-(\d+)$/.exec(id);
+    return sinNumero ? `Innumerado ${sinNumero[2]} tras el art. ${sinNumero[1]}` : `Art. ${id}`;
+  }
   document.querySelectorAll(".mapa").forEach(mapa => {
     const clave = mapa.dataset.norma;
-    const ficha = mapa.nextElementSibling;
-    const modulo = datos.repo + "/blob/main/LeyesEcuador/" + datos.normas.find(n => n.clave === clave).carpeta + "/";
+    const norma = datos.normas.find(n => n.clave === clave);
+    const selector = mapa.parentElement.querySelector(".selector-articulo select");
+    const ficha = mapa.parentElement.querySelector(".ficha");
+    const modulo = datos.repo + "/blob/main/LeyesEcuador/" + norma.carpeta + "/";
+    const botones = new Map();
+    selector.addEventListener("change", () => botones.get(selector.value).click());
     datos.articulos[clave].forEach(a => {
+      const nombre = nombreArticulo(a.n);
+      const estado = estados[a.estado] || a.estado;
+      selector.add(new Option(`${nombre} · ${estado}`, a.n));
       const boton = document.createElement("button");
+      // El selector da acceso por teclado a todos los artículos en una sola parada.
+      boton.tabIndex = -1;
+      botones.set(a.n, boton);
       boton.className = a.estado;
-      boton.title = `Art. ${a.n}`;
-      boton.setAttribute("aria-label", `Artículo ${a.n}, ${a.estado.replace("_", " ")}`);
+      boton.title = `${nombre} · ${estado}`;
+      boton.setAttribute("aria-label", boton.title);
+      boton.setAttribute("aria-pressed", "false");
       boton.addEventListener("click", () => {
-        mapa.querySelectorAll(".activo").forEach(b => b.classList.remove("activo"));
+        mapa.querySelectorAll(".activo").forEach(b => {
+          b.classList.remove("activo");
+          b.setAttribute("aria-pressed", "false");
+        });
+        selector.value = a.n;
         boton.classList.add("activo");
+        boton.setAttribute("aria-pressed", "true");
         const formalizado = a.estado === "formalizado";
-        ficha.innerHTML = `<h3>Art. ${a.n}</h3>
-          ${formalizado ? '<span class="etiqueta">Formalizado</span>' : '<span class="etiqueta gris">Sin regla calculable</span>'}
+        const enlaces = a.modulos.map(archivo =>
+          `<a href="${modulo}${encodeURIComponent(archivo)}">${escapar(archivo)}</a>`);
+        ficha.innerHTML = `<h3>${escapar(nombre)}</h3>
+          <span class="etiqueta${formalizado ? "" : " gris"}">${escapar(estado)}</span>
           ${a.nota ? `<p>${escapar(a.nota)}</p>` : ""}
-          ${formalizado && a.archivo ? `<p>Módulo <a href="${modulo}${encodeURIComponent(a.archivo)}">${escapar(a.archivo)}</a> · ${a.citas} ${a.citas === 1 ? "cita verificada" : "citas verificadas"}</p>` : ""}`;
+          ${enlaces.length ? `<p>${enlaces.length === 1 ? "Módulo" : "Módulos"} ${enlaces.join(", ")}</p>` : ""}
+          ${formalizado && norma.citas_por_articulo ? `<p>${a.citas} ${a.citas === 1 ? "cita verificada" : "citas verificadas"}</p>` : ""}`;
+        ficha.scrollIntoView?.({ block: "nearest" });
       });
       mapa.appendChild(boton);
     });

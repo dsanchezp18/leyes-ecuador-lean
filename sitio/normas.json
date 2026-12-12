@@ -31,7 +31,7 @@
       "CT"
     ],
     "total_articulos": null,
-    "ledger": null,
+    "ledger": "data/cobertura-codigo-trabajo.csv",
     "tipo": "norma",
     "referencias": [
       {
