@@ -1,10 +1,10 @@
 articulo,estado,archivo,nota
-1,pendiente,,
-2,pendiente,,
-3,pendiente,,
+1,sin_regla,,declaración general o remisión a otras leyes; sin regla computable
+2,sin_regla,,declaración general o remisión a otras leyes; sin regla computable
+3,sin_regla,,declaración general o remisión a otras leyes; sin regla computable
 4,formalizado,LeyesEcuador/CodigoTrabajo/Principios.lean,
-5,pendiente,,
-6,pendiente,,
+5,sin_regla,,declaración general o remisión a otras leyes; sin regla computable
+6,sin_regla,,declaración general o remisión a otras leyes; sin regla computable
 7,formalizado,LeyesEcuador/CodigoTrabajo/Principios.lean,
 8,sin_regla,,Definición del contrato individual
 9,sin_regla,,Definición de trabajador
