@@ -18,4 +18,14 @@ theorem pareja_del_mismo_sexo_no_adopta : puedeAdoptarPareja true = false := rfl
 
 example : puedeAdoptarPareja false = true := by decide
 
+
+/-! ## Art. 67: matrimonio -/
+
+/-- Art. 67: "El matrimonio es la unión entre hombre y mujer, se fundará en el libre
+consentimiento de las personas contrayentes". El modelo sigue el texto vigente (I-254). -/
+def matrimonioSegunTexto (esUnionDeHombreYMujer libreConsentimiento : Bool) : Bool :=
+  esUnionDeHombreYMujer && libreConsentimiento
+
+theorem sin_consentimiento_no_hay_matrimonio (u : Bool) : matrimonioSegunTexto u false = false := by
+  cases u <;> rfl
 end LeyesEcuador.Constitucion

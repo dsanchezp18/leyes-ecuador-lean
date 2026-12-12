@@ -168,4 +168,15 @@ votan 12, y 6 votos ya no alcanzan. -/
 example : mayoriaAbsoluta 6 (votantesConSillaVacia 11 false) = true := by decide
 example : mayoriaAbsoluta 6 (votantesConSillaVacia 11 true) = false := by decide
 
+
+/-! ## Art. 100: instancias de participación -/
+
+/-- Art. 100: en todos los niveles de gobierno se conformarán instancias de participación
+"integradas por autoridades electas, representantes del régimen dependiente y representantes de
+la sociedad del ámbito territorial de cada nivel de gobierno". Se exigen los tres grupos (I-252). -/
+def instanciaParticipacionConforme (autoridadesElectas regimenDependiente sociedad : Nat) : Bool :=
+  decide (0 < autoridadesElectas) && decide (0 < regimenDependiente) && decide (0 < sociedad)
+
+example : instanciaParticipacionConforme 2 1 3 = true := by decide
+example : instanciaParticipacionConforme 2 0 3 = false := by decide
 end LeyesEcuador.Constitucion

@@ -46,6 +46,7 @@ Asamblea.lean,366,constitucion-2008,11,sí,sí,1.0,130 145,145,sí,con los votos
 Asamblea.lean,389,constitucion-2008,36,sí,sí,1.0,150,150,sí,en caso de falta definitiva de la vicepresidenta o vicepresidente de la república la asamblea nacional con el voto confo
 Asamblea.lean,394,constitucion-2008,26,sí,sí,1.0,150,150,sí,si la asamblea nacional omite pronunciarse en el plazo de treinta días de notificada la petición se entenderá elegida la
 Asamblea.lean,422,constitucion-2008,11,sí,sí,1.0,127,127,sí,quien incumpla alguna de estas prohibiciones perderá la calidad de asambleísta
+Asamblea.lean,438,constitucion-2008,11,sí,sí,1.0,125,125,sí,integrará comisiones especializadas permanentes en las que participarán todos sus miembros
 AtencionPrioritaria.lean,31,constitucion-2008,11,sí,sí,1.0,35,35 36,sí,recibirán atención prioritaria y especializada en los ámbitos público y privado
 AtencionPrioritaria.lean,36,constitucion-2008,13,sí,sí,1.0,35,35,sí,el estado prestará especial protección a las personas en condición de doble vulnerabilidad
 AtencionPrioritaria.lean,62,constitucion-2008,19,sí,sí,1.0,47,47,sí,incluirá la provisión de medicamentos de forma gratuita en particular para aquellas personas que requieran tratamiento d
@@ -59,6 +60,8 @@ Competencias.lean,38,constitucion-2008,10,sí,sí,1.0,262,262 263 264 267,sí,ge
 Competencias.lean,50,constitucion-2008,7,sí,sí,1.0,262,262,sí,en tanto no lo asuman las municipalidades
 Competencias.lean,57,constitucion-2008,5,sí,sí,1.0,263 264,263,sí,no incluya las zonas urbanas
 Competencias.lean,58,constitucion-2008,7,sí,sí,1.0,263 264,264,sí,planificar construir y mantener la vialidad urbana
+Competencias.lean,74,constitucion-2008,21,sí,sí,1.0,266,266,sí,ejercerán las competencias que corresponden a los gobiernos cantonales y todas las que sean aplicables de los gobiernos 
+Competencias.lean,89,constitucion-2008,29,sí,sí,1.0,274,274,sí,los gobiernos autónomos descentralizados en cuyo territorio se exploten o industrialicen recursos naturales no renovable
 ControlSocial.lean,15,constitucion-2008,13,sí,sí,1.0,207,207,sí,el consejo se integrará por siete consejeras o consejeros principales y siete suplentes
 ControlSocial.lean,21,constitucion-2008,15,sí,no,1.0,207,207,sí,cada cuatro años coincidiendo con las elecciones a las autoridades de los gobiernos autónomos descentralizados
 ControlSocial.lean,25,constitucion-2008,12,sí,sí,1.0,207,207,sí,por un tiempo que se extenderá a la mitad de su período
@@ -148,6 +151,7 @@ EstadoExcepcion.lean,55,constitucion-2008,19,sí,sí,1.0,164 165 166,166,sí,si 
 EstadoExcepcion.lean,99,constitucion-2008,29,sí,sí,1.0,165,165,sí,únicamente podrá suspender o limitar el ejercicio del derecho a la inviolabilidad de domicilio inviolabilidad de corresp
 EstadoExcepcion.lean,114,constitucion-2008,15,sí,sí,1.0,165,165,sí,utilizar los fondos públicos destinados a otros fines excepto los correspondientes a salud y educación
 Familia.lean,14,constitucion-2008,9,sí,sí,1.0,68,68,sí,la adopción corresponderá sólo a parejas de distinto sexo
+Familia.lean,24,constitucion-2008,19,sí,sí,1.0,67,67,sí,el matrimonio es la unión entre hombre y mujer se fundará en el libre consentimiento de las personas contrayentes
 FinanzasPublicas.lean,27,constitucion-2008,8,sí,sí,1.0,286,286,sí,los egresos permanentes se financiarán con ingresos permanentes
 FinanzasPublicas.lean,31,constitucion-2008,21,sí,sí,1.0,286,286,sí,los egresos permanentes para salud educación y justicia serán prioritarios y de manera excepcional podrán ser financiado
 FinanzasPublicas.lean,55,constitucion-2008,19,sí,sí,1.0,290,290,sí,se recurrirá al endeudamiento público solo cuando los ingresos fiscales y los recursos provenientes de cooperación inter
@@ -292,6 +296,8 @@ Garantias.lean,340,constitucion-2008,11,sí,sí,1.0,90,90,sí,al máximo represe
 Garantias.lean,351,constitucion-2008,21,sí,sí,1.0,93,93,sí,cuando la norma o decisión cuyo cumplimiento se persigue contenga una obligación de hacer o no hacer clara expresa y exi
 Garantias.lean,357,constitucion-2008,21,sí,sí,1.0,94,94,sí,procederá contra sentencias o autos definitivos en los que se haya violado por acción u omisión derechos reconocidos en 
 Garantias.lean,359,constitucion-2008,40,sí,sí,1.0,94,94,sí,el recurso procederá cuando se hayan agotado los recursos ordinarios y extraordinarios dentro del término legal a menos 
+Garantias.lean,380,constitucion-2008,26,sí,sí,1.0,11,11,sí,para el ejercicio de los derechos y las garantías constitucionales no se exigirán condiciones o requisitos que no estén 
+Garantias.lean,389,constitucion-2008,20,sí,sí,1.0,11,11,sí,será inconstitucional cualquier acción u omisión de carácter regresivo que disminuya menoscabe o anule injustificadament
 Jerarquia.lean,10,constitucion-2008,13,sí,sí,1.0,417 419 420 422 424 425 426 438,424,sí,mantener conformidad con las disposiciones constitucionales en caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,24,constitucion-2008,52,sí,sí,1.0,425,425,sí,el orden jerárquico de aplicación de las normas será el siguiente la constitución los tratados y convenios internacional
 Jerarquia.lean,85,constitucion-2008,14,sí,sí,1.0,424,424,sí,la constitución es la norma suprema y prevalece sobre cualquier otra del ordenamiento jurídico
@@ -377,6 +383,14 @@ Participacion.lean,134,constitucion-2008,13,sí,sí,1.0,442,442,sí,mediante res
 Participacion.lean,138,constitucion-2008,8,sí,sí,1.0,444,444,sí,las dos terceras partes de la asamblea nacional
 Participacion.lean,149,constitucion-2008,8,sí,sí,1.0,442 444,442 444,sí,la mitad más uno de los votos válidos
 Participacion.lean,159,constitucion-2008,33,sí,sí,1.0,101,101,sí,existirá la silla vacía que ocupará una representante o un representante ciudadano en función de los temas a tratarse co
+Participacion.lean,175,constitucion-2008,21,sí,sí,1.0,100,100,sí,integradas por autoridades electas representantes del régimen dependiente y representantes de la sociedad del ámbito ter
+Planificacion.lean,24,constitucion-2008,10,sí,sí,1.0,279,279,sí,será presidido por la presidenta o presidente de la república
+Planificacion.lean,26,constitucion-2008,15,sí,sí,1.0,279,279,sí,los consejos de planificación en los gobiernos autónomos descentralizados estarán presididos por sus máximos representan
+Propiedad.lean,22,constitucion-2008,14,sí,sí,1.0,57,57,sí,conservar la propiedad imprescriptible de sus tierras comunitarias que serán inalienables inembargables e indivisibles
+Propiedad.lean,24,constitucion-2008,10,sí,sí,1.0,57,57,sí,estas tierras estarán exentas del pago de tasas e impuestos
+Propiedad.lean,37,constitucion-2008,27,sí,sí,1.0,323,323,sí,por razones de utilidad pública o interés social y nacional podrán declarar la expropiación de bienes previa justa valor
+Propiedad.lean,45,constitucion-2008,6,sí,sí,1.0,323,323 329,sí,se prohíbe toda forma de confiscación
+Propiedad.lean,65,constitucion-2008,32,sí,sí,1.0,376,376,sí,se prohíbe la obtención de beneficios a partir de prácticas especulativas sobre el uso del suelo en particular por el ca
 Reformas.lean,38,constitucion-2008,16,sí,sí,1.0,441 442 443,443,sí,la corte constitucional calificará cual de los procedimientos previstos en este capítulo corresponde en cada caso
 Reformas.lean,41,constitucion-2008,6,sí,sí,1.0,441,441,sí,que no altere su estructura fundamental
 Reformas.lean,41,constitucion-2008,7,sí,sí,1.0,441,441,sí,el carácter y elementos constitutivos del estado
@@ -408,6 +422,7 @@ SeguridadSocial.lean,204,constitucion-2008,23,sí,sí,1.0,372,372,sí,los fondos
 SeguridadSocial.lean,213,constitucion-2008,15,sí,sí,1.0,373,373,sí,para proteger a la población rural y a las personas dedicadas a la pesca artesanal
 SeguridadSocial.lean,219,constitucion-2008,17,sí,sí,1.0,369 373,373,sí,el seguro ofrecerá prestaciones de salud y protección contra las contingencias de invalidez discapacidad vejez y muerte
 SeguridadSocial.lean,240,constitucion-2008,14,sí,sí,1.0,373,373,sí,los seguros públicos y privados sin excepción contribuirán al financiamiento del seguro social campesino
+SeguridadSocial.lean,249,constitucion-2008,21,sí,sí,1.0,49,49,sí,las personas y las familias que cuiden a personas con discapacidad que requieran atención permanente serán cubiertas por
 ServicioPublico.lean,15,constitucion-2008,19,sí,sí,1.0,230,230,sí,desempeñar más de un cargo público simultáneamente a excepción de la docencia universitaria siempre que su horario lo pe
 ServicioPublico.lean,29,constitucion-2008,10,sí,sí,1.0,231,231,sí,quienes incumplan este deber no podrán posesionarse en sus cargos
 ServicioPublico.lean,34,constitucion-2008,24,sí,sí,1.0,231,231,sí,la falta de presentación de la declaración al término de las funciones o la inconsistencia no justificada entre las decl

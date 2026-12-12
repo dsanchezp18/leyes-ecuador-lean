@@ -243,5 +243,16 @@ def contribuyeAlCampesino (esEmpresaDeSeguros : Bool) : Bool := esEmpresaDeSegur
 
 theorem aseguradora_privada_contribuye : contribuyeAlCampesino true = true := rfl
 
-end LeyesEcuador.Constitucion
 
+/-! ## Art. 49: cuidadores de personas con discapacidad -/
+
+/-- Art. 49: "Las personas y las familias que cuiden a personas con discapacidad que requieran
+atención permanente serán cubiertas por la Seguridad Social". -/
+def cuidadorCubiertoPorSeguridadSocial (cuidaPersonaConDiscapacidad requiereAtencionPermanente : Bool) :
+    Bool :=
+  cuidaPersonaConDiscapacidad && requiereAtencionPermanente
+
+example : cuidadorCubiertoPorSeguridadSocial true true = true := by decide
+example : cuidadorCubiertoPorSeguridadSocial true false = false := by decide
+
+end LeyesEcuador.Constitucion
