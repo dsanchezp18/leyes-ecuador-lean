@@ -2,12 +2,12 @@ import LeyesEcuador.Basico
 import LeyesEcuador.Constitucion.Educacion
 
 /-!
-# Salud (Constitución, Arts. 362 y 366)
+# Salud (Constitución, Arts. 362, 365 y 366)
 
 Autor: Daniel Sánchez
 
 La gratuidad de los servicios estatales de salud y las condiciones para que el Estado apoye a
-instituciones autónomas y privadas.
+instituciones autónomas y privadas. La negativa de atención de emergencia se evalúa por separado.
 -/
 
 namespace LeyesEcuador.Constitucion
@@ -48,5 +48,64 @@ públicos. -/
 theorem con_lucro_sin_fondos_publicos (g c q : Bool) :
     puedeRecibirApoyoEnSalud false g c q = false ∧ lucroPermitido false true = false := by
   simp [puedeRecibirApoyoEnSalud, lucroPermitido]
+
+/-! ## Art. 365. Atención de emergencia -/
+
+/-- Sujetos nombrados por el Art. 365. El profesional puede estar obligado
+aunque se desconozca en qué clase de establecimiento trabaja. -/
+inductive ObligadoArt365 where
+  | establecimientoPublico
+  | establecimientoPrivado
+  | profesionalDeSalud
+  deriving Repr, DecidableEq
+
+/-- En cada hecho, `none` indica que el dato aún no está acreditado (I-258). -/
+structure CasoArt365 where
+  obligado : ObligadoArt365
+  emergencia : Option Bool
+  atencionNegada : Option Bool
+
+inductive ResultadoArt365 where
+  | negativaProhibida
+  | sinNegativa
+  | fueraDelSupuesto
+  | faltanDatos
+  deriving Repr, DecidableEq
+
+/-- Art. 365. "Por ningún motivo los establecimientos públicos o privados ni los
+profesionales de la salud negarán la atención de emergencia." La calificación
+de la emergencia es un dato de entrada. La sanción se remite a la ley. -/
+def evaluarArt365 (caso : CasoArt365) : ResultadoArt365 :=
+  match caso.emergencia, caso.atencionNegada with
+  | some false, _ => .fueraDelSupuesto
+  | some true, some true => .negativaProhibida
+  | some true, some false => .sinNegativa
+  | _, _ => .faltanDatos
+
+theorem negativa_prohibida_iff (c : CasoArt365) :
+    evaluarArt365 c = .negativaProhibida ↔
+      c.emergencia = some true ∧ c.atencionNegada = some true := by
+  unfold evaluarArt365
+  split <;> simp_all
+
+/-- Un cambio de prestador nunca cambia la evaluación de los mismos hechos. -/
+theorem art365_independiente_del_obligado (c : CasoArt365) (otro : ObligadoArt365) :
+    evaluarArt365 { c with obligado := otro } = evaluarArt365 c := rfl
+
+theorem emergencia_desconocida (s : ObligadoArt365) (negada : Option Bool) :
+    evaluarArt365 ⟨s, none, negada⟩ = .faltanDatos := rfl
+
+example : evaluarArt365 ⟨.establecimientoPublico, some true, some true⟩ =
+    .negativaProhibida := by decide
+example : evaluarArt365 ⟨.establecimientoPrivado, some true, some true⟩ =
+    .negativaProhibida := by decide
+example : evaluarArt365 ⟨.profesionalDeSalud, some true, some true⟩ =
+    .negativaProhibida := by decide
+example : evaluarArt365 ⟨.establecimientoPrivado, some true, some false⟩ =
+    .sinNegativa := by decide
+example : evaluarArt365 ⟨.establecimientoPublico, some false, some true⟩ =
+    .fueraDelSupuesto := by decide
+example : evaluarArt365 ⟨.profesionalDeSalud, some true, none⟩ =
+    .faltanDatos := by decide
 
 end LeyesEcuador.Constitucion
