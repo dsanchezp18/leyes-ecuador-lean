@@ -12,6 +12,7 @@
 
 # %% 0. Setup
 import csv
+import itertools
 import logging
 import re
 import sys
@@ -24,10 +25,64 @@ project_root = Path(__file__).resolve().parent.parent
 ledger_path = project_root / "data" / "cobertura-codigo-trabajo.csv"
 states = ["formalizado", "sin_regla", "derogado", "pendiente"]
 
+
+def expected_articles():
+    """Índice del consolidado del 9 de abril de 2026, incluidos los derogados."""
+    # Solo las excepciones a la secuencia 1 a 637. Las cantidades indican
+    # cuántos artículos con punto o sin número siguen a cada identificador.
+    dotted = {
+        16: 1,
+        23: 1,
+        34: 4,
+        42: 4,
+        46: 1,
+        47: 2,
+        97: 1,
+        103: 1,
+        105: 1,
+        133: 1,
+        152: 4,
+        195: 3,
+        262: 1,
+    }
+    unnumbered = {
+        "16": 1,
+        "152.4": 1,
+        "154": 1,
+        "156": 5,
+        "247": 1,
+        "268": 1,
+        "304": 1,
+        "346": 3,
+        "557": 1,
+    }
+    for base in range(1, 638):
+        for suffix in range(dotted.get(base, 0) + 1):
+            number = f"{base}.{suffix}" if suffix else str(base)
+            yield number
+            for ordinal in range(1, unnumbered.get(number, 0) + 1):
+                yield f"innumerado-tras-{number}-{ordinal}"
+
+
 # %% 1. Read inputs
 # Los ids de artículo son texto ("47.1", "innumerado-tras-152.4-1"): no se convierten.
 with ledger_path.open(encoding="utf-8", newline="") as handle:
     ledger = list(csv.DictReader(handle))
+
+# El total por sí solo no detecta que una fila duplicada sustituya a otra.
+numbers = (row["articulo"] for row in ledger)
+pairs = itertools.zip_longest(
+    expected_articles(), numbers, fillvalue="fin del registro"
+)
+for position, (expected, actual) in enumerate(pairs, 1):
+    if expected != actual:
+        logger.error(
+            "Posición %d del registro laboral. Se esperaba %s y se encontró %s.",
+            position,
+            expected,
+            actual,
+        )
+        sys.exit(1)
 
 # %% 2. Count the ledger
 counts = {state: sum(row["estado"] == state for row in ledger) for state in states}
