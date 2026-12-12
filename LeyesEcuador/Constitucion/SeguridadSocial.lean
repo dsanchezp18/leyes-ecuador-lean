@@ -239,9 +239,11 @@ theorem campesino_sin_desempleo : campesinoCubre .desempleo = false := rfl
 
 /-- Art. 373: "Los seguros públicos y privados, sin excepción, contribuirán al
 financiamiento del seguro social campesino". -/
-def contribuyeAlCampesino (esEmpresaDeSeguros : Bool) : Bool := esEmpresaDeSeguros
+def contribuyeAlCampesino (seguroPublico seguroPrivado : Bool) : Bool := seguroPublico || seguroPrivado
 
-theorem aseguradora_privada_contribuye : contribuyeAlCampesino true = true := rfl
+/-- Contribuyen los seguros públicos y los privados, sin excepción. -/
+theorem aseguradora_privada_contribuye :
+    contribuyeAlCampesino true false = true ∧ contribuyeAlCampesino false true = true := ⟨rfl, rfl⟩
 
 end LeyesEcuador.Constitucion
 

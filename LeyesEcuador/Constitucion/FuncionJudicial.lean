@@ -198,7 +198,10 @@ notoria, en el mismo campo (I-58). -/
 def cumpleArt180 (a : Abogado) : Bool := cumpleArt183 a
 
 /-- Los requisitos de vocal del Consejo son los mismos que los del juez nacional. -/
-theorem vocal_como_juez_nacional (a : Abogado) : cumpleArt180 a = cumpleArt183 a := rfl
+theorem vocal_como_juez_nacional (a : Abogado) (h : cumpleArt180 a = true) :
+    a.ecuatoriano = true ∧ a.tituloTercerNivelDerecho = true ∧ 10 ≤ a.aniosEjercicio := by
+  simp only [cumpleArt180, cumpleArt183, Bool.and_eq_true, decide_eq_true_eq] at h
+  exact ⟨h.1.1.1.1, h.1.1.2, h.2⟩
 
 /-- Art. 181: "Las decisiones del Consejo de la Judicatura se tomarán por mayoría
 simple." Hay mayoría simple si los votos a favor superan a los contrarios; un
@@ -269,14 +272,14 @@ theorem sin_minimos_no_permanece (causa : Bool) :
 
 /-- Art. 189: las juezas y jueces de paz "En ningún caso podrá disponer la
 privación de la libertad ni prevalecerá sobre la justicia indígena". -/
-def puedeDisponerPrivacionLibertad : Bool := false
+def puedeDisponerPrivacionLibertad (esJuezDePaz : Bool) : Bool := !esJuezDePaz
 
 /-- Art. 189: "Para ser jueza o juez de paz no se requerirá ser profesional en
 Derecho." Basta el domicilio en la comunidad y la elección por ella. -/
 def puedeSerJuezDePaz (domicilioEnLaComunidad eleccionComunitaria : Bool) : Bool :=
   domicilioEnLaComunidad && eleccionComunitaria
 
-theorem juez_de_paz_no_priva_libertad : puedeDisponerPrivacionLibertad = false := rfl
+theorem juez_de_paz_no_priva_libertad : puedeDisponerPrivacionLibertad true = false := rfl
 
 example : puedeSerJuezDePaz true true = true := by decide
 example : puedeSerJuezDePaz false true = false := by decide
@@ -285,16 +288,18 @@ example : puedeSerJuezDePaz false true = false := by decide
 
 /-- Art. 174: los servidores judiciales "no podrán ejercer la abogacía ni desempeñar otro
 empleo público o privado, excepto la docencia universitaria fuera de horario de trabajo". -/
-def puedeTenerOtroEmpleo (docenciaFueraDeHorario : Bool) : Bool := docenciaFueraDeHorario
+def puedeTenerOtroEmpleo (esDocenciaUniversitaria fueraDeHorario : Bool) : Bool :=
+  esDocenciaUniversitaria && fueraDeHorario
 
-example : puedeTenerOtroEmpleo false = false := by decide
-example : puedeTenerOtroEmpleo true = true := by decide
+example : puedeTenerOtroEmpleo false true = false := by decide
+example : puedeTenerOtroEmpleo true false = false := by decide
+example : puedeTenerOtroEmpleo true true = true := by decide
 
 /-- Art. 174: "Las juezas y jueces no podrán ejercer funciones de dirección en los partidos y
 movimientos políticos, ni participar como candidatos en procesos de elección popular". -/
-def puedeSerCandidatoJuez : Bool := false
+def puedeSerCandidatoJuez (esJuez : Bool) : Bool := !esJuez
 
-theorem juez_no_es_candidato : puedeSerCandidatoJuez = false := rfl
+theorem juez_no_es_candidato : puedeSerCandidatoJuez true = false := rfl
 
 /-- Art. 192: la Defensora o el Defensor Público General reúnen título de tercer nivel en
 Derecho, "conocimientos en gestión administrativa" y diez años de ejercicio. Son los
@@ -306,9 +311,12 @@ def cumpleArt192 (a : Abogado) : Bool :=
 /-- Art. 192: "desempeñará sus funciones durante seis años y no podrá ser reelegido". -/
 def aniosDefensorPublico : Nat := 6
 
-def puedeReelegirseDefensorPublico : Bool := false
+def puedeReelegirseDefensorPublico (periodosCumplidos : Nat) : Bool := periodosCumplidos < 1
 
-theorem defensor_publico_no_reelegible : puedeReelegirseDefensorPublico = false := rfl
+theorem defensor_publico_no_reelegible (n : Nat) (h : 1 ≤ n) :
+    puedeReelegirseDefensorPublico n = false := by
+  simp [puedeReelegirseDefensorPublico]
+  omega
 
 /-- Art. 203, numeral 1: "Únicamente las personas sancionadas con penas de privación de
 libertad, mediante sentencia condenatoria ejecutoriada, permanecerán internas en los
@@ -341,9 +349,14 @@ example : puedeEstarPrivadoEn .centroRehabilitacion true = true := by decide
 
 /-- Art. 202: "La Presidenta o Presidente de la República designará a la ministra o ministro de
 Estado que presidirá el organismo." -/
-def presidePorMinistro (esMinistroDesignadoPorLaPresidencia : Bool) : Bool := esMinistroDesignadoPorLaPresidencia
+def presidePorMinistro (esMinistro designadoPorLaPresidencia : Bool) : Bool :=
+  esMinistro && designadoPorLaPresidencia
 
-theorem sin_ministro_no_preside : presidePorMinistro false = false := rfl
+theorem sin_ministro_no_preside (designado : Bool) : presidePorMinistro false designado = false := rfl
+
+/-- Un ministro que la Presidencia no designó tampoco preside. -/
+theorem sin_designacion_no_preside (ministro : Bool) : presidePorMinistro ministro false = false := by
+  cases ministro <;> rfl
 
 /-! ## Art. 216: Defensoría del Pueblo -/
 
@@ -389,9 +402,11 @@ cuatro causas. -/
 def juezRespondePorPerjuicio (retardo negligencia denegacion quebrantamiento perjuicioCausado : Bool) : Bool :=
   (retardo || negligencia || denegacion || quebrantamiento) && perjuicioCausado
 
-theorem retardo_basta : juezRespondePorPerjuicio true false false false true = true := rfl
+theorem retardo_basta (n d q : Bool) : juezRespondePorPerjuicio true n d q true = true := by
+  simp [juezRespondePorPerjuicio]
 
-theorem sin_perjuicio_no_responde : juezRespondePorPerjuicio true false false false false = false := rfl
+theorem sin_perjuicio_no_responde (r n d q : Bool) : juezRespondePorPerjuicio r n d q false = false := by
+  simp [juezRespondePorPerjuicio]
 
 /-- Art. 176: "Con excepción de las juezas y jueces de la Corte Nacional de Justicia, las
 servidoras y servidores judiciales deberán aprobar un curso de formación general y especial, y

@@ -47,7 +47,8 @@ example : jurisdiccionesPara false true false = [.ordinaria] := by decide
 
 /-- Art. 162: "Las Fuerzas Armadas sólo podrán participar en actividades
 económicas relacionadas con la defensa nacional". -/
-def puedeActividadEconomica (relacionadaConDefensa : Bool) : Bool := relacionadaConDefensa
+def puedeActividadEconomica (esFuerzaArmada relacionadaConDefensa : Bool) : Bool :=
+  !esFuerzaArmada || relacionadaConDefensa
 
 /-- Art. 162: "podrán aportar su contingente para apoyar el desarrollo nacional,
 de acuerdo con la ley". Este aporte no es una actividad económica. -/
@@ -65,7 +66,12 @@ example : vaAJusticiaOrdinaria false = true := by decide
 
 /-- La actividad económica no relacionada con la defensa queda excluida, sin
 excepción por ley: el Art. 162 solo agrega la ley al aporte de contingente. -/
-theorem economia_fuera_de_defensa_no_permitida : puedeActividadEconomica false = false := rfl
+theorem economia_fuera_de_defensa_no_permitida :
+    puedeActividadEconomica true false = false := rfl
+
+/-- La restricción es de las Fuerzas Armadas: no alcanza a quien no lo es. -/
+theorem otros_no_estan_restringidos (relacionada : Bool) :
+    puedeActividadEconomica false relacionada = true := rfl
 
 example : puedeApoyarDesarrollo true = true := by decide
 

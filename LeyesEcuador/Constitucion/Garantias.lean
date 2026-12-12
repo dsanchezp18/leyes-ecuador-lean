@@ -121,9 +121,10 @@ def asistenciaPreferente : GrupoAsistencia → Bool
 theorem otro_grupo_sin_preferencia : asistenciaPreferente .otro = false := rfl
 
 /-- Art. 51, numeral 1: "No ser sometidas a aislamiento como sanción disciplinaria." -/
-def aislamientoDisciplinarioPermitido : Bool := false
+def aislamientoDisciplinarioPermitido (comoSancionDisciplinaria : Bool) : Bool :=
+  !comoSancionDisciplinaria
 
-theorem sin_aislamiento_disciplinario : aislamientoDisciplinarioPermitido = false := rfl
+theorem sin_aislamiento_disciplinario : aislamientoDisciplinarioPermitido true = false := rfl
 
 /-- Art. 51, numeral 6: tratamiento preferente para mujeres embarazadas o en lactancia,
 adolescentes, personas adultas mayores, enfermas o con discapacidad. -/
@@ -279,9 +280,9 @@ def noAmnistiable (d : DelitoInternacional) : Bool := imprescriptible d
 
 /-- Los cinco delitos del Art. 80 no admiten amnistía. El texto no dice nada sobre otros delitos,
 así que el modelo no concluye que los demás sí la admitan. -/
-theorem imprescriptible_sin_amnistia (d : DelitoInternacional) (h : imprescriptible d = true) :
-    noAmnistiable d = true := by
-  simpa [noAmnistiable] using h
+theorem imprescriptible_sin_amnistia (d : DelitoInternacional) (h : d ≠ .otro) :
+    imprescriptible d = true ∧ noAmnistiable d = true := by
+  cases d <;> simp_all [imprescriptible, noAmnistiable]
 
 /-- Art. 80: "El hecho de que una de estas infracciones haya sido cometida por un subordinado no
 eximirá de responsabilidad penal al superior que la ordenó ni al subordinado que la ejecutó." -/
