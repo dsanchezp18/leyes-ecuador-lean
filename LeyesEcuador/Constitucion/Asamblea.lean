@@ -435,4 +435,18 @@ theorem contrato_publico_pierde_cargo (a b c d e f : Bool) :
     perdioCalidadAsambleista a b c d e f true = true := by
   simp [perdioCalidadAsambleista]
 
+
+/-! ## Art. 125: comisiones especializadas permanentes -/
+
+/-- Art. 125: la Asamblea Nacional "integrará comisiones especializadas permanentes, en las que
+participarán todos sus miembros". Los miembros son los números 0 a n-1 y cada comisión lista a
+los suyos. Se pide que cada miembro esté al menos en una comisión (I-253). -/
+def todosLosMiembrosEnComisiones (n : Nat) (comisiones : List (List Nat)) : Bool :=
+  (List.range n).all fun m => comisiones.any fun c => c.contains m
+
+example : todosLosMiembrosEnComisiones 3 [[0, 1], [1, 2]] = true := by decide
+example : todosLosMiembrosEnComisiones 3 [[0, 1]] = false := by decide
+
+/-- Sin comisiones no participa ningún miembro, así que con al menos un miembro la regla falla. -/
+theorem sin_comisiones_no_cumple : todosLosMiembrosEnComisiones 1 [] = false := by decide
 end LeyesEcuador.Constitucion

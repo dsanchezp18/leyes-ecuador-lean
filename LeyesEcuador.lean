@@ -21,6 +21,8 @@ import LeyesEcuador.Constitucion.Educacion
 import LeyesEcuador.Constitucion.Garantias
 import LeyesEcuador.Constitucion.AdultosMayores
 import LeyesEcuador.Constitucion.Familia
+import LeyesEcuador.Constitucion.Propiedad
+import LeyesEcuador.Constitucion.Planificacion
 import LeyesEcuador.Constitucion.Competencias
 import LeyesEcuador.Constitucion.SeguridadSocial
 import LeyesEcuador.Constitucion.Ambiente

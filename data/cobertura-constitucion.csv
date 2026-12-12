@@ -9,7 +9,7 @@ articulo,estado,archivo,nota
 8,formalizado,Nacionalidad.lean,
 9,sin_regla,,declaración o principio
 10,sin_regla,,declaración o principio
-11,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+11,formalizado,Garantias.lean,numerales 3 y 8
 12,sin_regla,,declaración o principio
 13,sin_regla,,declaración o principio
 14,sin_regla,,declaración o principio
@@ -38,7 +38,7 @@ articulo,estado,archivo,nota
 37,formalizado,AdultosMayores.lean,salud gratuita y rebajas
 38,formalizado,AdultosMayores.lean,arresto domiciliario y centros adecuados
 39,sin_regla,,derechos de jóvenes sin edad definida en el texto ni condición computable
-40,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+40,sin_regla,,acciones del Estado sin cifra ni condición
 41,sin_regla,,declaración o principio
 42,formalizado,Garantias.lean,"asistencia humanitaria preferente, privados de libertad y acceso a la información"
 43,sin_regla,,derechos de embarazadas y lactancia sin cifra ni condición computable
@@ -47,7 +47,7 @@ articulo,estado,archivo,nota
 46,formalizado,Trabajo.lean,derechos de menores de quince años (Trabajo.lean)
 47,formalizado,AtencionPrioritaria.lean,"medicamentos, rebajas, acogida y educación regular"
 48,sin_regla,,declaración o principio
-49,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+49,formalizado,SeguridadSocial.lean,
 50,sin_regla,,declaración o principio
 51,formalizado,Garantias.lean,"asistencia humanitaria preferente, privados de libertad y acceso a la información"
 52,sin_regla,,derechos de consumidores sin cifra ni condición computable
@@ -55,7 +55,7 @@ articulo,estado,archivo,nota
 54,sin_regla,,declaración o principio
 55,sin_regla,,declaración o principio
 56,sin_regla,,declaración o principio
-57,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+57,formalizado,Propiedad.lean,numeral 4
 58,sin_regla,,declaración o principio
 59,sin_regla,,declaración o principio
 60,sin_regla,,declaración o principio
@@ -65,9 +65,9 @@ articulo,estado,archivo,nota
 64,formalizado,DerechosPoliticos.lean,voto de extranjeros y suspensión de derechos políticos
 65,formalizado,DerechosPoliticos.lean,listas alternadas y paridad
 66,formalizado,Garantias.lean,"pena de muerte, prisión por deudas, salida del país, expulsión, datos, correspondencia, domicilio, peticiones"
-67,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+67,formalizado,Familia.lean,
 68,formalizado,Familia.lean,adopción solo por parejas de distinto sexo
-69,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+69,sin_regla,,remite a la ley la cuantía del patrimonio familiar
 70,sin_regla,,declaración o principio
 71,sin_regla,,declaración o principio
 72,sin_regla,,declaración o principio
@@ -81,7 +81,7 @@ articulo,estado,archivo,nota
 80,formalizado,Garantias.lean,"imprescriptibilidad, amnistía y obediencia debida"
 81,sin_regla,,procedimientos especiales y fiscalías especializadas; sin regla computable
 82,sin_regla,,declaración o principio
-83,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+83,sin_regla,,lista de deberes sin condición que dé sí o no
 84,formalizado,Garantias.lean,garantía normativa
 85,sin_regla,,declaración o principio
 86,formalizado,Garantias.lean,hábeas corpus: plazos y presunción de ciertos hechos
@@ -95,12 +95,12 @@ articulo,estado,archivo,nota
 94,formalizado,Garantias.lean,acción extraordinaria de protección
 95,sin_regla,,declaración o principio
 96,sin_regla,,declaración o principio
-97,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+97,sin_regla,,"facultades de las organizaciones, sin cifra ni condición"
 98,sin_regla,,declaración o principio
 99,sin_regla,,declaración o principio
-100,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+100,formalizado,Participacion.lean,
 101,formalizado,Participacion.lean,silla vacía
-102,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+102,sin_regla,,derecho de presentar propuestas sin cifra ni condición
 103,formalizado,Participacion.lean,
 104,formalizado,Participacion.lean,
 105,formalizado,Elecciones.lean,
@@ -109,12 +109,12 @@ articulo,estado,archivo,nota
 108,formalizado,Elecciones.lean,selección interna y directivas paritarias
 109,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 110,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
-111,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+111,sin_regla,,derecho a la oposición sin cifra ni condición
 112,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 113,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 114,formalizado,Elecciones.lean,
 115,formalizado,Elecciones.lean,"publicidad, recursos estatales y promoción igualitaria"
-116,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+116,sin_regla,,remite a la ley sin cifra ni condición
 117,formalizado,Elecciones.lean,"partidos, movimientos, inhabilidades de candidatos y reforma electoral"
 118,formalizado,Asamblea.lean Escanos2025.lean,
 119,formalizado,Asamblea.lean,
@@ -123,7 +123,7 @@ articulo,estado,archivo,nota
 122,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
 123,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
 124,formalizado,Asamblea.lean,"bancadas, directiva y sesiones"
-125,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+125,formalizado,Asamblea.lean,
 126,formalizado,Asamblea.lean,"reglamento, fuero y juicio político de otras autoridades"
 127,formalizado,Asamblea.lean,prohibiciones a asambleístas
 128,formalizado,Asamblea.lean,"reglamento, fuero y juicio político de otras autoridades"
@@ -153,7 +153,7 @@ articulo,estado,archivo,nota
 152,formalizado,FuncionEjecutiva.lean,"ministros: requisitos, parentesco y cese"
 153,formalizado,FuncionEjecutiva.lean,"ministros: requisitos, parentesco y cese"
 154,formalizado,FuncionEjecutiva.lean,atribuciones del Presidente y de los ministros
-155,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+155,sin_regla,,facultad del Presidente sin cifra ni condición
 156,sin_regla,,declaración o principio
 157,formalizado,FuncionEjecutiva.lean,consejos de igualdad: integración paritaria
 158,sin_regla,,declaración o principio
@@ -168,14 +168,14 @@ articulo,estado,archivo,nota
 167,sin_regla,,declaración o principio
 168,sin_regla,,declaración o principio
 169,sin_regla,,declaración o principio
-170,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+170,sin_regla,,lista de criterios sin cifra; remite a la formación y evaluación periódicas
 171,formalizado,FuncionJudicial.lean,validez de las decisiones indígenas y control de constitucionalidad
 172,formalizado,FuncionJudicial.lean,responsabilidad de los jueces
 173,sin_regla,,declaración o principio
 174,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
 175,sin_regla,,declarativo tras validación
 176,formalizado,FuncionJudicial.lean,concurso y curso de formación
-177,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+177,sin_regla,,remite a la ley sin cifra ni condición
 178,sin_regla,,declarativo tras validación
 179,formalizado,FuncionJudicial.lean,
 180,formalizado,FuncionJudicial.lean,"Consejo de la Judicatura (requisitos, mayoría simple) y triple reiteración de la Corte Nacional"
@@ -189,20 +189,20 @@ articulo,estado,archivo,nota
 188,formalizado,FuerzasArmadas.lean,juzgamiento de militares y policías (justicia ordinaria)
 189,formalizado,FuncionJudicial.lean,"cortes provinciales, permanencia y jueces de paz"
 190,formalizado,FuncionJudicial.lean,arbitraje en materias transigibles y contratación pública
-191,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+191,sin_regla,,equivalencia de recursos sin cifra
 192,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
 193,formalizado,FuncionJudicial.lean,defensa gratuita acreditada
 194,sin_regla,,declarativo tras validación
 195,formalizado,FuncionJudicial.lean,acusación fiscal
 196,formalizado,FuncionJudicial.lean,
-197,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+197,sin_regla,,remite a la ley sin cifra ni condición
 198,sin_regla,,declaración o principio
 199,sin_regla,,notarías: número y tasas los fija el Consejo de la Judicatura
 200,formalizado,FuncionJudicial.lean,
 201,sin_regla,,declaración o principio
 202,formalizado,FuncionJudicial.lean,organismo de rehabilitación presidido por ministro
 203,formalizado,FuncionJudicial.lean,"servidores judiciales, Defensoría Pública y lugares de privación de libertad"
-204,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+204,sin_regla,,composición ya fijada en otro artículo; el resto es declaración de funciones
 205,formalizado,ControlSocial.lean,Función de Transparencia: mandatos y reemplazos
 206,formalizado,ControlSocial.lean,instancia de coordinación de la Función de Transparencia
 207,formalizado,ControlSocial.lean,"Consejo de Participación: integración, comisiones y concursos"
@@ -258,28 +258,28 @@ articulo,estado,archivo,nota
 257,formalizado,Territorio.lean,consulta de circunscripciones con dos tercios
 258,formalizado,Territorio.lean,"gobiernos autónomos, Galápagos y transferencia de competencias"
 259,sin_regla,,declaración o principio
-260,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+260,sin_regla,,principio de concurrencia sin cifra ni condición
 261,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
 262,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
 263,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
 264,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
 265,sin_regla,,declaración o principio
-266,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+266,formalizado,Competencias.lean,
 267,formalizado,Competencias.lean,"competencias exclusivas por nivel: defensa, cooperación, tránsito y vialidad"
-268,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+268,sin_regla,,remite a la ley los casos y el procedimiento
 269,formalizado,Territorio.lean,iniciativa de regiones: plazos y consulta; organismo de competencias
 270,sin_regla,,declaración o principio
 271,formalizado,Organismos.lean,
-272,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+272,sin_regla,,criterios de reparto sin cifra; remite a la ley
 273,formalizado,Territorio.lean,"gobiernos autónomos, Galápagos y transferencia de competencias"
-274,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+274,formalizado,Competencias.lean,
 275,sin_regla,,declaración o principio
 276,sin_regla,,declaración o principio
 277,sin_regla,,declaración o principio
-278,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-279,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+278,sin_regla,,responsabilidades sin cifra ni condición
+279,formalizado,Planificacion.lean,
 280,formalizado,FinanzasPublicas.lean,observancia del Plan Nacional de Desarrollo
-281,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+281,sin_regla,,responsabilidades del Estado sin cifra ni condición
 282,sin_regla,,declaración o principio
 283,sin_regla,,declaración o principio
 284,sin_regla,,declaración o principio
@@ -321,17 +321,17 @@ articulo,estado,archivo,nota
 320,sin_regla,,declaración o principio
 321,sin_regla,,declaración o principio
 322,sin_regla,,declaración o principio
-323,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+323,formalizado,Propiedad.lean,
 324,sin_regla,,declaración o principio
 325,sin_regla,,declaración o principio
 326,formalizado,Trabajo.lean,
 327,formalizado,Trabajo.lean,"prohibición de intermediación, tercerización en actividades propias y contrato por horas"
 328,formalizado,Trabajo.lean,
-329,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+329,sin_regla,,derechos y medidas sin cifra ni condición
 330,formalizado,AtencionPrioritaria.lean,remuneración no disminuible por discapacidad
 331,sin_regla,,declaración o principio
 332,formalizado,Trabajo.lean,despido asociado a gestación o maternidad (inciso 2)
-333,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+333,sin_regla,,declaración de labor productiva y medidas progresivas
 334,sin_regla,,declaración o principio
 335,sin_regla,,declaración o principio
 336,sin_regla,,declaración o principio
@@ -339,13 +339,13 @@ articulo,estado,archivo,nota
 338,sin_regla,,declaración o principio
 339,formalizado,FinanzasPublicas.lean,prioridad de la inversión nacional
 340,sin_regla,,declaración o principio
-341,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+341,sin_regla,,protección integral sin cifra ni condición; remite a la ley
 342,sin_regla,,declaración o principio
 343,sin_regla,,declaración o principio
-344,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+344,sin_regla,,composición del sistema sin cifra ni condición
 345,formalizado,Educacion.lean,apoyo psicológico sin costo
 346,sin_regla,,declaración o principio
-347,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+347,sin_regla,,responsabilidades del Estado sin cifra ni condición
 348,formalizado,Educacion.lean,apoyo a la educación no estatal y sin fines de lucro
 349,sin_regla,,declaración o principio
 350,sin_regla,,declaración o principio
@@ -355,13 +355,13 @@ articulo,estado,archivo,nota
 354,formalizado,Educacion.lean,creación de universidades e institutos
 355,formalizado,Educacion.lean,inviolabilidad de recintos y rentas
 356,formalizado,Educacion.lean,gratuidad hasta el tercer nivel
-357,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+357,sin_regla,,financiamiento sin cifra; criterios los define la ley
 358,sin_regla,,declaración o principio
 359,sin_regla,,declaración o principio
 360,sin_regla,,declaración o principio
-361,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+361,sin_regla,,rectoría de la autoridad sanitaria sin cifra ni condición
 362,formalizado,Salud.lean,gratuidad de los servicios estatales
-363,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+363,sin_regla,,responsabilidades del Estado sin cifra ni condición
 364,sin_regla,,declaración o principio
 365,sin_regla,,declaración o principio
 366,formalizado,Salud.lean,apoyo a instituciones autónomas y privadas
@@ -374,26 +374,26 @@ articulo,estado,archivo,nota
 373,formalizado,SeguridadSocial.lean,seguro social campesino
 374,formalizado,SeguridadSocial.lean,afiliación voluntaria desde el exterior
 375,sin_regla,,declaración o principio
-376,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+376,formalizado,Propiedad.lean,
 377,sin_regla,,declaración o principio
 378,formalizado,Cultura.lean,sistema de cultura y rendición de cuentas
 379,formalizado,Cultura.lean,"patrimonio inalienable, inembargable, imprescriptible y prelación"
-380,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+380,sin_regla,,responsabilidades del Estado sin cifra ni condición
 381,sin_regla,,declaración o principio
 382,sin_regla,,declaración o principio
 383,sin_regla,,declaración o principio
 384,sin_regla,,declaración o principio
 385,sin_regla,,declaración o principio
-386,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-387,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
-388,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+386,sin_regla,,composición del sistema sin cifra ni condición
+387,sin_regla,,responsabilidades del Estado sin cifra ni condición
+388,sin_regla,,"dice ""un porcentaje"" sin cifra"
 389,formalizado,Territorio.lean,gestión de riesgo obligatoria
 390,formalizado,Territorio.lean,descentralización subsidiaria
 391,sin_regla,,declaración o principio
 392,sin_regla,,declaración o principio
 393,sin_regla,,declaración o principio
 394,sin_regla,,declaración o principio
-395,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+395,sin_regla,,principios ambientales; el criterio más favorable a la naturaleza no da sí o no
 396,formalizado,Ambiente.lean,"precaución, responsabilidad objetiva, reparación e imprescriptibilidad"
 397,formalizado,Ambiente.lean,legitimación y carga de la prueba
 398,formalizado,Ambiente.lean,consulta ambiental y oposición mayoritaria
@@ -401,7 +401,7 @@ articulo,estado,archivo,nota
 400,sin_regla,,declaración o principio
 401,formalizado,Ambiente.lean,transgénicos y biotecnologías riesgosas
 402,sin_regla,,declaración o principio
-403,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+403,sin_regla,,"prohibición de cláusulas que ""menoscaben"" sin estándar medible"
 404,sin_regla,,declaración o principio
 405,formalizado,Ambiente.lean,extranjeros en áreas protegidas
 406,sin_regla,,declaración o principio
@@ -419,13 +419,13 @@ articulo,estado,archivo,nota
 418,formalizado,Jerarquia.lean,ratificación de tratados tras diez días
 419,formalizado,Jerarquia.lean,tratados que requieren aprobación de la Asamblea y dictamen de la Corte
 420,formalizado,Jerarquia.lean,ratificación y denuncia de tratados
-421,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+421,sin_regla,,cláusula de no menoscabo sin estándar medible
 422,formalizado,Jerarquia.lean,arbitraje internacional
 423,sin_regla,,declaración o principio
 424,formalizado,Jerarquia.lean,
 425,formalizado,Jerarquia.lean,
 426,formalizado,Jerarquia.lean,aplicación directa y norma más favorable
-427,sin_regla,,limítrofe: depende de la ley o de un estándar de juicio; revisar
+427,sin_regla,,criterios de interpretación sin cifra ni condición
 428,formalizado,Organismos.lean,"Procuraduría (plazo) y Corte Constitucional (plazo de consulta, destitución, presidencia, acción extraordinaria)"
 429,formalizado,Organismos.lean,decisiones del pleno
 430,sin_regla,,declaración o principio

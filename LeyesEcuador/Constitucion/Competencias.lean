@@ -71,4 +71,30 @@ theorem sin_doble_competencia_vial (u : Bool) :
 example : vialProvincial false = true := by decide
 example : vialMunicipalUrbana true = true := by decide
 
+
+/-! ## Arts. 266 y 274 -/
+
+/-- Art. 266: los gobiernos de los distritos metropolitanos autónomos "ejercerán las competencias
+que corresponden a los gobiernos cantonales y todas las que sean aplicables de los gobiernos
+provinciales y regionales". El Estado central y la parroquia rural quedan fuera (I-250). -/
+def distritoEjerceCompetenciasDe : NivelGobierno → Bool
+  | .municipal => true
+  | .provincial => true
+  | .regional => true
+  | _ => false
+
+theorem distrito_asume_cantonal_provincial_y_regional :
+    distritoEjerceCompetenciasDe .municipal = true ∧ distritoEjerceCompetenciasDe .provincial = true ∧
+      distritoEjerceCompetenciasDe .regional = true := ⟨rfl, rfl, rfl⟩
+
+theorem distrito_no_asume_las_del_central : distritoEjerceCompetenciasDe .central = false := rfl
+
+/-- Art. 274: "Los gobiernos autónomos descentralizados en cuyo territorio se exploten o
+industrialicen recursos naturales no renovables tendrán derecho a participar de las rentas que
+perciba el Estado por esta actividad". La cuantía la fija la ley y el modelo no la calcula (I-251). -/
+def participaEnRentasNoRenovables (seExplotaOIndustrializaEnSuTerritorio : Bool) : Bool :=
+  seExplotaOIndustrializaEnSuTerritorio
+
+example : participaEnRentasNoRenovables true = true := by decide
+example : participaEnRentasNoRenovables false = false := by decide
 end LeyesEcuador.Constitucion
