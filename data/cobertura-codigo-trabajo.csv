@@ -538,102 +538,102 @@ innumerado-tras-346-3,pendiente,,
 498,pendiente,,
 499,pendiente,,
 500,pendiente,,
-501,pendiente,,
-502,pendiente,,
-503,pendiente,,
-504,pendiente,,
-505,pendiente,,
-506,pendiente,,
-507,pendiente,,
-508,pendiente,,
-509,pendiente,,
-510,pendiente,,
-511,pendiente,,
-512,pendiente,,
-513,pendiente,,
-514,pendiente,,
-515,pendiente,,
-516,pendiente,,
-517,pendiente,,
-518,pendiente,,
-519,pendiente,,
-520,pendiente,,
-521,pendiente,,
-522,pendiente,,
-523,pendiente,,
-524,pendiente,,
-525,pendiente,,
-526,pendiente,,
-527,pendiente,,
-528,pendiente,,
-529,pendiente,,
-530,pendiente,,
-531,pendiente,,
-532,pendiente,,
-533,pendiente,,
-534,pendiente,,
-535,pendiente,,
-536,pendiente,,
-537,pendiente,,
-538,pendiente,,
-539,pendiente,,
-540,pendiente,,
-541,pendiente,,
-542,pendiente,,
-543,pendiente,,
-544,pendiente,,
-545,pendiente,,
-546,pendiente,,
-547,pendiente,,
-548,pendiente,,
-549,pendiente,,
-550,pendiente,,
-551,pendiente,,
-552,pendiente,,
-553,pendiente,,
-554,pendiente,,
-555,pendiente,,
-556,pendiente,,
-557,pendiente,,
+501,sin_regla,,"prohibición de sustitutos durante la huelga, sin cifra"
+502,sin_regla,,"formas de terminar la huelga, enumeración"
+503,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,permanencia de un año tras la huelga; I-220
+504,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,cobro durante la huelga y sus cuatro excepciones
+505,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,sin pago de remuneración en huelga solidaria
+506,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,"huelga solidaria: aviso en 24 horas, suspensión a los tres días, máximo tres días hábiles"
+507,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,huelga solidaria ilícita según el inciso segundo del Art. 513
+508,sin_regla,,remite al Art. 514 y al capítulo de procedimiento
+509,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,el huelguista solidario no tiene garantía de estabilidad
+510,sin_regla,,responsabilidad civil y penal por actos violentos
+511,sin_regla,,la huelga suspende el contrato sin extinguirlo
+512,sin_regla,,representación de los trabajadores en los trámites
+513,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,huelga ilícita: actos violentos o perjuicios de consideración; I-221
+514,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,suspensión en servicios de interés social tras veinte días desde la notificación; I-223
+515,formalizado,LeyesEcuador/CodigoTrabajo/Huelga.lean,"servicio mínimo del 20 % del plantel, convenido en 48 horas; I-224"
+516,sin_regla,,efectos de la inobservancia; sin cifra y con remisión al Art. 172
+517,sin_regla,,atribuciones de los presidentes de los tribunales
+518,formalizado,LeyesEcuador/CodigoTrabajo/AutoridadesTrabajo.lean,requisitos del Director Regional y del secretario
+519,sin_regla,,planteamiento de reclamaciones y comparecencia para conciliar
+520,formalizado,LeyesEcuador/CodigoTrabajo/Sanciones.lean,multas por no comparecer: tope del Art. 628 según la instancia
+521,sin_regla,,"fallos contradictorios; nombra el CONESUP, organismo extinto"
+522,formalizado,LeyesEcuador/CodigoTrabajo/AutoridadesTrabajo.lean,plazos de dos días para apelar y para fallar honorarios
+523,sin_regla,,delito de concusión en los honorarios
+524,sin_regla,,destino de las multas al Consejo de la Niñez
+525,sin_regla,,"concepto de paro, sin cifra"
+526,sin_regla,,"comunicación y autorización del paro, procedimiento"
+527,formalizado,LeyesEcuador/CodigoTrabajo/Paro.lean,el inspector se dirige a los trabajadores en veinticuatro horas
+528,formalizado,LeyesEcuador/CodigoTrabajo/Paro.lean,tres días para contestar el paro
+529,sin_regla,,"formación del tribunal para el paro, remisión"
+530,sin_regla,,procedimiento en rebeldía
+531,formalizado,LeyesEcuador/CodigoTrabajo/Paro.lean,causas en las que el empleador puede declarar el paro; I-225
+532,sin_regla,,la duración la fija el tribunal
+533,sin_regla,,suspensión de contratos durante el paro autorizado
+534,sin_regla,,paro ilegal: remuneraciones e indemnizaciones; efectos sin cifra
+535,formalizado,LeyesEcuador/CodigoTrabajo/Paro.lean,reanudación parcial: aviso de ocho días y tres días para presentarse; I-225
+536,sin_regla,,sanciones penales por paro decretado con falsedades
+537,sin_regla,,obligaciones del empleador tras la sanción penal
+538,sin_regla,,enumeración de autoridades y organismos
+539,formalizado,LeyesEcuador/CodigoTrabajo/AutoridadesTrabajo.lean,jurisdicción de las cuatro direcciones regionales; faltan Santa Elena y Santo Domingo (I-226)
+540,sin_regla,,dependencia de las direcciones regionales
+541,sin_regla,,"plan de labores anual, sin cifra"
+542,sin_regla,,"atribuciones de las direcciones regionales, procedimiento"
+543,sin_regla,,"dependencias de las direcciones regionales, enumeración"
+544,sin_regla,,"inspectores provinciales, enumeración"
+545,sin_regla,,"atribuciones de los inspectores, sin cifra"
+546,sin_regla,,responsabilidad de los inspectores por divulgar procedimientos
+547,formalizado,LeyesEcuador/CodigoTrabajo/Sanciones.lean,multa de cuatro dólares al inspector que se extralimita
+548,sin_regla,,"registros de la estadística del trabajo, enumeración"
+549,sin_regla,,"oficinas de estadística, enumeración"
+550,sin_regla,,atribuciones de la oficina central de estadística
+551,sin_regla,,ramas que comprende la estadística
+552,sin_regla,,"prohibición de intervenir en huelgas, funcionarios de estadística"
+553,sin_regla,,"departamentos de seguridad e higiene, sin cifra"
+554,sin_regla,,funciones de los departamentos de seguridad e higiene
+555,sin_regla,,"funciones de la mediación laboral, enumeración"
+556,sin_regla,,"funciones de la dirección de empleo, enumeración"
+557,sin_regla,,"servicio de colocación: fines, sin cifra"
 innumerado-tras-557-1,derogado,,
-558,pendiente,,
-559,pendiente,,
+558,sin_regla,,obligación de suministrar información para la colocación
+559,sin_regla,,"equilibrio del mercado de trabajo, procedimiento"
 560,derogado,,
-561,pendiente,,
+561,sin_regla,,"comisiones asesoras, composición"
 562,derogado,,
 563,derogado,,
-564,pendiente,,
-565,pendiente,,
-566,pendiente,,
-567,pendiente,,
+564,sin_regla,,reglamentación del servicio de empleo por el Presidente
+565,sin_regla,,"juzgados y tribunales, remisión a la Función Judicial"
+566,sin_regla,,competencia de la Corte Nacional y las cortes provinciales
+567,sin_regla,,"atribuciones de los tribunales de conciliación, remisión"
 568,derogado,,
-569,pendiente,,
+569,sin_regla,,"judicatura del trabajo, remisión a la Función Judicial"
 570,derogado,,
-571,pendiente,,
-572,pendiente,,
-573,pendiente,,
+571,sin_regla,,"incompetencia como excepción previa, procedimiento"
+572,sin_regla,,"excusa y recusación, remisión al COGEP"
+573,sin_regla,,"trámite de las controversias, remisión"
 574,derogado,,
-575,pendiente,,
+575,sin_regla,,"controversias individuales en procedimiento sumario, remisión al COGEP"
 576,derogado,,
-577,pendiente,,
+577,sin_regla,,"medios de prueba, remisión al COGEP"
 578,derogado,,
 579,derogado,,
 580,derogado,,
-581,pendiente,,
+581,derogado,,derogado por la Disposición Derogatoria Octava de la Ley de 2015
 582,derogado,,
 583,derogado,,
 584,derogado,,
 585,derogado,,
 586,derogado,,
 587,derogado,,
-588,pendiente,,
-589,pendiente,,
+588,formalizado,LeyesEcuador/CodigoTrabajo/Sanciones.lean,multa por temeridad: de cinco a veinte remuneraciones básicas; I-228
+589,sin_regla,,"informe del inspector en el visto bueno, procedimiento"
 590,derogado,,
 591,derogado,,
 592,derogado,,
 593,derogado,,
-594,pendiente,,
-595,pendiente,,
+594,sin_regla,,"medidas precautelatorias, procedimiento"
+595,sin_regla,,"impugnación del finiquito, procedimiento y precedente"
 596,derogado,,
 597,derogado,,
 598,derogado,,
@@ -644,7 +644,7 @@ innumerado-tras-557-1,derogado,,
 603,derogado,,
 604,derogado,,
 605,derogado,,
-606,pendiente,,
+606,sin_regla,,"prohibición de incidentes en el reparto, procedimiento"
 607,derogado,,
 608,derogado,,
 609,derogado,,
@@ -653,26 +653,26 @@ innumerado-tras-557-1,derogado,,
 612,derogado,,
 613,derogado,,
 614,derogado,,
-615,pendiente,,
+615,sin_regla,,"demanda sin cuantía determinada, procedimiento"
 616,derogado,,
-617,pendiente,,
+617,sin_regla,,prohibición de ceder derechos litigiosos
 618,derogado,,
 619,derogado,,
 620,derogado,,
-621,pendiente,,
-622,pendiente,,
-623,pendiente,,
-624,pendiente,,
-625,pendiente,,
-626,pendiente,,
-627,pendiente,,
-628,pendiente,,
-629,pendiente,,
-630,pendiente,,
-631,pendiente,,
-632,pendiente,,
-633,pendiente,,
-634,pendiente,,
-635,pendiente,,
-636,pendiente,,
-637,pendiente,,
+621,formalizado,LeyesEcuador/CodigoTrabajo/VistoBueno.lean,"notificación en 24 horas, dos días para contestar, resolución al tercer día; I-229"
+622,formalizado,LeyesEcuador/CodigoTrabajo/VistoBueno.lean,suspensión con depósito de un mes de remuneración; I-230
+623,formalizado,LeyesEcuador/CodigoTrabajo/VistoBueno.lean,resolución de los bomberos en cuatro días improrrogables
+624,sin_regla,,"forma de notificar el desahucio, remisión al Art. 184"
+625,sin_regla,,"jueces como inspectores donde no los hay, sin cifra"
+626,sin_regla,,demandas individuales por otros conceptos
+627,sin_regla,,"las sanciones se imponen en acta, previa audiencia"
+628,formalizado,LeyesEcuador/CodigoTrabajo/Sanciones.lean,"topes de multas: 200 dólares el Director Regional, 50 jueces e inspectores; I-227"
+629,sin_regla,,"recursos contra multas, sin cifra"
+630,sin_regla,,"procedimiento coactivo; cita el Código de Procedimiento Civil, derogado"
+631,sin_regla,,"competencia para imponer sanciones, enumeración"
+632,sin_regla,,"reincidencia: aumento prudencial o máximo, no cuantificable"
+633,sin_regla,,"destino de las multas, procedimiento"
+634,sin_regla,,"término de abandono, remisión al COGEP"
+635,formalizado,LeyesEcuador/CodigoTrabajo/Prescripcion.lean,prescripción de tres años desde la terminación; I-231
+636,formalizado,LeyesEcuador/CodigoTrabajo/Prescripcion.lean,prescripción de un mes para tres acciones especiales; I-232
+637,formalizado,LeyesEcuador/CodigoTrabajo/Prescripcion.lean,"suspensión y tope de cinco años; I-233, I-234, I-235"

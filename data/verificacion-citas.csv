@@ -468,6 +468,13 @@ Aprendices.lean,102,codigo-trabajo,32,sí,sí,1.0,161 164,164,sí,el aprendiz pu
 Aprendices.lean,116,codigo-trabajo,18,sí,sí,1.0,164,164,sí,en ambos casos el aprendiz tendrá derecho a que se le abone un mes de salario como indemnización
 Aprendices.lean,123,codigo-trabajo,46,sí,sí,1.0,165,165,sí,en toda empresa industrial manufacturera fabril o textil deberá admitirse por lo menos el cinco por ciento de aprendices
 Aprendices.lean,133,codigo-trabajo,14,sí,no,1.0,168,168,sí,no podrán exceder del diez por ciento del número de trabajadores de la empresa
+AutoridadesTrabajo.lean,21,codigo-trabajo,34,sí,sí,1.0,518,518,sí,para desempeñar el cargo de director regional del trabajo se requiere estar en ejercicio de los derechos políticos ser a
+AutoridadesTrabajo.lean,32,codigo-trabajo,40,sí,sí,1.0,518,518,sí,para desempeñar la función de secretario de la dirección regional del trabajo o de los tribunales superiores de concilia
+AutoridadesTrabajo.lean,37,codigo-trabajo,31,sí,sí,1.0,522,522,sí,de estas resoluciones se podrá apelar dentro de dos días ante el subsecretario de trabajo de la respectiva jurisdicción 
+AutoridadesTrabajo.lean,62,codigo-trabajo,20,sí,sí,1.0,539,539,sí,la dirección regional del trabajo de quito tendrá jurisdicción en las provincias de carchi imbabura pichincha sucumbíos 
+AutoridadesTrabajo.lean,64,codigo-trabajo,22,sí,no,1.0,539,539,sí,la dirección regional del trabajo de guayaquil tendrá jurisdicción en las provincias de esmeraldas manabí los ríos guaya
+AutoridadesTrabajo.lean,66,codigo-trabajo,21,sí,sí,1.0,539,539,sí,la dirección regional del trabajo de cuenca tendrá jurisdicción en las provincias del cañar azuay loja morona santiago y
+AutoridadesTrabajo.lean,68,codigo-trabajo,20,sí,sí,1.0,539,539,sí,y la dirección regional del trabajo de ambato tendrá jurisdicción en las provincias de cotopaxi tungurahua chimborazo bo
 Capacidad.lean,22,codigo-trabajo,18,sí,sí,1.0,23,23,sí,de existir contratos colectivos los individuales no podrán realizarse sino en la forma y condiciones fijadas en aquellos
 Capacidad.lean,49,codigo-trabajo,42,sí,no,1.0,35,35,sí,son hábiles para celebrar contratos de trabajo todos los que la ley reconoce con capacidad civil para obligarse sin emba
 Capacidad.lean,82,codigo-trabajo,14,sí,sí,1.0,36,36,sí,el empleador y sus representantes serán solidariamente responsables en sus relaciones con el trabajador
@@ -620,6 +627,22 @@ FondoReserva.lean,103,codigo-trabajo,45,sí,sí,1.0,199,199,sí,el trabajador no
 FondoReserva.lean,131,codigo-trabajo,27,sí,sí,1.0,200,200,sí,el fondo de reserva no podrá ser embargado cedido o renunciado en todo o en parte ni se admitirá compensación ni limitac
 FondoReserva.lean,150,codigo-trabajo,31,sí,sí,1.0,200,200,sí,el empleador tendrá derecho a retener la suma equivalente a las indemnizaciones que le deba el trabajador por abandono d
 FondoReserva.lean,157,codigo-trabajo,27,sí,sí,1.0,200,200,sí,el fondo de reserva será compensable en la cuantía que fije el reglamento respectivo con los préstamos concedidos de con
+Huelga.lean,30,codigo-trabajo,43,sí,sí,1.0,503 509,503,sí,terminada la huelga volverán a sus puestos todos los trabajadores salvo el caso de huelga ilícita y quedará garantizada 
+Huelga.lean,32,codigo-trabajo,18,sí,sí,1.0,503 509,509,sí,los huelguistas solidarios no gozarán de la garantía de estabilidad prevista en el artículo 503 de este código
+Huelga.lean,59,codigo-trabajo,18,sí,sí,1.0,504,504,sí,los trabajadores tendrán derecho a cobrar su remuneración durante los días de huelga excepto en los casos siguientes
+Huelga.lean,61,codigo-trabajo,8,sí,sí,1.0,504,504,sí,cuando el tribunal así lo resuelva por unanimidad
+Huelga.lean,63,codigo-trabajo,12,sí,sí,1.0,504,504,sí,cuando el fallo rechace en su totalidad el pliego de peticiones y
+Huelga.lean,65,codigo-trabajo,24,sí,sí,1.0,504,504,sí,si declararen la huelga fuera de los casos indicados en el artículo 497 de este código o la continuaren después de ejecu
+Huelga.lean,81,codigo-trabajo,16,sí,sí,1.0,505,505,sí,el empleador no estará obligado al pago de la remuneración por los días de huelga solidaria
+Huelga.lean,84,codigo-trabajo,27,sí,sí,1.0,506,506,sí,la suspensión de labores a consecuencia de la huelga solidaria sólo podrá hacerse efectiva tres días después de haberse 
+Huelga.lean,88,codigo-trabajo,12,sí,sí,1.0,506,506,sí,la huelga solidaria no podrá durar más de tres días hábiles consecutivos
+Huelga.lean,91,codigo-trabajo,10,sí,sí,1.0,506,506,sí,quien hará conocer al empleador en las veinticuatro horas siguientes
+Huelga.lean,103,codigo-trabajo,21,sí,sí,1.0,507,507,sí,la huelga solidaria será calificada como ilícita en los casos señalados en el inciso segundo del artículo 513 de este có
+Huelga.lean,109,codigo-trabajo,23,sí,sí,1.0,513,513,sí,la huelga se considerará ilícita sólo cuando los huelguistas ejecutaren actos violentos contra las personas o causaren p
+Huelga.lean,113,codigo-trabajo,15,sí,sí,1.0,513,513,sí,si la huelga fuere declarada ilícita el empleador tendrá derecho para despedir a los huelguistas
+Huelga.lean,125,codigo-trabajo,12,sí,sí,1.0,514,514,sí,sólo podrán suspender las labores veinte días después de declarada la huelga
+Huelga.lean,128,codigo-trabajo,22,sí,sí,1.0,514,514,sí,el plazo de veinte días empezará a contarse a partir de la fecha de notificación al empleador con la declaratoria de hue
+Huelga.lean,140,codigo-trabajo,58,sí,sí,1.0,515,515,sí,dentro de las cuarenta y ocho horas de recibida por el empleador la notificación a que alude el artículo anterior las pa
 Indemnizaciones.lean,31,codigo-trabajo,29,sí,no,1.0,184,184,sí,dicha notificación se realizará con al menos quince días del cese definitivo de las labores dicho plazo puede reducirse 
 Indemnizaciones.lean,47,codigo-trabajo,33,sí,no,1.0,185,185,sí,el empleador en el plazo de quince días posteriores al aviso del desahucio procederá a liquidar el valor que representan
 Indemnizaciones.lean,65,codigo-trabajo,38,sí,sí,1.0,188,188,sí,si el trabajo fuere a destajo se fijará la remuneración mensual a base del promedio percibido por el trabajador en el añ
@@ -720,6 +743,13 @@ ObligacionesEmpleador.lean,333,codigo-trabajo,12,sí,sí,1.0,43,43,sí,durante e
 ObligacionesEmpleador.lean,334,codigo-trabajo,12,sí,sí,1.0,43,43,sí,durante el segundo mes de ausencia al trabajo el cincuenta por ciento
 ObligacionesEmpleador.lean,335,codigo-trabajo,12,sí,sí,1.0,43,43,sí,durante el tercer mes de ausencia al trabajo el veinticinco por ciento
 ObligacionesEmpleador.lean,347,codigo-trabajo,33,sí,sí,1.0,43,43,sí,a recibir al trabajador en el mismo cargo u ocupación que tenía al momento de ser llamado al servicio siempre que se pre
+Paro.lean,20,codigo-trabajo,41,sí,sí,1.0,527,527,sí,dentro de veinte y cuatro horas de recibida la comunicación el inspector del trabajo se dirigirá a los trabajadores y le
+Paro.lean,29,codigo-trabajo,8,sí,sí,1.0,528,528,sí,notificados los trabajadores tendrán tres días para contestar
+Paro.lean,37,codigo-trabajo,12,sí,sí,1.0,531,531,sí,el empleador no podrá declarar el paro sino en los casos siguientes
+Paro.lean,39,codigo-trabajo,40,sí,sí,1.0,531,531,sí,cuando a consecuencia de una crisis económica general o por causas especiales que afecten directamente a una empresa o g
+Paro.lean,41,codigo-trabajo,33,sí,sí,1.0,531,531,sí,por falta de materia prima si la industria o empresa necesita proveerse de ella fuera del país y si la falta se debe a c
+Paro.lean,60,codigo-trabajo,29,sí,sí,1.0,535,535,sí,por medio de tres publicaciones en un periódico o por carteles con ocho días por lo menos de anticipación para que se pr
+Paro.lean,66,codigo-trabajo,27,sí,sí,1.0,535,535,sí,si no se presentaren durante los tres primeros días de trabajo el empleador quedará en libertad de sustituirlos salvo qu
 PoliticaSalarial.lean,26,codigo-trabajo,30,sí,sí,1.0,81,81,sí,los sueldos y salarios se estipularán libremente pero en ningún caso podrán ser inferiores a los mínimos legales de conf
 PoliticaSalarial.lean,64,codigo-trabajo,87,sí,no,1.0,81,81,sí,se entiende por salario básico la retribución económica mínima que debe recibir una persona por su trabajo de parte de s
 PoliticaSalarial.lean,105,codigo-trabajo,85,sí,no,1.0,118,118,sí,respecto de la fijación de remuneraciones si el consejo nacional del trabajo y salarios no adoptare una resolución por c
@@ -736,6 +766,12 @@ PoliticaSalarial.lean,283,codigo-trabajo,32,sí,no,1.0,132,132,sí,prohíbese ex
 PoliticaSalarial.lean,289,codigo-trabajo,18,sí,sí,1.0,131 132,131,sí,cuya suma a la fecha es de cuarenta dólares de los estados unidos de américa us 40 mensuales
 PoliticaSalarial.lean,297,codigo-trabajo,41,sí,no,1.0,133,133,sí,el ministerio rector del trabajo para establecer la remuneración máxima de los gerentes generales o altos directivos tom
 PoliticaSalarial.lean,304,codigo-trabajo,47,sí,no,1.0,133,133,sí,el exceso del límite de remuneraciones que establezca el ministerio rector del trabajo no será deducible para efectos de
+Prescripcion.lean,23,codigo-trabajo,47,sí,sí,1.0,635,635,sí,las acciones provenientes de los actos y contratos de trabajo prescriben en tres años contados desde la terminación de l
+Prescripcion.lean,26,codigo-trabajo,24,sí,sí,1.0,637,637,sí,pero transcurridos cinco años desde que la obligación se hizo exigible no se aceptará motivo alguno de suspensión y toda
+Prescripcion.lean,91,codigo-trabajo,6,sí,sí,1.0,636,636,sí,prescriben en un mes estas acciones
+Prescripcion.lean,93,codigo-trabajo,17,sí,sí,1.0,636,636,sí,la de los trabajadores para volver a ocupar el puesto que hayan dejado provisionalmente por causas legales
+Prescripcion.lean,95,codigo-trabajo,16,sí,sí,1.0,636,636,sí,la de los empleadores para despedir o dar por terminado el contrato con el trabajador y
+Prescripcion.lean,97,codigo-trabajo,20,sí,sí,1.0,636,636,sí,la de los empleadores para exigir del trabajador indemnización por imperfecta o defectuosa ejecución del trabajo ya conc
 Principios.lean,33,codigo-trabajo,15,sí,sí,1.0,4,4,sí,irrenunciabilidad de derechos los derechos del trabajador son irrenunciables será nula toda estipulación en contrario
 Principios.lean,46,codigo-trabajo,36,sí,sí,1.0,7 326,7,sí,aplicación favorable al trabajador en caso de duda sobre el alcance de las disposiciones legales reglamentarias o contra
 Prohibiciones.lean,22,codigo-trabajo,14,sí,sí,1.0,44,44,sí,retener más del diez por ciento 10 de la remuneración por concepto de multas
@@ -805,6 +841,12 @@ Salarios.lean,325,codigo-trabajo,9,sí,sí,1.0,79 82 95,95 131,sí,componentes s
 Salarios.lean,328,codigo-trabajo,9,sí,sí,1.0,79 82 95,95,sí,el beneficio que representan los servicios de orden social
 Salarios.lean,332,codigo-trabajo,70,sí,sí,1.0,95,95,sí,para el pago de indemnizaciones a que tiene derecho el trabajador se entiende como remuneración todo lo que el trabajado
 Salarios.lean,356,codigo-trabajo,50,sí,no,1.0,95,95,sí,se exceptúan el porcentaje legal de utilidades el pago mensual del fondo de reserva los viáticos o subsidios ocasionales
+Sanciones.lean,23,codigo-trabajo,18,sí,sí,1.0,628,628,sí,el director regional del trabajo podrá imponer multas de hasta doscientos dólares de los estados unidos de américa
+Sanciones.lean,26,codigo-trabajo,20,sí,sí,1.0,628,628,sí,los jueces y los inspectores del trabajo podrán imponer multas hasta de cincuenta dólares de los estados unidos de améri
+Sanciones.lean,41,codigo-trabajo,47,sí,sí,1.0,520,520,sí,pudiendo éstos imponer una multa en el monto previsto en el artículo 628 de este código para los inspectores de trabajo 
+Sanciones.lean,53,codigo-trabajo,30,sí,sí,1.0,547,547,sí,serán sancionados por el director regional del trabajo con multa de cuatro dólares de los estados unidos de américa y ad
+Sanciones.lean,61,codigo-trabajo,18,sí,sí,1.0,588,588,sí,la o las sancionará con multa de cinco a veinte remuneraciones básicas mínimas unificadas del trabajador en general
+Sanciones.lean,71,codigo-trabajo,28,sí,sí,1.0,588,588,sí,las costas judiciales y los honorarios de la defensa del trabajador serán de cuenta del empleador demandado siempre y cu
 Terminacion.lean,17,codigo-trabajo,10,sí,sí,1.0,188,188,sí,la fracción de un año se considerará como año completo
 Terminacion.lean,23,codigo-trabajo,49,sí,sí,1.0,188,188,sí,hasta tres años de servicio con el valor correspondiente a tres meses de remuneración y de más de tres años con el valor
 Terminacion.lean,31,codigo-trabajo,22,sí,sí,1.0,188,188,sí,el cálculo de estas indemnizaciones se hará en base de la remuneración que hubiere estado percibiendo el trabajador al m
@@ -853,3 +895,9 @@ VacacionesPago.lean,107,codigo-trabajo,37,sí,sí,1.0,74,74,sí,cuando se trate 
 VacacionesPago.lean,114,codigo-trabajo,34,sí,sí,1.0,74,74,sí,en este caso si el trabajador no llegare a gozar de las vacaciones por salir del servicio tendrá derecho a las remunerac
 VacacionesPago.lean,129,codigo-trabajo,22,sí,sí,1.0,75,75,sí,el trabajador podrá no hacer uso de las vacaciones hasta por tres años consecutivos a fin de acumularlas en el cuarto añ
 VacacionesPago.lean,138,codigo-trabajo,41,sí,sí,1.0,76,76,sí,si el trabajador no hubiere gozado de las vacaciones tendrá derecho al equivalente de las remuneraciones que corresponda
+VistoBueno.lean,22,codigo-trabajo,13,sí,sí,1.0,621,621,sí,notificará al interesado dentro de veinticuatro horas concediéndole dos días para que conteste
+VistoBueno.lean,25,codigo-trabajo,6,sí,sí,1.0,621,621,sí,concediéndole dos días para que conteste
+VistoBueno.lean,28,codigo-trabajo,13,sí,sí,1.0,621,621,sí,dictará su resolución dentro del tercer día otorgando o negando el visto bueno
+VistoBueno.lean,46,codigo-trabajo,12,sí,sí,1.0,622,622,sí,siempre que consigne el valor de la remuneración equivalente a un mes
+VistoBueno.lean,49,codigo-trabajo,13,sí,sí,1.0,622,622,sí,la misma que será entregada al trabajador si el visto bueno fuere negado
+VistoBueno.lean,60,codigo-trabajo,11,sí,sí,1.0,623,623,sí,dictará su resolución en el término máximo de cuatro días improrrogables
