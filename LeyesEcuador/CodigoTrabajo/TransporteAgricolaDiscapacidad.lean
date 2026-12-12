@@ -215,7 +215,7 @@ example : deduccionAplicable 60250 (usd 482) (usd 200) = 12050 := by decide
 
 /-! ## Segundo artículo innumerado posterior al Art. 346: riesgo que causa discapacidad -/
 
-/-- Segundo artículo innumerado posterior al Art. 346, de prevención, agregado
+/-- `innumerado-tras-346-2` Segundo artículo innumerado posterior al Art. 346, de prevención, agregado
 por la Ley 28 (R.O. 198, 2006):
 "serán sancionados con una multa de diez remuneraciones básicas mínimas
 unificadas del trabajador en general". La multa se impone cuando el empleador
@@ -236,7 +236,7 @@ theorem multa_igual_a_la_del_cupo (s : Centavos) :
 example : multaPorRiesgoQueDiscapacita true true (usd 482) = usd 4820 := by decide
 example : multaPorRiesgoQueDiscapacita false true (usd 482) = 0 := by decide
 
-/-- Del mismo artículo innumerado posterior al Art. 346: los empleadores
+/-- `innumerado-tras-346-2` Del mismo artículo innumerado posterior al Art. 346: los empleadores
 "asumirán las obligaciones que sobre la responsabilidad patronal por
 accidentes de trabajo y enfermedades profesionales establece el Código del
 Trabajo en caso de no estar afiliado a la seguridad social o no tener las

@@ -408,7 +408,7 @@ theorem reincidencia_no_baja_multa (multa : Centavos) (r : Bool) :
 
 /-! ## Artículos innumerados después del Art. 156: exámenes médicos -/
 
-/-- Art. 156, innumerado segundo: "Tales exámenes médicos se practicarán al
+/-- `innumerado-tras-156-2` Art. 156, innumerado segundo: "Tales exámenes médicos se practicarán al
 menos una vez al año, o cuando el menor o sus padres lo solicitaren, serán
 gratuitos y se realizarán hasta que los trabajadores cumplan veintiún años
 de edad." El artículo dice "menores", pero fija veintiún años como tope: el
@@ -422,7 +422,7 @@ theorem sin_examen_desde_los_21 {edad : Nat} (h : 21 ≤ edad) (m : Nat) (s : Bo
   simp [examenMedicoDebido]
   omega
 
-/-- Art. 156, innumerado tercero: "Previo a la incorporación de adolescentes
+/-- `innumerado-tras-156-3` Art. 156, innumerado tercero: "Previo a la incorporación de adolescentes
 mayores de quince años a las actividades permitidas por la legislación
 ecuatoriana, deberán practicarse los exámenes médicos de aptitud para el
 empleo". Se puede incorporar a quien tiene quince años cumplidos, y si no
