@@ -448,5 +448,8 @@ example : todosLosMiembrosEnComisiones 3 [[0, 1], [1, 2]] = true := by decide
 example : todosLosMiembrosEnComisiones 3 [[0, 1]] = false := by decide
 
 /-- Sin comisiones no participa ningún miembro, así que con al menos un miembro la regla falla. -/
-theorem sin_comisiones_no_cumple : todosLosMiembrosEnComisiones 1 [] = false := by decide
+theorem sin_comisiones_no_cumple (n : Nat) (h : 0 < n) : todosLosMiembrosEnComisiones n [] = false := by
+  cases n with
+  | zero => omega
+  | succ k => simp [todosLosMiembrosEnComisiones, List.range_succ]
 end LeyesEcuador.Constitucion

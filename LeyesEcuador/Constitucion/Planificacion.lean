@@ -35,4 +35,10 @@ theorem nacional_lo_preside_el_presidente :
 theorem gad_lo_preside_su_maximo_representante :
     quienPreside .gobiernoAutonomo = .maximoRepresentanteDelGobierno := rfl
 
+/-- Solo el Consejo Nacional de Planificación lo preside la Presidencia de la República: los
+consejos de los gobiernos autónomos, no. -/
+theorem solo_el_nacional_lo_preside_el_presidente (c : ConsejoDePlanificacion) :
+    quienPreside c = .presidenteDeLaRepublica ↔ c = .nacional := by
+  cases c <;> simp [quienPreside]
+
 end LeyesEcuador.Constitucion

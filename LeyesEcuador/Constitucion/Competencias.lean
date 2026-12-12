@@ -87,7 +87,9 @@ theorem distrito_asume_cantonal_provincial_y_regional :
     distritoEjerceCompetenciasDe .municipal = true ∧ distritoEjerceCompetenciasDe .provincial = true ∧
       distritoEjerceCompetenciasDe .regional = true := ⟨rfl, rfl, rfl⟩
 
-theorem distrito_no_asume_las_del_central : distritoEjerceCompetenciasDe .central = false := rfl
+theorem distrito_no_asume_las_del_central (n : NivelGobierno)
+    (h : distritoEjerceCompetenciasDe n = true) : n ≠ .central ∧ n ≠ .parroquial := by
+  cases n <;> simp_all [distritoEjerceCompetenciasDe]
 
 /-- Art. 274: "Los gobiernos autónomos descentralizados en cuyo territorio se exploten o
 industrialicen recursos naturales no renovables tendrán derecho a participar de las rentas que
