@@ -2,6 +2,8 @@
 
 ## Citas de los archivos Lean
 
+El consolidado constitucional respalda 477 citas, incluidas las de los artículos 92 y 365.
+
 `scripts/comparar_citas.py` busca cada texto citado en los comentarios de
 los archivos Lean (bloques "> ..." y frases entre comillas de cinco palabras
 o más) en dos textos de cada norma: el vigente consolidado (Lexis; ver
@@ -302,14 +304,14 @@ Hay cuatro, para revisar a mano (`data/fallas/codigo-trabajo.csv`):
 
 ## Cobertura de la Constitución
 
-`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre de la lectura completa: 140 formalizados, 200 sin regla y 104 pendientes (computables claros, por formalizar). Hoy: 253 formalizados, 191 sin regla y 0 pendientes. `scripts/cobertura_constitucion.py`
+`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre de la lectura completa: 140 formalizados, 200 sin regla y 104 pendientes (computables claros, por formalizar). Hoy: 255 formalizados, 189 sin regla y 0 pendientes. `scripts/cobertura_constitucion.py`
 cuenta el ledger y confirma que cada formalizado aparece en el texto que cita
 su módulo. Las citas de los módulos están en el texto vigente y ninguna
 queda fuera de su artículo.
 
-**Formalizados (253):** 6–8, 11, 28, 35–38, 42, 46–47, 49, 51, 57, 61–68, 76–77, 79–80, 84, 86, 88–91, 93–94, 100–101, 103–110, 112–115, 117–140, 142–154, 157, 160, 162, 164–166, 171–172, 174, 176, 179–190, 192–193, 195–196, 200, 202–203, 205–210, 212–213, 215–216, 218–222, 224–226, 228, 230–233, 235–238, 240, 243–247, 249, 251–258, 261–264, 266–267, 269, 271, 273–274, 279–280, 286–301, 303, 305, 307–309, 311–313, 315–316, 318, 323, 326–328, 330, 332, 339, 345, 348, 352–356, 362, 366, 369–374, 376, 378–379, 389–390, 396–398, 401, 405, 407–408, 411, 417–420, 422, 424–426, 428–429, 431–438, 440–442, 444.
+**Formalizados (255):** 6–8, 11, 28, 35–38, 42, 46–47, 49, 51, 57, 61–68, 76–77, 79–80, 84, 86, 88–94, 100–101, 103–110, 112–115, 117–140, 142–154, 157, 160, 162, 164–166, 171–172, 174, 176, 179–190, 192–193, 195–196, 200, 202–203, 205–210, 212–213, 215–216, 218–222, 224–226, 228, 230–233, 235–238, 240, 243–247, 249, 251–258, 261–264, 266–267, 269, 271, 273–274, 279–280, 286–301, 303, 305, 307–309, 311–313, 315–316, 318, 323, 326–328, 330, 332, 339, 345, 348, 352–356, 362, 365–366, 369–374, 376, 378–379, 389–390, 396–398, 401, 405, 407–408, 411, 417–420, 422, 424–426, 428–429, 431–438, 440–442, 444.
 
-**Sin regla (191):** principios, declaraciones de derechos sin condición
+**Sin regla (189):** principios, declaraciones de derechos sin condición
 computable, y los artículos que son solo organización o remisión a la ley.
 
 **Reclasificados de pendiente a sin regla (16):**

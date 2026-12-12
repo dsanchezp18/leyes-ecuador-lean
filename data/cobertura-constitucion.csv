@@ -90,7 +90,7 @@ articulo,estado,archivo,nota
 89,formalizado,Garantias.lean,hábeas corpus: plazos y presunción de ciertos hechos
 90,formalizado,Garantias.lean,convocatoria por lugar desconocido
 91,formalizado,Garantias.lean,"asistencia humanitaria preferente, privados de libertad y acceso a la información"
-92,sin_regla,,declaración o principio
+92,formalizado,Garantias.lean,solicitud previa en el hábeas data (I-257)
 93,formalizado,Garantias.lean,acción por incumplimiento
 94,formalizado,Garantias.lean,acción extraordinaria de protección
 95,sin_regla,,declaración o principio
@@ -363,7 +363,7 @@ articulo,estado,archivo,nota
 362,formalizado,Salud.lean,gratuidad de los servicios estatales
 363,sin_regla,,responsabilidades del Estado sin cifra ni condición
 364,sin_regla,,declaración o principio
-365,sin_regla,,declaración o principio
+365,formalizado,Salud.lean,prohibición de negar atención de emergencia (I-258)
 366,formalizado,Salud.lean,apoyo a instituciones autónomas y privadas
 367,sin_regla,,declaración o principio
 368,sin_regla,,declaración o principio

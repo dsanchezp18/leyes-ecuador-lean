@@ -19,6 +19,13 @@ aprobó ninguna reforma, así que no hay cambios posteriores conocidos.
 
 Notas sobre artículos formalizados:
 
+- **Art. 92.** Para la solicitud previa en el hábeas data se usan las sentencias
+  [55-14-JD/20](https://www.corteconstitucional.gob.ec/sentencia-55-14-jd-20/)
+  sobre negativa tácita y
+  [1226-20-EP/24](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoidHJhbWl0ZSIsInV1aWQiOiJmNzEyZjljYi0zMzZjLTQyMTUtYjY2My1kZDljNDVkZjk0YjYucGRmIn0%3D#page=5),
+  párrafos 16 a 18, sobre el Art. 50 de la LOGJCC. Ver I-257.
+- **Art. 365.** Se usa el texto del R.O. 449 de 2008 para la prohibición
+  de negar atención de emergencia. La sanción queda fuera de la regla.
 - **Art. 142.** Las enmiendas de 2015 que lo reformaban fueron declaradas
   inconstitucionales (CC, Resolución 18, R.O.-S. 79, 30-IV-2019). Rige el
   texto de 2008.

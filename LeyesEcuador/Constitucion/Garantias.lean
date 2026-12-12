@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Derechos y garantías (Constitución, Arts. 42, 51, 66, 76, 79, 80, 84, 86, 88 a 91, 93 y 94)
+# Derechos y garantías (Constitución, Arts. 42, 51, 66, 76, 79, 80, 84, 86, 88 a 94)
 
 Autor: Daniel Sánchez
 
@@ -9,7 +9,7 @@ Los plazos del hábeas corpus, la presunción de ciertos los hechos que la entid
 no desvirtúa, y la destitución de servidores que incumplen una sentencia. También los
 derechos de libertad con una condición que se puede comprobar (Art. 66), la extradición, los
 delitos imprescriptibles, y cuándo proceden las acciones de protección, por incumplimiento y
-extraordinaria de protección.
+extraordinaria de protección. En hábeas data se verifica solo la solicitud previa.
 
 El Art. 79 vigente es el que aprobó el referéndum del 21 de abril de 2024 (texto en el Anexo 1
 del Registro Oficial, Suplemento 508, 29 de febrero de 2024; resultado en el Suplemento 554,
@@ -397,4 +397,63 @@ theorem regresion_justificada_no_es_inconstitucional :
 
 theorem regresion_injustificada_es_inconstitucional :
     regresividadInconstitucional true false = true := rfl
+
+/-! ## Art. 92. Solicitud previa en el hábeas data
+
+Se evalúa cada pretensión por separado. El modelo recibe la calificación jurídica de la
+pretensión y los hechos sobre la respuesta del custodio. No decide el fondo de la acción
+ni fija un plazo para que el silencio constituya negativa tácita (I-257). -/
+
+/-- Las tres vías del Art. 50 de la LOGJCC. La tercera supone que ya se ha establecido
+el supuesto de su numeral 3, incluidas sus excepciones. -/
+inductive PretensionDatos where
+  | acceso
+  | actualizacionRectificacionEliminacionOAnulacion
+  | usoIndebidoArt50Num3
+  deriving Repr, DecidableEq
+
+/-- La negativa tácita requiere falta de respuesta oportuna ya determinada.
+Una solicitud pendiente por sí sola no permite inferirla. -/
+inductive TramiteDatos where
+  | sinSolicitud
+  | atendidaIntegramente
+  | pendiente
+  | negativaExpresa
+  | negativaTacita
+  deriving Repr, DecidableEq
+
+inductive RequisitoPrevioDatos where
+  | cumplido
+  | noCumplido
+  | indeterminado
+  | noExigible
+  deriving Repr, DecidableEq
+
+/-- Art. 92. "Si no se atendiera su solicitud, ésta podrá acudir a la jueza o juez."
+Se consideran las sentencias 55-14-JD/20 y 1226-20-EP/24, párrs. 16 a 18 (I-257). -/
+def requisitoPrevioHabeasData (pretension : PretensionDatos) (tramite : TramiteDatos) :
+    RequisitoPrevioDatos :=
+  match pretension, tramite with
+  | .usoIndebidoArt50Num3, _ => .noExigible
+  | _, .negativaExpresa | _, .negativaTacita => .cumplido
+  | _, .pendiente => .indeterminado
+  | _, .sinSolicitud | _, .atendidaIntegramente => .noCumplido
+
+theorem solo_uso_indebido_exime (p : PretensionDatos) (t : TramiteDatos) :
+    requisitoPrevioHabeasData p t = .noExigible ↔ p = .usoIndebidoArt50Num3 := by
+  cases p <;> cases t <;> simp [requisitoPrevioHabeasData]
+
+theorem requisito_datos_cumplido_iff (p : PretensionDatos) (t : TramiteDatos) :
+    requisitoPrevioHabeasData p t = .cumplido ↔
+      p ≠ .usoIndebidoArt50Num3 ∧ (t = .negativaExpresa ∨ t = .negativaTacita) := by
+  cases p <;> cases t <;> simp [requisitoPrevioHabeasData]
+
+example : requisitoPrevioHabeasData .acceso .sinSolicitud = .noCumplido := by decide
+example : requisitoPrevioHabeasData .acceso .negativaExpresa = .cumplido := by decide
+example : requisitoPrevioHabeasData .actualizacionRectificacionEliminacionOAnulacion
+    .negativaTacita = .cumplido := by decide
+example : requisitoPrevioHabeasData .acceso .pendiente = .indeterminado := by decide
+example : requisitoPrevioHabeasData .usoIndebidoArt50Num3 .sinSolicitud = .noExigible := by decide
+example : requisitoPrevioHabeasData .acceso .atendidaIntegramente = .noCumplido := by decide
+
 end LeyesEcuador.Constitucion
