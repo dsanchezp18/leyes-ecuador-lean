@@ -59,3 +59,10 @@ import LeyesEcuador.CodigoTrabajo.Capacidad
 import LeyesEcuador.CodigoTrabajo.ObligacionesEmpleador
 import LeyesEcuador.CodigoTrabajo.Prohibiciones
 
+import LeyesEcuador.CodigoTrabajo.FondoReservaDisponibilidad
+import LeyesEcuador.CodigoTrabajo.JubilacionPatronal
+import LeyesEcuador.CodigoTrabajo.ContratoColectivo
+import LeyesEcuador.CodigoTrabajo.ContratoColectivoVigencia
+import LeyesEcuador.CodigoTrabajo.TrabajoDelHogar
+import LeyesEcuador.CodigoTrabajo.TrabajoADomicilio
+import LeyesEcuador.CodigoTrabajo.Artesanos

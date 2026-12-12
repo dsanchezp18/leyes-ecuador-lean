@@ -231,109 +231,109 @@ innumerado-tras-156-5,sin_regla,,derecho a conocer los resultados y a su confide
 198,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,el cambio de empleador no interrumpe el tiempo
 199,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,el pago indebido es nulo y no se devuelve
 200,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,inembargable; retención y compensación; I-123
-201,pendiente,,
-202,pendiente,,
-203,pendiente,,
-204,pendiente,,
-205,pendiente,,
-206,pendiente,,
-207,pendiente,,
-208,pendiente,,
-209,pendiente,,
-210,pendiente,,
-211,pendiente,,
-212,pendiente,,
-213,pendiente,,
-214,pendiente,,
-215,pendiente,,
-216,pendiente,,
-217,pendiente,,
-218,pendiente,,
-219,pendiente,,
-220,pendiente,,
-221,pendiente,,
-222,pendiente,,
-223,pendiente,,
-224,pendiente,,
-225,pendiente,,
-226,pendiente,,
-227,pendiente,,
-228,pendiente,,
-229,pendiente,,
-230,pendiente,,
-231,pendiente,,
-232,pendiente,,
-233,pendiente,,
-234,pendiente,,
-235,pendiente,,
-236,pendiente,,
-237,pendiente,,
-238,pendiente,,
-239,pendiente,,
-240,pendiente,,
-241,pendiente,,
-242,pendiente,,
-243,pendiente,,
-244,pendiente,,
-245,pendiente,,
-246,pendiente,,
-247,pendiente,,
-innumerado-tras-247-1,pendiente,,
-248,pendiente,,
-249,pendiente,,
-250,pendiente,,
-251,pendiente,,
-252,pendiente,,
-253,pendiente,,
-254,pendiente,,
-255,pendiente,,
-256,pendiente,,
-257,pendiente,,
-258,pendiente,,
-259,pendiente,,
-260,pendiente,,
-261,pendiente,,
-262,pendiente,,
-262.1,pendiente,,
-263,pendiente,,
-264,derogado,,
-265,pendiente,,
-266,pendiente,,
-267,pendiente,,
-268,pendiente,,
-innumerado-tras-268-1,pendiente,,
-269,derogado,,
-270,pendiente,,
-271,pendiente,,
-272,pendiente,,
-273,pendiente,,
-274,pendiente,,
-275,pendiente,,
-276,pendiente,,
-277,derogado,,
-278,pendiente,,
-279,pendiente,,
-280,pendiente,,
-281,pendiente,,
-282,pendiente,,
-283,pendiente,,
-284,pendiente,,
-285,pendiente,,
-286,pendiente,,
-287,pendiente,,
-288,pendiente,,
-289,pendiente,,
-290,pendiente,,
-291,pendiente,,
-292,pendiente,,
-293,pendiente,,
-294,pendiente,,
-295,pendiente,,
-296,pendiente,,
-297,pendiente,,
-298,pendiente,,
-299,pendiente,,
-300,pendiente,,
+201,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,depósito mensual en el IESS si está afiliado y no recibe el fondo mensual; I-130
+202,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,"entrega directa al no afiliado, interés del 6 % anual, recargo del 50 % por sentencia; I-131, I-132"
+203,sin_regla,,los deudos al fondo de reserva: remite a las disposiciones comunes de riesgos del trabajo (Arts. 371 a 397)
+204,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,liquidación por el promedio de los tres últimos años; I-133
+205,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,préstamos hipotecarios solo si no se debe depositar en el IESS y lo pide la mayoría
+206,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,los tres fines de los préstamos hipotecarios
+207,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,tasa máxima del 6 % anual; I-134
+208,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,caducidad del seguro de desgravamen por tres dividendos impagos; I-135
+209,sin_regla,,el seguro de desgravamen no acepta el riesgo y la empresa puede otorgar préstamo de amortización gradual; facultad sin cifra
+210,sin_regla,,cancelación de la deuda por el seguro de desgravamen; procedimiento
+211,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,el empleador mantiene reservas para pagar a quienes salen
+212,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,el fondo del trabajador que sale se divide en 10 % para la deuda y 90 % para él; I-135
+213,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,el trabajador puede pactar un porcentaje mayor al 10 %
+214,sin_regla,,reglamento del Presidente para operaciones de descuento de títulos hipotecarios
+215,sin_regla,,remite a las normas del IESS para trabajadores aún no incorporados
+216,formalizado,LeyesEcuador/CodigoTrabajo/JubilacionPatronal.lean,"25 años de servicio, haber individual, pensión mínima y tope, piso del fondo global, rebaja por lo depositado en el IESS; I-136 a I-139"
+217,formalizado,LeyesEcuador/CodigoTrabajo/JubilacionPatronal.lean,pensión a los herederos durante un año; I-140
+218,sin_regla,,la tabla de coeficientes es un anexo del Registro Oficial que el texto no trae; I-138
+219,formalizado,LeyesEcuador/CodigoTrabajo/JubilacionPatronal.lean,las pensiones jubilares no pagan impuesto
+220,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,"el colectivo ampara a todos los trabajadores, sindicalizados o no"
+221,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,"con quién se celebra: comité de empresa, asociación con más de la mitad, comité central único; I-141"
+222,sin_regla,,cómo se justifica la capacidad de las partes para contratar
+223,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,notificación del proyecto en 48 horas
+224,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,"espera de 15 días, negociación de 30 y cláusulas desmedidas del sector público; I-142, I-143"
+225,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,el tribunal conoce obligatoriamente si no hay acuerdo en los plazos
+226,sin_regla,,contenido de la reclamación
+227,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,notificación al requerido en 24 horas y tres días para contestar
+228,sin_regla,,contenido de la contestación a la reclamación
+229,sin_regla,,"si la contestación es totalmente favorable, el tribunal convoca a firmar"
+230,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,audiencia de conciliación en 48 horas
+231,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,"seis días de indagaciones, tres para resolver, dos más para aclarar; I-142"
+232,sin_regla,,"el acuerdo, la contestación afirmativa y la resolución tienen los efectos del colectivo"
+233,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,indemnización de doce meses por despedir en el trámite y pliego prohibido; I-146
+234,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,archivo del pliego sobre temas ya contemplados
+235,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,huelga si el empleador despide tras la notificación; I-148
+236,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,"escrito, ante la autoridad y por triplicado; I-145"
+237,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,contenido que debe fijar el colectivo
+238,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,"empresa, establecimientos y circunscripción territorial"
+239,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,"tiempo indefinido, tiempo fijo o duración de la obra; I-142"
+240,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,número de miembros de la asociación y de trabajadores
+241,sin_regla,,suspensión temporal por pacto; la cláusula la fijan las partes
+242,sin_regla,,las asociaciones ejercen las acciones del contrato en nombre propio
+243,sin_regla,,los asociados siguen en las condiciones del colectivo si la asociación se disuelve
+244,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,preeminencia del colectivo sobre el individual; contraste con el Art. 326.2; I-144
+245,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,representantes mayores de dieciocho años; I-04
+246,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,la nulidad sigue la regla del Art. 40
+247,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,no ampara a directivos ni administrativos de entidades públicas
+innumerado-tras-247-1,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivo.lean,la negociación colectiva pública solo rige a quienes eran trabajadores antes del 21-XII-2015
+248,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,"revisión cada dos años o al vencer el plazo, mayoría de más del 50 % y 60 días de anticipación; I-146"
+249,sin_regla,,el empleador que no acepta la reforma se separa y contrata con sus trabajadores
+250,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,"causas 1, 2, 3, 4 y 6 del Art. 169 y disolución de la asociación"
+251,sin_regla,,"el incumplimiento se rige por lo convenido; a falta de pacto, opción entre terminar o exigir"
+252,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,dos terceras partes de empleadores y de trabajadores de la rama y provincia
+253,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,solo quienes reúnen la mayoría del Art. 252 piden la obligatoriedad
+254,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,oposición dentro de quince días
+255,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,declaratoria sin oposición pasados quince días
+256,sin_regla,,trámite de la oposición; no dice qué ocurre si la oposición tiene fundamento; I-148
+257,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,el obligatorio rige salvo estipulaciones más favorables
+258,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,vigencia de hasta dos años y prórroga; I-147
+259,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,revisión a pedido de las dos terceras partes
+260,formalizado,LeyesEcuador/CodigoTrabajo/ContratoColectivoVigencia.lean,fin del colectivo obligatorio sin nuevo acuerdo
+261,sin_regla,,acción de daños y perjuicios por incumplimiento
+262,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,"definición, afiliación y edad mínima de dieciocho años; I-149"
+262.1,sin_regla,,garantía de cuidado: deber del Estado sin cifra
+263,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,establecimientos excluidos del trabajo del hogar
+264,derogado,,"Derogado por el artículo 38 de la ley del R.O.-S. 483, 20-IV-2015"
+265,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,indefinido vencida la prueba; indemnización sobre la remuneración percibida
+266,sin_regla,,"recepción temprana de denuncias, deber del Ministerio del Trabajo; existe además un Art. 266 derogado en 2015; I-150"
+267,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,el contrato subsiste con los herederos; I-151
+268,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,alimentación y albergue; derechos del adolescente; I-151
+innumerado-tras-268-1,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,jornada de cinco días y cuarenta horas con descanso sábado y domingo
+269,derogado,,"Derogado por la ley del R.O.-S. 797, 26-IX-2012"
+270,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoDelHogar.lean,"no se despide al doméstico imposibilitado por largo servicio; I-152, I-153"
+271,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,definición del trabajo a domicilio
+272,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,trabajadores a domicilio; excluye servicio doméstico y trabajo familiar
+273,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,definición del trabajo familiar
+274,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,empleadores; da igual quién suministre los materiales
+275,sin_regla,,registro de trabajadores a domicilio: datos que deben constar
+276,sin_regla,,libreta de trabajo: datos que deben constar
+277,derogado,,"Derogado por el artículo 42 de la ley del R.O.-S. 483, 20-IV-2015"
+278,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,multa máxima de la sexta parte; contraste con el Art. 44; I-154
+279,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,decisión de la comisión por mayoría y empate al presidente; I-155
+280,sin_regla,,factores para fijar los sueldos del trabajo a domicilio
+281,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,"pago íntegro del sueldo fijado, sin deducción para el empresario"
+282,sin_regla,,publicación de las decisiones de las comisiones
+283,formalizado,LeyesEcuador/CodigoTrabajo/TrabajoADomicilio.lean,inspección periódica con más de cinco obreros
+284,sin_regla,,aviso de enfermedad contagiosa
+285,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,quince operarios y cinco aprendices; cantidad invertida por la ley; I-156
+286,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,requisitos del maestro de taller
+287,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,definición del artesano autónomo
+288,sin_regla,,definición de operario
+289,sin_regla,,definición de contratista
+290,sin_regla,,"facultades de maestros, artesanos autónomos y aprendices"
+291,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,el artesano autónomo debe inscribirse
+292,sin_regla,,cómo se obtiene el título de maestro de taller
+293,sin_regla,,el maestro de taller es empleador de operarios y aprendices
+294,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,se reputa contrato de trabajo la obra cierta
+295,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,"rebaja del 1 % diario con tope del precio; contraste con el Art. 195; I-121, I-157"
+296,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,"obra que el contratista no retira: venta, indemnización, subasta; I-158"
+297,sin_regla,,el juez falla con criterio judicial sobre peritajes
+298,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,precio corriente en plaza a falta de estipulación
+299,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,pago por la cesación del trabajo; I-159
+300,formalizado,LeyesEcuador/CodigoTrabajo/Artesanos.lean,responsabilidad del artesano por el material del contratista
 301,pendiente,,
 302,pendiente,,
 303,pendiente,,
