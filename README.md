@@ -77,7 +77,7 @@ LeyesEcuador/
 ├── Constitucion/
 │   ├── Jerarquia.lean              Arts. 417 a 420, 422, 424 a 426, 438
 │   ├── DerechosPoliticos.lean      Arts. 61 a 65
-│   ├── Familia.lean                Art. 68
+│   ├── Familia.lean                Arts. 67 y 68
 │   ├── FuncionEjecutiva.lean       Arts. 142, 144, 146, 147, 149, 151 a 154, 157
 │   ├── FuerzasArmadas.lean         Arts. 160, 162, 188
 │   ├── ControlSocial.lean          Arts. 205 a 210, 212, 213
